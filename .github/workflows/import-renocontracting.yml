@@ -1,0 +1,99 @@
+name: Import Renocontracting site files
+
+on:
+  push:
+    paths:
+      - .github/workflows/import-renocontracting.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch photos, fonts and licences, check hashes
+        run: |
+          set -euo pipefail
+          cd exports/renocontracting
+          mkdir -p assets/photos assets/fonts assets/licenses screenshots
+          curl -fsSL "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYz_Nx4nCzHfGHvpskB4eoboS9rd9l-zDkavIsjcK8VeuxXWa24LDeD-59TrG3rwmUESmTJxqbYlUMydimkEIFAQvwFy7Rty67ZofNZxb0A985fvv9aS1s4PIlZify4DXMX2a2=w1600-h1600-k-no" -o assets/photos/dining-room.jpg
+          curl -fsSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7sbXVVfKraqguYIirGL3FJs0nSLfr7vnfMjaxR12oceeQ1nIsk1xj6PozB4US96fo42q8YgQguBMIRWxQ6uoSvFTEapqULFlyS8vHOBo7AK8AGem129eBSQHhLFT8h56-O2CZY2A=w1600-h1600-k-no" -o assets/photos/deck.jpg
+          curl -fsSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6tVrpOCgPaHhP0PowkrM81cuXiWSUTmJTe_b97F1DrUcyWA-iXoZ_stXgxppBTnCgD4UpL0pXtgki_t41-87YAITXN8ScGseF7_-I_-SR0Ihp9aNOVsX_Qnb4pJoJUvNfkSww=w1600-h1600-k-no" -o assets/photos/kitchen.jpg
+          curl -fsSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4-l6Lv2VglCT2kpxe47kAosQz4X2FPqEntyz50EXOLwIvPTQJ-l9kpc6u5bfRpTTRmJEQHG1BdPWyDGymFWEXQWZFG6wvFKrjaRkF9WvVpuj5lpnAJpiXKjZqszfsRHAAfFGv9wg=w1600-h1600-k-no" -o assets/photos/bath-vanity.jpg
+          curl -fsSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb62Tcd-Wc3yBSWI_-HXNaj38uUVnW8zuZki5BOfiTOtlzXRyxRteXMArR5TCrGNdO25HgwInnhoUy_tz9YziBa5bsQdUUggPeLTEKSK9H8IS557vJ5A5kL3tDk6L6kCsJDM-KIFag=w1600-h1600-k-no" -o assets/photos/shower-niche.jpg
+          curl -fsSL "https://fonts.gstatic.com/s/archivo/v25/k3kSo8UDI-1M0wlSfdzYLGHE.woff2" -o assets/fonts/archivo-italic.woff2
+          curl -fsSL "https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdnoLg.woff2" -o assets/fonts/archivo.woff2
+          curl -fsSL "https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y996as8bTXq_nANBjzKo3IeZx8z6up5L-iNGQ.woff2" -o assets/fonts/bricolage-grotesque.woff2
+          curl -fsSL "https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/OFL.txt" -o assets/licenses/OFL-Archivo.txt
+          curl -fsSL "https://raw.githubusercontent.com/google/fonts/main/ofl/bricolagegrotesque/OFL.txt" -o assets/licenses/OFL-BricolageGrotesque.txt
+          cat > /tmp/hashes.txt <<'HASHES'
+          e52aa7b0951c0935f1478d3f4330a56c575bdba705568574eba03544fcb6b8b8  assets/photos/dining-room.jpg
+          6cdec1ff7296cfad02621d296244a68d1af7506f77691991939cb2eccfa64a38  assets/photos/deck.jpg
+          4256e6866854283339d17d234b05fb0ea53054062d49d7e2762a77e750ec5f01  assets/photos/kitchen.jpg
+          74c6804eaaf72892678ab08cd412ce6782414144fe6b18f805b6d608ff33b8e3  assets/photos/bath-vanity.jpg
+          bbbdfd408a13ce02bb6ced1379b99cda289cf40e19638cdbdfed06e66328a4cd  assets/photos/shower-niche.jpg
+          d63de74ee5ad92cd506c8dd0f795e84bd084aea8eef90173b5d2464096c5fa4a  assets/fonts/archivo-italic.woff2
+          e3a28eade21a900c7155a247757f4b2834c07bb7ef07ad7efa55cebaac1e8f5e  assets/fonts/archivo.woff2
+          a756882d8a7802ebd4663b4544a62ebedafc7227c1c159ab95eea61393af3f8e  assets/fonts/bricolage-grotesque.woff2
+          108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b  assets/licenses/OFL-Archivo.txt
+          4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba  assets/licenses/OFL-BricolageGrotesque.txt
+          HASHES
+          sha256sum -c /tmp/hashes.txt
+
+      - name: Screenshots
+        continue-on-error: true
+        run: |
+          set -e
+          python3 -m http.server 8123 -d "$GITHUB_WORKSPACE/exports/renocontracting" >/tmp/http.log 2>&1 &
+          sleep 2
+          cd "$RUNNER_TEMP"
+          npm init -y >/dev/null 2>&1
+          npm i playwright@1.49.1 >/dev/null 2>&1
+          npx playwright install --with-deps chromium >/dev/null 2>&1
+          cat > shot.mjs <<'SHOT'
+          import { chromium } from 'playwright';
+          const ws = process.env.GITHUB_WORKSPACE;
+          const base = 'http://127.0.0.1:8123/index.html';
+          const out = ws + '/exports/renocontracting/screenshots/';
+          const browser = await chromium.launch();
+          const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
+          const page = await ctx.newPage();
+          await page.goto(base, { waitUntil: 'networkidle' });
+          await page.evaluate(() => document.fonts.ready);
+          await page.waitForTimeout(800);
+          await page.screenshot({ path: out + 'screenshot-1440-full.png', fullPage: true });
+          await ctx.close();
+          const mctx = await browser.newContext({ viewport: { width: 390, height: 664 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+          const mp = await mctx.newPage();
+          await mp.goto(base, { waitUntil: 'networkidle' });
+          await mp.evaluate(() => document.fonts.ready);
+          await mp.waitForTimeout(800);
+          await mp.screenshot({ path: out + 'screenshot-390x664-first-screen.png' });
+          await mp.screenshot({ path: out + 'screenshot-390-full.png', fullPage: true });
+          await browser.close();
+          SHOT
+          node shot.mjs
+
+      - name: Build publish zip
+        run: |
+          cd exports/renocontracting
+          rm -f renocontracting-publish.zip
+          zip -q -r renocontracting-publish.zip index.html styles.css assets
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exports/renocontracting
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "Add Renocontracting demo site assets, screenshots and publish zip"
+            git push origin main
+          fi
