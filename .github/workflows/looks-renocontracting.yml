@@ -1,0 +1,110 @@
+name: Build Renocontracting look screenshots
+on:
+  push:
+    paths:
+      - '.github/workflows/looks-renocontracting.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch photos, fonts and licences
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/dl/photos /tmp/dl/fonts /tmp/dl/licenses
+          dl() { curl -fsSL --retry 4 -o "$2" "$1"; }
+          dl "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6tVrpOCgPaHhP0PowkrM81cuXiWSUTmJTe_b97F1DrUcyWA-iXoZ_stXgxppBTnCgD4UpL0pXtgki_t41-87YAITXN8ScGseF7_-I_-SR0Ihp9aNOVsX_Qnb4pJoJUvNfkSww=w1600-h1600-k-no" /tmp/dl/photos/kitchen.jpg
+          dl "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYz_Nx4nCzHfGHvpskB4eoboS9rd9l-zDkavIsjcK8VeuxXWa24LDeD-59TrG3rwmUESmTJxqbYlUMydimkEIFAQvwFy7Rty67ZofNZxb0A985fvv9aS1s4PIlZify4DXMX2a2=w1600-h1600-k-no" /tmp/dl/photos/dining-room.jpg
+          dl "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4-l6Lv2VglCT2kpxe47kAosQz4X2FPqEntyz50EXOLwIvPTQJ-l9kpc6u5bfRpTTRmJEQHG1BdPWyDGymFWEXQWZFG6wvFKrjaRkF9WvVpuj5lpnAJpiXKjZqszfsRHAAfFGv9wg=w1600-h1600-k-no" /tmp/dl/photos/bath-vanity.jpg
+          dl "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb62Tcd-Wc3yBSWI_-HXNaj38uUVnW8zuZki5BOfiTOtlzXRyxRteXMArR5TCrGNdO25HgwInnhoUy_tz9YziBa5bsQdUUggPeLTEKSK9H8IS557vJ5A5kL3tDk6L6kCsJDM-KIFag=w1600-h1600-k-no" /tmp/dl/photos/shower-niche.jpg
+          dl "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7sbXVVfKraqguYIirGL3FJs0nSLfr7vnfMjaxR12oceeQ1nIsk1xj6PozB4US96fo42q8YgQguBMIRWxQ6uoSvFTEapqULFlyS8vHOBo7AK8AGem129eBSQHhLFT8h56-O2CZY2A=w1600-h1600-k-no" /tmp/dl/photos/deck.jpg
+          echo "4256e6866854283339d17d234b05fb0ea53054062d49d7e2762a77e750ec5f01  /tmp/dl/photos/kitchen.jpg" | sha256sum -c -
+          echo "e52aa7b0951c0935f1478d3f4330a56c575bdba705568574eba03544fcb6b8b8  /tmp/dl/photos/dining-room.jpg" | sha256sum -c -
+          echo "74c6804eaaf72892678ab08cd412ce6782414144fe6b18f805b6d608ff33b8e3  /tmp/dl/photos/bath-vanity.jpg" | sha256sum -c -
+          echo "bbbdfd408a13ce02bb6ced1379b99cda289cf40e19638cdbdfed06e66328a4cd  /tmp/dl/photos/shower-niche.jpg" | sha256sum -c -
+          echo "6cdec1ff7296cfad02621d296244a68d1af7506f77691991939cb2eccfa64a38  /tmp/dl/photos/deck.jpg" | sha256sum -c -
+          dl "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59A.woff2" /tmp/dl/fonts/hanken-grotesk.woff2
+          dl "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DQ.woff2" /tmp/dl/fonts/figtree.woff2
+          dl "https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiawA1Xp.woff2" /tmp/dl/fonts/bricolage-grotesque.woff2
+          dl "https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72XzQUpDg.woff2" /tmp/dl/fonts/sora.woff2
+          dl "https://fonts.gstatic.com/s/albertsans/v4/i7dOIFdwYjGaAMFtZd_QA1ZbYFc.woff2" /tmp/dl/fonts/albert-sans.woff2
+          dl "https://fonts.gstatic.com/s/anybody/v13/VuJxdNvK2Ib2ppdWSKHdOQ.woff2" /tmp/dl/fonts/anybody.woff2
+          dl "https://fonts.gstatic.com/s/epilogue/v20/O4ZRFGj5hxF0EhjimlIksgg.woff2" /tmp/dl/fonts/epilogue.woff2
+          dl "https://fonts.gstatic.com/s/onest/v11/gNMKW3F-SZuj7xmf-HY.woff2" /tmp/dl/fonts/onest.woff2
+          dl "https://raw.githubusercontent.com/google/fonts/main/ofl/hankengrotesk/OFL.txt" /tmp/dl/licenses/OFL-HankenGrotesk.txt
+          dl "https://raw.githubusercontent.com/google/fonts/main/ofl/figtree/OFL.txt" /tmp/dl/licenses/OFL-Figtree.txt
+          dl "https://raw.githubusercontent.com/google/fonts/main/ofl/bricolagegrotesque/OFL.txt" /tmp/dl/licenses/OFL-BricolageGrotesque.txt
+          dl "https://raw.githubusercontent.com/google/fonts/main/ofl/sora/OFL.txt" /tmp/dl/licenses/OFL-Sora.txt
+          dl "https://raw.githubusercontent.com/google/fonts/main/ofl/albertsans/OFL.txt" /tmp/dl/licenses/OFL-AlbertSans.txt
+          dl "https://raw.githubusercontent.com/google/fonts/main/ofl/anybody/OFL.txt" /tmp/dl/licenses/OFL-Anybody.txt
+          dl "https://raw.githubusercontent.com/google/fonts/main/ofl/epilogue/OFL.txt" /tmp/dl/licenses/OFL-Epilogue.txt
+          dl "https://raw.githubusercontent.com/google/fonts/main/ofl/onest/OFL.txt" /tmp/dl/licenses/OFL-Onest.txt
+      - name: Assemble site
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/bundles /tmp/site
+          cat looks/_src/blob.* | base64 -d > /tmp/dl/looks.txz
+          tar -xJf /tmp/dl/looks.txz -C /tmp/bundles
+          for n in 1-open-house 2-long-room 3-two-halves 4-big-print 5-calm-column; do
+            d="/tmp/site/renocontracting-$n"
+            mkdir -p "$d/assets/photos" "$d/assets/fonts" "$d/assets/licenses"
+            cp "/tmp/bundles/look-$n.html" "$d/index.html"
+            cp /tmp/dl/photos/*.jpg "$d/assets/photos/"
+            cp /tmp/dl/fonts/*.woff2 "$d/assets/fonts/"
+            cp /tmp/dl/licenses/*.txt "$d/assets/licenses/"
+            cat > "$d/assets/favicon.svg" <<'SVG'
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#0c1714"/><rect x="10" y="10" width="44" height="44" fill="#ff5a36"/><path d="M22 46V18h10.5c6 0 9.5 3 9.5 7.6 0 3.3-1.8 5.6-4.8 6.6L44 46h-7l-5.8-12.4H28V46zm6-17.6h4.2c2.4 0 3.8-1.1 3.8-3.1s-1.4-3.1-3.8-3.1H28z" fill="#0c1714"/></svg>
+          SVG
+          done
+          find /tmp/site -maxdepth 2 -name index.html
+      - name: Install Playwright
+        run: |
+          npm i --no-save --no-package-lock playwright@1.66.1
+          npx playwright install --with-deps chromium
+      - name: Take screenshots
+        run: |
+          set -euo pipefail
+          mkdir -p looks/renocontracting
+          python3 -m http.server 8123 --bind 127.0.0.1 --directory /tmp/site > /tmp/server.log 2>&1 &
+          sleep 2
+          curl -fsS -o /dev/null http://127.0.0.1:8123/renocontracting-1-open-house/index.html
+          cat > /tmp/shot.cjs <<'JS'
+          const { chromium } = require('playwright');
+          const looks = ['1-open-house','2-long-room','3-two-halves','4-big-print','5-calm-column'];
+          (async () => {
+            const browser = await chromium.launch({ args: ['--no-sandbox','--disable-gpu','--disable-dev-shm-usage'] });
+            for (const n of looks) {
+              for (const [w,h,dpr,mobile] of [[1440,900,1,false],[390,664,2,true]]) {
+                const ctx = await browser.newContext({ viewport:{width:w,height:h}, deviceScaleFactor:dpr, isMobile:mobile, hasTouch:mobile });
+                const page = await ctx.newPage();
+                await page.goto(`http://127.0.0.1:8123/renocontracting-${n}/index.html`, { waitUntil:'networkidle' });
+                await page.evaluate(() => document.fonts.ready);
+                await page.waitForTimeout(500);
+                await page.evaluate(async () => { for (const img of document.querySelectorAll('img')) img.loading='eager'; window.scrollTo(0, document.body.scrollHeight); await new Promise(r=>setTimeout(r,700)); window.scrollTo(0,0); });
+                await page.waitForTimeout(700);
+                await page.screenshot({ path: `looks/renocontracting/look-${n}-${w}.png`, fullPage: true });
+                await ctx.close();
+              }
+            }
+            await browser.close();
+            console.log('screenshots done');
+          })();
+          JS
+          node /tmp/shot.cjs
+          ls -l looks/renocontracting
+      - name: Commit screenshots and clean up
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/renocontracting
+          git rm -r -q looks/_src
+          git rm -q .github/workflows/looks-renocontracting.yml
+          git commit -m "Add Renocontracting look screenshots (1440 and 390)"
+          git push origin HEAD:main
