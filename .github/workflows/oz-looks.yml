@@ -38,6 +38,7 @@ jobs:
             cp looks/oz-floors/src/look-$n/index.html /tmp/site/looks/oz-floors/look-$n/index.html
           done
           python looks/oz-floors/src/tools/patch.py /tmp/site/looks/oz-floors
+          python looks/oz-floors/src/tools/patch2.py /tmp/site/looks/oz-floors
           cd /tmp/site
           python -m http.server 3004 --bind 127.0.0.1 >/tmp/http.log 2>&1 &
           sleep 2
