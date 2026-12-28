@@ -1,0 +1,73 @@
+name: Import D&J Hardwood look screenshots
+
+on:
+  push:
+    paths:
+      - .github/workflows/import-dj-hardwood-looks.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-looks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch screenshots and check hashes
+        run: |
+          set -euo pipefail
+          mkdir -p looks/dj-hardwood
+          cd looks/dj-hardwood
+          curl -fsSL "https://envs.sh/USslIzQD.png" -o look-1-390.png &
+          curl -fsSL "https://envs.sh/Fz95XzyG.png" -o look-2-390.png &
+          curl -fsSL "https://envs.sh/dHjzSUKj.png" -o look-3-390.png &
+          curl -fsSL "https://envs.sh/YtAoSFel.png" -o look-4-390.png &
+          curl -fsSL "https://envs.sh/leGQI49q.png" -o look-5-390.png &
+          curl -fsSL "https://envs.sh/zOl59PQV.part0" -o l1a &
+          curl -fsSL "https://envs.sh/Cyd2o72h.part1" -o l1b &
+          curl -fsSL "https://envs.sh/qo5iFXj2.part2" -o l1c &
+          curl -fsSL "https://envs.sh/NPjcsF9c.part0" -o l2a &
+          curl -fsSL "https://envs.sh/Fw74q5mD.part1" -o l2b &
+          curl -fsSL "https://envs.sh/Fla0mFkv.part0" -o l3a &
+          curl -fsSL "https://envs.sh/tOBTly16.part1" -o l3b &
+          curl -fsSL "https://envs.sh/e8UhZj08.part0" -o l4a &
+          curl -fsSL "https://envs.sh/Xr2yYdJg.part1" -o l4b &
+          curl -fsSL "https://envs.sh/RWSIFrpI.part0" -o l5a &
+          curl -fsSL "https://envs.sh/bBX0W9gp.part1" -o l5b &
+          curl -fsSL "https://envs.sh/ufO2HAMo.part2" -o l5c &
+          wait
+          cat l1a l1b l1c > look-1-1440.png
+          cat l2a l2b > look-2-1440.png
+          cat l3a l3b > look-3-1440.png
+          cat l4a l4b > look-4-1440.png
+          cat l5a l5b l5c > look-5-1440.png
+          rm -f l?a l?b l?c
+          sha256sum -c <<'HASHES'
+          feeaefb4c90645924e61b7bfafcfe8c7c194c5eb99555bf6877912b051337a01  look-1-1440.png
+          45b5bad2bbb1c34640ba009f5a395afa6ebfd91128077edc0ebb53470a6e95a9  look-1-390.png
+          9ef267ea2195eb1faa3585898bbbfb48f051ba2622cd6c16d9ea1e2b43955486  look-2-1440.png
+          44df4762605aa13ee0e7e8b28a645da702e611099fb94d2b8b541579532e530c  look-2-390.png
+          b801b7398491c34ab1f724d4bfd453e73551d9ecea1af03631cd8fb8a2b0a2ca  look-3-1440.png
+          c034dfde9296d6cc27cfcb49a31289416d50065a5e0aa200684fa89c91a2fa1d  look-3-390.png
+          93c8439bd36991757e842b683b8428123de90518384828193eb89b2f7bc05281  look-4-1440.png
+          f4decda1e9f552ff6f417b0d372d3aa77428c08b62c9a3f2222ad48454ef99fa  look-4-390.png
+          de9475f50ea5ef7ae3188585176d9854f569f94745360572ceab2ff0c842413b  look-5-1440.png
+          e0593461a00e50695752dc2088ebac06e976fbecfdb178839ed96d3efd22d965  look-5-390.png
+          HASHES
+          ls -la
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/dj-hardwood
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "Add D&J Hardwood five-look screenshots"
+            git push origin main
+          fi
