@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OZ FLOORS | Hardwood, laminate and vinyl plank in Mississauga</title>
+<meta name="description" content="OZ FLOORS is a flooring store and installer at 2575 Dundas St W #21, Mississauga. Hardwood, laminate and luxury vinyl plank, sold and laid by Ozi and his crew. Call (416) 919-1386.">
+<style>
+@font-face{font-family:"Big Shoulders";src:url("../assets/fonts/big-shoulders-display-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Big Shoulders";src:url("../assets/fonts/big-shoulders-display-800-normal.woff2") format("woff2");font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:"Work Sans";src:url("../assets/fonts/work-sans-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Work Sans";src:url("../assets/fonts/work-sans-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+:root{
+  --green:#0F3B2B; --green-deep:#0A2A1E; --cream:#F4EEDF; --cream-deep:#EFE5CE;
+  --ink:#10261B; --lime:#C8D96F; --muted:#BFD0BD; --rule:rgba(244,238,223,.28); --pad:clamp(20px,4.5vw,64px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--green);color:var(--cream);font-family:"Work Sans",Arial,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--lime)}
+h1,h2{font-family:"Big Shoulders","Arial Narrow",Arial,sans-serif;font-weight:800;text-transform:uppercase;line-height:1.05;letter-spacing:.005em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;font-family:"Work Sans",Arial,sans-serif;font-weight:600;font-size:16px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;background:var(--lime);color:var(--ink);border:2px solid var(--lime)}
+.btn.ghost{background:transparent;color:var(--cream);border-color:rgba(244,238,223,.6)}
+.btn.dark{background:var(--green);color:var(--cream);border-color:var(--green)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.cream :focus-visible{outline-color:var(--green)}
+
+header.top{background:var(--green)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.brand{font-family:"Work Sans",Arial,sans-serif;font-weight:600;font-size:20px;letter-spacing:.18em;text-decoration:none}
+.nav{display:flex;gap:30px;font-size:16px;font-weight:600}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline;text-underline-offset:5px}
+
+.hero{text-align:center;padding:clamp(44px,5.6vw,84px) 0 clamp(40px,5vw,68px);position:relative;overflow:hidden}
+.hero .eyebrow{display:inline-block;padding:7px 14px;background:var(--lime);color:var(--ink);letter-spacing:.16em}
+h1{font-size:clamp(66px,11.6vw,182px);margin:26px auto 0;max-width:12ch;text-wrap:balance}
+h1 span{display:block}
+.hero .lead{max-width:56ch;margin:28px auto 0;color:var(--muted);font-size:clamp(18px,1.5vw,20px)}
+.hero .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:32px}
+.hero .rating{display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-size:17px;font-weight:600}
+.stars{letter-spacing:2px;color:var(--lime);font-size:18px}
+
+.band img{width:100%;height:clamp(260px,50vh,580px);object-fit:cover;object-position:center 72%}
+
+.rack{padding:clamp(58px,7vw,108px) 0}
+.rack-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px}
+.rack h2{font-size:clamp(46px,6vw,104px);margin-top:12px;max-width:14ch}
+.rack-head p{color:var(--muted);max-width:38ch}
+.rows{margin-top:clamp(30px,4vw,52px)}
+.row{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(16px,4vw,64px);align-items:center;padding:clamp(20px,2.6vw,34px) 0;border-top:3px solid var(--rule)}
+.row:last-child{border-bottom:3px solid var(--rule)}
+.row h3{font-family:"Big Shoulders","Arial Narrow",Arial,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(46px,6.4vw,108px);line-height:1.05;letter-spacing:.005em}
+.row p{color:var(--muted);max-width:42ch;font-size:clamp(17px,1.4vw,19px)}
+.rack .ask{margin-top:34px;font-family:"Big Shoulders",Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(28px,2.8vw,42px);line-height:1.05;letter-spacing:.01em}
+.rack .ask a{color:var(--lime);text-decoration:none;border-bottom:4px solid var(--lime)}
+
+.owner{padding:0 0 clamp(58px,7vw,108px)}
+.owner-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,76px);align-items:center}
+.owner-grid img{width:100%;aspect-ratio:6/5;object-fit:cover}
+.owner h2{font-size:clamp(74px,9vw,150px);margin-top:8px}
+.owner p{color:var(--muted);margin-top:18px;max-width:46ch;font-size:clamp(18px,1.5vw,20px)}
+.owner .btn{margin-top:28px}
+
+.cream{background:var(--cream);color:var(--green);padding:clamp(58px,7vw,104px) 0}
+.cream .eyebrow{color:#2C6A4E}
+.cream h2{font-size:clamp(50px,6.4vw,112px);margin-top:12px}
+.cream .rating{display:inline-flex;align-items:baseline;gap:12px;margin-top:14px;font-size:17px;color:#3F5A4E}
+.cream .rating .stars{color:var(--green)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,3.2vw,48px);margin-top:clamp(30px,3.6vw,48px)}
+.quote{border-top:3px solid var(--green);padding-top:18px}
+.quote p{font-size:clamp(19px,1.7vw,23px);line-height:1.4;font-weight:600}
+.quote footer{margin-top:16px;font-size:15px;color:#3F5A4E}
+.quote footer strong{display:block;font-size:16px;color:var(--green);letter-spacing:.04em;text-transform:uppercase}
+.cream .more{display:inline-flex;align-items:center;min-height:48px;margin-top:34px;font-weight:600;color:var(--green);text-underline-offset:5px}
+
+.visit{padding:clamp(58px,7vw,104px) 0}
+.visit h2{font-size:clamp(50px,6.4vw,112px);margin-top:12px;max-width:12ch}
+.visit-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;gap:clamp(24px,3.6vw,56px);margin-top:clamp(32px,3.6vw,48px)}
+.visit h3{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--lime);margin-bottom:12px}
+.visit address{font-style:normal;font-family:"Big Shoulders",Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(32px,3vw,46px);line-height:1.05;letter-spacing:.01em}
+.visit p{color:var(--muted);margin-top:12px}
+.visit .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.hours div{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid var(--rule);padding:9px 0}
+.hours div span{color:var(--muted)}
+.visit .note{font-size:16px}
+footer.foot{background:var(--green-deep);color:var(--cream);padding:24px 0}
+.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:15px;color:rgba(244,238,223,.85)}
+
+@media (max-width:960px){
+  .nav{display:none}
+  .row{grid-template-columns:1fr;gap:8px;align-items:start}
+  .quotes,.visit-grid,.owner-grid{grid-template-columns:1fr}
+  .owner-grid .owner-text{order:-1}
+  .visit-grid{gap:32px}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .top-in{padding:14px 0}
+  .brand{font-size:18px}
+  .hero{padding-top:28px;padding-bottom:34px}
+  h1{font-size:clamp(60px,17vw,84px);margin-top:20px}
+  .hero .actions .btn,.visit .actions .btn{flex:1 1 100%}
+  .band img{height:280px}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="OZ FLOORS, back to top">OZ FLOORS</a>
+    <nav class="nav" aria-label="Page sections">
+      <a href="#rack">What we sell</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn" href="tel:+14169191386" style="min-height:46px;padding:0 18px;font-size:15px">Call (416) 919-1386</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <p class="eyebrow">Mississauga, Ontario · Flooring store and installer</p>
+    <h1 id="h1"><span>Floors sold</span><span>and laid in</span><span>Mississauga.</span></h1>
+    <p class="lead">Hardwood, laminate and luxury vinyl plank. Bought from Ozi at 2575 Dundas St W, laid by Ozi and his crew.</p>
+    <div class="actions">
+      <a class="btn" href="tel:+14169191386">Call (416) 919-1386</a>
+      <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=OZ+FLOORS%2C+2575+Dundas+St+W+%2321%2C+Mississauga%2C+ON+L5K+2M6" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.9 from 132 Google reviews</p>
+  </div>
+</section>
+
+<div class="band">
+  <img src="../assets/img/dining.jpg" width="1800" height="2113" alt="Warm oak plank floor under a dining table in a Mississauga home." fetchpriority="high">
+</div>
+
+<section class="rack" id="rack" aria-labelledby="rack-h">
+  <div class="wrap">
+    <div class="rack-head">
+      <div>
+        <p class="eyebrow">What we sell and fit</p>
+        <h2 id="rack-h">Three floors on the rack.</h2>
+      </div>
+      <p>Walk the showroom wall. Pull a board. Ozi will tell you what the room needs.</p>
+    </div>
+    <div class="rows">
+      <div class="row">
+        <h3>Hardwood</h3>
+        <p>Solid and engineered hardwood in pale oak, honey and dark espresso. Hold a board against your paint chip before you decide.</p>
+      </div>
+      <div class="row">
+        <h3>Laminate</h3>
+        <p>Laminate plank in a wide range of wood looks, from washed grey to warm brown. A practical floor for busy rooms.</p>
+      </div>
+      <div class="row">
+        <h3>Luxury vinyl plank</h3>
+        <p>Stands up to water and traffic. A common pick for basements, condos and kitchens.</p>
+      </div>
+    </div>
+    <p class="ask">Not sure which floor fits the room? <a href="tel:+14169191386">Call Ozi at (416) 919-1386</a></p>
+  </div>
+</section>
+
+<section class="owner" aria-labelledby="owner-h">
+  <div class="wrap owner-grid">
+    <img src="../assets/img/storefront.jpg" width="1800" height="1227" alt="The OZ FLOORS storefront at 2575 Dundas St W, Unit 21, Mississauga." loading="lazy">
+    <div class="owner-text">
+      <p class="eyebrow">The owner</p>
+      <h2 id="owner-h">Ozi.</h2>
+      <p>Ozi owns OZ FLOORS and works the showroom floor. He helps you choose the board, then his crew installs it. Customers name him in reviews for the detail around stairs, trim and curved walls.</p>
+      <a class="btn" href="tel:+14169191386">Call Ozi at (416) 919-1386</a>
+    </div>
+  </div>
+</section>
+
+<section class="cream" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <p class="eyebrow">Google reviews</p>
+    <h2 id="rev-h">4.9 from 132 reviews.</h2>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 132 Google reviews, 4.9 average</p>
+    <div class="quotes">
+      <blockquote class="quote">
+        <p>“Ozi and his crew did an outstanding job.”</p>
+        <footer><strong>Tom Kavassalis</strong>Google review</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“His customer service was amazing and the quality of the product I got was great.”</p>
+        <footer><strong>Ajay Venugopal</strong>Google review</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“Their professionalism, attention to detail, and quality of work really stood out.”</p>
+        <footer><strong>James Goldstein</strong>Google review</footer>
+      </blockquote>
+    </div>
+    <a class="more" href="https://www.google.com/maps/place/?q=place_id:ChIJ4eUURNpDK4gRTdCtGErpwyg" target="_blank" rel="noopener">Read all reviews on Google</a>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <p class="eyebrow">Visit or call</p>
+    <h2 id="visit-h">Come see the boards.</h2>
+    <div class="visit-grid">
+      <div>
+        <h3>Address</h3>
+        <address>2575 Dundas St W #21<br>Mississauga, ON L5K 2M6</address>
+        <p>Unit 21, Mississauga Home &amp; Design Centre.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+14169191386">Call (416) 919-1386</a>
+          <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=OZ+FLOORS%2C+2575+Dundas+St+W+%2321%2C+Mississauga%2C+ON+L5K+2M6" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <div class="hours">
+          <div><span>Monday to Friday</span><strong>9 am to 6 pm</strong></div>
+          <div><span>Saturday</span><strong>10 am to 5 pm</strong></div>
+          <div><span>Sunday</span><strong>Closed</strong></div>
+        </div>
+        <p class="note">Holiday hours can change. Call ahead.</p>
+      </div>
+      <div>
+        <h3>Phone</h3>
+        <p style="margin-top:0;font-family:'Big Shoulders',Arial,sans-serif;font-weight:700;font-size:clamp(32px,3vw,44px);color:var(--cream);line-height:1.05"><a href="tel:+14169191386" style="text-decoration:none">(416) 919-1386</a></p>
+        <p>Call Ozi with the room, the rough size and the floor you like.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>OZ FLOORS, Mississauga, Ontario</span>
+    <span>Hardwood, laminate and luxury vinyl plank, sold and installed.</span>
+  </div>
+</footer>
+</body>
+</html>
