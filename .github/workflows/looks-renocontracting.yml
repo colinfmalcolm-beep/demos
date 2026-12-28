@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
       - name: Fetch photos, fonts and licences
         run: |
           set -euo pipefail
@@ -66,6 +66,7 @@ jobs:
       - name: Install Playwright
         run: |
           npm i --no-save --no-package-lock playwright@1.66.1
+          node -e "console.log('playwright at', require.resolve('playwright'))"
           npx playwright install --with-deps chromium
       - name: Take screenshots
         run: |
@@ -74,7 +75,7 @@ jobs:
           python3 -m http.server 8123 --bind 127.0.0.1 --directory /tmp/site > /tmp/server.log 2>&1 &
           sleep 2
           curl -fsS -o /dev/null http://127.0.0.1:8123/renocontracting-1-open-house/index.html
-          cat > /tmp/shot.cjs <<'JS'
+          cat > shot.cjs <<'JS'
           const { chromium } = require('playwright');
           const looks = ['1-open-house','2-long-room','3-two-halves','4-big-print','5-calm-column'];
           (async () => {
@@ -94,9 +95,10 @@ jobs:
             }
             await browser.close();
             console.log('screenshots done');
-          })();
+          })().catch(e => { console.error(e); process.exit(1); });
           JS
-          node /tmp/shot.cjs
+          node shot.cjs
+          rm -f shot.cjs
           ls -l looks/renocontracting
       - name: Commit screenshots and clean up
         run: |
