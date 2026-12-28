@@ -2,281 +2,1229 @@
  {
   "look": 1,
   "w": 1440,
-  "errs": [
-   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "karla-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "newsreader-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "newsreader-400-italic.woff2",
+    "status": 200
+   },
+   {
+    "file": "karla-700-normal.woff2",
+    "status": 200
+   }
   ],
-  "failed": [
-   "404 http://127.0.0.1:3004/looks/oz-floors/look-1/"
-  ],
-  "fontStatus": [],
   "sw": 1440,
   "iw": 1440,
   "overflow": false,
-  "small": [],
-  "minFont": 16,
-  "minSel": "Error code: 404",
-  "faces": [],
-  "h1": "Error response",
-  "h1Font": "\"Times New Roman\"",
-  "h1Weight": "700",
-  "h1Lines": null,
-  "h1Top": 21,
-  "tel": [],
-  "ctas": [],
+  "small": [
+   "OZ FLOORS 136x32",
+   "What we sell 94x26",
+   "Reviews 59x26",
+   "Visit 34x26",
+   "(416) 919-1386 156x27",
+   "Get directions 122x22"
+  ],
+  "minFont": 13,
+  "minSel": "Flooring store and installer · M",
+  "faces": [
+   {
+    "family": "Newsreader",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Newsreader",
+    "weight": "500",
+    "style": "normal",
+    "status": "unloaded"
+   },
+   {
+    "family": "Newsreader",
+    "weight": "400",
+    "style": "italic",
+    "status": "loaded"
+   },
+   {
+    "family": "Karla",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Karla",
+    "weight": "700",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "New floors sold and laid by Ozi.",
+  "h1Font": "Newsreader, Georgia, serif",
+  "h1Weight": "400",
+  "h1Lines": 2,
+  "h1Top": 202,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 554,
+    "bottom": 610
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 2097,
+    "bottom": 2124
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2732,
+    "bottom": 2788
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 3932,
+    "bottom": 3988
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386",
+   "Get directions"
+  ],
   "overlap": [],
-  "totalH": 144,
-  "imgs": []
+  "totalH": 4194,
+  "imgs": [
+   {
+    "src": "stair.jpg",
+    "nw": 1800,
+    "dw": 564,
+    "ok": true
+   },
+   {
+    "src": "dining.jpg",
+    "nw": 1800,
+    "dw": 564,
+    "ok": true
+   },
+   {
+    "src": "storefront.jpg",
+    "nw": 1800,
+    "dw": 638,
+    "ok": true
+   }
+  ]
  },
  {
   "look": 1,
   "w": 390,
-  "errs": [
-   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "karla-700-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "newsreader-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "karla-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "newsreader-400-italic.woff2",
+    "status": 200
+   }
   ],
-  "failed": [
-   "404 http://127.0.0.1:3004/looks/oz-floors/look-1/"
-  ],
-  "fontStatus": [],
   "sw": 390,
   "iw": 390,
   "overflow": false,
-  "small": [],
-  "minFont": 16,
-  "minSel": "Error code: 404",
-  "faces": [],
-  "h1": "Error response",
-  "h1Font": "\"Times New Roman\"",
-  "h1Weight": "700",
-  "h1Lines": null,
-  "h1Top": 21,
-  "tel": [],
-  "ctas": [],
+  "small": [
+   "OZ FLOORS 136x32",
+   "(416) 919-1386 132x22",
+   "Get directions 116x20"
+  ],
+  "minFont": 13,
+  "minSel": "Flooring store and installer · M",
+  "faces": [
+   {
+    "family": "Newsreader",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Newsreader",
+    "weight": "500",
+    "style": "normal",
+    "status": "unloaded"
+   },
+   {
+    "family": "Newsreader",
+    "weight": "400",
+    "style": "italic",
+    "status": "loaded"
+   },
+   {
+    "family": "Karla",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Karla",
+    "weight": "700",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "New floors sold and laid by Ozi.",
+  "h1Font": "Newsreader, Georgia, serif",
+  "h1Weight": "400",
+  "h1Lines": 2,
+  "h1Top": 183,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 22,
+    "bottom": 70
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 418,
+    "bottom": 474
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 1659,
+    "bottom": 1681
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2088,
+    "bottom": 2144
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 3556,
+    "bottom": 3612
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386",
+   "Call (416) 919-1386",
+   "Get directions"
+  ],
   "overlap": [],
-  "totalH": 162,
-  "imgs": []
+  "totalH": 4254,
+  "imgs": [
+   {
+    "src": "stair.jpg",
+    "nw": 1800,
+    "dw": 170,
+    "ok": true
+   },
+   {
+    "src": "dining.jpg",
+    "nw": 1800,
+    "dw": 170,
+    "ok": true
+   },
+   {
+    "src": "storefront.jpg",
+    "nw": 1800,
+    "dw": 390,
+    "ok": true
+   }
+  ]
  },
  {
   "look": 2,
   "w": 1440,
-  "errs": [
-   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "bricolage-grotesque-800-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "ibm-plex-sans-600-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "ibm-plex-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "bricolage-grotesque-600-normal.woff2",
+    "status": 200
+   }
   ],
-  "failed": [
-   "404 http://127.0.0.1:3004/looks/oz-floors/look-2/"
-  ],
-  "fontStatus": [],
   "sw": 1440,
   "iw": 1440,
   "overflow": false,
-  "small": [],
-  "minFont": 16,
-  "minSel": "Error code: 404",
-  "faces": [],
-  "h1": "Error response",
-  "h1Font": "\"Times New Roman\"",
-  "h1Weight": "700",
-  "h1Lines": null,
-  "h1Top": 21,
-  "tel": [],
-  "ctas": [],
+  "small": [
+   "OZ FLOORS 121x35",
+   "What we sell 96x26",
+   "Reviews 62x26",
+   "Visit 32x26",
+   "(416) 919-1386 140x28",
+   "(416) 919-1386 189x38"
+  ],
+  "minFont": 13,
+  "minSel": "Flooring store and installer · M",
+  "faces": [
+   {
+    "family": "Bricolage",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Bricolage",
+    "weight": "800",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Plex Sans",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Plex Sans",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "The floor you pick. Laid by the man who sold it.",
+  "h1Font": "Bricolage, \"Arial Narrow\", Arial, sans-serif",
+  "h1Weight": "800",
+  "h1Lines": 2,
+  "h1Top": 389,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 22,
+    "bottom": 70
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 706,
+    "bottom": 762
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 1753,
+    "bottom": 1781
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 3029,
+    "bottom": 3085
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 3715,
+    "bottom": 3771
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 3577,
+    "bottom": 3615
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386"
+  ],
   "overlap": [],
-  "totalH": 144,
-  "imgs": []
+  "totalH": 3961,
+  "imgs": [
+   {
+    "src": "dining.jpg",
+    "nw": 1800,
+    "dw": 1440,
+    "ok": true
+   },
+   {
+    "src": "racks.jpg",
+    "nw": 1400,
+    "dw": 459,
+    "ok": true
+   },
+   {
+    "src": "storefront.jpg",
+    "nw": 1800,
+    "dw": 513,
+    "ok": true
+   }
+  ]
  },
  {
   "look": 2,
   "w": 390,
-  "errs": [
-   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "bricolage-grotesque-800-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "ibm-plex-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "ibm-plex-sans-600-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "bricolage-grotesque-600-normal.woff2",
+    "status": 200
+   }
   ],
-  "failed": [
-   "404 http://127.0.0.1:3004/looks/oz-floors/look-2/"
-  ],
-  "fontStatus": [],
   "sw": 390,
   "iw": 390,
   "overflow": false,
-  "small": [],
-  "minFont": 16,
-  "minSel": "Error code: 404",
-  "faces": [],
-  "h1": "Error response",
-  "h1Font": "\"Times New Roman\"",
-  "h1Weight": "700",
-  "h1Lines": null,
-  "h1Top": 21,
-  "tel": [],
-  "ctas": [],
+  "small": [
+   "OZ FLOORS 108x32",
+   "(416) 919-1386 108x23",
+   "(416) 919-1386 140x28"
+  ],
+  "minFont": 13,
+  "minSel": "Flooring store and installer · M",
+  "faces": [
+   {
+    "family": "Bricolage",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Bricolage",
+    "weight": "800",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Plex Sans",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Plex Sans",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "The floor you pick. Laid by the man who sold it.",
+  "h1Font": "Bricolage, \"Arial Narrow\", Arial, sans-serif",
+  "h1Weight": "800",
+  "h1Lines": 3,
+  "h1Top": 184,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 16,
+    "bottom": 62
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 471,
+    "bottom": 527
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 1622,
+    "bottom": 1645
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 3708,
+    "bottom": 3764
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 4194,
+    "bottom": 4250
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 4632,
+    "bottom": 4660
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386",
+   "Call (416) 919-1386",
+   "See the store"
+  ],
   "overlap": [],
-  "totalH": 162,
-  "imgs": []
+  "totalH": 4959,
+  "imgs": [
+   {
+    "src": "dining.jpg",
+    "nw": 1800,
+    "dw": 390,
+    "ok": true
+   },
+   {
+    "src": "racks.jpg",
+    "nw": 1400,
+    "dw": 350,
+    "ok": true
+   },
+   {
+    "src": "storefront.jpg",
+    "nw": 1800,
+    "dw": 350,
+    "ok": true
+   }
+  ]
  },
  {
   "look": 3,
   "w": 1440,
-  "errs": [
-   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "figtree-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "hanken-grotesk-700-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "hanken-grotesk-300-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "figtree-600-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "hanken-grotesk-500-normal.woff2",
+    "status": 200
+   }
   ],
-  "failed": [
-   "404 http://127.0.0.1:3004/looks/oz-floors/look-3/"
-  ],
-  "fontStatus": [],
   "sw": 1440,
   "iw": 1440,
   "overflow": false,
-  "small": [],
-  "minFont": 16,
-  "minSel": "Error code: 404",
-  "faces": [],
-  "h1": "Error response",
-  "h1Font": "\"Times New Roman\"",
-  "h1Weight": "700",
-  "h1Lines": null,
-  "h1Top": 21,
-  "tel": [],
-  "ctas": [],
+  "small": [
+   "OZ FLOORS 139x34",
+   "What we sell 93x26",
+   "Reviews 61x26",
+   "Visit 32x26",
+   "(416) 919-1386 176x35"
+  ],
+  "minFont": 13,
+  "minSel": "Flooring store and installer · M",
+  "faces": [
+   {
+    "family": "Hanken",
+    "weight": "300",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Hanken",
+    "weight": "500",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Hanken",
+    "weight": "700",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Figtree",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Figtree",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "Pick the floor. Ozi lays it.",
+  "h1Font": "Hanken, \"Arial Narrow\", Arial, sans-serif",
+  "h1Weight": "300",
+  "h1Lines": 2,
+  "h1Top": 213,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 20,
+    "bottom": 66
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 604,
+    "bottom": 660
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 1734,
+    "bottom": 1769
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2338,
+    "bottom": 2394
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 3618,
+    "bottom": 3674
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 3529,
+    "bottom": 3573
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386",
+   "Call (416) 919-1386",
+   "Get directions"
+  ],
   "overlap": [],
-  "totalH": 144,
-  "imgs": []
+  "totalH": 3884,
+  "imgs": [
+   {
+    "src": "dining.jpg",
+    "nw": 1800,
+    "dw": 1440,
+    "ok": true
+   },
+   {
+    "src": "storefront.jpg",
+    "nw": 1800,
+    "dw": 540,
+    "ok": true
+   }
+  ]
  },
  {
   "look": 3,
   "w": 390,
-  "errs": [
-   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "figtree-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "hanken-grotesk-500-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "hanken-grotesk-700-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "hanken-grotesk-300-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "figtree-600-normal.woff2",
+    "status": 200
+   }
   ],
-  "failed": [
-   "404 http://127.0.0.1:3004/looks/oz-floors/look-3/"
-  ],
-  "fontStatus": [],
   "sw": 390,
   "iw": 390,
   "overflow": false,
-  "small": [],
-  "minFont": 16,
-  "minSel": "Error code: 404",
-  "faces": [],
-  "h1": "Error response",
-  "h1Font": "\"Times New Roman\"",
-  "h1Weight": "700",
-  "h1Lines": null,
-  "h1Top": 21,
-  "tel": [],
-  "ctas": [],
+  "small": [
+   "OZ FLOORS 127x30",
+   "(416) 919-1386 141x27",
+   "(416) 919-1386 178x34"
+  ],
+  "minFont": 13,
+  "minSel": "Flooring store and installer · M",
+  "faces": [
+   {
+    "family": "Hanken",
+    "weight": "300",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Hanken",
+    "weight": "500",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Hanken",
+    "weight": "700",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Figtree",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Figtree",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "Pick the floor. Ozi lays it.",
+  "h1Font": "Hanken, \"Arial Narrow\", Arial, sans-serif",
+  "h1Weight": "300",
+  "h1Lines": 2,
+  "h1Top": 166,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 14,
+    "bottom": 60
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 454,
+    "bottom": 510
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 2102,
+    "bottom": 2129
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2559,
+    "bottom": 2615
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 4170,
+    "bottom": 4226
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 4556,
+    "bottom": 4590
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386",
+   "Call (416) 919-1386",
+   "Get directions"
+  ],
   "overlap": [],
-  "totalH": 162,
-  "imgs": []
+  "totalH": 4835,
+  "imgs": [
+   {
+    "src": "dining.jpg",
+    "nw": 1800,
+    "dw": 390,
+    "ok": true
+   },
+   {
+    "src": "storefront.jpg",
+    "nw": 1800,
+    "dw": 350,
+    "ok": true
+   }
+  ]
  },
  {
   "look": 4,
   "w": 1440,
-  "errs": [
-   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "public-sans-600-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "public-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "schibsted-grotesk-500-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "schibsted-grotesk-700-normal.woff2",
+    "status": 200
+   }
   ],
-  "failed": [
-   "404 http://127.0.0.1:3004/looks/oz-floors/look-4/"
-  ],
-  "fontStatus": [],
   "sw": 1440,
   "iw": 1440,
   "overflow": false,
-  "small": [],
-  "minFont": 16,
-  "minSel": "Error code: 404",
-  "faces": [],
-  "h1": "Error response",
-  "h1Font": "\"Times New Roman\"",
-  "h1Weight": "700",
-  "h1Lines": null,
-  "h1Top": 21,
-  "tel": [],
-  "ctas": [],
+  "small": [
+   "OZ FLOORSMississauga, Onta 322x32",
+   "What we sell 96x26",
+   "Reviews 62x26",
+   "Visit 33x26",
+   "(416) 919-1386 171x32",
+   "(416) 919-1386 208x42"
+  ],
+  "minFont": 13,
+  "minSel": "Flooring store and installer · M",
+  "faces": [
+   {
+    "family": "Schibsted",
+    "weight": "500",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Schibsted",
+    "weight": "700",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Public Sans",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Public Sans",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "Floors sold and laid by Ozi.",
+  "h1Font": "Schibsted, Arial, sans-serif",
+  "h1Weight": "500",
+  "h1Lines": 2,
+  "h1Top": 204,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 18,
+    "bottom": 66
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 505,
+    "bottom": 561
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 1868,
+    "bottom": 1900
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2458,
+    "bottom": 2514
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 3752,
+    "bottom": 3808
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 3607,
+    "bottom": 3649
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386",
+   "Call (416) 919-1386",
+   "Get directions"
+  ],
   "overlap": [],
-  "totalH": 144,
-  "imgs": []
+  "totalH": 3984,
+  "imgs": [
+   {
+    "src": "stair.jpg",
+    "nw": 1800,
+    "dw": 1192,
+    "ok": true
+   },
+   {
+    "src": "storefront.jpg",
+    "nw": 1800,
+    "dw": 560,
+    "ok": true
+   }
+  ]
  },
  {
   "look": 4,
   "w": 390,
-  "errs": [
-   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "public-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "public-sans-600-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "schibsted-grotesk-500-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "schibsted-grotesk-700-normal.woff2",
+    "status": 200
+   }
   ],
-  "failed": [
-   "404 http://127.0.0.1:3004/looks/oz-floors/look-4/"
-  ],
-  "fontStatus": [],
   "sw": 390,
   "iw": 390,
   "overflow": false,
-  "small": [],
-  "minFont": 16,
-  "minSel": "Error code: 404",
-  "faces": [],
-  "h1": "Error response",
-  "h1Font": "\"Times New Roman\"",
-  "h1Weight": "700",
-  "h1Lines": null,
-  "h1Top": 21,
-  "tel": [],
-  "ctas": [],
+  "small": [
+   "OZ FLOORSMississauga, Onta 138x32",
+   "(416) 919-1386 130x25",
+   "(416) 919-1386 162x32"
+  ],
+  "minFont": 13,
+  "minSel": "Flooring store and installer · M",
+  "faces": [
+   {
+    "family": "Schibsted",
+    "weight": "500",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Schibsted",
+    "weight": "700",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Public Sans",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Public Sans",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "Floors sold and laid by Ozi.",
+  "h1Font": "Schibsted, Arial, sans-serif",
+  "h1Weight": "500",
+  "h1Lines": 2,
+  "h1Top": 171,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 18,
+    "bottom": 66
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 402,
+    "bottom": 458
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 1856,
+    "bottom": 1881
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2287,
+    "bottom": 2343
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 3868,
+    "bottom": 3924
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 4301,
+    "bottom": 4333
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386",
+   "Call (416) 919-1386",
+   "Get directions"
+  ],
   "overlap": [],
-  "totalH": 162,
-  "imgs": []
+  "totalH": 4591,
+  "imgs": [
+   {
+    "src": "stair.jpg",
+    "nw": 1800,
+    "dw": 350,
+    "ok": true
+   },
+   {
+    "src": "storefront.jpg",
+    "nw": 1800,
+    "dw": 350,
+    "ok": true
+   }
+  ]
  },
  {
   "look": 5,
   "w": 1440,
-  "errs": [
-   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "big-shoulders-display-800-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "big-shoulders-display-700-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "work-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "work-sans-600-normal.woff2",
+    "status": 200
+   }
   ],
-  "failed": [
-   "404 http://127.0.0.1:3004/looks/oz-floors/look-5/"
-  ],
-  "fontStatus": [],
   "sw": 1440,
   "iw": 1440,
   "overflow": false,
-  "small": [],
-  "minFont": 16,
-  "minSel": "Error code: 404",
-  "faces": [],
-  "h1": "Error response",
-  "h1Font": "\"Times New Roman\"",
-  "h1Weight": "700",
-  "h1Lines": null,
-  "h1Top": 21,
-  "tel": [],
-  "ctas": [],
+  "small": [
+   "OZ FLOORS 147x32",
+   "What we sell 103x26",
+   "Reviews 66x26",
+   "Visit 37x26"
+  ],
+  "minFont": 13,
+  "minSel": "Mississauga, Ontario · Flooring ",
+  "faces": [
+   {
+    "family": "Big Shoulders",
+    "weight": "700",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Big Shoulders",
+    "weight": "800",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Work Sans",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Work Sans",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "Floors soldand laid inMississauga.",
+  "h1Font": "\"Big Shoulders\", \"Arial Narrow\", Arial, sans-serif",
+  "h1Weight": "800",
+  "h1Lines": 3,
+  "h1Top": 223,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 18,
+    "bottom": 64
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 874,
+    "bottom": 930
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2500,
+    "bottom": 2553
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 3037,
+    "bottom": 3093
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 4478,
+    "bottom": 4534
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 4318,
+    "bottom": 4370
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386"
+  ],
   "overlap": [],
-  "totalH": 144,
-  "imgs": []
+  "totalH": 4776,
+  "imgs": [
+   {
+    "src": "dining.jpg",
+    "nw": 1800,
+    "dw": 1440,
+    "ok": true
+   },
+   {
+    "src": "storefront.jpg",
+    "nw": 1800,
+    "dw": 560,
+    "ok": true
+   }
+  ]
  },
  {
   "look": 5,
   "w": 390,
-  "errs": [
-   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "big-shoulders-display-800-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "work-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "big-shoulders-display-700-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "work-sans-600-normal.woff2",
+    "status": 200
+   }
   ],
-  "failed": [
-   "404 http://127.0.0.1:3004/looks/oz-floors/look-5/"
-  ],
-  "fontStatus": [],
   "sw": 390,
   "iw": 390,
   "overflow": false,
-  "small": [],
-  "minFont": 16,
-  "minSel": "Error code: 404",
-  "faces": [],
-  "h1": "Error response",
-  "h1Font": "\"Times New Roman\"",
-  "h1Weight": "700",
-  "h1Lines": null,
-  "h1Top": 21,
-  "tel": [],
-  "ctas": [],
+  "small": [
+   "OZ FLOORS 131x29",
+   "Call Ozi at (416) 919-1386 253x38",
+   "(416) 919-1386 157x38"
+  ],
+  "minFont": 13,
+  "minSel": "Mississauga, Ontario · Flooring ",
+  "faces": [
+   {
+    "family": "Big Shoulders",
+    "weight": "700",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Big Shoulders",
+    "weight": "800",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Work Sans",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Work Sans",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "Floors soldand laid inMississauga.",
+  "h1Font": "\"Big Shoulders\", \"Arial Narrow\", Arial, sans-serif",
+  "h1Weight": "800",
+  "h1Lines": 3,
+  "h1Top": 178,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 14,
+    "bottom": 60
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 533,
+    "bottom": 589
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 1949,
+    "bottom": 1987
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2390,
+    "bottom": 2446
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 4202,
+    "bottom": 4258
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 4633,
+    "bottom": 4671
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386",
+   "Call (416) 919-1386",
+   "Get directions"
+  ],
   "overlap": [],
-  "totalH": 162,
-  "imgs": []
+  "totalH": 4924,
+  "imgs": [
+   {
+    "src": "dining.jpg",
+    "nw": 1800,
+    "dw": 390,
+    "ok": true
+   },
+   {
+    "src": "storefront.jpg",
+    "nw": 1800,
+    "dw": 350,
+    "ok": true
+   }
+  ]
  }
 ]
