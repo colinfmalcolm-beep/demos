@@ -1,3 +1,4 @@
+// staged capture: pages served from /tmp/site beside assets
 import { chromium } from 'playwright';
 import fs from 'fs';
 

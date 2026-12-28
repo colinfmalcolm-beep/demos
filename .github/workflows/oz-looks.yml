@@ -31,8 +31,17 @@ jobs:
           npx playwright install chromium --with-deps
       - name: Screenshots
         run: |
+          mkdir -p /tmp/site/looks/oz-floors
+          cp -r looks/oz-floors/assets /tmp/site/looks/oz-floors/assets
+          for n in 1 2 3 4 5; do
+            mkdir -p /tmp/site/looks/oz-floors/look-$n
+            cp looks/oz-floors/src/look-$n/index.html /tmp/site/looks/oz-floors/look-$n/index.html
+          done
+          cd /tmp/site
           python -m http.server 3004 --bind 127.0.0.1 >/tmp/http.log 2>&1 &
           sleep 2
+          curl -sS -o /dev/null -w 'local page %{http_code}\n' http://127.0.0.1:3004/looks/oz-floors/look-1/
+          cd "$GITHUB_WORKSPACE"
           node looks/oz-floors/src/tools/shots.mjs
       - name: Commit PNGs
         run: |
