@@ -1,0 +1,60 @@
+name: Import Guelph Cellphones export
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch page files and check hashes
+        run: |
+          set -euo pipefail
+          mkdir -p exports/guelph-cellphones/assets/css exports/guelph-cellphones/assets/fonts exports/guelph-cellphones/assets/img
+          cd exports/guelph-cellphones
+          curl -fsSL "https://envs.sh/EtMXd1fK.html" -o "index.html" &
+          curl -fsSL "https://envs.sh/FC8PIMaO.css" -o "assets/css/site.css" &
+          curl -fsSL "https://envs.sh/aqArIuRf.txt" -o "assets/fonts/OFL-Archivo.txt" &
+          curl -fsSL "https://envs.sh/xrc9SSOg.txt" -o "assets/fonts/OFL-IBMPlexMono.txt" &
+          curl -fsSL "https://envs.sh/Obhe49at.woff2" -o "assets/fonts/archivo-latin-wdth-normal.woff2" &
+          curl -fsSL "https://envs.sh/CZtRFs1e.woff2" -o "assets/fonts/ibm-plex-mono-latin-400-normal.woff2" &
+          curl -fsSL "https://envs.sh/JSyHPKag.woff2" -o "assets/fonts/ibm-plex-mono-latin-500-normal.woff2" &
+          curl -fsSL "https://envs.sh/operHRg1.jpg" -o "assets/img/chairs.jpg" &
+          curl -fsSL "https://envs.sh/eCdHfsPh.jpg" -o "assets/img/counter.jpg" &
+          curl -fsSL "https://envs.sh/lTgtEexV.svg" -o "assets/img/favicon.svg" &
+          curl -fsSL "https://envs.sh/EjoOVvrH.jpg" -o "assets/img/sign.jpg" &
+          wait
+          sha256sum -c <<'HASHES'
+          e519ac17e11342de6a1403c82021ebc8310ecfc00d816c2fe8dd645ff24bf2be  index.html
+          6a5c039413b9c63141d53c466eaf9a88130addda2bf4139a5a3ed17386b11ff1  assets/css/site.css
+          108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b  assets/fonts/OFL-Archivo.txt
+          37784b44044a4ffd9256702b7c0982c37e5c8887ba90c6dca0479aea93dc898d  assets/fonts/OFL-IBMPlexMono.txt
+          39e5ac09cbca157a9ae3551dcb5423fdc78967238dd0caff002ea7a32f32ad82  assets/fonts/archivo-latin-wdth-normal.woff2
+          8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc  assets/fonts/ibm-plex-mono-latin-400-normal.woff2
+          4ae77c15808b998b83d3927645b467fd8e6da04a11394f33477a37dac67a99fd  assets/fonts/ibm-plex-mono-latin-500-normal.woff2
+          b91c7ec42a79fcb026f412149c6f1239970d3e808446eed899c38879ffaf4472  assets/img/chairs.jpg
+          45806e55d4a6cf4aa3995a886ea47c55925137030645c465bf5be06ed40d35b9  assets/img/counter.jpg
+          6b9e0648305aaccb5f3e6971a24fde4e0ba96de140b9a09ab0d48041419c5028  assets/img/favicon.svg
+          be19b9516ee8c39d7e935d538610bb3f60879cc6d956f9660671e8567adcb0f5  assets/img/sign.jpg
+          HASHES
+          ls -laR
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exports/guelph-cellphones
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "Add Guelph Cellphones redo demo page (exports/guelph-cellphones)"
+            git pull --rebase origin main
+            git push origin main
+          fi
