@@ -1,0 +1,37 @@
+name: sona copy fix
+on:
+  push:
+    paths:
+      - .github/workflows/sona-copy-fix.yml
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace lines
+        run: |
+          python3 - <<'PY'
+          p = 'exports/sonas-beauty/index.html'
+          s = open(p, encoding='utf-8').read()
+          reps = [
+              ('Brows shaped by hand. Hair for the big day.', 'Threading, brows and bridal hair in Guelph.'),
+              ('A bridal look, or a quick brow shape.', 'Bridal hair, mehndi and makeup.'),
+              ('Hair, mehndi and makeup for a wedding. Threading, waxing, facials and massage for every other day.', 'Hair, mehndi and makeup for a wedding, plus threading, waxing, facials and massage the rest of the week.'),
+              ('One salon. Six days a week.', 'Six days a week on Castlebury Drive.'),
+              ("Real reviews from the salon's Google listing.", 'Three of them, in full.'),
+          ]
+          for a, b in reps:
+              assert a in s, a
+              s = s.replace(a, b)
+          open(p, 'w', encoding='utf-8').write(s)
+          PY
+      - name: Commit and remove workflow
+        run: |
+          git config user.name colinfmalcolm-beep
+          git config user.email colin.f.malcolm@icloud.com
+          git rm .github/workflows/sona-copy-fix.yml
+          git add exports/sonas-beauty/index.html
+          git commit -m "Rewrite Sona hero headline and other AI-sounding lines in plain words"
+          git push
