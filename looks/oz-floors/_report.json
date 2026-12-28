@@ -6,15 +6,15 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "karla-400-normal.woff2",
-    "status": 200
-   },
-   {
     "file": "karla-700-normal.woff2",
     "status": 200
    },
    {
     "file": "newsreader-400-italic.woff2",
+    "status": 200
+   },
+   {
+    "file": "karla-400-normal.woff2",
     "status": 200
    },
    {
@@ -25,9 +25,7 @@
   "sw": 1440,
   "iw": 1440,
   "overflow": false,
-  "small": [
-   "Visit 34x44"
-  ],
+  "small": [],
   "minFont": 16,
   "minSel": "What we sell",
   "faces": [
@@ -133,11 +131,11 @@
     "status": 200
    },
    {
-    "file": "newsreader-400-normal.woff2",
+    "file": "karla-700-normal.woff2",
     "status": 200
    },
    {
-    "file": "karla-700-normal.woff2",
+    "file": "newsreader-400-normal.woff2",
     "status": 200
    },
    {
@@ -254,24 +252,22 @@
     "status": 200
    },
    {
-    "file": "bricolage-grotesque-800-normal.woff2",
-    "status": 200
-   },
-   {
     "file": "ibm-plex-sans-600-normal.woff2",
     "status": 200
    },
    {
     "file": "bricolage-grotesque-600-normal.woff2",
     "status": 200
+   },
+   {
+    "file": "bricolage-grotesque-800-normal.woff2",
+    "status": 200
    }
   ],
   "sw": 1440,
   "iw": 1440,
   "overflow": false,
-  "small": [
-   "Visit 32x44"
-  ],
+  "small": [],
   "minFont": 16,
   "minSel": "What we sell",
   "faces": [
@@ -370,19 +366,19 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "ibm-plex-sans-600-normal.woff2",
-    "status": 200
-   },
-   {
     "file": "bricolage-grotesque-600-normal.woff2",
     "status": 200
    },
    {
-    "file": "bricolage-grotesque-800-normal.woff2",
+    "file": "ibm-plex-sans-600-normal.woff2",
     "status": 200
    },
    {
     "file": "ibm-plex-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "bricolage-grotesque-800-normal.woff2",
     "status": 200
    }
   ],
@@ -498,11 +494,11 @@
     "status": 200
    },
    {
-    "file": "hanken-grotesk-300-normal.woff2",
+    "file": "hanken-grotesk-700-normal.woff2",
     "status": 200
    },
    {
-    "file": "hanken-grotesk-700-normal.woff2",
+    "file": "hanken-grotesk-300-normal.woff2",
     "status": 200
    },
    {
@@ -513,9 +509,7 @@
   "sw": 1440,
   "iw": 1440,
   "overflow": false,
-  "small": [
-   "Visit 32x44"
-  ],
+  "small": [],
   "minFont": 16,
   "minSel": "What we sell",
   "faces": [
@@ -616,7 +610,7 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "figtree-400-normal.woff2",
+    "file": "hanken-grotesk-700-normal.woff2",
     "status": 200
    },
    {
@@ -624,11 +618,11 @@
     "status": 200
    },
    {
-    "file": "hanken-grotesk-700-normal.woff2",
+    "file": "hanken-grotesk-300-normal.woff2",
     "status": 200
    },
    {
-    "file": "hanken-grotesk-300-normal.woff2",
+    "file": "figtree-400-normal.woff2",
     "status": 200
    },
    {
@@ -740,11 +734,11 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "schibsted-grotesk-700-normal.woff2",
+    "file": "public-sans-400-normal.woff2",
     "status": 200
    },
    {
-    "file": "public-sans-400-normal.woff2",
+    "file": "schibsted-grotesk-500-normal.woff2",
     "status": 200
    },
    {
@@ -752,16 +746,14 @@
     "status": 200
    },
    {
-    "file": "schibsted-grotesk-500-normal.woff2",
+    "file": "schibsted-grotesk-700-normal.woff2",
     "status": 200
    }
   ],
   "sw": 1440,
   "iw": 1440,
   "overflow": false,
-  "small": [
-   "Visit 33x44"
-  ],
+  "small": [],
   "minFont": 16,
   "minSel": "What we sell",
   "faces": [
@@ -856,15 +848,15 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "public-sans-400-normal.woff2",
-    "status": 200
-   },
-   {
     "file": "public-sans-600-normal.woff2",
     "status": 200
    },
    {
     "file": "schibsted-grotesk-500-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "public-sans-400-normal.woff2",
     "status": 200
    },
    {
@@ -970,11 +962,11 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "big-shoulders-display-800-normal.woff2",
+    "file": "work-sans-600-normal.woff2",
     "status": 200
    },
    {
-    "file": "big-shoulders-display-700-normal.woff2",
+    "file": "big-shoulders-display-800-normal.woff2",
     "status": 200
    },
    {
@@ -982,16 +974,14 @@
     "status": 200
    },
    {
-    "file": "work-sans-600-normal.woff2",
+    "file": "big-shoulders-display-700-normal.woff2",
     "status": 200
    }
   ],
   "sw": 1440,
   "iw": 1440,
   "overflow": false,
-  "small": [
-   "Visit 37x44"
-  ],
+  "small": [],
   "minFont": 16,
   "minSel": "What we sell",
   "faces": [
@@ -1084,19 +1074,19 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "work-sans-600-normal.woff2",
-    "status": 200
-   },
-   {
     "file": "big-shoulders-display-800-normal.woff2",
     "status": 200
    },
    {
-    "file": "big-shoulders-display-700-normal.woff2",
+    "file": "work-sans-600-normal.woff2",
     "status": 200
    },
    {
     "file": "work-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "big-shoulders-display-700-normal.woff2",
     "status": 200
    }
   ],
@@ -1136,37 +1126,37 @@
   "h1Font": "\"Big Shoulders\", \"Arial Narrow\", Arial, sans-serif",
   "h1Weight": "800",
   "h1Lines": 3,
-  "h1Top": 220,
+  "h1Top": 209,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
-    "top": 13,
-    "bottom": 68
+    "top": 12,
+    "bottom": 58
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 576,
-    "bottom": 632
+    "top": 564,
+    "bottom": 620
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 1999,
-    "bottom": 2043
+    "top": 1988,
+    "bottom": 2032
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2452,
-    "bottom": 2508
+    "top": 2441,
+    "bottom": 2497
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 4279,
-    "bottom": 4335
+    "top": 4267,
+    "bottom": 4323
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4723,
-    "bottom": 4767
+    "top": 4712,
+    "bottom": 4756
    }
   ],
   "ctas": [
@@ -1174,7 +1164,7 @@
    "Call (416) 919-1386"
   ],
   "overlap": [],
-  "totalH": 5027,
+  "totalH": 5015,
   "imgs": [
    {
     "src": "dining.jpg",
