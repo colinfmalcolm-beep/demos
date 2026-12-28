@@ -1,0 +1,54 @@
+name: Upload polished look 1 screenshots
+
+on:
+  push:
+    paths:
+      - .github/workflows/wgf-look1.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download the look 1 zip
+        shell: bash
+        run: |
+          set -euo pipefail
+          page="https://tmpfiles.org/wjABEkZpmENL/wgf-look1.zip"
+          ok=0
+          for i in 1 2 3 4 5 6; do
+            href=$(curl -fsSL -A "Mozilla/5.0" "$page" | grep -oE 'https://tmpfiles\.org/dl/[^"]+' | head -1 || true)
+            if [ -n "$href" ] && curl -fsSL -A "Mozilla/5.0" "$href" -o /tmp/wgf-look1.zip; then ok=1; break; fi
+            sleep 10
+          done
+          test "$ok" = 1
+          echo "7595ec99675be29b8aa42acc210036749b952feb839a33d29c84d1772fcf853f  /tmp/wgf-look1.zip" | sha256sum -c -
+
+      - name: Unzip and check
+        shell: bash
+        run: |
+          set -euo pipefail
+          unzip -o -q /tmp/wgf-look1.zip -d looks/waterloo-garage-floors
+          cd looks/waterloo-garage-floors
+          cat <<'SUMS' | sha256sum -c -
+          a61b1212bce441b7b9ddb7332b29ceb3a8dec7c8b273211112b62042daf10d65  look-1-1440.png
+          40d529a7c4ccb0673f3787113ee1d1cf09a722d325ddb7d6cbfb768be878429f  look-1-390.png
+          SUMS
+
+      - name: Commit the screenshots
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/waterloo-garage-floors/look-1-1440.png looks/waterloo-garage-floors/look-1-390.png
+          git commit -m "Update polished Look 1 screenshots"
+          git push origin HEAD:main
