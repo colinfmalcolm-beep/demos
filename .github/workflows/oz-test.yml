@@ -1,0 +1,22 @@
+name: oz-test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/oz-test.yml'
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write test file and push
+        run: |
+          mkdir -p looks/oz-floors
+          echo ok > looks/oz-floors/_test.txt
+          git config user.name 'oz-bot'
+          git config user.email 'oz-bot@users.noreply.github.com'
+          git add looks/oz-floors/_test.txt
+          git commit -m 'test: oz looks pipeline'
+          git push
