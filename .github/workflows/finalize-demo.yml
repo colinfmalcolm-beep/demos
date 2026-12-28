@@ -1,0 +1,61 @@
+name: Finalize Sona's Beauty Services demo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Add the reviewed export and index link
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://tmpfiles.org/dl/1798479902.f0e26d88868b0e08/wrAhEkeQScnD/sonas-beauty.zip" -o /tmp/sonas-beauty.zip
+          echo "6b3612b3a141bc4a50956b78dcef3c2530d7ff29f44046f64ca1a07310a18295  /tmp/sonas-beauty.zip" | sha256sum -c -
+          rm -rf exports/sonas-beauty
+          mkdir -p exports/sonas-beauty
+          unzip -q /tmp/sonas-beauty.zip -d exports/sonas-beauty
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("index.html")
+          s = p.read_text()
+          old = '    <li class="empty">No demos yet.</li>'
+          new = "    <li><a href=\"exports/sonas-beauty/\">Sona's Beauty Services</a></li>"
+          assert s.count(old) == 1
+          p.write_text(s.replace(old, new))
+          PY
+
+      - name: Verify files match the reviewed export
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat <<'SUMS' | sha256sum -c -
+          d940fc7c1d075324ddbf7929fb3c31df56cf30059cbf6d719461d3d3c097a690  index.html
+          f61f9e7d87442f3fc56ebdc871646ab46585a8471b332d69eaafbe38de692843  exports/sonas-beauty/index.html
+          9c5c0f178283e5ce8b71a46a3e561d6bac6455f9a845734faf0046e8770385c5  exports/sonas-beauty/assets/css/styles.css
+          9389ada8d35754635432c5565f03e8e3ce0f37f529207356426d1d9983b1bc29  exports/sonas-beauty/assets/fonts/gloock-latin.woff2
+          3b1eb09a53fd7b26c107b099b3da5fb2ac90b77297cb3ad713a7b40438ae718b  exports/sonas-beauty/assets/fonts/karla-latin.woff2
+          321e28d45a430e017d9d1d6a47ef1fd261aad354723b014cf1933a765036c311  exports/sonas-beauty/assets/fonts/OFL-Gloock.txt
+          edf2c840acb9570fe02f40721126aa0da4e4011a0030cc6dce30780569f609b6  exports/sonas-beauty/assets/fonts/OFL-Karla.txt
+          0a17bdbe2df16a7c5bdc7d995f50cf681cc96d10578ff2009d32efdef770569e  exports/sonas-beauty/assets/images/bridal-updo.jpg
+          8f2667e08ba836239a39e9b6106cd45d26c418ec7c9eab1d2db8d39bc1cdaae3  exports/sonas-beauty/assets/images/bridal-mehndi.jpg
+          SUMS
+
+      - name: Commit demo
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html exports/sonas-beauty
+          git commit -m "Add Sona's Beauty Services demo page"
+          git push origin HEAD:main
