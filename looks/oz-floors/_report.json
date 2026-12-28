@@ -1,0 +1,282 @@
+[
+ {
+  "look": 1,
+  "w": 1440,
+  "errs": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "failed": [
+   "404 http://127.0.0.1:3004/looks/oz-floors/look-1/"
+  ],
+  "fontStatus": [],
+  "sw": 1440,
+  "iw": 1440,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "Error code: 404",
+  "faces": [],
+  "h1": "Error response",
+  "h1Font": "\"Times New Roman\"",
+  "h1Weight": "700",
+  "h1Lines": null,
+  "h1Top": 21,
+  "tel": [],
+  "ctas": [],
+  "overlap": [],
+  "totalH": 144,
+  "imgs": []
+ },
+ {
+  "look": 1,
+  "w": 390,
+  "errs": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "failed": [
+   "404 http://127.0.0.1:3004/looks/oz-floors/look-1/"
+  ],
+  "fontStatus": [],
+  "sw": 390,
+  "iw": 390,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "Error code: 404",
+  "faces": [],
+  "h1": "Error response",
+  "h1Font": "\"Times New Roman\"",
+  "h1Weight": "700",
+  "h1Lines": null,
+  "h1Top": 21,
+  "tel": [],
+  "ctas": [],
+  "overlap": [],
+  "totalH": 162,
+  "imgs": []
+ },
+ {
+  "look": 2,
+  "w": 1440,
+  "errs": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "failed": [
+   "404 http://127.0.0.1:3004/looks/oz-floors/look-2/"
+  ],
+  "fontStatus": [],
+  "sw": 1440,
+  "iw": 1440,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "Error code: 404",
+  "faces": [],
+  "h1": "Error response",
+  "h1Font": "\"Times New Roman\"",
+  "h1Weight": "700",
+  "h1Lines": null,
+  "h1Top": 21,
+  "tel": [],
+  "ctas": [],
+  "overlap": [],
+  "totalH": 144,
+  "imgs": []
+ },
+ {
+  "look": 2,
+  "w": 390,
+  "errs": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "failed": [
+   "404 http://127.0.0.1:3004/looks/oz-floors/look-2/"
+  ],
+  "fontStatus": [],
+  "sw": 390,
+  "iw": 390,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "Error code: 404",
+  "faces": [],
+  "h1": "Error response",
+  "h1Font": "\"Times New Roman\"",
+  "h1Weight": "700",
+  "h1Lines": null,
+  "h1Top": 21,
+  "tel": [],
+  "ctas": [],
+  "overlap": [],
+  "totalH": 162,
+  "imgs": []
+ },
+ {
+  "look": 3,
+  "w": 1440,
+  "errs": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "failed": [
+   "404 http://127.0.0.1:3004/looks/oz-floors/look-3/"
+  ],
+  "fontStatus": [],
+  "sw": 1440,
+  "iw": 1440,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "Error code: 404",
+  "faces": [],
+  "h1": "Error response",
+  "h1Font": "\"Times New Roman\"",
+  "h1Weight": "700",
+  "h1Lines": null,
+  "h1Top": 21,
+  "tel": [],
+  "ctas": [],
+  "overlap": [],
+  "totalH": 144,
+  "imgs": []
+ },
+ {
+  "look": 3,
+  "w": 390,
+  "errs": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "failed": [
+   "404 http://127.0.0.1:3004/looks/oz-floors/look-3/"
+  ],
+  "fontStatus": [],
+  "sw": 390,
+  "iw": 390,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "Error code: 404",
+  "faces": [],
+  "h1": "Error response",
+  "h1Font": "\"Times New Roman\"",
+  "h1Weight": "700",
+  "h1Lines": null,
+  "h1Top": 21,
+  "tel": [],
+  "ctas": [],
+  "overlap": [],
+  "totalH": 162,
+  "imgs": []
+ },
+ {
+  "look": 4,
+  "w": 1440,
+  "errs": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "failed": [
+   "404 http://127.0.0.1:3004/looks/oz-floors/look-4/"
+  ],
+  "fontStatus": [],
+  "sw": 1440,
+  "iw": 1440,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "Error code: 404",
+  "faces": [],
+  "h1": "Error response",
+  "h1Font": "\"Times New Roman\"",
+  "h1Weight": "700",
+  "h1Lines": null,
+  "h1Top": 21,
+  "tel": [],
+  "ctas": [],
+  "overlap": [],
+  "totalH": 144,
+  "imgs": []
+ },
+ {
+  "look": 4,
+  "w": 390,
+  "errs": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "failed": [
+   "404 http://127.0.0.1:3004/looks/oz-floors/look-4/"
+  ],
+  "fontStatus": [],
+  "sw": 390,
+  "iw": 390,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "Error code: 404",
+  "faces": [],
+  "h1": "Error response",
+  "h1Font": "\"Times New Roman\"",
+  "h1Weight": "700",
+  "h1Lines": null,
+  "h1Top": 21,
+  "tel": [],
+  "ctas": [],
+  "overlap": [],
+  "totalH": 162,
+  "imgs": []
+ },
+ {
+  "look": 5,
+  "w": 1440,
+  "errs": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "failed": [
+   "404 http://127.0.0.1:3004/looks/oz-floors/look-5/"
+  ],
+  "fontStatus": [],
+  "sw": 1440,
+  "iw": 1440,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "Error code: 404",
+  "faces": [],
+  "h1": "Error response",
+  "h1Font": "\"Times New Roman\"",
+  "h1Weight": "700",
+  "h1Lines": null,
+  "h1Top": 21,
+  "tel": [],
+  "ctas": [],
+  "overlap": [],
+  "totalH": 144,
+  "imgs": []
+ },
+ {
+  "look": 5,
+  "w": 390,
+  "errs": [
+   "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "failed": [
+   "404 http://127.0.0.1:3004/looks/oz-floors/look-5/"
+  ],
+  "fontStatus": [],
+  "sw": 390,
+  "iw": 390,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "Error code: 404",
+  "faces": [],
+  "h1": "Error response",
+  "h1Font": "\"Times New Roman\"",
+  "h1Weight": "700",
+  "h1Lines": null,
+  "h1Top": 21,
+  "tel": [],
+  "ctas": [],
+  "overlap": [],
+  "totalH": 162,
+  "imgs": []
+ }
+]
