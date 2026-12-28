@@ -10,7 +10,7 @@
     "status": 200
    },
    {
-    "file": "newsreader-400-normal.woff2",
+    "file": "karla-700-normal.woff2",
     "status": 200
    },
    {
@@ -18,7 +18,7 @@
     "status": 200
    },
    {
-    "file": "karla-700-normal.woff2",
+    "file": "newsreader-400-normal.woff2",
     "status": 200
    }
   ],
@@ -26,15 +26,10 @@
   "iw": 1440,
   "overflow": false,
   "small": [
-   "OZ FLOORS 136x32",
-   "What we sell 94x26",
-   "Reviews 59x26",
-   "Visit 34x26",
-   "(416) 919-1386 156x27",
-   "Get directions 122x22"
+   "Visit 34x44"
   ],
-  "minFont": 13,
-  "minSel": "Flooring store and installer · M",
+  "minFont": 16,
+  "minSel": "What we sell",
   "faces": [
    {
     "family": "Newsreader",
@@ -71,35 +66,41 @@
   "h1Font": "Newsreader, Georgia, serif",
   "h1Weight": "400",
   "h1Lines": 2,
-  "h1Top": 202,
+  "h1Top": 211,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
-    "top": 554,
-    "bottom": 610
-   },
-   {
-    "txt": "(416) 919-1386",
-    "top": 2097,
-    "bottom": 2124
-   },
-   {
-    "txt": "Call Ozi at (416) 919-1386",
-    "top": 2732,
-    "bottom": 2788
+    "top": 18,
+    "bottom": 62
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3932,
-    "bottom": 3988
+    "top": 563,
+    "bottom": 619
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 2111,
+    "bottom": 2155
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2758,
+    "bottom": 2814
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 3965,
+    "bottom": 4021
    }
   ],
   "ctas": [
    "Call (416) 919-1386",
+   "Call (416) 919-1386",
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4194,
+  "totalH": 4232,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -128,7 +129,7 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "karla-700-normal.woff2",
+    "file": "karla-400-normal.woff2",
     "status": 200
    },
    {
@@ -136,7 +137,7 @@
     "status": 200
    },
    {
-    "file": "karla-400-normal.woff2",
+    "file": "karla-700-normal.woff2",
     "status": 200
    },
    {
@@ -147,13 +148,9 @@
   "sw": 390,
   "iw": 390,
   "overflow": false,
-  "small": [
-   "OZ FLOORS 136x32",
-   "(416) 919-1386 132x22",
-   "Get directions 116x20"
-  ],
-  "minFont": 13,
-  "minSel": "Flooring store and installer · M",
+  "small": [],
+  "minFont": 16,
+  "minSel": "What we sell",
   "faces": [
    {
     "family": "Newsreader",
@@ -190,32 +187,32 @@
   "h1Font": "Newsreader, Georgia, serif",
   "h1Weight": "400",
   "h1Lines": 2,
-  "h1Top": 183,
+  "h1Top": 180,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
-    "top": 22,
-    "bottom": 70
+    "top": 18,
+    "bottom": 62
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 418,
-    "bottom": 474
+    "top": 416,
+    "bottom": 472
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1659,
-    "bottom": 1681
+    "top": 1672,
+    "bottom": 1716
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2088,
-    "bottom": 2144
+    "top": 2119,
+    "bottom": 2175
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3556,
-    "bottom": 3612
+    "top": 3597,
+    "bottom": 3653
    }
   ],
   "ctas": [
@@ -224,7 +221,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4254,
+  "totalH": 4322,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -253,15 +250,15 @@
   "failed": [],
   "fontStatus": [
    {
+    "file": "ibm-plex-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
     "file": "bricolage-grotesque-800-normal.woff2",
     "status": 200
    },
    {
     "file": "ibm-plex-sans-600-normal.woff2",
-    "status": 200
-   },
-   {
-    "file": "ibm-plex-sans-400-normal.woff2",
     "status": 200
    },
    {
@@ -273,15 +270,10 @@
   "iw": 1440,
   "overflow": false,
   "small": [
-   "OZ FLOORS 121x35",
-   "What we sell 96x26",
-   "Reviews 62x26",
-   "Visit 32x26",
-   "(416) 919-1386 140x28",
-   "(416) 919-1386 189x38"
+   "Visit 32x44"
   ],
-  "minFont": 13,
-  "minSel": "Flooring store and installer · M",
+  "minFont": 16,
+  "minSel": "What we sell",
   "faces": [
    {
     "family": "Bricolage",
@@ -326,30 +318,30 @@
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1753,
-    "bottom": 1781
+    "top": 1759,
+    "bottom": 1803
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 3029,
-    "bottom": 3085
+    "top": 3051,
+    "bottom": 3107
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3715,
-    "bottom": 3771
+    "top": 3747,
+    "bottom": 3803
    },
    {
     "txt": "(416) 919-1386",
-    "top": 3577,
-    "bottom": 3615
+    "top": 3609,
+    "bottom": 3653
    }
   ],
   "ctas": [
    "Call (416) 919-1386"
   ],
   "overlap": [],
-  "totalH": 3961,
+  "totalH": 3994,
   "imgs": [
    {
     "src": "dining.jpg",
@@ -378,32 +370,28 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "bricolage-grotesque-800-normal.woff2",
-    "status": 200
-   },
-   {
-    "file": "ibm-plex-sans-400-normal.woff2",
-    "status": 200
-   },
-   {
     "file": "ibm-plex-sans-600-normal.woff2",
     "status": 200
    },
    {
     "file": "bricolage-grotesque-600-normal.woff2",
     "status": 200
+   },
+   {
+    "file": "bricolage-grotesque-800-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "ibm-plex-sans-400-normal.woff2",
+    "status": 200
    }
   ],
   "sw": 390,
   "iw": 390,
   "overflow": false,
-  "small": [
-   "OZ FLOORS 108x32",
-   "(416) 919-1386 108x23",
-   "(416) 919-1386 140x28"
-  ],
-  "minFont": 13,
-  "minSel": "Flooring store and installer · M",
+  "small": [],
+  "minFont": 16,
+  "minSel": "What we sell",
   "faces": [
    {
     "family": "Bricolage",
@@ -434,7 +422,7 @@
   "h1Font": "Bricolage, \"Arial Narrow\", Arial, sans-serif",
   "h1Weight": "800",
   "h1Lines": 3,
-  "h1Top": 184,
+  "h1Top": 193,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
@@ -443,28 +431,28 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 471,
-    "bottom": 527
+    "top": 480,
+    "bottom": 536
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1622,
-    "bottom": 1645
+    "top": 1643,
+    "bottom": 1687
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 3708,
-    "bottom": 3764
+    "top": 3753,
+    "bottom": 3809
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 4194,
-    "bottom": 4250
+    "top": 4249,
+    "bottom": 4305
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4632,
-    "bottom": 4660
+    "top": 4697,
+    "bottom": 4741
    }
   ],
   "ctas": [
@@ -473,7 +461,7 @@
    "See the store"
   ],
   "overlap": [],
-  "totalH": 4959,
+  "totalH": 5044,
   "imgs": [
    {
     "src": "dining.jpg",
@@ -502,11 +490,11 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "figtree-400-normal.woff2",
+    "file": "figtree-600-normal.woff2",
     "status": 200
    },
    {
-    "file": "hanken-grotesk-700-normal.woff2",
+    "file": "figtree-400-normal.woff2",
     "status": 200
    },
    {
@@ -514,7 +502,7 @@
     "status": 200
    },
    {
-    "file": "figtree-600-normal.woff2",
+    "file": "hanken-grotesk-700-normal.woff2",
     "status": 200
    },
    {
@@ -526,14 +514,10 @@
   "iw": 1440,
   "overflow": false,
   "small": [
-   "OZ FLOORS 139x34",
-   "What we sell 93x26",
-   "Reviews 61x26",
-   "Visit 32x26",
-   "(416) 919-1386 176x35"
+   "Visit 32x44"
   ],
-  "minFont": 13,
-  "minSel": "Flooring store and installer · M",
+  "minFont": 16,
+  "minSel": "What we sell",
   "faces": [
    {
     "family": "Hanken",
@@ -570,37 +554,37 @@
   "h1Font": "Hanken, \"Arial Narrow\", Arial, sans-serif",
   "h1Weight": "300",
   "h1Lines": 2,
-  "h1Top": 213,
+  "h1Top": 214,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
-    "top": 20,
-    "bottom": 66
+    "top": 18,
+    "bottom": 64
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 604,
-    "bottom": 660
+    "top": 605,
+    "bottom": 661
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1734,
-    "bottom": 1769
+    "top": 1742,
+    "bottom": 1786
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2338,
-    "bottom": 2394
+    "top": 2355,
+    "bottom": 2411
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3618,
-    "bottom": 3674
+    "top": 3716,
+    "bottom": 3772
    },
    {
     "txt": "(416) 919-1386",
-    "top": 3529,
-    "bottom": 3573
+    "top": 3575,
+    "bottom": 3619
    }
   ],
   "ctas": [
@@ -609,7 +593,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 3884,
+  "totalH": 3951,
   "imgs": [
    {
     "src": "dining.jpg",
@@ -636,7 +620,7 @@
     "status": 200
    },
    {
-    "file": "hanken-grotesk-500-normal.woff2",
+    "file": "figtree-600-normal.woff2",
     "status": 200
    },
    {
@@ -648,20 +632,16 @@
     "status": 200
    },
    {
-    "file": "figtree-600-normal.woff2",
+    "file": "hanken-grotesk-500-normal.woff2",
     "status": 200
    }
   ],
   "sw": 390,
   "iw": 390,
   "overflow": false,
-  "small": [
-   "OZ FLOORS 127x30",
-   "(416) 919-1386 141x27",
-   "(416) 919-1386 178x34"
-  ],
-  "minFont": 13,
-  "minSel": "Flooring store and installer · M",
+  "small": [],
+  "minFont": 16,
+  "minSel": "What we sell",
   "faces": [
    {
     "family": "Hanken",
@@ -698,37 +678,37 @@
   "h1Font": "Hanken, \"Arial Narrow\", Arial, sans-serif",
   "h1Weight": "300",
   "h1Lines": 2,
-  "h1Top": 166,
+  "h1Top": 171,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
-    "top": 14,
-    "bottom": 60
+    "top": 12,
+    "bottom": 58
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 454,
-    "bottom": 510
+    "top": 460,
+    "bottom": 516
    },
    {
     "txt": "(416) 919-1386",
-    "top": 2102,
-    "bottom": 2129
+    "top": 2119,
+    "bottom": 2163
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2559,
-    "bottom": 2615
+    "top": 2592,
+    "bottom": 2648
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 4170,
-    "bottom": 4226
+    "top": 4273,
+    "bottom": 4329
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4556,
-    "bottom": 4590
+    "top": 4701,
+    "bottom": 4745
    }
   ],
   "ctas": [
@@ -737,7 +717,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4835,
+  "totalH": 5008,
   "imgs": [
    {
     "src": "dining.jpg",
@@ -760,7 +740,7 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "public-sans-600-normal.woff2",
+    "file": "schibsted-grotesk-700-normal.woff2",
     "status": 200
    },
    {
@@ -768,11 +748,11 @@
     "status": 200
    },
    {
-    "file": "schibsted-grotesk-500-normal.woff2",
+    "file": "public-sans-600-normal.woff2",
     "status": 200
    },
    {
-    "file": "schibsted-grotesk-700-normal.woff2",
+    "file": "schibsted-grotesk-500-normal.woff2",
     "status": 200
    }
   ],
@@ -780,15 +760,10 @@
   "iw": 1440,
   "overflow": false,
   "small": [
-   "OZ FLOORSMississauga, Onta 322x32",
-   "What we sell 96x26",
-   "Reviews 62x26",
-   "Visit 33x26",
-   "(416) 919-1386 171x32",
-   "(416) 919-1386 208x42"
+   "Visit 33x44"
   ],
-  "minFont": 13,
-  "minSel": "Flooring store and installer · M",
+  "minFont": 16,
+  "minSel": "What we sell",
   "faces": [
    {
     "family": "Schibsted",
@@ -819,12 +794,12 @@
   "h1Font": "Schibsted, Arial, sans-serif",
   "h1Weight": "500",
   "h1Lines": 2,
-  "h1Top": 204,
+  "h1Top": 205,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
     "top": 18,
-    "bottom": 66
+    "bottom": 62
    },
    {
     "txt": "Call (416) 919-1386",
@@ -833,23 +808,23 @@
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1868,
-    "bottom": 1900
+    "top": 1874,
+    "bottom": 1918
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2458,
-    "bottom": 2514
+    "top": 2475,
+    "bottom": 2531
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3752,
-    "bottom": 3808
+    "top": 3781,
+    "bottom": 3837
    },
    {
     "txt": "(416) 919-1386",
-    "top": 3607,
-    "bottom": 3649
+    "top": 3638,
+    "bottom": 3682
    }
   ],
   "ctas": [
@@ -858,7 +833,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 3984,
+  "totalH": 4015,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -900,13 +875,9 @@
   "sw": 390,
   "iw": 390,
   "overflow": false,
-  "small": [
-   "OZ FLOORSMississauga, Onta 138x32",
-   "(416) 919-1386 130x25",
-   "(416) 919-1386 162x32"
-  ],
-  "minFont": 13,
-  "minSel": "Flooring store and installer · M",
+  "small": [],
+  "minFont": 16,
+  "minSel": "What we sell",
   "faces": [
    {
     "family": "Schibsted",
@@ -937,37 +908,37 @@
   "h1Font": "Schibsted, Arial, sans-serif",
   "h1Weight": "500",
   "h1Lines": 2,
-  "h1Top": 171,
+  "h1Top": 176,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
     "top": 18,
-    "bottom": 66
+    "bottom": 62
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 402,
-    "bottom": 458
+    "top": 436,
+    "bottom": 492
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1856,
-    "bottom": 1881
+    "top": 1896,
+    "bottom": 1940
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2287,
-    "bottom": 2343
+    "top": 2345,
+    "bottom": 2401
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3868,
-    "bottom": 3924
+    "top": 3941,
+    "bottom": 3997
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4301,
-    "bottom": 4333
+    "top": 4386,
+    "bottom": 4430
    }
   ],
   "ctas": [
@@ -976,7 +947,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4591,
+  "totalH": 4693,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -1019,13 +990,10 @@
   "iw": 1440,
   "overflow": false,
   "small": [
-   "OZ FLOORS 147x32",
-   "What we sell 103x26",
-   "Reviews 66x26",
-   "Visit 37x26"
+   "Visit 37x44"
   ],
-  "minFont": 13,
-  "minSel": "Mississauga, Ontario · Flooring ",
+  "minFont": 16,
+  "minSel": "What we sell",
   "faces": [
    {
     "family": "Big Shoulders",
@@ -1052,16 +1020,16 @@
     "status": "loaded"
    }
   ],
-  "h1": "Floors soldand laid inMississauga.",
+  "h1": "Floors sold and laid in Mississauga.",
   "h1Font": "\"Big Shoulders\", \"Arial Narrow\", Arial, sans-serif",
   "h1Weight": "800",
   "h1Lines": 3,
-  "h1Top": 223,
+  "h1Top": 224,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
-    "top": 18,
-    "bottom": 64
+    "top": 16,
+    "bottom": 62
    },
    {
     "txt": "Call (416) 919-1386",
@@ -1070,30 +1038,30 @@
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2500,
-    "bottom": 2553
+    "top": 2510,
+    "bottom": 2556
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 3037,
-    "bottom": 3093
+    "top": 3047,
+    "bottom": 3103
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 4478,
-    "bottom": 4534
+    "top": 4499,
+    "bottom": 4555
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4318,
-    "bottom": 4370
+    "top": 4344,
+    "bottom": 4389
    }
   ],
   "ctas": [
    "Call (416) 919-1386"
   ],
   "overlap": [],
-  "totalH": 4776,
+  "totalH": 4799,
   "imgs": [
    {
     "src": "dining.jpg",
@@ -1116,11 +1084,11 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "big-shoulders-display-800-normal.woff2",
+    "file": "work-sans-600-normal.woff2",
     "status": 200
    },
    {
-    "file": "work-sans-400-normal.woff2",
+    "file": "big-shoulders-display-800-normal.woff2",
     "status": 200
    },
    {
@@ -1128,20 +1096,16 @@
     "status": 200
    },
    {
-    "file": "work-sans-600-normal.woff2",
+    "file": "work-sans-400-normal.woff2",
     "status": 200
    }
   ],
   "sw": 390,
   "iw": 390,
   "overflow": false,
-  "small": [
-   "OZ FLOORS 131x29",
-   "Call Ozi at (416) 919-1386 253x38",
-   "(416) 919-1386 157x38"
-  ],
-  "minFont": 13,
-  "minSel": "Mississauga, Ontario · Flooring ",
+  "small": [],
+  "minFont": 16,
+  "minSel": "What we sell",
   "faces": [
    {
     "family": "Big Shoulders",
@@ -1168,50 +1132,49 @@
     "status": "loaded"
    }
   ],
-  "h1": "Floors soldand laid inMississauga.",
+  "h1": "Floors sold and laid in Mississauga.",
   "h1Font": "\"Big Shoulders\", \"Arial Narrow\", Arial, sans-serif",
   "h1Weight": "800",
   "h1Lines": 3,
-  "h1Top": 178,
+  "h1Top": 220,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
-    "top": 14,
-    "bottom": 60
+    "top": 13,
+    "bottom": 68
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 533,
-    "bottom": 589
+    "top": 576,
+    "bottom": 632
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 1949,
-    "bottom": 1987
+    "top": 1999,
+    "bottom": 2043
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2390,
-    "bottom": 2446
+    "top": 2452,
+    "bottom": 2508
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 4202,
-    "bottom": 4258
+    "top": 4279,
+    "bottom": 4335
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4633,
-    "bottom": 4671
+    "top": 4723,
+    "bottom": 4767
    }
   ],
   "ctas": [
    "Call (416) 919-1386",
-   "Call (416) 919-1386",
-   "Get directions"
+   "Call (416) 919-1386"
   ],
   "overlap": [],
-  "totalH": 4924,
+  "totalH": 5027,
   "imgs": [
    {
     "src": "dining.jpg",
