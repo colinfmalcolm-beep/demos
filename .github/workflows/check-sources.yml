@@ -1,0 +1,29 @@
+name: Check demo image sources
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch and crop
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd /tmp
+          curl -fsSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6gMXvODaAOMe0XUQs9p-XK2J2OGzsNKokvWLDaISImvotZ4GUv6jaNWdzYz95YRrprCZW9LdibZ-luaEBzkFxDZCljTKuNKjkxfl-_D-TBX6QPIw1kVN0Yyj7rOqAF5n-B08Fd8g=w2000-h2000" -o updo-src.jpg
+          curl -fsSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5ke11zIaKIcTDshKgmyFRMKO1tLbmdEybnIYVIqfRQRrrAzVpCy96ugfSs5xB_QMAwmE4oua4CDnK1x5qGJjjUJMswaG1Cp6eQ7rXjGOlEfDuiONzmCJ6ur73ePWI9HANrHWVFDQ=w2000-h2000" -o mehndi-src.jpg
+          ls -l updo-src.jpg mehndi-src.jpg
+          sha256sum updo-src.jpg mehndi-src.jpg
+          file updo-src.jpg mehndi-src.jpg
+          curl -fsSL "https://johnvansickle.com/ffmpeg/releases/ffmpeg-7.0.2-amd64-static.tar.xz" -o ffmpeg.tar.xz
+          mkdir -p ffmpeg
+          tar -xJf ffmpeg.tar.xz -C ffmpeg --strip-components=1
+          ./ffmpeg/ffmpeg -hide_banner -loglevel error -y -i updo-src.jpg -vf "crop=538:672:228:150" -q:v 2 bridal-updo.jpg
+          ./ffmpeg/ffmpeg -hide_banner -loglevel error -y -i mehndi-src.jpg -vf "crop=1125:1406:187:594" -q:v 2 bridal-mehndi.jpg
+          ls -l bridal-updo.jpg bridal-mehndi.jpg
+          sha256sum bridal-updo.jpg bridal-mehndi.jpg
