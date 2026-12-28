@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'looks/oz-floors/src/look-*/index.html'
+      - 'looks/oz-floors/src/**'
 permissions:
   contents: write
 jobs:

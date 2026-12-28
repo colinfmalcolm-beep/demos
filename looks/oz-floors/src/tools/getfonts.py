@@ -18,8 +18,8 @@ FONTS = [
 ]
 seen = {}
 for fn in FONTS:
-    url = "https://cdn.jsdelivr.net/fontsource/fonts/" + fn.replace(".woff2", "")
-    url = url.replace("/latin-", "@latest/latin-") + ".woff2"
+    family, weight, style = fn.replace(".woff2", "").rsplit("-", 2)
+    url = f"https://cdn.jsdelivr.net/fontsource/fonts/{family}@latest/latin-{weight}-{style}.woff2"
     data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=40).read()
     h = hashlib.sha1(data).hexdigest()[:8]
     if h in seen:
