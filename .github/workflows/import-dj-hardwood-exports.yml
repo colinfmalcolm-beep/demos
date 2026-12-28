@@ -1,0 +1,64 @@
+name: Import D&J Hardwood Look 5 page
+
+on:
+  push:
+    paths:
+      - .github/workflows/import-dj-hardwood-exports.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch page files and check hashes
+        run: |
+          set -euo pipefail
+          mkdir -p exports/dj-hardwood/img exports/dj-hardwood/fonts
+          cd exports/dj-hardwood
+          curl -fsSL "https://envs.sh/i2leF7ub.html" -o "index.html" &
+          curl -fsSL "https://envs.sh/WH2vbipe.jpg" -o "img/hero.jpg" &
+          curl -fsSL "https://envs.sh/tloB09Af.jpg" -o "img/stairs.jpg" &
+          curl -fsSL "https://envs.sh/8evumlzf.jpg" -o "img/border.jpg" &
+          curl -fsSL "https://envs.sh/N88Jc5oC.css" -o "fonts/fonts.css" &
+          curl -fsSL "https://envs.sh/To3OpXZL.woff2" -o "fonts/archivo-400-normal.woff2" &
+          curl -fsSL "https://envs.sh/4KoFGpn8.woff2" -o "fonts/archivo-500-normal.woff2" &
+          curl -fsSL "https://envs.sh/Wttlmoxp.woff2" -o "fonts/archivo-600-normal.woff2" &
+          curl -fsSL "https://envs.sh/38Yfu9aH.woff2" -o "fonts/archivo-700-normal.woff2" &
+          curl -fsSL "https://envs.sh/qgwitA15.woff2" -o "fonts/zilla-slab-500-normal.woff2" &
+          curl -fsSL "https://envs.sh/fyfFtPX5.woff2" -o "fonts/zilla-slab-600-normal.woff2" &
+          curl -fsSL "https://envs.sh/CP6UY1cK.woff2" -o "fonts/zilla-slab-700-normal.woff2" &
+          wait
+          sha256sum -c <<'HASHES'
+          2ebcf49379069cd6e07eb4476ff8f5e3a22c850944668296c452b2d3b0c83203  index.html
+          45bd678f1558656965302e914ce2ccaa3899ea427e0f4dc151b4fb61fbba3e59  img/hero.jpg
+          a9262ffec83a3142c63aca9aba5cf131e40ba3780152336a56a31a07fcdc770c  img/stairs.jpg
+          82df2154c010cf6cc9e8abdd70a4a5281f62b4135e9d554646e0829b257503f8  img/border.jpg
+          2558c48d41ef2684dcb3350b390f26ab466b797b432de034d17f731f566ace37  fonts/fonts.css
+          8f704806dbedeaaeca334b11ec348bc3ac3a439d6431544b3afb54f534ee4967  fonts/archivo-400-normal.woff2
+          8f704806dbedeaaeca334b11ec348bc3ac3a439d6431544b3afb54f534ee4967  fonts/archivo-500-normal.woff2
+          8f704806dbedeaaeca334b11ec348bc3ac3a439d6431544b3afb54f534ee4967  fonts/archivo-600-normal.woff2
+          8f704806dbedeaaeca334b11ec348bc3ac3a439d6431544b3afb54f534ee4967  fonts/archivo-700-normal.woff2
+          993eac5cf2c8439fc1d781e6de24bbac2885b089e9f170795b8bcad280ca4790  fonts/zilla-slab-500-normal.woff2
+          fd78ed94061d91a141bf6be05559398e21a3d8aab8f7e21594d434573fcf3305  fonts/zilla-slab-600-normal.woff2
+          896b6ebb8cd10aca90bdff88a5a1b648cbc0d50751740bd5a6d012007aef9ebe  fonts/zilla-slab-700-normal.woff2
+          HASHES
+          ls -laR
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exports/dj-hardwood
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "Add D&J Hardwood Look 5 demo page (exports/dj-hardwood)"
+            git push origin main
+          fi
