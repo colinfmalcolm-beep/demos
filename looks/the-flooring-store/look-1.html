@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>The Flooring Store | Hardwood, tile and vinyl in Brantford</title>
+<!--
+  THE FLOORING STORE, LOOK 1: GRAPHITE CARD
+  Reference: Fitosauna, https://fitosauna.com/ (Awwwards Site of the Day, 26 Dec 2026).
+  What is taken: a deep graphite ground, one large warm photo card with a soft radius, white grotesque
+  headline, small calm rows of detail underneath.
+  Ground #1C1E1D (showroom slat wall). Surface #252928. Ink #F4F1EA. Muted #ABA8A0.
+  Accent oak amber #E0A05A, used on the call button, the rating figure and the big phone only.
+  Type: Sora 600/700 for display, Plus Jakarta Sans 400/600 for text. Radius 28px on cards.
+  Photos: p04 bathroom (l1-a), p02 oak floor (l1-b), p06 slab wall (l1-c). One grade g1 per page.
+  Facts: Google listing for The Flooring Store, 250 King George Rd, Brantford. See facts.md.
+-->
+<style>
+@font-face{font-family:"Sora";src:url("assets/fonts/sora-600.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Plus Jakarta Sans";src:url("assets/fonts/plus-jakarta-sans-400.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  --ground:#1C1E1D; --surface:#252928; --card:#2C302F; --line:#3C4140;
+  --ink:#F4F1EA; --muted:#ADA9A1; --accent:#E0A05A; --on-accent:#1B1917;
+  --shell:1240px; --pad:clamp(20px,4.4vw,64px); --r:28px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:18px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3,p,figure,blockquote,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+.wrap{width:min(100% - 2 * var(--pad),var(--shell));margin-inline:auto}
+.top{padding:18px 0 10px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:inline-flex;flex-direction:column;justify-content:center;min-height:46px;font-family:"Sora",sans-serif;font-weight:700;font-size:19px;letter-spacing:-.01em;line-height:1.2}
+.brand small{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-weight:400;font-size:15px;letter-spacing:0;color:var(--muted)}
+.tel{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-weight:600;font-size:17px;white-space:nowrap;border-bottom:2px solid var(--accent)}
+.tel:hover{color:var(--accent)}
+/* hero */
+.hero{padding:18px 0 clamp(40px,5vw,72px)}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;grid-template-areas:"h photo" "meta photo" "copy photo" "cta photo";gap:16px clamp(28px,4vw,64px);align-items:start}
+.hero-h{grid-area:h;font-family:"Sora",sans-serif;font-weight:700;font-size:clamp(34px,5vw,70px);line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+.hero-meta{grid-area:meta;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;font-size:17px;color:var(--muted);margin-top:2px}
+.hero-meta strong{font-family:"Sora",sans-serif;font-weight:700;font-size:20px;color:var(--accent);letter-spacing:-.02em}
+.hero-meta .dot{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--muted);vertical-align:middle;margin-right:10px}
+.hero-photo{grid-area:photo;position:relative;margin-top:6px}
+.hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.rate-card{position:absolute;left:18px;bottom:18px;background:var(--ground);border-radius:18px;padding:12px 18px;display:flex;align-items:center;gap:12px;min-height:56px}
+.rate-card b{font-family:"Sora",sans-serif;font-weight:700;font-size:28px;line-height:1;color:var(--accent);letter-spacing:-.03em}
+.rate-card span{font-size:15px;line-height:1.25;color:var(--ink);max-width:110px}
+.hero-copy{grid-area:copy;max-width:33em;color:var(--muted);font-size:18px;margin-top:4px}
+.hero-copy b{color:var(--ink);font-weight:600}
+.hero-cta{grid-area:cta;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:16px;background:var(--accent);color:var(--on-accent);font-family:"Sora",sans-serif;font-weight:600;font-size:18px;letter-spacing:-.01em}
+.btn:hover{background:#EDB06D}
+.note{font-size:16px;color:var(--muted)}
+/* what we sell */
+.sell{padding:clamp(22px,3vw,36px);border-radius:var(--r);background:var(--surface);margin-bottom:clamp(20px,3vw,32px)}
+.sell-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 30px;margin-bottom:14px}
+h2{font-family:"Sora",sans-serif;font-weight:600;font-size:clamp(26px,3.2vw,44px);line-height:1.1;letter-spacing:-.03em}
+.sell-head p{color:var(--muted);font-size:17px;max-width:24em}
+.rows li{display:grid;grid-template-columns:minmax(180px,300px) 1fr;gap:6px 32px;padding:18px 0;border-top:1px solid var(--line);align-items:baseline}
+.rows h3{font-family:"Sora",sans-serif;font-weight:600;font-size:clamp(21px,2vw,27px);letter-spacing:-.02em;line-height:1.2}
+.rows p{color:var(--muted);font-size:17px}
+/* story */
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,3.4vw,52px);align-items:center;padding:clamp(20px,3vw,36px) 0}
+.story img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r)}
+.story-txt h2{margin-bottom:16px}
+blockquote{font-family:"Sora",sans-serif;font-weight:600;font-size:clamp(21px,2.1vw,29px);line-height:1.32;letter-spacing:-.02em}
+blockquote p::before{content:"\201C"}
+blockquote p::after{content:"\201D"}
+.by{margin-top:14px;color:var(--muted);font-size:16px}
+.by b{color:var(--ink);font-weight:600}
+/* visit */
+.visit{display:grid;grid-template-columns:.86fr 1.14fr;gap:clamp(22px,3.4vw,52px);align-items:center;padding:clamp(20px,3vw,36px) 0 clamp(24px,3vw,40px)}
+.visit img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--r)}
+.visit h2{margin-bottom:14px}
+.addr{font-size:19px;font-weight:600;line-height:1.45}
+.addr span{display:block;color:var(--muted);font-weight:400;font-size:17px}
+.hours{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin:18px 0 14px;max-width:36rem}
+.hours li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;font-size:17px;border-bottom:1px solid var(--line)}
+.hours li span:first-child{color:var(--muted)}
+.hours li.closed span:last-child{color:var(--muted)}
+.visit .fine{color:var(--muted);font-size:16px;margin-bottom:20px;max-width:32em}
+/* call band */
+.call{padding:clamp(30px,4.4vw,64px) clamp(22px,4vw,56px);border-radius:var(--r);background:var(--card);display:grid;grid-template-columns:1fr auto;gap:18px 40px;align-items:center;margin-bottom:clamp(26px,3.6vw,44px)}
+.call h2{margin-bottom:8px}
+.call p{color:var(--muted);font-size:17px;max-width:26em}
+.bigphone{display:inline-flex;align-items:center;min-height:64px;font-family:"Sora",sans-serif;font-weight:700;font-size:clamp(30px,4.6vw,60px);letter-spacing:-.035em;line-height:1;color:var(--accent);white-space:nowrap}
+.bigphone:hover{color:#EDB06D}
+footer{padding:0 0 36px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;color:var(--muted);font-size:16px}
+footer b{color:var(--ink);font-weight:600}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;grid-template-areas:"h" "meta" "photo" "copy" "cta";gap:14px}
+  .hero-photo{margin-top:2px}
+  .hero-photo img{aspect-ratio:16/10}
+  .story,.visit{grid-template-columns:1fr}
+  .call{grid-template-columns:1fr}
+  .rows li{grid-template-columns:1fr;gap:4px}
+  .hours{grid-template-columns:1fr;gap:0}
+}
+@media (max-width:520px){
+  .brand{font-size:17px}
+  .brand small{font-size:14px}
+  .tel{font-size:16px}
+  .rate-card{padding:10px 14px;left:12px;bottom:12px}
+  .rate-card b{font-size:24px}
+  .btn{width:100%;padding:0 18px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">The Flooring Store<small>250 King George Rd, Brantford</small></a>
+    <a class="tel" href="tel:+15197588690">(519) 758-8690</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <h1 class="hero-h">Hardwood, laminate, vinyl and tile for a Brantford home.</h1>
+      <p class="hero-meta"><span><strong>4.8</strong> from 25 Google reviews</span><span><i class="dot"></i>Open Wednesday to Saturday</span></p>
+      <figure class="hero-photo">
+        <img src="assets/img/l1-a.jpg" width="1600" height="800" alt="A finished bathroom with a tiled shower, dark wood-look floor and grey vanity." fetchpriority="high">
+        <div class="rate-card"><b>4.8</b><span>25 reviews on Google</span></div>
+      </figure>
+      <p class="hero-copy">A flooring store on King George Road. <b>Ravi will talk you through the options</b> and help you keep the room within budget, the way reviewers describe it.</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:+15197588690">Call (519) 758-8690</a>
+        <span class="note">Wed to Fri 10 to 5, Sat 10 to 3</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="sell">
+      <div class="sell-head">
+        <h2>What we sell</h2>
+        <p>Under one roof, with samples you can carry to the window light.</p>
+      </div>
+      <ul class="rows">
+        <li><h3>Hardwood</h3><p>Plank floors with real wood grain, for living rooms, halls and stairs.</p></li>
+        <li><h3>Ceramic tile</h3><p>Floor tile and big slabs in marble and stone looks, for floors, showers and walls.</p></li>
+        <li><h3>Laminate</h3><p>Planks that wipe clean, for busy kitchens, basements and rentals.</p></li>
+        <li><h3>Vinyl plank</h3><p>Luxury vinyl plank on the display wall, named in the Google reviews.</p></li>
+        <li><h3>Area rugs</h3><p>Rugs for bedrooms, hallways and living rooms, listed on the sign out front.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="story wrap">
+    <figure><img src="assets/img/l1-b.jpg" width="1200" height="800" alt="Dark oak plank floor in a bright room with white walls." loading="lazy"></figure>
+    <div class="story-txt">
+      <h2>Ravi will help you pick.</h2>
+      <blockquote><p>The Flooring Store was the perfect find for my renovation. Ravi talked me through all options available and was great at helping me combine everything I wanted to stay within budget. I got hardwood and tile from Ravi.</p></blockquote>
+      <p class="by"><b>J Van</b>, five stars on Google</p>
+    </div>
+  </section>
+
+  <section class="visit wrap">
+    <figure><img src="assets/img/l1-c.jpg" width="900" height="900" alt="Large porcelain slabs on the showroom wall, with a wood-look tile floor below." loading="lazy"></figure>
+    <div>
+      <h2>Find the shop</h2>
+      <p class="addr">250 King George Rd<span>Brantford, ON N3R 5L5</span></p>
+      <ul class="hours">
+        <li class="closed"><span>Monday</span><span>Closed</span></li>
+        <li class="closed"><span>Tuesday</span><span>Closed</span></li>
+        <li><span>Wednesday</span><span>10 AM to 5 PM</span></li>
+        <li><span>Thursday</span><span>10 AM to 5 PM</span></li>
+        <li><span>Friday</span><span>10 AM to 5 PM</span></li>
+        <li><span>Saturday</span><span>10 AM to 3 PM</span></li>
+        <li class="closed"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+      <p class="fine">Wheelchair accessible entrance and parking lot. No website: the shop takes orders by phone and in person.</p>
+      <a class="btn" href="tel:+15197588690">Call (519) 758-8690</a>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="call">
+      <div>
+        <h2>Tell Ravi what room you have in mind.</h2>
+        <p>Bring a photo of the room, or a door you need to close over the new floor.</p>
+      </div>
+      <a class="bigphone" href="tel:+15197588690">(519) 758-8690</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><span><b>The Flooring Store</b> · 250 King George Rd, Brantford, ON N3R 5L5</span><span>(519) 758-8690</span></div>
+</footer>
+</body>
+</html>
