@@ -24,12 +24,12 @@ for fn, url in ORIG.items():
         print("fetched", fn, len(data))
 
 # ONE grade per look, the same function on every photo of that page.
-def g1(im):  # pale stone: quiet, warm toward the #E9E8E2 ground, gentle contrast
+def g1(im):  # pale stone: quiet, warm toward the #E9E8E2 ground, low exposure, gentle contrast
     im = im.convert("RGB")
-    im = Image.blend(im, Image.new("RGB", im.size, (233, 232, 226)), 0.055)
-    im = ImageEnhance.Color(im).enhance(0.93)
-    im = ImageEnhance.Brightness(im).enhance(1.02)
-    return ImageEnhance.Contrast(im).enhance(1.05)
+    im = Image.blend(im, Image.new("RGB", im.size, (233, 232, 226)), 0.06)
+    im = ImageEnhance.Color(im).enhance(0.92)
+    im = ImageEnhance.Brightness(im).enhance(0.95)
+    return ImageEnhance.Contrast(im).enhance(1.07)
 def g2(im):  # orange: vivid, warm toward paper #FFF6EA, strong contrast
     im = im.convert("RGB")
     im = Image.blend(im, Image.new("RGB", im.size, (255, 240, 220)), 0.045)
@@ -72,9 +72,9 @@ def make(src, name, box, out_w, grade, q=82):
 
 # Every output width is <= the cropped source width, so nothing is upscaled.
 PHOTOS = [
- # Look 1 (pale stone): tall blue shower, small tiler
- ("l1-a.jpg", "p1", (0.05, 0.05, 0.95, 0.93), 1450, g1),
- ("l1-b.jpg", "p4", (0.05, 0.05, 0.95, 0.92), 640, g1),
+ # Look 1 (pale stone): wide square-ish material block of the blue shower, tiler tighter on the work
+ ("l1-a.jpg", "p1", (0.0, 0.10, 1.0, 0.88), 1450, g1),
+ ("l1-b.jpg", "p4", (0.0, 0.25, 0.94, 1.0), 640, g1),
  # Look 2 (orange): wide blue shower band, small tiler
  ("l2-a.jpg", "p1", (0.02, 0.10, 0.98, 0.86), 1500, g2),
  ("l2-b.jpg", "p4", (0.05, 0.06, 0.95, 0.93), 640, g2),
@@ -94,4 +94,4 @@ for old in glob.glob(os.path.join(OUT, "*.jpg")):
         os.remove(old)
         print("removed stale", os.path.basename(old))
 for name, src, box, out_w, grade in PHOTOS:
-    make(src, name, box, out_w, grade)
+    make(name, src, box, out_w, grade)
