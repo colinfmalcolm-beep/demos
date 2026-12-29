@@ -1,0 +1,40 @@
+name: Import The Patch looks (temporary)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch and stage looks/the-patch
+        run: |
+          set -euo pipefail
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          curl -fsSL -A "$UA" "https://tmpfiles.org/wCAdEOzfdlt0/the-patch-looks.zip" -o page.html
+          DL=$(grep -oE 'https://tmpfiles\.org/dl/[^"]+' page.html | head -1)
+          test -n "$DL"
+          curl -fsSL -A "$UA" "$DL" -o import.zip
+          echo "69c30a7c3cb2c53e0d34abb3b04b9b79fbdb5ec448ed98339958285b88512598  import.zip" | sha256sum -c -
+          rm -rf looks/the-patch
+          unzip -q import.zip -d .
+          test -f looks/the-patch/index.html
+          for n in 1 2 3 4 5; do test -f "looks/the-patch/look-$n.html"; done
+          test -f looks/the-patch/assets/photos/interior.jpg
+          test -f looks/the-patch/assets/fonts/bebas-neue-normal-400.woff2
+          grep -q 'Disallow: /' robots.txt
+          ! grep -R -q '<script' looks/the-patch
+          ! grep -R -q '\.\./assets/' looks/the-patch --include='*.html'
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          rm -f page.html import.zip
+          git config user.name "colinfmalcolm-beep"
+          git config user.email "colin.f.malcolm@icloud.com"
+          git add looks/the-patch
+          if git diff --cached --quiet; then echo 'nothing to commit'; else git commit -m "Add The Patch, Guelph: five first looks"; fi
+          git pull --rebase origin main
+          git push origin main
