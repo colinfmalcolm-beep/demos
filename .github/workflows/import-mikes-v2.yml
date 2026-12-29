@@ -1,0 +1,35 @@
+name: Import Mike's Renovation rebuild
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch zip
+        run: |
+          set -e
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+          curl -sL -A "$UA" "https://tmpfiles.org/wHApEtYGKgku/publish-mikes-v2.zip" -o page.html
+          DL=$(grep -oE 'https://tmpfiles\.org/dl/[^"]+' page.html | head -1)
+          test -n "$DL"
+          curl -sL -A "$UA" "$DL" -o import.zip
+          echo "51636f03b6f323fdd09c60c0349357b779860958a82531590b6a4a61094578da  import.zip" | sha256sum -c -
+          rm -rf exports/mikes-renovation
+          unzip -q import.zip -d .
+          test -f exports/mikes-renovation/index.html
+          test -f exports/mikes-renovation/assets/img/hero-deck.jpg
+          test ! -f exports/mikes-renovation/assets/img/hero-pergola.jpg
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name "colinfmalcolm-beep"
+          git config user.email "colin.f.malcolm@icloud.com"
+          git add -A exports/mikes-renovation
+          git commit -m "Rebuild Mike's Renovation demo on the DLF look"
+          git pull --rebase origin main
+          git push origin main
