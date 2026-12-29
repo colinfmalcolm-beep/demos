@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Heritage Tile | Showers, floors and backsplashes in Hamilton</title>
+<!--
+  HERITAGE TILE, LOOK 2: ORANGE FIELD
+  Reference: Composites.archi, https://composites.archi/ (Awwwards Site of the Day, 8 Apr 2025).
+  What is taken from it: a full saturated orange field with near-black type, very heavy uppercase display type
+  set tight and huge, hard square colour blocks, high contrast, no decoration.
+  Ground: #F18010. Ink: #111111. Black blocks: #101010. Paper: #FFF6EA.
+  Accent rule: every action is a black block with paper text; orange is the ground, not the accent.
+  Type: Archivo Black 400 for display, Archivo 500/700 for text. Shape: square corners, no hairlines, no shadows.
+  One grade for every photo on this page: vivid and warm toward the paper colour (g2 in src/tools/photos.py).
+  Facts: Google listing for Heritage Tile Installation & Bathroom Renovation, checked 2026-12-29. See facts.md.
+-->
+<style>
+@font-face{font-family:"Archivo Black";src:url("assets/fonts/archivo-black-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Archivo";src:url("assets/fonts/archivo-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Archivo";src:url("assets/fonts/archivo-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{
+  --ground:#F18010;
+  --black:#101010;
+  --paper:#FFF6EA;
+  --ink:#111111;
+  --dim:#FFD9B0;
+  --deep:#3A1B00;
+  --pad:clamp(60px,8vw,116px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;font-weight:500;font-size:18px;line-height:1.5}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+h1,h2,h3,p,figure,blockquote,ul,li{margin:0;padding:0}
+ul{list-style:none}
+.wrap{width:min(1400px,100% - 48px);margin-inline:auto}
+
+/* black bar: name, phone, rating and hours on the first screen at 390 */
+.top{background:var(--black);color:var(--paper)}
+.top .wrap{padding:12px 0 14px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px}
+.brand{display:flex;flex-direction:column;justify-content:center;min-height:48px}
+.brand strong{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:20px;letter-spacing:.01em;text-transform:uppercase;line-height:1.1}
+.brand span{font-size:16px;color:var(--dim);line-height:1.3}
+.tel{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;background:var(--ground);color:var(--black);font-family:"Archivo Black",sans-serif;font-weight:400;font-size:17px;white-space:nowrap}
+.tel:hover{background:var(--paper)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:12px;font-weight:700;font-size:16px;color:var(--paper)}
+.meta b{color:var(--ground);font-weight:700}
+
+.hero{padding-top:clamp(30px,4.4vw,60px)}
+h1{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(44px,9vw,150px);line-height:.86;letter-spacing:-.02em;text-transform:uppercase;max-width:15ch}
+.lede{margin-top:clamp(22px,3vw,40px);max-width:44ch;font-size:19px;font-weight:700}
+
+.band{width:100%;max-width:1500px;margin:clamp(30px,4vw,60px) auto 0}
+.band img{width:100%;max-width:1500px}
+
+.services{background:var(--black);color:var(--paper);margin-top:var(--pad);padding:var(--pad) 0}
+.services .lbl{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:var(--ground)}
+.services h2{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(32px,4.6vw,68px);line-height:.94;letter-spacing:-.015em;text-transform:uppercase;margin:14px 0 clamp(26px,3.4vw,48px);max-width:17ch}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.6vw,36px) clamp(24px,4vw,64px)}
+.svc li{display:flex;flex-direction:column;gap:6px}
+.svc strong{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(25px,2.9vw,44px);line-height:.98;letter-spacing:-.01em;text-transform:uppercase;color:var(--ground)}
+.svc span{font-size:17px;color:var(--dim)}
+
+.review{padding:var(--pad) 0 0}
+.review .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,4.6vw,72px);align-items:center}
+.review .lbl{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:17px;letter-spacing:.1em;text-transform:uppercase}
+.review blockquote{font-weight:700;font-size:clamp(26px,3vw,46px);line-height:1.02;letter-spacing:-.015em;text-transform:uppercase;margin-top:14px}
+.review cite{display:block;margin-top:22px;font-style:normal;font-weight:700;font-size:17px}
+.review img{width:100%;max-width:640px;margin-left:auto}
+
+.call{background:var(--black);color:var(--paper);margin-top:var(--pad);padding:var(--pad) 0 clamp(36px,4.6vw,56px)}
+.call .grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:end}
+.call .lbl{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:var(--ground)}
+.call .big{display:inline-flex;align-items:center;min-height:clamp(64px,7vw,96px);margin-top:10px;font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(34px,5.8vw,94px);line-height:.94;letter-spacing:-.02em;color:var(--paper)}
+.call .big:hover{color:var(--ground)}
+.call .info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin-top:clamp(26px,3.4vw,44px)}
+.call .info p{font-size:17px;color:var(--dim)}
+.call .info strong{display:block;margin-top:5px;font-weight:700;font-size:17px;color:var(--paper)}
+.call img{width:100%;max-width:300px;margin-left:auto}
+.foot{grid-column:1 / -1;margin-top:clamp(28px,3.6vw,44px);font-size:16px;color:var(--dim)}
+
+@media (max-width:860px){
+  .svc{grid-template-columns:1fr}
+  .review .grid,.call .grid{grid-template-columns:1fr}
+  .review img{margin-left:0;max-width:560px}
+  .call img{margin-left:0;max-width:260px}
+  .call .info{grid-template-columns:1fr;gap:14px}
+}
+@media (max-width:520px){
+  .wrap{width:calc(100% - 36px)}
+  h1{font-size:clamp(40px,12.6vw,56px)}
+  .tel{padding:0 14px;font-size:16px}
+  .review blockquote{font-size:clamp(23px,7vw,30px)}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <div class="brand"><strong>Heritage Tile</strong><span>Installation &amp; Bathroom Renovation</span></div>
+      <a class="tel" href="tel:+12263878662">Call (226) 387-8662</a>
+    </div>
+    <p class="meta"><b>5.0 on Google</b><span>36 reviews</span><span>Open 24 hours, every day</span></p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1>Showers, floors and backsplashes, tiled flush in Hamilton.</h1>
+    <p class="lede">Bathroom renovation and tile installation from 27 Bold St, Hamilton.</p>
+  </div>
+  <figure class="band"><img src="assets/img/l2-a.jpg" width="1500" height="1583" alt="A shower wall of glazed blue tile above a white bench and a white niche."></figure>
+
+  <section class="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <p class="lbl" id="svc-h">What we tile</p>
+      <h2>Six jobs, one standard: flat and flush.</h2>
+      <ul class="svc">
+        <li><strong>Bathroom renovation</strong><span>Showers, vanities, tubs and tile.</span></li>
+        <li><strong>Tiled showers</strong><span>Benches, niches and mitered corners.</span></li>
+        <li><strong>Floors and walls</strong><span>Porcelain, ceramic and stone.</span></li>
+        <li><strong>Kitchen backsplashes</strong><span>Cut and set to the counter.</span></li>
+        <li><strong>Large-format porcelain</strong><span>Levelled with wedges for a flat, even surface.</span></li>
+        <li><strong>Marble and natural stone</strong><span>Custom cuts to fit the room.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="review" aria-labelledby="rev-h">
+    <div class="wrap grid">
+      <div>
+        <p class="lbl" id="rev-h">Google review</p>
+        <blockquote>&ldquo;We hired Heritage Tile for a bathroom tiling project and couldn&rsquo;t be happier with the results. Great workmanship, good attention to detail, and everything was left clean when the job was finished.&rdquo;</blockquote>
+        <cite>Adam Yablonovsky, Google review</cite>
+      </div>
+      <img src="assets/img/l2-b.jpg" width="1360" height="1056" alt="A finished marble-look tiled shower with a niche, a rain head and a hand shower." loading="lazy">
+    </div>
+  </section>
+</main>
+
+<section class="call" aria-labelledby="call-h">
+  <div class="wrap grid">
+    <div>
+      <p class="lbl" id="call-h">Call Michael</p>
+      <a class="big" href="tel:+12263878662">(226) 387-8662</a>
+      <div class="info">
+        <p>Address<strong>27 Bold St, Hamilton, ON L8P 1T3</strong></p>
+        <p>Hours<strong>Open 24 hours, every day</strong></p>
+        <p>Google<strong>5.0 from 36 reviews</strong></p>
+      </div>
+    </div>
+    <img src="assets/img/l2-c.jpg" width="640" height="1099" alt="A tiler laying a blue waterproofing sheet on front steps." loading="lazy">
+    <p class="foot">Heritage Tile Installation &amp; Bathroom Renovation. Tile contractor and bathroom remodeler in Hamilton, Ontario.</p>
+  </div>
+</section>
+</body>
+</html>
