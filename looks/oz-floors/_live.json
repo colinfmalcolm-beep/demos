@@ -5,19 +5,19 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "public-sans-400-normal.woff2",
-    "status": 200
-   },
-   {
     "file": "public-sans-600-normal.woff2",
     "status": 200
    },
    {
-    "file": "schibsted-grotesk-700-normal.woff2",
+    "file": "public-sans-400-normal.woff2",
     "status": 200
    },
    {
     "file": "schibsted-grotesk-500-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "schibsted-grotesk-700-normal.woff2",
     "status": 200
    }
   ],
@@ -170,19 +170,19 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "public-sans-400-normal.woff2",
-    "status": 200
-   },
-   {
-    "file": "public-sans-600-normal.woff2",
-    "status": 200
-   },
-   {
     "file": "schibsted-grotesk-700-normal.woff2",
     "status": 200
    },
    {
+    "file": "public-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
     "file": "schibsted-grotesk-500-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "public-sans-600-normal.woff2",
     "status": 200
    }
   ],
