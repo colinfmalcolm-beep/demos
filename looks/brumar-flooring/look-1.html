@@ -69,9 +69,6 @@ h1 .thin{color:transparent;-webkit-text-stroke:2px var(--ink)}
 /* photo band */
 .band{background:var(--ink)}
 .band img{width:100%;max-width:1600px;height:auto;margin-inline:auto}
-.figcap{background:var(--ink);color:#fff}
-.figcap .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:12px 0 14px;font-size:16px;line-height:1.35}
-.figcap b{font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
 
 /* sections */
 section{padding:56px 0 0}
@@ -94,7 +91,6 @@ h2{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:clamp(34px,4.
 .proof{display:grid;grid-template-columns:1fr;gap:34px}
 @media(min-width:900px){.proof{grid-template-columns:5fr 7fr;gap:48px;align-items:start}}
 .proof-img img{width:100%;height:auto}
-.proof-img figcaption{padding:12px 0 0;font-size:16px;color:var(--muted);max-width:40ch}
 .score{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:18px 0 20px;border-top:4px solid var(--ink);border-bottom:3px solid var(--ink)}
 .score b{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:64px;line-height:.9}
 .stars{display:inline-flex;gap:3px}
@@ -149,12 +145,6 @@ h2{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:clamp(34px,4.
 
   <figure class="band">
     <img src="assets/img/marble-floor-bath.jpg" width="1600" height="716" alt="Marble-look tile floor, freestanding tub and glass shower with a black hex tile floor in a Brantford bathroom.">
-    <figcaption class="figcap">
-      <div class="wrap">
-        <span><b>Floor and shower</b> &nbsp;Marble-look tile floor, black hex shower floor</span>
-        <span>Photo from the Brumar Construction Google listing</span>
-      </div>
-    </figcaption>
   </figure>
 
   <div class="wrap" id="work">
@@ -208,7 +198,6 @@ h2{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:clamp(34px,4.
       <div class="proof">
         <figure class="proof-img">
           <img src="assets/img/hex-floor-shower.jpg" width="1000" height="1556" alt="Black hex tile shower floor and a marble-look herringbone shower wall with black fixtures." loading="lazy">
-          <figcaption>Black hex tile shower floor with a marble-look herringbone wall.</figcaption>
         </figure>
         <div>
           <div class="score">
