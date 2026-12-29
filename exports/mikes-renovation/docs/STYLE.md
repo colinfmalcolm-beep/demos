@@ -1,67 +1,111 @@
-# Mike's Renovation & General Contracting: locked style sheet
+# Mike's Renovation & General Contracting: locked style sheet (rebuild 2, the DLF look)
 
-Locked before any code was written. Every value below is a token in `assets/css/style.css`. No new values later.
+Locked on 2026-12-29 before any code of the rebuild was written: the reference study, the palette, the type pairing, the spacing scale, the button shape and the headline. Every value below is a token in `assets/css/style.css`. Section 10 lists the small refinements made during the critic passes; no new colour, font or shape was added after lock.
 
-## Reference (the LOOK we copy)
-- URL: https://constructionsbylucas.com.au/
-- Screenshot: `docs/reference-constructions-by-lucas.png` (full page, 1440 wide)
-- Why this one, in three sentences:
-  1. It opens on one full-bleed photo of real finished work, with a very large, very light geometric sans (Geist 300, tight tracking, two lines, white) laid straight over the picture and nothing else competing for the eye.
-  2. Its whole page is only two grounds, near-black `#141414` and light grey `#F2F2F2`, switched as full bands with deep, even padding, square corners, no shadows and no cards.
-  3. The only small marks are uppercase mono-style micro-labels with wide tracking, and every service is one wide row with a plain sentence and a thin rule, so the photos and the display type carry the page.
-- What we copy: the ground switch, the light display type over a real photo, the micro-labels, the wide service rows, the restraint. What we do not copy: their words, their logo, their green.
+## 1. Reference (the LOOK we copy)
+- URL: https://dlfcontracting.ca/
+- Screenshot: `docs/reference-dlf-1440.png` (full page) and `docs/reference-dlf-390.png` (phone).
+- What makes it work, as studied on the live site:
+  1. **Ground colour:** it is dark first. Near-black `#121315` covers the header, the hero, the photo band, the process band, the closing call band and the footer. Light bands are warm ivory `#f5f2ec`, with one warm stone band `#e7e1d6` for the quote section. Grounds switch as full-width bands with deep, even air. Square corners, no cards, no shadows.
+  2. **Type pairing:** Bodoni Moda (a high-contrast Didone serif) for every headline, statement, big number, service title and the phone number, at large size and tight leading. One phrase in each headline is italic and sits in champagne (`#c2a575` / `#dcc59a` on dark; walnut `#7b4f2e` on ivory). Figtree sans is the body and the label face: body 16 to 17px at weight 300, labels 11px uppercase with 0.24 to 0.28em tracking.
+  3. **Section order:** sticky dark header; dark hero (label, serif headline with italic accent, lede, outlined button plus underlined text link, image on the right, 3-fact strip); dark photo diptychs; light statement (label in a left column, big serif statement on the right); light portfolio; stone quote band; light services as wide rows (italic numeral, serif title, short copy, small uppercase link); dark closing call band with a big serif line and a big serif phone number; dark footer with columns and a base line.
+  4. **How photos sit:** full-bleed inside their columns, square corners, no frames, no shadows; on dark bands the photos float directly on the night ground. The diptych is 7fr / 5fr with the two images bottom-aligned. On phones they stack to one column.
+  5. **How the hero reads:** a short dash and an uppercase tracked label ("KITCHENS · BATHROOMS · BASEMENTS · OTTAWA"), then a 2 to 3 line serif headline with one italic phrase, then a short lede, then one limited button and one plain text link, then a strip of three facts with big serif figures.
+  6. **Button shapes:** square (no radius), transparent, 1px champagne outline, uppercase 11.5px label with 0.24em tracking and wide padding. A champagne-filled button with dark text appears on the phone. No pills, no shadows, no icons in the buttons.
 
-## The one idea
-**One long walk through Mike's own jobs.** Giant Geist Light type laid over Mike's real photos of cedar pergolas, decks and fences, switching between ink and stone-white bands, with a single cedar-orange block reserved for the phone call.
+## 2. What we take and what we change
+**Take:** the dark-first night ground, the Didone display with a single italic brass accent, Figtree body with tracked uppercase labels, full-bleed photos on night, the 7/5 bottom-aligned diptych, wide service rows with italic roman numerals and serif titles, square outlined buttons, the big serif closing line and phone number, the deep airy spacing.
 
-## Colour (taken from the photos and the railing)
-| Token | Name | Hex | Use |
-|---|---|---|---|
-| `--paper` | Stone white | `#EFEEE9` | Light band ground (brick and stone in the perimeter photos, cooled off cream) |
-| `--ink` | Railing black | `#121512` | Dark band ground and footer (black aluminium railing in photo 3) |
-| `--ink-2` | Railing soft | `#1C201B` | Raised surface inside dark bands (service row hover, quote block) |
-| `--text` | Ink text | `#141613` | Text on paper |
-| `--muted` | Pencil | `#585C54` | Secondary text on paper |
-| `--on-deep` | Chalk | `#F3F1EB` | Text on ink |
-| `--muted-deep` | Chalk 60 | `#A9ACA3` | Secondary text on ink |
-| `--accent` | Cedar orange | `#E3541B` | Action only: call button, the rating star, the one hover mark |
+**Change (to keep it Mike's and to follow the hard rules):**
+- No cream: light bands are a cool bone `#EDECE7`, with one stone band `#E0DED6`. No yellow cast.
+- No terracotta and no orange action blocks: the accent is **brass** `#C9A46E` and its light `#E3C58F`, with a dark bronze `#7A5330` for accent text on light grounds.
+- No 1px hairlines: every rule and underline is 2px.
+- No captions under photos (brief rule); photos are described only in `alt` text.
+- No 3D model, no before/after slider, no form, no bottom tab bar. One action: the phone call.
+- No copied DLF words. The headline, labels and copy are Mike's own.
+- One ownable mark: the square "M / CAMBRIDGE" maker's stamp under the statement signature (added pass 5).
 
-**Accent rule:** cedar orange appears only on the phone action, the star row and a 4px hover bar. Once per screen. Never as a background band, never as display text. Text on orange is `--ink`.
-**Line rule:** no 1px hairlines. Separation comes from 2px rules (`--rule` `#CFCDC4` on paper, `#2A2F28` on ink) or from a change of ground. No shadows anywhere.
+## 3. The one idea
+**Night, brass and Bodoni: the DLF look, with Mike's own cedar in it.** A dark opening with a big Didone headline, three full-bleed photos on night, a type-led bone statement with a hand-set monogram stamp, wide service rows, three real Google quotes on stone, and a closing call band that is just the phone number in large serif type.
 
-## Type
-- Display and body: **Geist** (variable, SIL OFL, self-hosted from the `geist` npm package v1.3.1). A geometric grotesque with a single-storey `a` and open counters; at Light 300 with tight tracking it gives the reference's calm, architectural display voice without touching Inter, Roboto, Arial, DM Sans or any serif.
-- Labels: **Geist Mono** (variable, same package). Uppercase, 0.14em tracking, 12 to 13px. The only small type on the page.
+## 4. Colour
+| Token | Name | Hex | Use | Contrast |
+|---|---|---|---|---|
+| `--night` | Night | `#111312` | Dark ground: header, hero, work band, call band, footer | text on it: 17.4:1 |
+| `--night-2` | Night soft | `#191C1A` | Photo backing while loading | |
+| `--night-3` | Night line | `#262A27` | Reserve | |
+| `--bone` | Bone | `#EDECE7` | Light ground: statement and services | ink 15.5:1, body 9.1:1, muted 5.3:1 |
+| `--stone` | Stone | `#E0DED6` | Reviews band | ink 13.6:1, muted 4.6:1 |
+| `--white` | Chalk | `#F8F7F3` | Display and strong text on night | 17.4:1 |
+| `--body-d` | Chalk soft | `#CFD2C8` | Paragraph text on night | 12.2:1 |
+| `--muted-deep` | Chalk muted | `#A2A59B` | Labels and secondary text on night | 7.5:1 |
+| `--ink` | Ink | `#131513` | Text on bone and stone | 15.5:1 |
+| `--ink-soft` | Ink soft | `#3B3F39` | Paragraph text on bone and stone | 9.1:1 |
+| `--muted` | Pencil | `#5F6259` | Labels and secondary text on bone and stone | 5.3 / 4.6:1 |
+| `--brass` | Brass | `#C9A46E` | Filled call button, button borders on night, rules under links | night text on it 8.0:1 |
+| `--brass-light` | Champagne | `#E3C58F` | Italic accent words on night, big phone number, plus sign | 11.2:1 |
+| `--cedar` | Bronze | `#7A5330` | Italic accent words on light bands, roman numerals, marks, stamp | 5.7 / 5.0:1 |
+| `--rule` | Rule light | `#CFCDC4` | 2px rules on bone and stone | |
+| `--rule-d` | Rule dark | `#2A2E2B` | 2px rules on night | |
 
-| Step | Size | Weight / tracking | Where |
-|---|---|---|---|
-| Display XL | `clamp(3.6rem, 9.6vw, 9.25rem)` | 300, -0.045em, lh 0.9 | Hero headline only |
-| Display L | `clamp(2.35rem, 5.6vw, 5.25rem)` | 300, -0.035em, lh 0.98 | Three section headlines |
-| Head S | `clamp(1.45rem, 2.3vw, 2.125rem)` | 450, -0.02em | Service row titles |
-| Body L | `clamp(1.125rem, 1.4vw, 1.375rem)` | 400, lh 1.5 | Lead paragraphs and the big review |
-| Body / Label | 17px / 0.78rem | 400, lh 1.6 / mono 500 | Paragraphs, micro-labels, footer |
+**Accent rule:** brass and champagne are the only accent. They appear in italic display words, roman numerals, the 26px label dash, button borders, the filled call button, the plus sign, the stamp and link underlines. No orange blocks, no accent bands, no gradients. Text on brass is night.
+**Line rule:** no 1px hairlines. All rules and underlines are 2px. No shadows anywhere. `--radius: 0`.
 
-Body text is 17px on mobile and desktop. Nothing smaller than 12px except legal-line footer space is avoided.
+## 5. Type
+- **Display (headlines, statement, service titles, numbers, phone, stamp monogram):** **Bodoni Moda** (variable, SIL OFL, weights 400 to 700, normal and italic, self-hosted from Google Fonts, latin subset). A Didone serif: hairline serifs, strong thick-thin contrast, an editorial voice that reads clean at large sizes.
+- **Body and labels:** **Figtree** (variable, SIL OFL, weights 300 to 700, self-hosted from Google Fonts, latin subset). A quiet geometric sans that holds 17px body text and small tracked uppercase labels.
+- No Inter, Roboto, Arial, DM Sans, Playfair, Fraunces, Cormorant or Instrument anywhere.
 
-## Shape and space
-- Square corners everywhere: `--radius: 0`. Buttons are solid blocks, 56px tall (48px in the top bar on desktop), label left, arrow right.
-- Photos are square-cornered, full-bleed within their grid cells, never inside cards.
-- Page gutter: `clamp(20px, 4.6vw, 72px)`. Max content width 1360px. Section padding: `clamp(88px, 11vw, 176px)` top and bottom.
-- Grid: 12 columns, 24px gap on desktop; single column on phones.
-- Motion: one gentle 700ms rise-and-fade on first view, a 1.03 image scale on hover, a 250ms row flip on the service list. All off under `prefers-reduced-motion`.
-- Photos: six photos from the business's Google listing, each used once, one grade for the whole page (mild contrast, small warmth, shadows lifted 2%), cropped 20 to 30% (details and pixel sizes in README section 2).
+| Step | Size | Weight / tracking | Font | Where |
+|---|---|---|---|---|
+| Display XL (hero) | `clamp(2.85rem, 6.5vw, 5.6rem)` | 400, -0.02em, lh 0.98 | Bodoni Moda | H1 only |
+| Statement | `clamp(2.5rem, 5.2vw, 5rem)` | 400, -0.02em, lh 1.02 | Bodoni Moda | "You deal with me, start to finish." |
+| Display L | `clamp(2.15rem, 4.4vw, 4rem)` | 400, -0.015em, lh 1.02 | Bodoni Moda | Section headlines |
+| Display M (call) | `clamp(2.5rem, 5vw, 4.7rem)` | 400, -0.018em, lh 1.02 | Bodoni Moda | Closing call line |
+| Row title | `clamp(1.6rem, 2.3vw, 2.1rem)` | 400, -0.01em, lh 1.1 | Bodoni Moda | Service rows |
+| Fact figure | `2.125rem` | 400, lh 1 | Bodoni Moda | 25+, 5.0, 7 days |
+| Big quote | `clamp(1.5rem, 2.3vw, 2.3rem)` | 400, -0.01em, lh 1.3 | Bodoni Moda | Lead review |
+| Phone | `clamp(2rem, 4vw, 3.4rem)` | 400, lh 1.05 | Bodoni Moda | Call band |
+| Lead / body | 19px / 17px | 300, lh 1.6 / 1.7 | Figtree | Paragraphs (17px floor on every screen) |
+| Small | 14.5 to 16.5px | 300 to 400, lh 1.6 | Figtree | Notes, hours, footer |
+| Label | 11 to 12px | 500, 0.16 to 0.24em, uppercase | Figtree | Micro-labels, nav, buttons, attributions |
 
-## Sections (top to bottom) and weight (final, after pass 6)
-1. **Top bar + hero** (ink over photo): name, giant "Built by Mike" with a square cedar-orange mark, what he does and where, 5.0 from 7 Google reviews, one orange call block. On phones the top bar carries the name and rating, and the hero carries the orange call button. Weight: heaviest; full desktop viewport, fits in 664px on a 390 phone.
-2. **You deal with me, start to finish.** (paper): the owner's voice in one lead paragraph, a plain signed line (veteran, based on Guelph Ave), and three facts with 2px rules (25+, 5.0, 7 days). Weight: medium, type-led.
-3. **Recent work** (ink): four real outdoor photos in two 7+4 diptychs on desktop (top-aligned), right-aligned small tiles on phones; no captions. Weight: heaviest visual after the hero.
-4. **What Mike builds** (paper): side-heading column (label, headline, note, "Something else on your list?" with a solid ink call button, and one cedar-pergola detail photo) beside five wide service rows that flip to ink on hover. Weight: medium.
-5. **Google reviews** (ink): one big verbatim review on the left; two shorter verbatim reviews and the "Read all 7 reviews on Google" link on the right. Weight: medium.
-6. **Call band** (paper): "Get a price" / "Call Mike. Tell him what you want built." with the phone number as a big orange block, plus hours. Then the **footer** (ink): shop address, area, Facebook and Google links. Weight: firm close, one action.
+Every italic accent word is set in the italic cut of Bodoni Moda in `--brass-light` (on night) or `--cedar` (on light bands). Body text never goes below 16px; labels never below 11px (the only smaller type is the 9.5px second line of the wordmark and the 8.5px stamp caption).
 
-## Headline (owner's voice, concrete)
-**Built by Mike.**
-Sub-line: "Decks, fences, pergolas and basement finishing in Cambridge, Ontario."
+## 6. Shape and space
+- Square corners everywhere (`--radius: 0`). No pills, no cards, no shadows.
+- Page gutter: `clamp(20px, 4.4vw, 56px)`. Content width 1300px. Section padding: `clamp(72px, 9vw, 140px)`.
+- Header: 64px on phones, 80px on desktop, sticky, night with a 2px bottom rule once scrolled. Logo: brass square plus a two-line uppercase wordmark. Right side: one outlined brass call button "Call (226) 606-8019" at every width (compact 44px version on phones).
+- Buttons: min-height 52px (44px in the header), padding 14px 26px, 2px border, 12px / 500 / 0.2em uppercase label, no icon. Filled brass `#C9A46E` with night text = the one primary call action; outlined brass = header call.
+- Text links: 44px minimum tap height, label above a 2px underline.
+- Grid: 12 columns, 24px gap on desktop; one column on phones. Breakpoints: 760px (copy columns, call-band break) and 960px (hero, statement, services, reviews, call band).
+- Motion: one 800ms rise-and-fade on first view, header rule on scroll, 1.02 image scale on hover, 10px title shift on service row hover. All off under `prefers-reduced-motion`. The hero photo is not animated.
+- Photos: three photos from the business's Google listing, each used once, one grade for the whole page (see the table below), shown at or below real pixel width, never upscaled.
 
-## Banned list (checked before every pass)
+## 7. Photo widths (content 1300px on desktop)
+| Photo | Real px | Shown desktop | Shown 390 | Where |
+|---|---|---|---|---|
+| `hero-deck.jpg` | 634×447 | 518 | 350 | Hero right panel |
+| `work-pergola.jpg` | 1270×1211 | 744 | 350 | Work diptych, left (7fr) |
+| `work-cedar-deck.jpg` | 720×960 | 532 | 350 | Work diptych, right (5fr) |
+
+## 8. Sections (top to bottom)
+1. **Header + hero** (night): two-line wordmark with brass square, desktop nav (Work, Services, Reviews, Contact), outlined call button. Label "General contractor · Cambridge, ON" (on phones "General contractor · Cambridge"), H1 "Built by Mike, *start to finish.*", lede "Decks, fences, pergolas and basement finishing. Veteran-owned, with more than 25 years on the tools.", meta rows Hours (Mon–Fri 7 a.m. to 9 p.m. / Sat–Sun 9 a.m. to 4 p.m.) and, on phones only, Rated 5.0 from 7 Google reviews, filled brass call button "Call (226) 606-8019", text link "See the work". Deck photo on the right on desktop, below the copy on phones, visible on the first phone screen.
+2. **Facts strip** (night, below hero): 25+ / 5.0 / 7 days, with 2px rules. Stacked list on phones; three columns with vertical 2px rules on desktop.
+3. **Recent work** (night): label, headline "Recent work, *in Mike's own photos.*", one-line note, one bottom-aligned 7/5 diptych (slatted cedar pergola + cedar privacy deck). No captions.
+4. **Statement** (bone, type-led): label in the left column; "You deal with me, *start to finish.*"; two-column copy on desktop; signed line (veteran, Guelph Ave); the "M / CAMBRIDGE" square stamp.
+5. **What Mike builds** (bone): label, headline "Decks, fences, *and the rooms inside.*", note, five wide rows (i to v, numeral beside the title on phones too) with serif titles and copy, one closing call line.
+6. **Google reviews** (stone): label, full-width headline "What owners say *once the job is done.*", one big Bodoni quote (Tonya) and two side quotes (Olga, Anne) with first name and "Google review" under each, link to all 7 reviews.
+7. **Call band** (night): label "Get a price", "Call Mike. *Tell him what you want built.*" (forced break on phones), the phone number as a big champagne serif link, hours.
+8. **Footer** (night): brand and line, Address with directions, Hours, Facebook and Google links, base line.
+
+## 9. Headline
+**Built by Mike, start to finish.**
+Sub-line: "Decks, fences, pergolas and basement finishing. Veteran-owned, with more than 25 years on the tools."
+
+## 10. Refinements after lock (made from critic faults during passes 1 to 5)
+- Pass 2: brass-light deepened from `#E6CB97` to `#E3C58F`; the filled call button changed from brass-light to brass `#C9A46E` with night text (pass 3); photo set cut from six to three (dropped the winter deck, the door-heavy steps, the basement interior and the pergola-underside detail); statement photo removed, statement made type-led; reviews restructured to a full-width headline; rating row added to the phone hero; "7" fact changed to "7 days".
+- Pass 3 to 5: hero photo changed to the valley deck and cropped lower; label changed to the Google category + town; monogram stamp added to the statement; service-row links reduced from five to one closing call line; mobile service numerals set beside the titles; call-band mobile break; footer "Shop" renamed "Address"; reviews spacing tightened on phones; "25+" plus set in Figtree 600.
+
+## 11. Banned list (checked before every pass)
 No purple gradients, no fake reviews or metrics, no pill buttons, no vague hero text, no scroll-animation overload, no emoji icons, no em dashes, no date stamps, no placeholder or system labels, no numbered nav, no cream + serif + terracotta, no dark + neon, no bento grid, no 1px hairlines. No "Unlock, Seamless, Transform, Cutting-edge, Elevate". No Inter, Roboto, Arial, DM Sans, Playfair, Fraunces, Cormorant, Instrument.
