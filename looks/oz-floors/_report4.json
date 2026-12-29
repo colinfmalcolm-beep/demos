@@ -1,0 +1,314 @@
+[
+ {
+  "w": 1440,
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "schibsted-grotesk-700-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "schibsted-grotesk-500-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "public-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "public-sans-600-normal.woff2",
+    "status": 200
+   }
+  ],
+  "sw": 1440,
+  "iw": 1440,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "What we sell",
+  "faces": [
+   {
+    "family": "Schibsted",
+    "weight": "500",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Schibsted",
+    "weight": "700",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Public Sans",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Public Sans",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "Floors sold and laid by Ozi.",
+  "h1Font": "Schibsted, Arial, sans-serif",
+  "h1Weight": "500",
+  "h1Lines": 2,
+  "h1Top": 205,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 18,
+    "bottom": 62
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 543,
+    "bottom": 599
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 1912,
+    "bottom": 1956
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2513,
+    "bottom": 2569
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 3819,
+    "bottom": 3875
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 3676,
+    "bottom": 3720
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386",
+   "Call (416) 919-1386",
+   "Get directions"
+  ],
+  "overlap": [],
+  "totalH": 4053,
+  "imgs": [
+   {
+    "src": "stair.jpg",
+    "nw": 1800,
+    "dw": 1192,
+    "ok": true
+   },
+   {
+    "src": "racks-close.jpg",
+    "nw": 1400,
+    "dw": 560,
+    "ok": true
+   }
+  ],
+  "sideGaps": {
+   "minLeft": 124,
+   "minRight": 124,
+   "tightLeft": [],
+   "tightRight": [],
+   "lefts": [
+    124,
+    304,
+    384,
+    537,
+    538,
+    615,
+    756,
+    949,
+    951,
+    991
+   ],
+   "rights": [
+    124,
+    132,
+    304,
+    384,
+    500,
+    537,
+    538,
+    578,
+    772,
+    877,
+    949,
+    951,
+    976,
+    1037
+   ]
+  },
+  "first": {
+   "brand": {
+    "top": 18,
+    "bottom": 62,
+    "left": 124
+   },
+   "hours": {
+    "txt": "Open Mon to Fri 9 to 6, Sat 10 to 5.",
+    "top": 487,
+    "bottom": 511,
+    "left": 124
+   },
+   "call": {
+    "txt": "Call (416) 919-1386",
+    "top": 543,
+    "bottom": 599
+   }
+  },
+  "inFirst": true
+ },
+ {
+  "w": 390,
+  "errs": [],
+  "failed": [],
+  "fontStatus": [
+   {
+    "file": "public-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "schibsted-grotesk-500-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "schibsted-grotesk-700-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "public-sans-600-normal.woff2",
+    "status": 200
+   }
+  ],
+  "sw": 390,
+  "iw": 390,
+  "overflow": false,
+  "small": [],
+  "minFont": 16,
+  "minSel": "What we sell",
+  "faces": [
+   {
+    "family": "Schibsted",
+    "weight": "500",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Schibsted",
+    "weight": "700",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Public Sans",
+    "weight": "400",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Public Sans",
+    "weight": "600",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "h1": "Floors sold and laid by Ozi.",
+  "h1Font": "Schibsted, Arial, sans-serif",
+  "h1Weight": "500",
+  "h1Lines": 2,
+  "h1Top": 176,
+  "tel": [
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 18,
+    "bottom": 62
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 474,
+    "bottom": 530
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 1934,
+    "bottom": 1978
+   },
+   {
+    "txt": "Call Ozi at (416) 919-1386",
+    "top": 2383,
+    "bottom": 2439
+   },
+   {
+    "txt": "Call (416) 919-1386",
+    "top": 3979,
+    "bottom": 4035
+   },
+   {
+    "txt": "(416) 919-1386",
+    "top": 4424,
+    "bottom": 4468
+   }
+  ],
+  "ctas": [
+   "Call (416) 919-1386",
+   "Call (416) 919-1386",
+   "Get directions"
+  ],
+  "overlap": [],
+  "totalH": 4731,
+  "imgs": [
+   {
+    "src": "stair.jpg",
+    "nw": 1800,
+    "dw": 350,
+    "ok": true
+   },
+   {
+    "src": "racks-close.jpg",
+    "nw": 1400,
+    "dw": 350,
+    "ok": true
+   }
+  ],
+  "sideGaps": {
+   "minLeft": 20,
+   "minRight": 20,
+   "tightLeft": [],
+   "tightRight": [],
+   "lefts": [
+    20
+   ],
+   "rights": [
+    20,
+    30,
+    91
+   ]
+  },
+  "first": {
+   "brand": {
+    "top": 18,
+    "bottom": 62,
+    "left": 20
+   },
+   "hours": {
+    "txt": "Open Mon to Fri 9 to 6, Sat 10 to 5.",
+    "top": 418,
+    "bottom": 442,
+    "left": 20
+   },
+   "call": {
+    "txt": "Call (416) 919-1386",
+    "top": 474,
+    "bottom": 530
+   }
+  },
+  "inFirst": true
+ }
+]
