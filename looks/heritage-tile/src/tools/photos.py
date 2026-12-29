@@ -73,7 +73,7 @@ def make(src, name, box, out_w, grade, q=82):
 # Every output width is <= the cropped source width, so nothing is upscaled.
 PHOTOS = [
  # Look 1 (pale stone): wide square-ish material block of the blue shower, tiler tighter on the work
- ("l1-a.jpg", "p1", (0.0, 0.10, 1.0, 0.88), 1450, g1),
+ ("l1-a.jpg", "p1", (0.0, 0.06, 1.0, 0.85), 1450, g1),
  ("l1-b.jpg", "p4", (0.0, 0.25, 0.94, 1.0), 640, g1),
  # Look 2 (orange): wide blue shower band, small tiler
  ("l2-a.jpg", "p1", (0.02, 0.10, 0.98, 0.86), 1500, g2),
