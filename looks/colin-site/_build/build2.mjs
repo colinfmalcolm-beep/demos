@@ -95,6 +95,7 @@ for (const v of ['a', 'b']) {
 await browser.close();
 server.close();
 fs.rmSync(rawDir, { recursive: true, force: true });
+const git = 'git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com"';
 try {
-  execSync('git add looks/colin-site && git commit -m "Build assets and screenshots for Colin site looks a and b" && git push', { cwd: root, stdio: 'inherit' });
-} catch (e) { console.log('git step skipped or failed', e.message.slice(0, 200)); }
+  execSync(`${git} add looks/colin-site && ${git} commit -m "Build assets and screenshots for Colin site looks a and b" && git pull --rebase origin main && git push origin main`, { cwd: root, stdio: 'inherit' });
+} catch (e) { console.error('GITFAIL', e.message.slice(0, 400)); process.exitCode = 1; }

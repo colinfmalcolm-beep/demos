@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - "looks/colin-site/look-b/index.html"
+      - "looks/colin-site/_build/build2.mjs"
+      - ".github/workflows/colin-site-looks.yml"
 permissions:
   contents: write
 jobs:
