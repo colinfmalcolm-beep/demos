@@ -1,0 +1,29 @@
+name: Restore the original Mike's Renovation demo
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Restore the folder from before the rebuild
+        run: |
+          set -e
+          git cat-file -e 5677ef5c84accff4510b1834409c75bfdb65842a^{commit}
+          git rm -r -q exports/mikes-renovation
+          git checkout 5677ef5c84accff4510b1834409c75bfdb65842a -- exports/mikes-renovation
+          test -f exports/mikes-renovation/index.html
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name "colinfmalcolm-beep"
+          git config user.email "colin.f.malcolm@icloud.com"
+          git add -A exports/mikes-renovation
+          git commit -m "Restore Mike's Renovation demo to the original version"
+          git pull --rebase origin main
+          git push origin main
