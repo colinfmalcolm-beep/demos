@@ -1,0 +1,27 @@
+name: wallfx-fix
+on:
+  push:
+    paths:
+      - '.github/workflows/wallfx-fix.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Patch stylesheet
+        run: python exports/wallfx/_patch_css.py
+      - name: Commit patch
+        run: |
+          git config user.name 'wallfx-bot'
+          git config user.email 'wallfx-bot@users.noreply.github.com'
+          rm -f exports/wallfx/_patch_css.py
+          git add -A exports/wallfx
+          git status --short
+          if git diff --cached --quiet; then echo 'nothing to commit'; else git commit -m 'Clip hero photo bleed at viewport edge'; git pull --rebase origin main; git push; fi
