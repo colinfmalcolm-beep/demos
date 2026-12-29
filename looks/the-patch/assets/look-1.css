@@ -1,0 +1,174 @@
+/* Look 1: Paper and Ink. Reference: Balmoral (Awwwards SOTD, Jun 19, 2026). */
+body.l1 { background: #F1E7DA; color: #191512; }
+
+.l1 .brand, .l1 h1, .l1 h2, .l1 h3, .l1 .quote p, .l1 .foot-brand {
+  font-family: 'Bodoni Moda', Georgia, serif;
+}
+
+/* Header */
+.site-head { padding: 14px 0; }
+.head-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 52px; }
+.brand { display: inline-flex; align-items: center; min-height: 44px; font-size: 30px; font-weight: 800; line-height: 1; letter-spacing: -0.045em; text-decoration: none; }
+.nav { display: flex; align-items: center; gap: 6px; }
+.nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: 16px; font-weight: 700; text-decoration: none; }
+.nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.head-call { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 18px; background: #191512; color: #FFF7EC; font-size: 16px; font-weight: 700; text-decoration: none; }
+.head-call:hover { background: #E64027; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: 1.04fr 0.96fr; gap: 48px; align-items: center; padding-top: 34px; padding-bottom: 46px; }
+.hero-copy { min-width: 0; }
+.l1 .eyebrow { color: #B5311C; }
+.l1 h1 { margin-top: 14px; font-size: clamp(3.5rem, 6.9vw, 6.9rem); font-weight: 800; line-height: 0.9; letter-spacing: -0.055em; }
+.l1 h1 em { font-style: italic; font-weight: 600; color: #E64027; }
+.h1-line { display: block; }
+.hero-lines { margin-top: 26px; display: grid; gap: 6px; max-width: 600px; font-size: 19px; line-height: 1.4; }
+.hero-lines strong { font-weight: 700; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.btn-fill { background: #191512; color: #FFF7EC; }
+.btn-fill:hover { background: #E64027; }
+.btn-line { color: #191512; box-shadow: inset 0 0 0 2px #191512; }
+.btn-line:hover { background: #191512; color: #FFF7EC; }
+.hero-contact { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-top: 20px; padding-top: 4px; }
+.contact-call { display: inline-flex; align-items: center; min-height: 44px; font-family: 'Bodoni Moda', Georgia, serif; font-size: 26px; font-weight: 800; line-height: 1; letter-spacing: -0.02em; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.hours-inline { font-size: 16px; line-height: 1.4; }
+.hours-inline span { display: block; font-size: 16px; font-weight: 700; }
+.hero-photo { min-width: 0; }
+.hero-photo img { width: 100%; height: clamp(420px, 45vw, 660px); object-fit: cover; object-position: 50% 48%; }
+
+/* Facts bar */
+.facts-bar { background: #191512; color: #FFF7EC; }
+.facts-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px 28px; padding-top: 22px; padding-bottom: 22px; }
+.facts-row p { font-size: 17px; line-height: 1.35; }
+.facts-row strong { display: block; white-space: nowrap; font-family: 'Bodoni Moda', Georgia, serif; font-size: 25px; font-weight: 700; line-height: 1.1; }
+
+/* Sell */
+.sell { background: #E64027; color: #FFF7EC; padding: 84px 0; }
+.sell-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 64px; align-items: center; }
+.eyebrow-light { color: #FFF7EC; }
+.l1 .sell h2 { margin-top: 14px; font-size: clamp(2.7rem, 4.9vw, 4.7rem); font-weight: 700; line-height: 0.96; letter-spacing: -0.04em; max-width: 620px; }
+.lead { margin-top: 22px; max-width: 600px; font-size: 19px; line-height: 1.5; }
+.steps { margin-top: 30px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.steps h3 { font-size: 29px; font-weight: 800; line-height: 1; letter-spacing: -0.025em; }
+.steps p { margin-top: 8px; font-size: 17px; line-height: 1.45; }
+.steps .inline-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-underline-offset: 4px; }
+.sell-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.btn-cream { background: #FFF7EC; color: #191512; }
+.btn-cream:hover { background: #191512; color: #FFF7EC; }
+.btn-ghost { color: #FFF7EC; box-shadow: inset 0 0 0 2px #FFF7EC; }
+.btn-ghost:hover { background: #FFF7EC; color: #191512; }
+.sell-photo { max-width: 520px; justify-self: end; width: 100%; }
+.sell-photo img { width: 100%; height: auto; }
+
+/* Shop */
+.shop { padding: 88px 0 84px; }
+.l1 .shop h2 { margin-top: 14px; font-size: clamp(2.7rem, 5vw, 4.8rem); font-weight: 700; line-height: 0.95; letter-spacing: -0.045em; max-width: 650px; }
+.shop-head { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 48px; align-items: end; }
+.shop-lede { font-size: 19px; line-height: 1.5; max-width: 500px; padding-bottom: 6px; }
+.shop-grid { display: grid; grid-template-columns: 1.06fr 0.88fr 1.06fr; gap: 18px; align-items: start; margin-top: 38px; }
+.shot img { width: 100%; height: auto; }
+.shot-square { margin-top: 52px; }
+.shop-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+
+/* Reviews */
+.reviews { background: #191512; color: #FFF7EC; padding: 76px 0 80px; }
+.rev-head { display: flex; justify-content: space-between; align-items: end; gap: 32px; }
+.l1 .reviews .eyebrow { color: #F1A48E; }
+.l1 .rev-head h2 { margin-top: 12px; font-size: clamp(2.5rem, 4.5vw, 4.3rem); font-weight: 600; line-height: 0.98; letter-spacing: -0.04em; max-width: 700px; }
+.rev-note { max-width: 300px; font-size: 17px; line-height: 1.45; padding-bottom: 4px; }
+.rev-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; margin-top: 40px; align-items: start; }
+.quote { position: relative; padding-top: 10px; }
+.quote p { font-family: 'Bodoni Moda', Georgia, serif; font-size: clamp(1.7rem, 2.6vw, 2.5rem); font-weight: 500; line-height: 1.18; letter-spacing: -0.02em; }
+.quote p::before { content: "\201C"; display: block; font-family: 'Bodoni Moda', Georgia, serif; font-size: 70px; line-height: 0.55; color: #E64027; margin-bottom: 18px; }
+.quote footer { margin-top: 18px; font-size: 16px; font-weight: 700; line-height: 1.3; color: #EBCDBF; }
+
+/* Visit */
+.visit { padding: 84px 0 88px; }
+.l1 .visit h2 { margin-top: 12px; font-size: clamp(2.7rem, 5vw, 4.8rem); font-weight: 700; line-height: 0.95; letter-spacing: -0.045em; }
+.visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 36px; align-items: stretch; }
+.shop-card { background: #FFF7EC; padding: 32px 32px 34px; }
+.shop-card-alt { background: #E3D5C5; }
+.card-label { font-size: 16px; font-weight: 700; letter-spacing: 0.06em; color: #B5311C; }
+.l1 .shop-card h3 { margin-top: 6px; font-size: clamp(1.9rem, 2.8vw, 2.5rem); font-weight: 700; line-height: 1.05; letter-spacing: -0.03em; }
+.card-phone { margin-top: 8px; }
+.card-phone a { display: inline-flex; align-items: center; min-height: 44px; font-size: 22px; font-weight: 700; text-underline-offset: 4px; }
+.hours-list { margin-top: 10px; display: grid; gap: 4px; max-width: 340px; }
+.hours-list div { display: flex; justify-content: space-between; gap: 18px; font-size: 17px; line-height: 1.45; }
+.hours-list dt { font-weight: 700; }
+.holiday { margin-top: 12px; max-width: 420px; font-size: 16px; line-height: 1.4; color: #554A40; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+
+/* Footer */
+.site-foot { background: #191512; color: #FFF7EC; padding: 40px 0 26px; }
+.foot-row { display: flex; justify-content: space-between; gap: 28px 48px; }
+.foot-brand { font-size: 36px; font-weight: 800; line-height: 1; letter-spacing: -0.045em; margin-bottom: 10px; }
+.foot-row p { font-size: 16px; line-height: 1.5; max-width: 430px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 24px; align-content: start; }
+.foot-note { margin-top: 26px; }
+.foot-note p { font-size: 16px; line-height: 1.4; color: #CFC2B4; }
+
+@media (max-width: 980px) {
+  .hero { grid-template-columns: 1fr; gap: 26px; padding-top: 20px; }
+  .hero-photo img { height: 300px; }
+  .facts-row { grid-template-columns: 1fr 1fr; }
+  .sell-grid { grid-template-columns: 1fr; gap: 38px; }
+  .sell-photo { justify-self: start; max-width: 460px; }
+  .shop-head { grid-template-columns: 1fr; gap: 14px; align-items: start; }
+  .rev-head { flex-direction: column; align-items: start; gap: 14px; }
+  .rev-grid { grid-template-columns: 1fr; gap: 36px; }
+  .visit-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .site-head { padding: 6px 0; }
+  .head-row { gap: 10px; min-height: 48px; }
+  .brand { font-size: 27px; }
+  .nav { display: none; }
+  .head-call { min-height: 44px; padding: 0 14px; }
+  .head-num { display: none; }
+  .hero { padding-top: 18px; padding-bottom: 26px; gap: 22px; }
+  .l1 .eyebrow { font-size: 16px; }
+  .l1 h1 { margin-top: 8px; font-size: clamp(2.55rem, 12.4vw, 3.25rem); line-height: 0.92; }
+  .hero-lines { margin-top: 14px; gap: 4px; font-size: 16px; line-height: 1.36; }
+  .hero-cta { margin-top: 14px; gap: 8px; }
+  .hero-cta .btn { flex: 1 1 160px; padding: 0 12px; }
+  .hero-contact { margin-top: 12px; gap: 2px 16px; }
+  .contact-call { font-size: 23px; }
+  .hours-inline { font-size: 16px; }
+  .hours-inline span { display: inline; font-weight: 700; }
+  .hero-photo img { height: 250px; }
+  .facts-row { padding-top: 18px; padding-bottom: 18px; gap: 14px 18px; }
+  .facts-row p { font-size: 16px; }
+  .facts-row strong { font-size: 22px; }
+  .sell, .shop, .visit { padding: 50px 0 54px; }
+  .l1 .sell h2 { font-size: clamp(2.15rem, 10.5vw, 2.75rem); }
+  .lead { margin-top: 16px; font-size: 17px; }
+  .steps { grid-template-columns: 1fr; gap: 18px; margin-top: 22px; }
+  .steps h3 { font-size: 25px; }
+  .steps p { font-size: 16px; }
+  .sell-actions { margin-top: 22px; }
+  .sell-actions .btn { width: 100%; }
+  .l1 .shop h2 { font-size: clamp(2.15rem, 10.5vw, 2.75rem); }
+  .shop-lede { font-size: 17px; }
+  .shop-grid { grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 24px; }
+  .shot-tall:first-child { grid-column: 1 / -1; }
+  .shot-square { margin-top: 0; }
+  .shot-tall { margin-top: 0; }
+  .shot-tall:first-child img { max-height: 390px; width: 100%; object-fit: cover; object-position: 50% 30%; }
+  .shop-cta { margin-top: 22px; }
+  .shop-cta .btn { flex: 1 1 100%; }
+  .reviews { padding: 50px 0 54px; }
+  .l1 .rev-head h2 { font-size: clamp(2rem, 9.6vw, 2.6rem); }
+  .rev-note { font-size: 16px; }
+  .rev-grid { margin-top: 26px; gap: 30px; }
+  .quote p { font-size: clamp(1.55rem, 6.7vw, 1.9rem); }
+  .quote p::before { font-size: 58px; margin-bottom: 14px; }
+  .quote footer { font-size: 16px; }
+  .l1 .visit h2 { font-size: clamp(2.15rem, 10.5vw, 2.75rem); }
+  .visit-grid { margin-top: 24px; gap: 16px; }
+  .shop-card { padding: 24px 20px 24px; }
+  .hours-list div { font-size: 16px; }
+  .card-actions .btn { flex: 1 1 140px; padding: 0 12px; }
+  .foot-row { flex-direction: column; gap: 16px; }
+  .foot-links { gap: 2px 18px; }
+}
