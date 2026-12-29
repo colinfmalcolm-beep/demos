@@ -39,13 +39,13 @@ Facts: see facts.md. Phone (226) 387-8662. 27 Bold St, Hamilton. 5.0 from 36 Goo
 - Sections: 1 top bar (name, phone) + headline + three-column facts strip (rating, hours, address), 2 big blue shower photo centred on wide white margins, 3 the standard (tiler photo + owner post), 4 services in a surface block, 5 review + call card.
 - Headline: "Bathroom tile, set level in Hamilton."
 
-## Look 5: Blue and brass
-- Reference: The Blue Desert, https://thebluedesert.com/ (Awwwards Site of the Day, 20 Mar 2025, Adoratorio Studio). What is taken: a deep blue ground (#104F89) with a brass-sand accent (#BC9855), an elegant high-contrast serif display set large, a story told in a few blocks, brass used only for the action and one loud block.
+## Look 5: Blue and brass (Colin's pick; final after three critic rounds)
+- Reference: The Blue Desert, https://thebluedesert.com/ (Awwwards Site of the Day, 20 Mar 2025, Adoratorio Studio). What is taken: a deep blue ground (#104F89) with a brass accent (#C9A35A), an elegant high-contrast serif display set large, a story told in a few blocks, brass used only for the action and one loud band.
 - One idea: a glazed blue tile wall as the whole world of the page, brass fittings as the one warm note.
-- Palette: ground #104F89; surface #0C3D6A; ink #F7F1E3; muted #B9CCE0; accent #BC9855; accent rule: the call button, the rating tag and the review block only; every brass block carries dark ink (#0E1A2B).
-- Type: display Bodoni Moda 600; body Karla 400/700. Scale: 16 / 17 / 30 / 32 / clamp(52px,8.6vw,148px).
-- Shape: square corners; no hairlines; brass blocks are solid, not lines.
-- Sections: 1 top bar (name, phone) + serif headline + rating/hours line, 2 the shop (story text + tall blue shower photo), 3 services in serif on a darker blue block, 4 review on a brass block with the small tiler photo, 5 call band with big serif phone.
+- Palette: ground #104F89 with a fine grain overlay; surface #0C3D6A; ink #F7F1E3; muted #D7E2EE; brass #C9A35A with highlight #DDBB7A; dark ink on brass #0E1A2B; accent rule: the call buttons and the type-only review band only; every brass block carries dark ink.
+- Type: display Bodoni Moda 600; body Karla 400/700. Scale: 16 / 17 / 18 / 26 / 32 / clamp(52px,7.4vw,112px) for h1, clamp(32px,4.4vw,68px) for the review.
+- Shape: square corners; no hairlines; brass band is a metal-sheen gradient block; one restrained on-load rise for the hero copy and photo.
+- Sections: 1 top bar (name, phone) + hero: serif headline, plain-type rating/hours line and the finished blue shower photo bleeding to the right edge; at 390 the photo follows the meta line on the first screen, 2 the shop: story text, owner quote and the tiler photo at work (tighter crop, small on a phone), 3 services in serif on a darker blue block with a larger first row and staggered even rows, 4 type-only brass band with the verbatim Andrew Electrician review, 5 call block with big serif phone and address and hours on one plain line (no fact table).
 - Headline: "Hand-set tile for Hamilton bathrooms."
 
 ## Shared rules (all five)
@@ -54,5 +54,5 @@ Facts: see facts.md. Phone (226) 387-8662. 27 Bold St, Hamilton. 5.0 from 36 Goo
 - No "Guelph" (verified address is Hamilton). No banned words (Unlock, Seamless, Transform, Cutting-edge, Elevate).
 - Body text 16px or more; every link or button at least 44px tall.
 - At 390 the first screen shows: the name, a tel: link, the 5.0 rating and the 24-hour line.
-- One grade per page on every photo; crops 20 to 28 percent; photo never wider than its own pixels; no captions or credit lines.
+- One grade per page on every photo; crops 20 to 30 percent; photo never wider than its own pixels; no captions or credit lines.
 - Photos from the listing: p1 blue tile shower and p4 tiler at work only. p2, p3 and p5 show open plumbing cut-outs or hanging wires and are not used. See facts.md.
