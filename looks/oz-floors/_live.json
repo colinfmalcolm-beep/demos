@@ -9,7 +9,7 @@
     "status": 200
    },
    {
-    "file": "public-sans-600-normal.woff2",
+    "file": "public-sans-400-normal.woff2",
     "status": 200
    },
    {
@@ -17,7 +17,7 @@
     "status": 200
    },
    {
-    "file": "public-sans-400-normal.woff2",
+    "file": "public-sans-600-normal.woff2",
     "status": 200
    }
   ],
@@ -66,28 +66,28 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 543,
-    "bottom": 599
+    "top": 579,
+    "bottom": 635
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1912,
-    "bottom": 1956
+    "top": 1858,
+    "bottom": 1902
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2513,
-    "bottom": 2569
+    "top": 2459,
+    "bottom": 2515
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3819,
-    "bottom": 3875
+    "top": 3792,
+    "bottom": 3848
    },
    {
     "txt": "(416) 919-1386",
-    "top": 3676,
-    "bottom": 3720
+    "top": 3650,
+    "bottom": 3694
    }
   ],
   "ctas": [
@@ -96,7 +96,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4053,
+  "totalH": 4027,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -141,8 +141,7 @@
     877,
     949,
     951,
-    976,
-    1037
+    1022
    ]
   },
   "first": {
@@ -152,15 +151,15 @@
     "left": 124
    },
    "hours": {
-    "txt": "Open Mon to Fri 9 to 6, Sat 10 to 5.",
+    "txt": "Open Mon to Fri 9 am to 6 pm, Sat 10 am to 5 pm. C",
     "top": 487,
     "bottom": 511,
     "left": 124
    },
    "call": {
     "txt": "Call (416) 919-1386",
-    "top": 543,
-    "bottom": 599
+    "top": 579,
+    "bottom": 635
    }
   },
   "inFirst": true
@@ -171,7 +170,7 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "public-sans-600-normal.woff2",
+    "file": "schibsted-grotesk-700-normal.woff2",
     "status": 200
    },
    {
@@ -179,11 +178,11 @@
     "status": 200
    },
    {
-    "file": "public-sans-400-normal.woff2",
+    "file": "public-sans-600-normal.woff2",
     "status": 200
    },
    {
-    "file": "schibsted-grotesk-700-normal.woff2",
+    "file": "public-sans-400-normal.woff2",
     "status": 200
    }
   ],
@@ -232,28 +231,28 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 474,
-    "bottom": 530
+    "top": 534,
+    "bottom": 590
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1934,
-    "bottom": 1978
+    "top": 1943,
+    "bottom": 1987
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2383,
-    "bottom": 2439
+    "top": 2392,
+    "bottom": 2448
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3979,
-    "bottom": 4035
+    "top": 4063,
+    "bottom": 4119
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4424,
-    "bottom": 4468
+    "top": 4507,
+    "bottom": 4551
    }
   ],
   "ctas": [
@@ -262,7 +261,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4731,
+  "totalH": 4814,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -288,7 +287,7 @@
    "rights": [
     20,
     30,
-    91
+    76
    ]
   },
   "first": {
@@ -298,15 +297,15 @@
     "left": 20
    },
    "hours": {
-    "txt": "Open Mon to Fri 9 to 6, Sat 10 to 5.",
+    "txt": "Open Mon to Fri 9 am to 6 pm, Sat 10 am to 5 pm. C",
     "top": 418,
-    "bottom": 442,
+    "bottom": 466,
     "left": 20
    },
    "call": {
     "txt": "Call (416) 919-1386",
-    "top": 474,
-    "bottom": 530
+    "top": 534,
+    "bottom": 590
    }
   },
   "inFirst": true
