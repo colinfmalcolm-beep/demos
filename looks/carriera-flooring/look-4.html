@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Carriera Flooring | Hardwood floors, fitted room by room</title>
+<!--
+  CARRIERA FLOORING, LOOK 4: SKY AND COBALT (light)
+  Reference: Kvadrat, https://www.kvadrat.dk/ (Awwwards Site of the Day level).
+  What is taken: a pale ground, a heavy lowercase wordmark at the left on one plain line,
+  one wide photograph set inside generous margins, and a calm grid of solid colour swatch blocks
+  standing in for the service list.
+  Ground #E4ECEF. Paper #F7FAFB. Ink #0D1A22. Muted #4C5D66.
+  Accent cobalt #1E44D8, used on the call buttons, the rating figure, the swatch blocks and the closing panel.
+  Type: Schibsted Grotesk 700/800 for display, Figtree 400/600 for text. Square corners, no rules.
+  Photos: c02 sunlit maple room (l4-wide), c03 oak stair (l4-main), c09 oak close-up (l4-close). One grade g4 per page.
+  Facts: Google listing for Carriera Flooring, 1295 Beacham Ct, Milton, read 2026-12-29. See facts.md.
+-->
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url("assets/fonts/schibsted-grotesk-var.woff2") format("woff2");font-weight:700 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Figtree";src:url("assets/fonts/figtree-var.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+:root{
+  --ground:#E4ECEF; --paper:#F7FAFB; --ink:#0D1A22; --muted:#4C5D66;
+  --accent:#1E44D8; --on-accent:#F4F7FF;
+  --shell:1240px; --pad:clamp(20px,4.5vw,64px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Figtree",sans-serif;font-size:18px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3,p,figure,blockquote,ul,dl,dd,dt{margin:0;padding:0}
+ul{list-style:none}
+.wrap{width:min(100% - 2 * var(--pad),var(--shell));margin-inline:auto}
+.disp{font-family:"Schibsted Grotesk",sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.02}
+.caps{font-weight:600;font-size:16px;letter-spacing:.08em;line-height:1.4}
+/* top bar */
+.top{padding:12px 0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 24px}
+.brand{display:inline-flex;align-items:center;min-height:48px;font-family:"Schibsted Grotesk",sans-serif;font-weight:800;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.04em;line-height:1;white-space:nowrap}
+.nav{display:none;gap:6px 30px;align-items:center}
+.nav a{display:inline-flex;align-items:center;min-height:48px;font-size:17px;font-weight:500;color:var(--muted)}
+.nav a:hover{color:var(--accent)}
+.tel{display:inline-flex;align-items:center;min-height:48px;padding:0 2px;font-weight:600;font-size:17px;white-space:nowrap;color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:5px}
+.tel:hover{color:var(--accent)}
+/* hero */
+.hero{padding-top:clamp(22px,3.4vw,52px)}
+.hero .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:26px clamp(28px,5vw,88px);align-items:end}
+.hero-k{color:var(--accent);margin-bottom:16px}
+.hero-h{font-size:clamp(40px,5.6vw,88px);text-wrap:balance;max-width:13em}
+.hero-side{display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding-bottom:6px}
+.rate{display:flex;align-items:baseline;gap:12px;white-space:nowrap}
+.rate b{font-family:"Schibsted Grotesk",sans-serif;font-weight:800;font-size:clamp(48px,4.6vw,68px);line-height:.9;letter-spacing:-.04em;color:var(--accent)}
+.rate span{font-size:16px;line-height:1.3;color:var(--muted)}
+.hours-line{font-size:17px;line-height:1.5;color:var(--muted)}
+.hours-line b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;border-radius:0;background:var(--accent);color:var(--on-accent);font-weight:600;font-size:18px;white-space:nowrap}
+.btn:hover{background:var(--ink)}
+.btn.ink{background:var(--ink);color:#F5F8F9}
+.btn.ink:hover{background:var(--paper);color:var(--ink)}
+/* wide photo panel */
+.shot{margin-top:clamp(34px,4.6vw,68px)}
+.shot img{width:100%;max-width:1200px;margin-inline:auto}
+/* swatch blocks */
+.swatches{margin-top:8px}
+.swatches .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.sw{background:var(--accent);color:var(--on-accent);padding:26px 24px 30px;min-height:196px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.sw h3{font-family:"Schibsted Grotesk",sans-serif;font-weight:700;font-size:clamp(22px,2vw,28px);letter-spacing:-.025em;line-height:1.08}
+.sw p{font-size:16px;line-height:1.45;color:#D5DEFB}
+/* repairs row */
+.row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4.6vw,76px);align-items:center;padding-top:clamp(52px,7vw,108px)}
+.row figure img{width:100%;max-width:720px}
+.row .sec-h{margin-bottom:18px}
+.row p{color:var(--muted);font-size:18px;max-width:33em}
+.row p + p{margin-top:14px}
+.row p b{color:var(--ink);font-weight:600}
+.svc{margin-top:24px;display:grid;gap:6px}
+.svc li{display:flex;align-items:center;gap:12px;min-height:52px;padding:0 18px;background:var(--paper);font-weight:500;font-size:17px}
+.svc li i{display:inline-block;width:8px;height:8px;background:var(--accent);flex:none}
+/* reviews */
+.revs{margin-top:clamp(56px,8vw,116px);background:var(--paper);padding:clamp(40px,6vw,88px) 0}
+.revs .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(32px,6vw,96px);align-items:start}
+.quote{font-family:"Schibsted Grotesk",sans-serif;font-weight:700;font-size:clamp(23px,2.3vw,32px);line-height:1.2;letter-spacing:-.02em;text-wrap:pretty}
+.quote::before{content:"\201C"}
+.quote::after{content:"\201D"}
+.by{margin-top:14px;font-size:16px;color:var(--muted)}
+.by b{color:var(--ink);font-weight:600}
+/* cobalt closing panel */
+.close{padding-bottom:clamp(48px,7vw,96px)}
+.close .panel{margin-top:clamp(56px,8vw,116px);background:var(--accent);color:var(--on-accent);padding:clamp(38px,6vw,88px) clamp(24px,5vw,80px);display:grid;grid-template-columns:1.1fr .9fr;gap:32px clamp(32px,6vw,96px);align-items:start}
+.close .caps{color:#C9D4FB}
+.close .disp{font-size:clamp(34px,4.4vw,64px);margin-bottom:6px}
+.close .addr{margin-top:22px;font-size:clamp(21px,2vw,28px);font-weight:600;line-height:1.3}
+.close .addr span{display:block;color:#C9D4FB;font-weight:400;font-size:17px;margin-top:5px}
+.close .htable{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:9px 28px;font-size:18px;max-width:26em}
+.close .htable dt{color:#C9D4FB}
+.close .htable dd{font-weight:600;white-space:nowrap}
+.close .hnote{margin-top:14px;color:#C9D4FB;font-size:16px;max-width:30em}
+.bigphone{display:inline-flex;align-items:center;min-height:72px;font-family:"Schibsted Grotesk",sans-serif;font-weight:800;font-size:clamp(38px,4.6vw,64px);letter-spacing:-.04em;line-height:1;color:#FFFFFF;white-space:nowrap}
+.bigphone:hover{color:#0D1A22}
+.close .side p{color:#D5DEFB;font-size:17px;max-width:24em;margin-top:12px}
+.close .side .btn{margin-top:26px}
+footer{padding:26px 0 40px;color:var(--muted);font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+footer b{color:var(--ink);font-weight:600}
+@media (min-width:1000px){.nav{display:flex}}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:22px}
+  .swatches .wrap{grid-template-columns:1fr 1fr}
+  .row{grid-template-columns:1fr;gap:24px}
+  .row.flip .txt{order:2}
+  .row.flip figure{order:1}
+  .revs .wrap{grid-template-columns:1fr;gap:34px}
+  .close .panel{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:17px}
+  .hero-h{font-size:clamp(36px,9.6vw,44px)}
+  .hero-side{gap:12px}
+  .hero-side .btn{width:100%}
+  .rate b{font-size:46px}
+  .swatches .wrap{grid-template-columns:1fr}
+  .sw{min-height:0;flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px 16px;padding:20px 22px}
+  .sw h3{flex:none;min-width:7em}
+  .brand{font-size:22px}
+  .tel{font-size:16px}
+  .close .side .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">carriera flooring</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#floors">Floors</a>
+      <a href="#repairs">Repairs</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#hours">Hours</a>
+    </nav>
+    <a class="tel" href="tel:+14168716676">(416) 871-6676</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero" aria-labelledby="h">
+    <div class="wrap">
+      <div>
+        <p class="caps hero-k">Flooring contractor, Milton, Ontario</p>
+        <h1 class="disp hero-h" id="h">Hardwood floors, fitted room by room.</h1>
+      </div>
+      <div class="hero-side">
+        <p class="rate"><b>4.6</b><span>from 18 Google reviews</span></p>
+        <p class="hours-line"><b>Mon to Fri 8 a.m. to 8 p.m.</b><br>Sat and Sun 10 a.m. to 6 p.m.</p>
+        <a class="btn" href="tel:+14168716676">Call (416) 871-6676</a>
+      </div>
+    </div>
+  </section>
+
+  <figure class="shot">
+    <img src="assets/img/l4-wide.jpg" width="1200" height="900" alt="Sunlit maple strip flooring across an empty room with red walls." fetchpriority="high">
+  </figure>
+
+  <section class="swatches" id="floors" aria-label="Services">
+    <div class="wrap">
+      <div class="sw"><h3>Install flooring</h3><p>New hardwood, laid through the room.</p></div>
+      <div class="sw"><h3>Wood floor installation</h3><p>Plank by plank, with the edges closed.</p></div>
+      <div class="sw"><h3>Stair flooring</h3><p>Treads and risers to match the floor below.</p></div>
+      <div class="sw"><h3>Baseboard installation</h3><p>Baseboards fitted to finish the wall line.</p></div>
+    </div>
+  </section>
+
+  <section class="row wrap" id="repairs" aria-labelledby="h-repair">
+    <figure><img src="assets/img/l4-main.jpg" width="720" height="900" alt="An oak stair with white risers, an oak handrail and black spindles." loading="lazy" decoding="async"></figure>
+    <div class="txt">
+      <p class="caps hero-k">Hardwood floor repairs</p>
+      <h2 class="disp sec-h" id="h-repair">Repair the floor before you replace it.</h2>
+      <p><b>Damaged or missing floorboards can be replaced.</b> Scratches, dents and worn areas are repaired, then matched with stain so the fix blends into the boards next to it.</p>
+      <p>It is the work we do to restore the look of an existing hardwood floor.</p>
+      <ul class="svc">
+        <li><i></i>Replacement of damaged or missing floorboards</li>
+        <li><i></i>Repairing scratches, dents and worn areas</li>
+        <li><i></i>Touch-ups and stain matching</li>
+        <li><i></i>Restoring existing hardwood floors</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="revs" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div>
+        <p class="caps hero-k">Reviews</p>
+        <blockquote class="quote" id="rev-h">Carriera Flooring did an amazing job on our new floors! The entire process was smooth and stress-free, thanks to their knowledgeable and friendly team.</blockquote>
+        <p class="by"><b>alan wokson</b>, Google review</p>
+      </div>
+      <div>
+        <p class="caps hero-k">What the reviews say</p>
+        <blockquote class="quote">Pricing was reasonable and the quality of the work is first class.</blockquote>
+        <p class="by">Google review summary, <b>Carriera Flooring</b></p>
+        <p class="by">4.6 from 18 Google reviews. Reviewers mention workmanship, wood floor installation, the flooring selection and the deposit.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap close" id="hours">
+    <section class="panel" aria-labelledby="hours-h">
+      <div>
+        <p class="caps">Hours and address</p>
+        <h2 class="disp" id="hours-h">Open 8 to 8, Monday to Friday.</h2>
+        <p class="addr">1295 Beacham Ct<span>Milton, ON L9T 9J2, Canada</span></p>
+        <dl class="htable">
+          <dt>Monday to Friday</dt><dd>8 a.m. to 8 p.m.</dd>
+          <dt>Saturday and Sunday</dt><dd>10 a.m. to 6 p.m.</dd>
+        </dl>
+        <p class="hnote">Hours can differ on New Year's Eve and New Year's Day.</p>
+      </div>
+      <div class="side">
+        <p class="caps">Call us</p>
+        <a class="bigphone" href="tel:+14168716676">(416) 871-6676</a>
+        <p>Carriera Flooring, flooring contractor in Milton, Ontario.</p>
+        <a class="btn ink" href="tel:+14168716676">Call (416) 871-6676</a>
+      </div>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap"><span><b>Carriera Flooring</b> &middot; 1295 Beacham Ct, Milton, ON L9T 9J2</span><span>4.6 from 18 Google reviews</span></div>
+</footer>
+</body>
+</html>
