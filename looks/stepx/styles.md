@@ -4,13 +4,13 @@ Written before the pages, then kept in step with them. Facts: see [facts.md](fac
 
 How the references were picked: each look has its own live reference site, opened and screenshotted in a desktop browser on 2026-12-29 (1440 px wide). awwwards.com itself blocks this machine, so the award date of each reference could not be read; each one is an Awwwards Site of the Day level studio or brand site. The five references share no ground colour, no type pairing and no layout.
 
-Shared rules: only the listing's own photos (p0 to p10 in facts.md), each used once per page. Every photo is pre-cropped 25 percent by area from the original JPEG, shown at or below its real pixel width, and never captioned. One grade per page, applied to every photo on that page. Fonts are self-hosted WOFF2 in `assets/fonts/` (11 files, 280 KB). Images are JPEG (quality 8 to 12), sized to the width they are shown at (17 files, 812 KB).
+Shared rules: only the listing's own photos (p0 to p10 in facts.md), each used once per page. Every photo is pre-cropped 25 percent by area from the original JPEG, shown at or below its real pixel width, and never captioned. One grade per page, applied to every photo on that page. Fonts are self-hosted WOFF2 in `assets/fonts/` (11 files, 280 KB). Images are JPEG (Pillow quality 78 to 82, progressive), sized to the width they are shown at (17 files, 1.75 MB). Both are rebuilt by `src/tools/getfonts.py` and `src/tools/photos.py` through `.github/workflows/stepx-looks.yml`.
 
 ## Look 1: Ivory stone (my pick)
 - Reference: **SolidNature**, https://solidnature.com/. Taken from it: a warm ivory ground, one full-bleed material photo with a huge white uppercase serif headline across the middle of it, tiny tracked caps, and calm photo-and-text rows beneath. A boat builder, a stone studio and an epoxy floor all sell a surface, so a giant swatch of the finish is the whole hero.
 - Ground #F0EBE0 (warm ivory). Surface #E4DCCB. Ink #16130E. Muted #5B5346. Accent resin teal #0D6A5E, used on the call button, the rating figure and the big phone only. On accent #F5F1E8. One full-bleed band of the red and black metallic floor carries the hero, the way SolidNature carries its hero with one swath of stone.
 - Type: Bodoni Moda 500/600 for display (uppercase, tracking -0.005em), Archivo 400/600 for text. Square corners, no rules anywhere.
-- Layout: top bar (name, category line, phone) + full-bleed flake floor photo with the headline over it + facts row on ivory (5.0 from 24 Google reviews, Open 24 hours, call button) + "The systems" four sand-coloured cards + photo-and-text row (grey entry floor beside "From garages to showrooms" and the hartej Kullar review) + second row (services on the listing beside the red floor photo, plus the Guramrit kaur review) + dark visit block with the big teal phone.
+- Layout: top bar (name, category line, phone) + full-bleed red and black floor photo with the headline over it + facts row on ivory (5.0 from 24 Google reviews, Open 24 hours, call button) + "The systems" four sand-coloured cards + photo-and-text row (grey entry floor beside "From garages to showrooms" and the hartej Kullar review) + second row (services on the listing beside the flake floor photo, plus the Guramrit kaur review) + dark visit block with the big teal phone.
 - Photos: l1-hero (p9, 1440 x 810, 16:9, 25 percent crop), l1-entry (p5, 1100 x 1100, 1:1, 25 percent), l1-flake (p6, 960 x 720, 4:3, 25 percent). Grade g1: warm lift, light contrast, whites warmed toward the ground.
 - Headline: "Metallic, flake and quartz epoxy floors."
 
@@ -42,20 +42,22 @@ Shared rules: only the listing's own photos (p0 to p10 in facts.md), each used o
 - Reference: **COLLINS**, https://www.wearecollins.com/. Taken from it: a deep espresso ground, a centred pale serif headline in a lot of air, one large rounded photo card under it, small tracked caps, a row of rounded photo cards, and a big rounded colour panel to close.
 - Ground espresso #1B120B (deepened from the dark room in photo p9). Panel #261A10. Ink cream #F5EDE0. Muted #BCAD98. Accent cobalt #3B57E8, used on the call button, the rating figure and the big phone only. On accent #F8F4EA. Radius 24 px on photo cards and the closing panel, 4 px on buttons.
 - Type: Libre Caslon Display 400 for display, Manrope 400/700 for text. No rules anywhere.
-- Layout: top bar (tracked caps wordmark, category line, cobalt-underlined phone) + centred hero (caps line, serif headline at 104 px, cobalt 5.0, Open 24 hours line, cobalt call button) + one wide rounded flake floor card + two-column "The systems" (serif heading left, description and four panel rows right) + row of three rounded photo cards (3:4, 1:1, 4:3, bottom aligned) + centred serif quote band with the full Guramrit kaur review + cobalt rounded closing panel (address, hours, cream call button, big cream phone).
+- Layout: top bar (tracked caps wordmark, category line, cobalt-underlined phone) + centred hero (caps line, serif headline at 104 px, cobalt 5.0, Open 24 hours line, cobalt call button) + one wide rounded red floor card + two-column "The systems" (serif heading left, description and four panel rows right) + row of three rounded photo cards (3:4, 1:1, 4:3, bottom aligned) + centred serif quote band with the full Guramrit kaur review + cobalt rounded closing panel (address, hours, cream call button, big cream phone).
 - Photos: l5-hero (p9, 1440 x 810, 16:9, 25 percent crop), l5-swirl (p2, 480 x 640, 3:4, 25 percent), l5-entry (p5, 1000 x 1000, 1:1, 25 percent), l5-flake (p6, 960 x 720, 4:3, 25 percent). Grade g5: slightly muted, warmer whites toward the espresso ground.
 - Headline: "From garages to showrooms, the right floor changes the space."
 
-## Photo grade recipes (ffmpeg)
+## Photo grade recipes (Pillow, in src/tools/photos.py)
 
-- g1: eq=brightness=0.02:contrast=1.04:saturation=0.94:gamma=1.02, colorbalance=rh=0.03:gh=0.02:bh=-0.03:rm=0.02:bm=-0.02:rs=0.02:bs=-0.02
-- g2: eq=brightness=0.01:contrast=1.08:saturation=1.12:gamma=0.98, colorbalance=rh=-0.02:bh=0.02:rm=0.02:bm=-0.02:rs=-0.02:bs=0.02
-- g3: eq=brightness=0.0:contrast=1.07:saturation=1.10:gamma=0.99, colorbalance=rh=0.05:rm=0.04:bm=-0.04:rs=0.03:bs=-0.03
-- g4: eq=brightness=-0.03:contrast=1.12:saturation=0.86:gamma=0.97, colorbalance=rh=-0.02:bh=0.04:rm=-0.01:bm=0.02:rs=-0.02:bs=0.03
-- g5: eq=brightness=0.01:contrast=1.05:saturation=0.90:gamma=1.0, colorbalance=rh=0.04:gh=0.01:bh=-0.04:rm=0.03:bm=-0.03
+Each grade is contrast around mid grey, a lift, a per-channel RGB gain, then saturation:
+
+- g1: contrast 1.04, lift +5, gain (1.03, 1.01, 0.965), saturation 0.94
+- g2: contrast 1.08, lift +3, gain (0.985, 1.0, 1.02), saturation 1.12
+- g3: contrast 1.07, lift 0, gain (1.05, 0.995, 0.95), saturation 1.10
+- g4: contrast 1.12, lift -8, gain (0.97, 1.0, 1.04), saturation 0.86
+- g5: contrast 1.05, lift +2, gain (1.04, 1.0, 0.96), saturation 0.90
 
 ## Open items
 
 - Critic panel is not started. It waits for Colin to pick a look.
-- Weakest photo in the set that made the cuts: p6 (flake floor against a tiled edge) is a quiet texture shot. p1, p3, p7 and p8 were dropped as cluttered or soft. p0, the best photo on the listing, was left off the pages because the fine speckle makes the JPEG heavy (165 KB at 1440 px wide even at low quality).
+- Weakest photo in the set that made the cuts: p6 (flake floor against a tiled edge) is a quiet texture shot. p1, p3, p7 and p8 were dropped as cluttered or soft. p0, the best photo on the listing, was left off the pages: its fine speckle pushes the file to 165 KB even at low quality, and it carries no detail the other photos do not.
 - Ask the owner for daylight phone photos shot near the window, in landscape: finished floors, a garage mid-pour, and the front of the unit.
