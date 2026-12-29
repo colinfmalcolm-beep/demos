@@ -3,13 +3,15 @@
 Written before any code, then kept in step with the finished pages. Every hex, face, radius and headline below is fixed for that look; nothing new is added later.
 Facts: see facts.md. Phone (226) 387-8662. 27 Bold St, Hamilton. 5.0 from 36 Google reviews. Open 24 hours, every day.
 
-## Look 1: Cut stone
+## Look 1: Cut stone (Colin's pick; final after four critic rounds)
 - Reference: MIRAGE porcelain stoneware, https://mirage.it/it/it (Awwwards Honorable Mention, 27 Mar 2024). What is taken: a pale stoneware ground (#E9E8E2) and dark ink (#2C2B2A) only, material photos sit calm and large, quiet type, a lot of empty space.
-- One idea: a glazed blue tiled shower shown like a stone slab in a quiet gallery, with the owner's own standard ("flat, even surface") carrying the page.
-- Palette: ground #E9E8E2; surface #F4F3EE; ink #2C2B2A; muted #5A5751; accent #1F4E6B (glazed blue from the listing photo); accent rule: call buttons and the rating figure, nothing else.
-- Type: display Schibsted Grotesk 500/600 (tight tracking -0.035em); body Public Sans 400/600. Scale: 17 / 19 / 28 / 34 / clamp(46px,8.4vw,128px).
+- One idea: a glazed blue tiled shower shown like a stone slab in a quiet gallery, with the owner's own standard ("clean, uniform finish") set large as a type block.
+- Palette: ground #E9E8E2; surface #F4F3EE; ink #2C2B2A; muted #5A5751; accent #1F4E6B (glazed blue from the listing photo), hover #173E56; accent rule: the call buttons, the rating figure and one phrase in the standard block ("clean, uniform finish."), nothing else.
+- Type: display Schibsted Grotesk 500/600 (tight tracking -0.035em); body Public Sans 400/600. Scale: 16 / 18 / 19 / clamp(26px,3vw,46px) lead-in / clamp(34px,5.2vw,88px) standard statement / clamp(46px,8.4vw,128px) h1.
 - Shape: square corners everywhere; no hairlines; separation by space and surface blocks only.
-- Sections: 1 top bar + hero split (headline and meta left, tall blue shower photo right), 2 what we tile (six rows of large text), 3 the standard in a surface block (owner post + tiler photo), 4 big Google review, 5 call block.
+- Sections: 1 top bar (name, phone) + hero: headline and kicker left, the one listing photo of the blue shower (p1, 21 percent crop) running large to the right edge with the rating/hours line on its bottom line; at 390 the photo follows the meta line full bleed on the first screen, 2 what we tile: six services on two fields, names at the shell edge and descriptions on one aligned column, 3 the standard: type only on a surface block, the owner's post word for word set large with "clean, uniform finish." in glazed blue, no photo, 4 big verbatim Google review (David Yablonovsky), 5 call block with the big blue phone and one plain line for address and hours (no fact table).
+- Photo: one only, p1 blue tile shower, used once. No second photo; the tiler photo (p4) was removed from Look 1 in round 4. One grade g1: warm toward the ground, lower exposure, gentle contrast.
+- Motion: one restrained on-load rise/settle on hero copy and photo only, under prefers-reduced-motion:no-preference.
 - Headline: "Tile cut, levelled and set by hand in Hamilton."
 
 ## Look 2: Orange field
@@ -39,13 +41,13 @@ Facts: see facts.md. Phone (226) 387-8662. 27 Bold St, Hamilton. 5.0 from 36 Goo
 - Sections: 1 top bar (name, phone) + headline + three-column facts strip (rating, hours, address), 2 big blue shower photo centred on wide white margins, 3 the standard (tiler photo + owner post), 4 services in a surface block, 5 review + call card.
 - Headline: "Bathroom tile, set level in Hamilton."
 
-## Look 5: Blue and brass (Colin's pick; final after three critic rounds)
+## Look 5: Blue and brass (runner-up; frozen at round 4 pass B, not exported)
 - Reference: The Blue Desert, https://thebluedesert.com/ (Awwwards Site of the Day, 20 Mar 2025, Adoratorio Studio). What is taken: a deep blue ground (#104F89) with a brass accent (#C9A35A), an elegant high-contrast serif display set large, a story told in a few blocks, brass used only for the action and one loud band.
 - One idea: a glazed blue tile wall as the whole world of the page, brass fittings as the one warm note.
 - Palette: ground #104F89 with a fine grain overlay; surface #0C3D6A; ink #F7F1E3; muted #D7E2EE; brass #C9A35A with highlight #DDBB7A; dark ink on brass #0E1A2B; accent rule: the call buttons and the type-only review band only; every brass block carries dark ink.
 - Type: display Bodoni Moda 600; body Karla 400/700. Scale: 16 / 17 / 18 / 26 / 32 / clamp(52px,7.4vw,112px) for h1, clamp(32px,4.4vw,68px) for the review.
 - Shape: square corners; no hairlines; brass band is a metal-sheen gradient block; one restrained on-load rise for the hero copy and photo.
-- Sections: 1 top bar (name, phone) + hero: serif headline, plain-type rating/hours line and the finished blue shower photo bleeding to the right edge; at 390 the photo follows the meta line on the first screen, 2 the shop: story text, owner quote and the tiler photo at work (tighter crop, small on a phone), 3 services in serif on a darker blue block with a larger first row and staggered even rows, 4 type-only brass band with the verbatim Andrew Electrician review, 5 call block with big serif phone and address and hours on one plain line (no fact table).
+- Sections: 1 top bar (name, phone) + hero: serif headline, plain-type rating/hours line and the finished blue shower photo bleeding to the right edge; at 390 the photo follows the meta line on the first screen, 2 the shop: story text, owner quote and the tiler photo at work (tighter crop, small on a phone), 3 services as a running-bond tile wall on a darker blue block with half tiles at the row ends, 4 type-only brass band with the verbatim David Yablonovsky review, 5 call block with big serif phone and address and hours on one plain line (no fact table).
 - Headline: "Hand-set tile for Hamilton bathrooms."
 
 ## Shared rules (all five)
@@ -55,4 +57,4 @@ Facts: see facts.md. Phone (226) 387-8662. 27 Bold St, Hamilton. 5.0 from 36 Goo
 - Body text 16px or more; every link or button at least 44px tall.
 - At 390 the first screen shows: the name, a tel: link, the 5.0 rating and the 24-hour line.
 - One grade per page on every photo; crops 20 to 30 percent; photo never wider than its own pixels; no captions or credit lines.
-- Photos from the listing: p1 blue tile shower and p4 tiler at work only. p2, p3 and p5 show open plumbing cut-outs or hanging wires and are not used. See facts.md.
+- Photos from the listing: p1 blue tile shower and p4 tiler at work only. Look 1 uses p1 only, once (the tiler photo was removed in round 4); Looks 2 to 5 use p1 and p4. p2, p3 and p5 show open plumbing cut-outs or hanging wires and are not used. See facts.md.
