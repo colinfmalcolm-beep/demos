@@ -14,7 +14,7 @@
   Ground: #104F89 with a fine grain. Surface: #0C3D6A. Ink: #F7F1E3. Muted: #D7E2EE. Brass: #C9A35A. Dark ink on brass: #0E1A2B.
   Accent rule: the call buttons and the review band only; every brass block carries dark ink.
   Type: Bodoni Moda 600 for display, Karla 400/700 for text. Shape: square corners, no hairlines.
-  Photos: p1 blue tile shower in the hero, p4 tiler at work beside the shop text. One grade for both (g5 in src/tools/photos.py).
+  Photos: p1 blue tile shower in the hero, p4 tiler at work beside the shop text, cropped 21 and 29 percent. One grade for both (g5 in src/tools/photos.py).
   Facts: Google listing for Heritage Tile Installation & Bathroom Renovation, checked 2026-12-29. See facts.md.
 -->
 <style>
@@ -35,12 +35,12 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--ground);color:var(--ink);font-family:"Karla",system-ui,sans-serif;font-weight:400;font-size:18px;line-height:1.6}
 /* fine grain over the whole page: gives the blue ground and the brass band a material feel */
-body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.09;mix-blend-mode:soft-light;
+body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.2;mix-blend-mode:soft-light;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-h1,h2,h3,p,figure,blockquote,ul,li{margin:0;padding:0}
+h1,h2,p,figure,blockquote,ul,li{margin:0;padding:0}
 ul{list-style:none}
 .wrap{width:min(1360px,100% - 48px);margin-inline:auto}
 .label{font-family:"Karla",sans-serif;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
@@ -55,13 +55,13 @@ ul{list-style:none}
 .tel:hover{background:var(--brass-hi)}
 
 /* hero: copy left, finished shower photo runs to the right edge; on a phone the photo follows the meta line */
-.hero{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);align-items:center;margin-top:clamp(18px,3vw,44px)}
-.hero-copy{justify-self:end;width:100%;padding:clamp(10px,1.6vw,24px) clamp(24px,4vw,72px) clamp(30px,5vw,72px) max(24px,calc((100vw - 1360px)/2))}
+.hero{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);align-items:start;margin-top:clamp(16px,2.6vw,40px)}
+.hero-copy{justify-self:end;width:100%;padding:0 clamp(24px,4vw,72px) 0 max(24px,calc((100vw - 1360px)/2))}
 .kicker{font-size:16px;color:var(--muted);margin-bottom:clamp(12px,1.8vw,22px)}
 h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,112px);line-height:.98;letter-spacing:-.01em;max-width:12ch;overflow-wrap:break-word}
 .hero-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;margin-top:clamp(18px,2.4vw,32px);font-size:17px;color:var(--muted)}
 .hero-meta strong{font-weight:700;font-size:19px;color:var(--ink)}
-.hero-photo{overflow:hidden;min-height:0}
+.hero-photo{overflow:hidden}
 .hero-photo img{width:100%;height:auto}
 
 .shop{padding-top:clamp(50px,7vw,108px)}
@@ -69,19 +69,21 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
 .shop h2{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(34px,4vw,60px);line-height:1.03;margin:14px 0 clamp(18px,2.4vw,28px);max-width:14ch}
 .shop p{max-width:46ch}
 .shop p + p{margin-top:16px}
-.owner{margin-top:clamp(24px,3vw,38px);padding-left:clamp(16px,2vw,24px);border-left:0;max-width:30ch}
+.owner{margin-top:clamp(24px,3vw,38px);max-width:30ch}
 .owner blockquote{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(24px,2.4vw,34px);line-height:1.16;color:var(--ink)}
 .owner cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .shop-photo img{width:100%;max-width:350px;margin-left:auto}
 
 .services{background:var(--surface);margin-top:var(--pad);padding:var(--pad) 0}
-.services h2{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(34px,4vw,62px);line-height:1.02;margin:14px 0 clamp(24px,3.4vw,46px);max-width:16ch}
-.svc li{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:6px clamp(20px,4vw,56px);align-items:baseline;padding:clamp(16px,2vw,28px) 0}
-.svc strong{display:block;font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(30px,3.4vw,56px);line-height:1.0;letter-spacing:-.005em}
-.svc span{display:block;font-size:18px;color:var(--ink);opacity:.86;max-width:38ch;line-height:1.5}
+.services h2{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(34px,4vw,62px);line-height:1.02;margin:0 0 clamp(24px,3.4vw,46px);max-width:16ch}
+.svc li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:6px clamp(20px,4vw,56px);align-items:baseline;padding:clamp(16px,2vw,28px) 0}
+.svc strong{display:block;font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(32px,3.9vw,64px);line-height:1.0;letter-spacing:-.005em}
+.svc li:first-child strong{font-size:clamp(38px,4.8vw,82px)}
+.svc span{display:block;font-size:18px;color:var(--ink);opacity:.9;max-width:32ch;line-height:1.5;justify-self:end;text-align:right}
+@media (min-width:861px){.svc li:nth-child(even) strong{padding-left:clamp(0px,4.5vw,72px)}}
 
 /* the one loud brass band: a verbatim Google review, type only */
-.review{background:linear-gradient(112deg,#BF9750 0%,#DDBB7A 46%,#C49A50 100%);color:var(--dark);padding:clamp(56px,8vw,116px) 0}
+.review{background:linear-gradient(108deg,#B88F45 0%,#E4C587 38%,#C9A35A 58%,#B58B42 100%);color:var(--dark);padding:clamp(56px,8vw,116px) 0}
 .review .label{color:var(--dark)}
 .review blockquote{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(32px,4.4vw,68px);line-height:1.04;margin-top:14px;max-width:24ch}
 .review cite{display:block;margin-top:clamp(20px,2.6vw,32px);font-style:normal;font-weight:700;font-size:18px}
@@ -107,8 +109,9 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
   .hero-copy{padding:clamp(14px,3vw,24px) 18px 22px;justify-self:start}
   .hero-photo img{width:100vw}
   .shop .grid{grid-template-columns:1fr}
-  .shop-photo img{margin-left:0;max-width:320px}
+  .shop-photo img{margin-left:0;max-width:280px}
   .svc li{grid-template-columns:1fr;gap:2px}
+  .svc span{text-align:left;justify-self:start;max-width:38ch}
   .call .big{font-size:clamp(38px,10vw,60px)}
 }
 @media (max-width:520px){
@@ -118,7 +121,7 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
   .hero-meta strong{font-size:18px}
   .tel{padding:0 14px;font-size:16px}
   .brand strong{font-size:27px}
-  .review blockquote{font-size:clamp(28px,8vw,38px)}
+  .review blockquote{font-size:clamp(26px,7.4vw,34px)}
   .svc strong{font-size:clamp(30px,8.6vw,38px)}
   .call .big{font-size:clamp(36px,10.4vw,44px)}
 }
@@ -147,27 +150,25 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
   <section class="shop" aria-labelledby="shop-h">
     <div class="wrap grid">
       <div>
-        <p class="label" id="shop-h">The tiler</p>
-        <h2>Michael runs the work himself.</h2>
-        <p>Heritage Tile Installation &amp; Bathroom Renovation is run by Michael from 27 Bold St in Hamilton. He tiled three showers and two floors for one customer, and took on a full bathroom renovation for another.</p>
+        <h2 id="shop-h">Michael runs the work.</h2>
+        <p>Heritage Tile Installation &amp; Bathroom Renovation is run by Michael in Hamilton. He tiled three showers and two floors for one customer, and took on a full bathroom renovation for another.</p>
         <p>He works in porcelain, ceramic, marble and natural stone, from large-format panels to a single kitchen backsplash.</p>
         <div class="owner">
           <blockquote>&ldquo;Each joint carefully tooled by hand to achieve consistent lines and a clean, uniform finish.&rdquo;</blockquote>
           <cite>Heritage Tile on its Google listing</cite>
         </div>
       </div>
-      <figure class="shop-photo"><img src="assets/img/l5-b.jpg" width="640" height="877" alt="A tiler in a branded sweater pressing a blue waterproofing sheet onto the front steps of a brick house." loading="lazy"></figure>
+      <figure class="shop-photo"><img src="assets/img/l5-b.jpg" width="640" height="908" alt="A tiler in a branded sweater pressing a blue waterproofing sheet onto the front steps of a brick house." loading="lazy"></figure>
     </div>
   </section>
 
   <section class="services" aria-labelledby="svc-h">
     <div class="wrap">
-      <p class="label" id="svc-h">What we do</p>
-      <h2>Porcelain, ceramic, marble and stone.</h2>
+      <h2 id="svc-h">Porcelain, ceramic, marble and stone.</h2>
       <ul class="svc">
         <li><strong>Bathroom renovation</strong><span>Showers, vanities, tubs and tile.</span></li>
         <li><strong>Tiled showers</strong><span>Benches, niches and mitered corners filled with resin.</span></li>
-        <li><strong>Floors and walls</strong><span>Porcelain, ceramic and stone.</span></li>
+        <li><strong>Floors and walls</strong><span>Cut, set and grouted clean.</span></li>
         <li><strong>Kitchen backsplashes</strong><span>Cut and set to the counter.</span></li>
         <li><strong>Large-format porcelain</strong><span>Set with levelling wedges for a flat, even surface.</span></li>
         <li><strong>Marble and natural stone</strong><span>Custom cuts to fit the room.</span></li>
@@ -189,7 +190,7 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
     <p class="label" id="call-h">Call Michael</p>
     <a class="big" href="tel:+12263878662">(226) 387-8662</a>
     <p class="where">27 Bold St, Hamilton, ON L8P 1T3 &middot; Open 24 hours, every day</p>
-    <p class="foot">Heritage Tile Installation &amp; Bathroom Renovation. Bathroom renovation and tile installation in Hamilton, Ontario.</p>
+    <p class="foot">Heritage Tile Installation &amp; Bathroom Renovation. Tile contractor in Hamilton, Ontario.</p>
   </div>
 </section>
 </body>
