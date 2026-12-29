@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Willy's Flooring | Floors, stairs and tile in Kitchener</title>
+<!--
+  WILLY'S FLOORING, LOOK 1: UMBER AND POWDER BLUE (type-led)
+  Reference: Muuto, https://www.muuto.com/ (Awwwards Site of the Day level).
+  What is taken: the giant lowercase display word owns the top of the page on a deep ground,
+  set in a second colour, with the small name and phone in the top bar; one tall finished-room
+  photo is pinned to the right edge of the hero, and the facts sit beside it.
+  Ground #46382F. Ink #F4EDE2. Muted #CDBBA9. Deep band #3A2E27.
+  Accent powder blue #B9D3F1, used on the display type, the rating, the phone and the call button only.
+  Type: Urbanist 800 lowercase for display, Lexend for text. Square corners.
+  Photos: c05 kitchen (l1-kitchen), c08 black oak stair (l1-stair). Neither photo is used in another look. One grade g1.
+  Facts: Google listing for Willy's Flooring, (519) 575-1484, read 2026-12-29. See facts.md.
+-->
+<style>
+@font-face{font-family:"Urbanist";src:url("assets/fonts/urbanist.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Lexend";src:url("assets/fonts/lexend.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+:root{
+  --ground:#46382F; --ink:#F4EDE2; --muted:#CDBBA9; --deep:#3A2E27;
+  --accent:#B9D3F1; --on-accent:#2A211B;
+  --shell:1280px; --pad:clamp(20px,4.5vw,64px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Lexend",sans-serif;font-size:18px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3,p,figure,blockquote,ul,dl,dt,dd{margin:0;padding:0}
+ul{list-style:none}
+.wrap{width:min(100% - 2 * var(--pad),var(--shell));margin-inline:auto}
+.eyebrow{font-family:"Lexend",sans-serif;font-weight:600;font-size:16px;letter-spacing:.13em;text-transform:uppercase;line-height:1.35;color:var(--accent)}
+.disp{font-family:"Urbanist",sans-serif;font-weight:700;letter-spacing:-.04em;line-height:.94;text-transform:lowercase;text-wrap:balance}
+/* top bar */
+.top{background:var(--ground);padding:10px 0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 24px}
+.brand{display:inline-flex;align-items:center;min-height:48px;font-family:"Urbanist",sans-serif;font-weight:700;font-size:clamp(18px,1.9vw,22px);letter-spacing:-.015em;line-height:1.05}
+.top .mid{display:none;color:var(--muted);font-size:16px}
+.tel{display:inline-flex;align-items:center;min-height:48px;padding:0 2px;font-weight:600;font-size:17px;white-space:nowrap;color:var(--accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.tel:hover{color:var(--ink)}
+/* hero */
+.hero{padding-top:clamp(12px,1.8vw,26px)}
+.hero .eyebrow{margin-bottom:8px}
+.hero-h{font-family:"Urbanist",sans-serif;font-weight:800;font-size:clamp(54px,13.4vw,190px);line-height:.86;letter-spacing:-.05em;text-transform:lowercase;color:var(--accent)}
+.herow{display:flex;align-items:stretch;justify-content:space-between;gap:24px 40px;margin-top:clamp(16px,2.4vw,34px)}
+.facts{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:16px;padding-top:6px}
+.f-top{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.rate{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
+.rate b{font-family:"Urbanist",sans-serif;font-weight:800;font-size:clamp(46px,4.4vw,64px);line-height:.9;letter-spacing:-.03em;color:var(--accent)}
+.rate span{font-size:17px;line-height:1.3;color:var(--muted)}
+.hours-line{font-size:17px;line-height:1.5;color:var(--muted)}
+.hours-line b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 32px;border-radius:0;background:var(--accent);color:var(--on-accent);font-family:"Lexend",sans-serif;font-weight:600;font-size:18px;letter-spacing:.01em;white-space:nowrap}
+.btn:hover{background:var(--ink)}
+.facts .btn{margin-top:8px}
+.hero-pic{flex:0 0 auto;width:clamp(240px,23vw,320px);margin-right:calc(-1 * ((100vw - min(100vw - 2 * var(--pad),var(--shell))) / 2))}
+.hero-pic img{width:100%}
+/* sections */
+section{scroll-margin-top:12px}
+.sec{padding-top:clamp(48px,6.4vw,92px)}
+.sec-h{font-size:clamp(36px,4.6vw,68px)}
+.lead{margin-top:16px;color:var(--muted);font-size:19px;max-width:38em}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,56px);margin-top:28px}
+.svc li{padding:16px 0 18px}
+.svc li b{display:flex;align-items:center;gap:12px;font-family:"Urbanist",sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;line-height:1.2}
+.svc li b i{display:inline-block;width:9px;height:9px;background:var(--accent);flex:none}
+.svc li span{display:block;margin-top:5px;color:var(--muted);font-size:17px;line-height:1.5}
+/* stair story row */
+.story{padding-top:clamp(48px,6.4vw,92px);display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4.2vw,72px);align-items:center}
+.story figure img{width:100%;max-width:480px}
+.quote{font-family:"Urbanist",sans-serif;font-weight:500;font-size:clamp(22px,2.3vw,31px);line-height:1.32;letter-spacing:-.01em;text-wrap:pretty;margin-top:14px}
+.quote::before{content:"\201C"}
+.quote::after{content:"\201D"}
+.by{margin-top:14px;font-size:16px;color:var(--muted)}
+.by b{color:var(--ink);font-weight:600}
+.qnote{margin-top:16px;color:var(--muted);font-size:17px;max-width:34em}
+/* review band */
+.band{background:var(--deep);padding:clamp(34px,4.6vw,68px) 0;margin-top:clamp(48px,6.4vw,92px)}
+.band .in{max-width:920px}
+.band .sec-h{font-size:clamp(32px,3.8vw,54px);margin-top:8px}
+.band .quote{font-size:clamp(21px,2vw,27px);font-weight:500}
+/* visit */
+.visit{padding-top:clamp(48px,6.4vw,92px);padding-bottom:clamp(44px,6vw,84px)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(32px,6vw,96px);align-items:start}
+.sec-h + .addr{margin-top:20px}
+.addr{font-family:"Urbanist",sans-serif;font-size:clamp(20px,2vw,26px);font-weight:600;line-height:1.3}
+.addr span{display:block;color:var(--muted);font-weight:400;font-family:"Lexend",sans-serif;font-size:17px;margin-top:6px}
+.htable{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:8px 28px;font-size:18px;max-width:26em}
+.htable dt{color:var(--muted)}
+.htable dd{font-weight:600}
+.hnote{margin-top:12px;color:var(--muted);font-size:16px;max-width:30em}
+.bigphone{display:inline-flex;align-items:center;min-height:72px;margin-top:10px;font-family:"Urbanist",sans-serif;font-weight:800;font-size:clamp(36px,4.4vw,62px);letter-spacing:-.03em;line-height:1;color:var(--accent);white-space:nowrap}
+.bigphone:hover{color:var(--ink)}
+.visit .side p{color:var(--muted);font-size:17px;max-width:24em;margin-top:6px}
+.visit .side .btn{margin-top:22px}
+footer{padding:24px 0 38px;background:var(--deep)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;color:var(--muted);font-size:16px}
+footer b{color:var(--ink);font-weight:600}
+@media (min-width:960px){.top .mid{display:block}}
+@media (max-width:900px){
+  .herow{flex-direction:column;gap:22px}
+  .hero-pic{width:100%;max-width:420px;margin-right:0}
+  .facts{width:100%;justify-content:flex-start}
+  .story{grid-template-columns:1fr}
+  .visit .wrap{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+  body{font-size:17px}
+  .hero-h{font-size:clamp(52px,15.4vw,66px)}
+  .facts{gap:9px}
+  .rate b{font-size:46px}
+  .facts .btn{width:100%}
+  .svc{grid-template-columns:1fr}
+  .svc li{padding:13px 0 15px}
+  .brand{font-size:17px}
+  .tel{font-size:16px}
+  .top .wrap{gap:8px 12px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Willy's Flooring</a>
+    <span class="mid">Flooring contractor, Westmount, Kitchener</span>
+    <a class="tel" href="tel:+15195751484">(519) 575-1484</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero wrap" aria-labelledby="h">
+    <p class="eyebrow">Kitchener, Ontario</p>
+    <h1 class="hero-h" id="h">floors, stairs and tile.</h1>
+    <div class="herow">
+      <div class="facts">
+        <div class="f-top">
+          <p class="rate"><b>4.7</b><span>from 55 Google reviews</span></p>
+          <p class="hours-line"><b>Monday to Friday 9 a.m. to 6 p.m.</b><br>Saturday 9 a.m. to 5 p.m. &middot; Sunday closed</p>
+        </div>
+        <a class="btn" href="tel:+15195751484">Call (519) 575-1484</a>
+      </div>
+      <figure class="hero-pic"><img src="assets/img/l1-kitchen.jpg" width="720" height="960" alt="A kitchen with white cabinets and a grey-brown plank floor laid through it." fetchpriority="high"></figure>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="what">
+    <p class="eyebrow">What we do</p>
+    <h2 class="sec-h disp" id="what">the work we take on.</h2>
+    <p class="lead">Willy's Flooring is a flooring contractor in Westmount, Kitchener. We install laminate and vinyl laminate, pull out old carpet, rebuild stairs, repair subfloors and refinish wood floors.</p>
+    <ul class="svc">
+      <li><b><i></i>Flooring installation</b><span>Vinyl laminate and laminate, from one room to a whole floor.</span></li>
+      <li><b><i></i>Carpet removal</b><span>Old carpet and underlay pulled up before the new floor goes down.</span></li>
+      <li><b><i></i>Stair replacement</b><span>Carpeted stairs replaced with wood, including black oak with a stain.</span></li>
+      <li><b><i></i>Subfloor repair</b><span>The subfloor repaired before the new floor goes on top.</span></li>
+      <li><b><i></i>Wood floor refinishing</b><span>An existing wood floor brought back to its finish.</span></li>
+      <li><b><i></i>Flooring supply</b><span>Wood and laminate flooring supplied for the job.</span></li>
+      <li><b><i></i>Interior painting</b><span>Interior painting, with the colour matched to the room.</span></li>
+      <li><b><i></i>Bathroom renovation</b><span>A full bathroom renovation, from finishes to design choices.</span></li>
+    </ul>
+  </section>
+
+  <section class="story wrap" aria-labelledby="stairs">
+    <figure><img src="assets/img/l1-stair.jpg" width="720" height="720" alt="A close view of a stair with black stained oak treads, black spindles and a black handrail." loading="lazy" decoding="async"></figure>
+    <div>
+      <p class="eyebrow">Stairs</p>
+      <h2 class="sec-h disp" id="stairs">carpet out, black oak in.</h2>
+      <blockquote class="quote">We had a really great experience with Willy's Flooring. He removed our old carpet and installed black oak stairs with a nice stain, and they turned out beautiful. It honestly changed the whole look of our home. The work was done carefully, and you can see the attention to detail in the finish. Willy was easy to work with, showed up when he said he would, and stayed on schedule. Everything went smoothly from start to finish, and we're very happy with how it turned out. I would definitely recommend him to anyone looking for flooring or stair work.</blockquote>
+      <p class="by"><b>Luba Vasiluk</b>, Google review</p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="rev">
+    <div class="wrap">
+      <div class="in">
+        <p class="eyebrow">From the reviews</p>
+        <h2 class="sec-h disp" id="rev">what customers say.</h2>
+        <blockquote class="quote">Willy always answers calls and questions quickly so the customer is put at ease. My job was to rip up the entire carpeting on my upper level. Three bedrooms, hallway and 14 stairs. I had vinyl laminate laid down and Willy's team laid the laminate in one day.</blockquote>
+        <p class="by"><b>R C</b>, Google review</p>
+        <p class="qnote">Reviewers also mention carpet removal, vinyl laminate installation, stair replacement and sub floor repair.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Hours and service area</p>
+        <h2 class="sec-h disp" id="visit-h">call, and we will talk it through.</h2>
+        <p class="addr">Westmount, Kitchener<span>Serving Westmount, Kitchener and surrounding areas.</span></p>
+        <dl class="htable">
+          <dt>Monday to Friday</dt><dd>9 a.m. to 6 p.m.</dd>
+          <dt>Saturday</dt><dd>9 a.m. to 5 p.m.</dd>
+          <dt>Sunday</dt><dd>Closed</dd>
+        </dl>
+        <p class="hnote">Hours might differ on New Year's Eve and New Year's Day.</p>
+      </div>
+      <div class="side">
+        <p class="eyebrow">Call us</p>
+        <a class="bigphone" href="tel:+15195751484">(519) 575-1484</a>
+        <p>4.7 from 55 Google reviews. Flooring contractor in Westmount, Kitchener.</p>
+        <a class="btn" href="tel:+15195751484">Call (519) 575-1484</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><span><b>Willy's Flooring</b> &middot; Westmount, Kitchener, Ontario</span><span>4.7 from 55 Google reviews</span></div>
+</footer>
+</body>
+</html>
