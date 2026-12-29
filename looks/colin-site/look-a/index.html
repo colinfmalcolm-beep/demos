@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colin Malcolm Web Design | Websites for Guelph trades and shops</title>
+<meta name="description" content="Websites for Guelph trades and shops. One-page sites built by hand by Colin Malcolm, from $500 flat. Call or text (519) 362-7934.">
+<meta name="theme-color" content="#D2202B">
+<link rel="preload" href="../assets/fonts/archivo-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/archivo-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(window.matchMedia&&matchMedia('(prefers-reduced-motion: no-preference)').matches){document.documentElement.classList.add('motion')}</script>
+<style id="motion">
+@media (prefers-reduced-motion: no-preference){
+  html.motion .hl-in{transform:translateY(118%);animation:hlRise .95s cubic-bezier(.16,.72,.2,1) both}
+  html.motion .hl-ln:nth-child(1) .hl-in{animation-delay:.04s}
+  html.motion .hl-ln:nth-child(2) .hl-in{animation-delay:.11s}
+  html.motion .hl-ln:nth-child(3) .hl-in{animation-delay:.18s}
+  html.motion .hl-ln:nth-child(4) .hl-in{animation-delay:.25s}
+  html.motion .hl-ln:nth-child(5) .hl-in{animation-delay:.34s}
+  html.motion .hl-ln:nth-child(6) .hl-in{animation-delay:.42s}
+  html.motion .hl-ul path{stroke-dasharray:1;stroke-dashoffset:1;animation:ulDraw .9s cubic-bezier(.25,.7,.2,1) .72s forwards}
+  html.motion .screen img{will-change:transform}
+}
+@keyframes hlRise{from{transform:translateY(118%)}to{transform:translateY(0)}}
+@keyframes ulDraw{to{stroke-dashoffset:0}}
+</style>
+<style>
+@font-face{font-family:'Archivo';src:url('../assets/fonts/archivo-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Archivo';src:url('../assets/fonts/archivo-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Archivo';src:url('../assets/fonts/archivo-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Archivo';src:url('../assets/fonts/archivo-700-normal.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Newsreader';src:url('../assets/fonts/newsreader-400-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url('../assets/fonts/ibm-plex-mono-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+:root{
+  --red:#D2202B; --red-dark:#A6131D; --ink:#111110; --mute:#6B665E; --paper:#FFFFFF; --wash:#F2EFE9; --border:2px solid #111110;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Archivo',Helvetica,sans-serif;font-size:17px;line-height:1.48;font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--red);color:#fff}
+img{max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-weight:500;font-size:16px;line-height:1.25;letter-spacing:-0.01em;text-transform:uppercase}
+.serif{font-family:'Newsreader',Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;letter-spacing:-0.015em}
+.wrap{width:100%;max-width:1400px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:14px 18px;z-index:99;font-weight:600}
+.skip:focus{left:12px;top:10px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.mark{display:inline-block;width:9px;height:9px;background:var(--red);transform:rotate(45deg);margin-right:10px;vertical-align:1px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:var(--border)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+.brand{display:flex;flex-direction:column;justify-content:center;min-height:44px;text-decoration:none;font-size:16px;line-height:1.04;letter-spacing:-0.01em;font-weight:700}
+.brand .bs{font-weight:500;color:var(--red)}
+.nav{display:none}
+.call-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;border:var(--border);border-color:var(--red);border-radius:0;font-size:16px;line-height:1;height:48px;padding:0 14px;white-space:nowrap;transition:background-color .16s ease,border-color .16s ease}
+.call-btn svg{width:16px;height:16px;flex:none}
+.call-btn:hover{background:var(--red-dark);border-color:var(--red-dark)}
+.topbar .call-btn{font-size:16px}
+.topbar .call-btn .long{display:none}
+
+/* hero */
+.hero{padding:14px 0 40px}
+.eyebrow{color:var(--red);margin-bottom:10px}
+.eyebrow span{display:block}
+.hero-hl{margin:0;color:var(--red);font-weight:600;font-size:56px;line-height:0.93;letter-spacing:-0.038em}
+.hl-ln{display:block;overflow:hidden;padding-bottom:0.09em;margin-bottom:-0.09em}
+.hl-in{display:block}
+.hl-it .hl-in{font-family:'Newsreader',Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;letter-spacing:-0.02em;font-size:0.93em;line-height:1.02}
+.hl-ul{display:block;width:100%;max-width:7.6em;height:0.19em;margin-top:0.01em}
+.hl-ul svg{display:block;width:100%;height:100%;overflow:visible}
+.hl-ul path{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.hero-lead{margin-top:14px;font-size:17px;line-height:1.42;max-width:30em}
+.hero-lead strong{font-weight:600}
+.hero-lead .dim{color:var(--mute)}
+.hero-about{margin-top:12px;font-size:17px;line-height:1.45;color:var(--mute);max-width:34em}
+.hero-cta{margin-top:18px;display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.hero-cta .call-btn{height:60px;font-size:19px;padding:0 20px;gap:10px}
+.hero-cta .call-btn svg{width:20px;height:20px}
+.cta-note{color:var(--red)}
+.hero-body{display:flex;flex-direction:column}
+.hero-body .hero-cta{order:2}
+.hero-body .hero-about{order:3}
+.hero-body .hero-lead{order:1}
+
+/* section heads */
+section{padding:46px 0}
+.sec-label{color:var(--red);margin-bottom:10px}
+.sec-title{color:var(--red);font-weight:600;font-size:44px;line-height:0.98;letter-spacing:-0.036em}
+.sec-title .serif{display:block;letter-spacing:-0.02em}
+.sec-note{margin-top:16px;font-size:18px;line-height:1.45;color:var(--mute);max-width:34em}
+
+/* work */
+.work{border-top:var(--border);padding-top:42px}
+.demo{margin-top:34px}
+.demo-head{border-top:var(--border);padding-top:14px;display:flex;flex-direction:column;gap:8px}
+.demo-id{display:flex;align-items:baseline;gap:12px}
+.demo-num{color:var(--red);flex:none}
+.demo-title{font-weight:600;font-size:30px;line-height:1.02;letter-spacing:-0.03em}
+.demo-title .serif{font-size:1.04em}
+.demo-cat{color:var(--red)}
+.demo-desc{margin-top:6px;font-size:17px;line-height:1.45;color:var(--ink);max-width:30em}
+.demo-link{margin-top:4px;display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--red);font-weight:600;font-size:17px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.demo-link:hover{color:var(--ink)}
+.frame{margin-top:14px;border:var(--border);background:#fff;max-width:1100px}
+.chrome{display:flex;align-items:center;gap:7px;height:42px;padding:0 12px;background:var(--wash);border-bottom:var(--border)}
+.chrome .dot{width:10px;height:10px;border-radius:50%;background:#BDB8AE;flex:none}
+.chrome .dot:first-child{background:var(--red)}
+.chrome .url{margin-left:6px;color:var(--ink);opacity:.72;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1;font-size:16px;text-transform:none;letter-spacing:0}
+.screen{position:relative;height:440px;overflow:hidden;background:#fff}
+.screen img{display:block;width:100%;height:auto;aspect-ratio:480 / 3446}
+
+/* facts */
+.facts{padding:0 0 26px}
+.facts-row{display:grid;grid-template-columns:1fr 1fr;gap:22px 20px;border-top:var(--border);padding:20px 0 8px}
+.fact-v{display:block;font-weight:600;font-size:38px;line-height:1;letter-spacing:-0.035em}
+.fact-v em{font-family:'Newsreader',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-0.02em}
+.fact-l{display:block;margin-top:8px;font-size:16px;line-height:1.4;color:var(--mute)}
+
+/* included */
+.included{border-top:var(--border)}
+.list{margin-top:26px;display:grid;grid-template-columns:1fr;gap:0}
+.list li{border-top:var(--border);padding:18px 0 22px}
+.list .mono{color:var(--red)}
+.list h3{margin-top:8px;font-weight:600;font-size:24px;line-height:1.1;letter-spacing:-0.025em}
+.list p{margin-top:8px;font-size:17px;line-height:1.45;color:var(--mute)}
+
+/* steps */
+.steps{border-top:var(--border)}
+.steps-grid{margin-top:26px;display:grid;grid-template-columns:1fr;gap:0}
+.step{border-top:var(--border);padding:18px 0 24px}
+.step .mono{color:var(--red)}
+.step h3{margin-top:8px;font-weight:600;font-size:28px;line-height:1.05;letter-spacing:-0.03em}
+.step p{margin-top:10px;font-size:17px;line-height:1.45;color:var(--mute);max-width:26em}
+
+/* price */
+.price{border-top:var(--border)}
+.price-grid{margin-top:24px;display:grid;grid-template-columns:1fr;gap:0}
+.price-block{border-top:var(--border);padding:18px 0 22px}
+.price-num{display:block;color:var(--red);font-weight:600;font-size:72px;line-height:0.9;letter-spacing:-0.045em}
+.price-num .per{font-family:'Newsreader',Georgia,serif;font-style:italic;font-weight:400;font-size:0.5em;letter-spacing:-0.02em}
+.price-t{display:block;margin-top:12px;font-size:20px;font-weight:600;line-height:1.25;letter-spacing:-0.01em}
+.price-d{display:block;margin-top:6px;font-size:17px;line-height:1.45;color:var(--mute);max-width:26em}
+.price-foot{margin-top:22px;padding-top:16px;border-top:var(--border);font-size:18px;line-height:1.45;max-width:40em}
+
+/* final call */
+.final{margin-top:12px;background:var(--red);color:#fff;padding:52px 0 48px}
+.final .mark{background:#fff}
+.final-label{color:#fff;margin-bottom:14px}
+.final-h{font-weight:600;font-size:52px;line-height:0.95;letter-spacing:-0.038em}
+.final-h .serif{display:block;letter-spacing:-0.02em}
+.final-about{margin-top:18px;font-size:18px;line-height:1.45;max-width:31em;color:#fff}
+.final-cta{margin-top:26px;display:flex;flex-direction:column;align-items:stretch;gap:12px}
+.btn-inv{height:66px;font-size:20px}
+.final-phone{display:inline-flex;align-items:center;min-height:48px;align-self:flex-start;font-weight:600;font-size:40px;line-height:1.1;letter-spacing:-0.035em;text-decoration:none;color:#fff}
+.final-phone:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.btn-inv{background:#fff;color:var(--red);border-color:#fff;height:62px;font-size:20px;padding:0 24px}
+.btn-inv:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.final-note{color:#fff}
+.final-mail{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;color:#fff;font-size:18px;font-weight:500;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+
+/* footer */
+.foot{padding:22px 0 34px}
+.foot-in{display:flex;flex-direction:column;gap:8px;font-size:16px;line-height:1.4}
+.foot strong{font-weight:700}
+.foot .foot-sub{color:var(--mute)}
+.foot a{display:inline-flex;align-items:center;min-height:44px;color:var(--red);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+
+@media (min-width:760px){
+  body{font-size:18px}
+  .wrap{padding:0 48px}
+  html{scroll-padding-top:100px}
+  .topbar-in{height:88px;gap:24px}
+  .brand{flex-direction:row;gap:8px;font-size:19px;align-items:baseline}
+  .nav{display:flex;gap:30px;margin-left:auto}
+  .nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500;font-size:17px;color:var(--ink);position:relative}
+  .nav a:hover{color:var(--red)}
+  .topbar .call-btn{height:52px;padding:0 24px;font-size:18px;gap:10px}
+  .topbar .call-btn .long{display:inline}
+  .topbar .call-btn .short{display:none}
+  .hero{padding:56px 0 64px}
+  .hero-grid{display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);grid-template-areas:"eyebrow hl" "body hl";column-gap:64px;align-items:start}
+  .eyebrow{grid-area:eyebrow;margin:6px 0 0}
+  .eyebrow span{display:inline}
+  .hero-hl{grid-area:hl;font-size:clamp(62px,7.2vw,104px);line-height:0.92}
+  .hero-body{grid-area:body;display:block;margin-top:26px}
+  .hero-lead{margin-top:0;font-size:24px;line-height:1.3;max-width:15em}
+  .hero-about{margin-top:16px;font-size:18px;max-width:21em}
+  .hero-cta{margin-top:28px;align-items:flex-start}
+  .hero-cta .call-btn{height:66px;font-size:22px;padding:0 32px}
+  section{padding:84px 0}
+  .sec-label{margin-bottom:16px}
+  .sec-title{font-size:clamp(48px,5.2vw,76px);line-height:0.97}
+  .sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,380px);column-gap:64px;align-items:end}
+  .sec-head .sec-label{grid-column:1 / -1}
+  .sec-note{margin-top:0;padding-bottom:6px;font-size:19px}
+  .work{padding-top:76px}
+  .demo{margin-top:64px}
+  .demo-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,400px);column-gap:56px;align-items:start;padding-top:18px}
+  .demo-title{font-size:42px}
+  .demo-cat{font-size:16px}
+  .demo-desc{font-size:19px;max-width:22em}
+  .demo-link{font-size:18px}
+  .frame{margin-top:20px;max-width:none}
+  .chrome{height:46px;padding:0 18px;gap:8px}
+  .chrome .url{margin-left:10px}
+  .screen{height:640px}
+  .screen img{aspect-ratio:1440 / 2600}
+  .facts{padding-bottom:40px}
+  .facts-row{grid-template-columns:repeat(4,1fr);gap:32px 40px;padding:26px 0 10px}
+  .fact-v{font-size:52px}
+  .fact-l{font-size:17px;max-width:15em}
+  .included{padding-top:76px}
+  .list{grid-template-columns:repeat(3,1fr);column-gap:48px;margin-top:44px}
+  .list li{padding:20px 0 34px}
+  .list h3{font-size:27px;margin-top:12px}
+  .list p{font-size:18px}
+  .steps-grid{grid-template-columns:repeat(3,1fr);column-gap:48px;margin-top:44px}
+  .step{padding:20px 0 36px}
+  .step h3{font-size:34px;margin-top:12px}
+  .step p{font-size:18px}
+  .price-grid{grid-template-columns:1fr 1fr;column-gap:64px;margin-top:40px}
+  .price-block{padding:22px 0 30px}
+  .price-num{font-size:clamp(88px,8vw,128px)}
+  .price-t{font-size:23px;margin-top:16px}
+  .price-d{font-size:18px}
+  .price-foot{font-size:20px;margin-top:30px;padding-top:20px}
+  .final{padding:96px 0 88px;margin-top:24px}
+  .final-label{margin-bottom:20px}
+  .final-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,0.85fr);column-gap:80px;align-items:end}
+  .final-h{font-size:clamp(60px,6.4vw,96px)}
+  .final-about{font-size:20px;margin-top:24px}
+  .final-cta{margin-top:0;align-items:flex-start;gap:14px}
+  .btn-inv{height:86px;font-size:26px;padding:0 34px;align-self:stretch;text-align:center;gap:12px}
+  .btn-inv svg{width:24px;height:24px}
+  .foot{padding:28px 0 40px}
+  .foot-in{flex-direction:row;align-items:baseline;justify-content:space-between;gap:24px;font-size:17px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="Colin Malcolm Web Design, back to top">
+      <span class="bn">Colin Malcolm</span><span class="bs">Web Design</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#included">What you get</a>
+      <a href="#steps">How it works</a>
+      <a href="#price">Price</a>
+    </nav>
+    <a class="call-btn" href="tel:+15193627934" aria-label="Call Colin Malcolm at (519) 362-7934">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+      <span class="long">Call (519) 362-7934</span><span class="short">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <p class="mono eyebrow"><span>Websites for Guelph</span> <span>trades and shops</span></p>
+      <h1 class="hero-hl">
+        <span class="hl-ln"><span class="hl-in">Someone in</span></span>
+        <span class="hl-ln"><span class="hl-in">Guelph is</span></span>
+        <span class="hl-ln"><span class="hl-in">looking for</span></span>
+        <span class="hl-ln"><span class="hl-in">what you do.</span></span>
+        <span class="hl-ln hl-it"><span class="hl-in">Make sure they</span></span>
+        <span class="hl-ln hl-it"><span class="hl-in">find you.</span></span>
+        <span class="hl-ul" aria-hidden="true"><svg viewBox="0 0 600 24" preserveAspectRatio="none"><path d="M4 15 C 110 6, 220 20, 330 12 S 520 8, 596 14" pathLength="1"></path></svg></span>
+      </h1>
+      <div class="hero-body">
+        <p class="hero-lead"><strong>A missing, slow or broken site costs you jobs you never hear about.</strong> <span class="dim">The customer looks you up, finds nothing they trust, and calls the next shop.</span></p>
+        <p class="hero-about">I build one-page websites by hand for trades and small shops in Guelph, Kitchener, Waterloo and Cambridge. One flat price.</p>
+        <div class="hero-cta">
+          <a class="call-btn" href="tel:+15193627934">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+            Call (519) 362-7934
+          </a>
+          <p class="mono cta-note">Tap to call or text the same number</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono sec-label"><span class="mark" aria-hidden="true"></span>Demo sites</p>
+      <h2 class="sec-title">Four demo sites<span class="serif">built by hand.</span></h2>
+      <p class="sec-note">These four shops are not my clients. Each one is a demo site I built myself to show what I can do for a shop like yours. The reviews inside the demos are sample text.</p>
+    </div>
+
+    <article class="demo">
+      <div class="demo-head">
+        <div class="demo-id"><span class="mono demo-num">01</span><h3 class="demo-title">T and T <span class="serif">Nail Salon</span></h3></div>
+        <div class="demo-meta">
+          <p class="mono demo-cat">Nail salon, Guelph</p>
+          <p class="demo-desc">Manicures, pedicures, gel nails and waxing, with all 50 services and prices on one page.</p>
+          <a class="demo-link" href="https://t-and-t-nail-salon-demo-r48rkw.freebuff.site" target="_blank" rel="noopener">Open the live demo <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+      <div class="frame">
+        <div class="chrome" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mono url">t-and-t-nail-salon-demo-r48rkw.freebuff.site</span></div>
+        <div class="screen">
+          <picture>
+            <source media="(max-width: 759px)" srcset="../assets/img-neu/tt-390.webp">
+            <img src="../assets/img-neu/tt-1440.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the T and T Nail Salon demo site, with a black, pink and cream design, the shop name and a call button.">
+          </picture>
+        </div>
+      </div>
+    </article>
+
+    <article class="demo">
+      <div class="demo-head">
+        <div class="demo-id"><span class="mono demo-num">02</span><h3 class="demo-title">Cravable <span class="serif">Arrangements</span></h3></div>
+        <div class="demo-meta">
+          <p class="mono demo-cat">Gift shop, Guelph</p>
+          <p class="demo-desc">Chocolate bouquets, candy boxes and edible gift baskets, with shop hours and a call button.</p>
+          <a class="demo-link" href="https://cravable-arrangements-demo-rphydu.freebuff.site" target="_blank" rel="noopener">Open the live demo <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+      <div class="frame">
+        <div class="chrome" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mono url">cravable-arrangements-demo-rphydu.freebuff.site</span></div>
+        <div class="screen">
+          <picture>
+            <source media="(max-width: 759px)" srcset="../assets/img-neu/cravable-390.webp">
+            <img src="../assets/img-neu/cravable-1440.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the Cravable Arrangements demo site, with a bold black and red headline and a photo of a chocolate bouquet.">
+          </picture>
+        </div>
+      </div>
+    </article>
+
+    <article class="demo">
+      <div class="demo-head">
+        <div class="demo-id"><span class="mono demo-num">03</span><h3 class="demo-title">Sona's <span class="serif">Beauty</span></h3></div>
+        <div class="demo-meta">
+          <p class="mono demo-cat">Beauty salon, Guelph</p>
+          <p class="demo-desc">Threading, waxing, facials, massage and hair, with services, reviews and phone booking.</p>
+          <a class="demo-link" href="https://colinfmalcolm-beep.github.io/demos/exports/sonas-beauty/" target="_blank" rel="noopener">Open the live demo <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+      <div class="frame">
+        <div class="chrome" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mono url">colinfmalcolm-beep.github.io/demos/exports/sonas-beauty</span></div>
+        <div class="screen">
+          <picture>
+            <source media="(max-width: 759px)" srcset="../assets/img-neu/sonas-390.webp">
+            <img src="../assets/img-neu/sonas-1440.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the Sona's Beauty demo site, with a soft pink ground, a serif headline and a photo of styled hair.">
+          </picture>
+        </div>
+      </div>
+    </article>
+
+    <article class="demo">
+      <div class="demo-head">
+        <div class="demo-id"><span class="mono demo-num">04</span><h3 class="demo-title">Complete Elite <span class="serif">Flooring</span></h3></div>
+        <div class="demo-meta">
+          <p class="mono demo-cat">Flooring, Guelph and the townships</p>
+          <p class="demo-desc">Hardwood, tile and vinyl laid by Jesse, with flooring services, reviews and a callback form.</p>
+          <a class="demo-link" href="https://complete-elite-flooring-demo-3a88bg.freebuff.site" target="_blank" rel="noopener">Open the live demo <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+      <div class="frame">
+        <div class="chrome" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mono url">complete-elite-flooring-demo-3a88bg.freebuff.site</span></div>
+        <div class="screen">
+          <picture>
+            <source media="(max-width: 759px)" srcset="../assets/img-neu/elite-390.webp">
+            <img src="../assets/img-neu/elite-1440.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the Complete Elite Flooring demo site, with a full-width photo of herringbone hardwood and the headline laid by Jesse.">
+          </picture>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="facts">
+  <div class="wrap">
+    <ul class="facts-row">
+      <li><span class="fact-v">16</span><span class="fact-l">years old. I build every site by hand.</span></li>
+      <li><span class="fact-v">$500</span><span class="fact-l">flat for your first site.</span></li>
+      <li><span class="fact-v">$30</span><span class="fact-l">a month, care after the site is live.</span></li>
+      <li><span class="fact-v"><em>Guelph</em></span><span class="fact-l">serving Kitchener, Waterloo and Cambridge.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="included" id="included">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono sec-label"><span class="mark" aria-hidden="true"></span>What you get</p>
+      <h2 class="sec-title">Everything a customer<span class="serif">looks for.</span></h2>
+      <p class="sec-note">One page, built around the one thing you want a customer to do: call you.</p>
+    </div>
+    <ol class="list">
+      <li><span class="mono">01</span><h3>Services and prices, written out</h3><p>What you do, what it costs and how long it takes, in plain words.</p></li>
+      <li><span class="mono">02</span><h3>Hours, phone and area</h3><p>When you are open, where you are and the towns you serve, easy to find.</p></li>
+      <li><span class="mono">03</span><h3>Tap to call, tap for directions</h3><p>One tap on a phone starts the call or opens the map to your door.</p></li>
+      <li><span class="mono">04</span><h3>Your own photos</h3><p>Your shop, your work and your team, not stock pictures.</p></li>
+      <li><span class="mono">05</span><h3>Fast on a phone</h3><p>Clean code and small images, so the page opens fast on a phone signal.</p></li>
+      <li><span class="mono">06</span><h3>Set up for Google</h3><p>The shop name, services and area, set up so Google understands the page.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="steps" id="steps">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono sec-label"><span class="mark" aria-hidden="true"></span>How it works</p>
+      <h2 class="sec-title">Three steps.<span class="serif">Call to live.</span></h2>
+      <p class="sec-note">No forms to fill in and no meetings to book. Pick up the phone.</p>
+    </div>
+    <ol class="steps-grid">
+      <li class="step"><span class="mono">01</span><h3>Call or text</h3><p>Tell me about your shop and what you want a customer to find. My friend Pranav and I answer the phone.</p></li>
+      <li class="step"><span class="mono">02</span><h3>I build it by hand</h3><p>You send your services, hours and photos. I write, design and build the page myself.</p></li>
+      <li class="step"><span class="mono">03</span><h3>Go live</h3><p>I put the site online and show you how to share it. Call me when you need a change.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono sec-label"><span class="mark" aria-hidden="true"></span>Price</p>
+      <h2 class="sec-title">From $500,<span class="serif">flat.</span></h2>
+      <p class="sec-note">One page, one price, agreed before I start. No hourly billing and no surprises at the end.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-block">
+        <span class="price-num">$500</span>
+        <span class="price-t">Flat, for your first site.</span>
+        <span class="price-d">The full page, written, designed and built by hand, then put online for you.</span>
+      </div>
+      <div class="price-block">
+        <span class="price-num">$30<span class="per"> a month</span></span>
+        <span class="price-t">Care, after the site is live.</span>
+        <span class="price-d">Starts when your site goes live. For changes and fixes after launch, call or text me.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <p class="mono final-label"><span class="mark" aria-hidden="true"></span>Open for work</p>
+    <div class="final-grid">
+      <div>
+        <h2 class="final-h">Let's get your shop<span class="serif">found.</span></h2>
+        <p class="final-about">I am Colin. I am 16 and I build every site by hand. My friend Pranav and I answer the phone, so call or text any time.</p>
+      </div>
+      <div class="final-cta">
+        <a class="call-btn btn-inv" href="tel:+15193627934">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+          Call (519) 362-7934
+        </a>
+        <p class="mono final-note">Tap to call or text the same number</p>
+        <a class="final-mail" href="mailto:colinmalcolm790@gmail.com">colinmalcolm790@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span><strong>Colin Malcolm Web Design</strong> <span class="foot-sub">Guelph, Ontario</span></span>
+    <span class="foot-sub">Serving Guelph, Kitchener, Waterloo and Cambridge</span>
+    <a href="tel:+15193627934">Call (519) 362-7934</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+  var items=[].slice.call(document.querySelectorAll('.screen')).map(function(s){return {s:s,img:s.querySelector('img'),y:0,target:0,h:0,ih:0};}).filter(function(i){return i.img;});
+  if(!items.length) return;
+  function measure(i){ i.h=i.s.clientHeight; i.ih=i.img.offsetHeight||0; }
+  function update(){
+    var vh=window.innerHeight;
+    for(var k=0;k<items.length;k++){
+      var i=items[k], r=i.s.getBoundingClientRect();
+      if(!i.h) measure(i);
+      if(r.top>vh*1.3||r.bottom<-vh*0.3) continue;
+      var p=(vh-r.top)/(vh+r.height); p=p<0?0:p>1?1:p;
+      var avail=i.ih-i.h; if(avail<0) avail=0;
+      var travel=Math.min(avail,(vh+r.height)*1.02);
+      i.target=-(p*travel);
+    }
+  }
+  function loop(){
+    var vh=window.innerHeight;
+    for(var k=0;k<items.length;k++){
+      var i=items[k];
+      if(!i.h) measure(i);
+      var d=i.target-i.y;
+      if(Math.abs(d)>0.06){ i.y+=d*0.11; i.img.style.transform='translate3d(0,'+i.y.toFixed(2)+'px,0)'; }
+    }
+    requestAnimationFrame(loop);
+  }
+  items.forEach(function(i){
+    if(i.img.complete) measure(i); else i.img.addEventListener('load',function(){measure(i);update();});
+    i.img.addEventListener('error',function(){ i.h=0; });
+  });
+  window.addEventListener('scroll',update,{passive:true});
+  window.addEventListener('resize',function(){ items.forEach(measure); update(); },{passive:true});
+  window.addEventListener('load',function(){ items.forEach(measure); update(); });
+  update();
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
