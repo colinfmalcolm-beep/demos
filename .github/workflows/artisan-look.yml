@@ -1,0 +1,64 @@
+name: artisan-look
+# TEMPORARY workflow: downloads the ArtisanTile fonts and listing photos, re-applies the crops and grade,
+# checks every rebuilt file against the approved local hashes, commits the binaries, checks the live pages, then this file is deleted.
+on:
+  push:
+    paths:
+      - 'looks/artisan-tile/src/tools/photos.py'
+      - 'looks/artisan-tile/src/tools/getfonts.py'
+      - 'looks/artisan-tile/src/tools/verify.py'
+      - 'looks/artisan-tile/src/tools/shots_live.mjs'
+      - '.github/workflows/artisan-look.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Python deps
+        run: pip install pillow
+      - name: Fonts
+        run: python looks/artisan-tile/src/tools/getfonts.py
+      - name: Photos
+        run: python looks/artisan-tile/src/tools/photos.py
+      - name: Verify hashes against local files
+        run: python looks/artisan-tile/src/tools/verify.py
+      - name: Commit assets
+        run: |
+          git config user.name 'artisan-bot'
+          git config user.email 'artisan-bot@users.noreply.github.com'
+          git add -f looks/artisan-tile/assets
+          if git diff --cached --quiet; then echo 'assets already present'; else git commit -m 'Add Artisan Tile look assets (fonts and graded listing photos)'; git pull --rebase origin main; git push; fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Playwright
+        run: |
+          npm init -y >/dev/null 2>&1 || true
+          npm i playwright@1.49.1
+          npx playwright install chromium --with-deps
+      - name: Wait for the live pages, then check them at 1440, 1280 and 390
+        run: |
+          for n in 1 2 3 4 5; do
+            want=$(sha1sum looks/artisan-tile/look-$n.html | cut -d' ' -f1)
+            ok=0
+            for i in $(seq 1 40); do
+              got=$(curl -sS -m 20 "https://colinfmalcolm-beep.github.io/demos/looks/artisan-tile/look-$n.html?v=$RANDOM" | sha1sum | cut -d' ' -f1)
+              if [ "$got" = "$want" ]; then ok=1; break; fi
+              sleep 8
+            done
+            echo "look-$n fresh: $ok"
+          done
+          node looks/artisan-tile/src/tools/shots_live.mjs
+      - name: Commit live check
+        run: |
+          git config user.name 'artisan-bot'
+          git config user.email 'artisan-bot@users.noreply.github.com'
+          git add -f looks/artisan-tile/_live.json looks/artisan-tile/live-look-1-1440.png looks/artisan-tile/live-look-1-1280.png looks/artisan-tile/live-look-1-390.png looks/artisan-tile/live-look-1-390-first.png looks/artisan-tile/live-look-2-1440.png looks/artisan-tile/live-look-2-1280.png looks/artisan-tile/live-look-2-390.png looks/artisan-tile/live-look-2-390-first.png looks/artisan-tile/live-look-3-1440.png looks/artisan-tile/live-look-3-1280.png looks/artisan-tile/live-look-3-390.png looks/artisan-tile/live-look-3-390-first.png looks/artisan-tile/live-look-4-1440.png looks/artisan-tile/live-look-4-1280.png looks/artisan-tile/live-look-4-390.png looks/artisan-tile/live-look-4-390-first.png looks/artisan-tile/live-look-5-1440.png looks/artisan-tile/live-look-5-1280.png looks/artisan-tile/live-look-5-390.png looks/artisan-tile/live-look-5-390-first.png
+          if git diff --cached --quiet; then echo 'nothing to commit'; else git commit -m 'Record Artisan Tile live check'; git pull --rebase origin main; git push; fi
