@@ -305,9 +305,6 @@ ol { padding: 0; list-style: none; }
 .intro__copy .lead { margin-bottom: 14px; font-size: 19px; line-height: 1.6; color: var(--ink); }
 .sign { display: flex; gap: 10px; margin-top: 22px; font-size: 14.5px !important; line-height: 1.6 !important; color: var(--muted) !important; }
 .sign__mark { flex: none; width: 8px; height: 8px; margin-top: 8px; background: var(--cedar); }
-.stamp { display: grid; justify-items: center; align-content: center; gap: 5px; width: 86px; height: 86px; margin-top: 24px; border: 2px solid var(--cedar); color: var(--cedar); }
-.stamp__m { font: italic 400 40px/1 var(--serif); font-optical-sizing: auto; }
-.stamp__loc { font: 500 8.5px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
 @media (min-width: 760px) {
   .intro__copy { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 56px; align-items: start; }
   .intro__copy .lead { margin-bottom: 0; }
@@ -437,13 +434,13 @@ ol { padding: 0; list-style: none; }
   .foot__grid { grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 36px; }
 }
 
-/* Motion: one gentle rise on first view. Content is visible without JS. */
-.js .rv { opacity: 0; transform: translateY(16px); }
-.js .rv.in { opacity: 1; transform: none; transition: opacity .8s var(--ease), transform .8s var(--ease); }
+/* Motion: content is always visible. Only a small upward offset settles in on first view. */
+.js .rv { transform: translateY(14px); }
+.js .rv.in { transform: none; transition: transform .7s var(--ease); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .js .rv { opacity: 1; transform: none; transition: none; }
+  .js .rv { transform: none; transition: none !important; }
   .ph img, .svc__t, .btn, .cta__phone, .tl > span { transition: none !important; }
   .ph:hover img { transform: none; }
   .svc:hover .svc__t { transform: none; }
