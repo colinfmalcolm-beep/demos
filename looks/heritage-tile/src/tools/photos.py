@@ -46,12 +46,12 @@ def g4(im):  # white measure: clean neutral, bright, crisp
     im = Image.blend(im, Image.new("RGB", im.size, (255, 255, 255)), 0.035)
     im = ImageEnhance.Brightness(im).enhance(1.03)
     return ImageEnhance.Contrast(im).enhance(1.06)
-def g5(im):  # blue and brass: deep, saturated, warm toward #104F89 in the shadows
+def g5(im):  # blue and brass: deeper, lower exposure, warm toward #104F89, so glare and clutter sit down
     im = im.convert("RGB")
-    im = Image.blend(im, Image.new("RGB", im.size, (16, 79, 137)), 0.055)
-    im = ImageEnhance.Color(im).enhance(1.10)
-    im = ImageEnhance.Contrast(im).enhance(1.08)
-    return ImageEnhance.Brightness(im).enhance(0.99)
+    im = Image.blend(im, Image.new("RGB", im.size, (16, 79, 137)), 0.07)
+    im = ImageEnhance.Color(im).enhance(1.04)
+    im = ImageEnhance.Contrast(im).enhance(1.12)
+    return ImageEnhance.Brightness(im).enhance(0.92)
 
 def make(src, name, box, out_w, grade, q=82):
     im = Image.open(os.path.join(RAW, src + ".jpg"))
