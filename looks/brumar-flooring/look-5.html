@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>BRUMAR Construction | Tile floors and bathrooms, Brantford</title>
+<!--
+  LOOK 5: TILE SPECIMEN SHEET
+  Reference: Pangram Pangram Foundry, https://pangrampangram.com/ (Awwwards Site of the Day, 11 November 2021, and a 2021 Site of the Year distinction).
+  Why it fits a tile shop: a font specimen shows every face in rows with its name, and tile is sold the same way,
+  one finish at a time on a card. This page lays Bruno's tile work out like a specimen sheet on tile blue.
+  Ground colour: cobalt tile blue #1C3FA6. Display type: Archivo Black. Body type: Schibsted Grotesk.
+  Layout shape: specimen cards. Headline and intro at the top, a row of rounded photo specimen cards, then a sample list.
+  One grade for every photo on this page: saturate(1.04) contrast(1.04) brightness(1.02).
+  Fact sources: Google listing for Brumar Construction, checked 2026-12-29 (see facts.md).
+-->
+<style>
+@font-face{font-family:"Archivo Black";src:url("assets/fonts/archivo-black-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url("assets/fonts/schibsted-grotesk-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url("assets/fonts/schibsted-grotesk-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url("assets/fonts/schibsted-grotesk-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{
+  --ground:#1C3FA6;
+  --chalk:#F6F1E5;
+  --ink:#101425;
+  --rule:#4A68C9;
+  --accent:#F4C63F;
+  --r-card:20px;
+  --r-img:12px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--chalk);font-family:"Schibsted Grotesk",Arial,sans-serif;font-size:18px;line-height:1.5}
+img{display:block;max-width:100%;height:auto;filter:saturate(1.04) contrast(1.04) brightness(1.02)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1240px,100% - 36px);margin-inline:auto}
+
+/* top bar */
+.topbar{padding:12px 0 0}
+.topbar .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 14px;padding-bottom:14px;border-bottom:3px solid var(--rule)}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-family:"Archivo Black",Arial,sans-serif;font-weight:400;font-size:18px;letter-spacing:.01em;text-transform:uppercase;text-decoration:none}
+.tel{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;background:var(--chalk);color:var(--ink);font-weight:700;font-size:17px;text-decoration:none;border-radius:10px;white-space:nowrap}
+.tel:hover{background:var(--accent)}
+.hours{grid-column:1 / -1;display:flex;align-items:center;gap:9px;min-height:32px;font-size:16px;font-weight:500}
+.hours::before{content:"";width:10px;height:10px;background:var(--accent);display:inline-block;flex:0 0 auto}
+@media(min-width:820px){
+  .topbar .wrap{grid-template-columns:1fr auto auto;gap:26px}
+  .hours{grid-column:auto;order:2}
+  .tel{order:3}
+}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr;gap:20px;padding:30px 0 0}
+@media(min-width:940px){.hero{grid-template-columns:repeat(12,1fr);gap:24px 44px;align-items:end;padding:44px 0 0}}
+.hero-title{grid-column:1 / span 7}
+.kicker{margin:0 0 14px;font-size:15px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:"Archivo Black",Arial,sans-serif;font-weight:400;font-size:clamp(40px,6.4vw,98px);line-height:.95;letter-spacing:-.03em;margin:0;text-wrap:balance}
+.hero-side{grid-column:9 / span 4}
+@media(max-width:939px){.hero-side{grid-column:auto}}
+.hero-side p{margin:0 0 20px;font-size:19px;line-height:1.5;color:#E4E9F7}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 22px;border-radius:10px;background:var(--chalk);color:var(--ink);font-weight:700;font-size:17px;text-decoration:none}
+.btn:hover{background:var(--accent)}
+.btn.line{background:transparent;color:var(--chalk);border:3px solid var(--rule)}
+.btn.line:hover{border-color:var(--chalk)}
+.rate{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:18px 0 0;font-size:16px;font-weight:500}
+.rate b{font-family:"Archivo Black",Arial,sans-serif;font-weight:400;font-size:22px;line-height:1;color:var(--accent)}
+.stars{display:inline-flex;gap:2px}
+.stars svg{width:17px;height:17px;display:block}
+
+/* specimens */
+.specimens{display:grid;grid-template-columns:1fr;gap:16px;margin-top:30px}
+@media(min-width:820px){.specimens{grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}}
+.spec{margin:0;background:var(--chalk);color:var(--ink);border-radius:var(--r-card);padding:12px 12px 14px;display:flex;flex-direction:column;gap:12px}
+.spec .shot{border-radius:var(--r-img);overflow:hidden;background:#D9D4C6;display:flex}
+.spec img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;flex:1 1 auto}
+.spec.a img{object-position:50% 62%}
+.spec.b img{object-position:50% 58%}
+.spec.c img{object-position:50% 78%}
+@media(min-width:820px){.spec img{aspect-ratio:auto;height:100%;min-height:452px}.spec.b img,.spec.c img{object-position:50% 58%}}
+.spec .cap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding:0 4px 2px}
+.spec .cap b{font-family:"Archivo Black",Arial,sans-serif;font-weight:400;font-size:19px;line-height:1.15;letter-spacing:-.01em}
+.spec .cap span{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#4A4433}
+
+section{padding:60px 0 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 32px;margin:0 0 20px}
+h2{font-family:"Archivo Black",Arial,sans-serif;font-weight:400;font-size:clamp(32px,4.4vw,62px);line-height:.98;letter-spacing:-.025em;margin:0;text-wrap:balance}
+.sec-head p{margin:0;max-width:40ch;font-size:17px;color:#DDE4F6}
+.samples{list-style:none;margin:0;padding:0;border-top:3px solid var(--chalk)}
+.samples li{display:grid;grid-template-columns:1fr;gap:4px 32px;padding:16px 0 18px;border-bottom:3px solid var(--rule)}
+@media(min-width:720px){.samples li{grid-template-columns:minmax(240px,5fr) 7fr;align-items:baseline}}
+.samples h3{font-family:"Archivo Black",Arial,sans-serif;font-weight:400;font-size:22px;line-height:1.15;letter-spacing:-.01em;margin:0}
+.samples p{margin:0;font-size:17px;line-height:1.5;color:#E4E9F7}
+.tiletypes{display:flex;flex-wrap:wrap;gap:8px 10px;margin:22px 0 0;padding:0;list-style:none}
+.tiletypes li{padding:8px 14px;border-radius:10px;border:3px solid var(--rule);font-weight:700;font-size:16px;line-height:1.2}
+
+/* reviews on chalk */
+.proof{margin-top:60px;background:var(--chalk);color:var(--ink);border-radius:var(--r-card);padding:30px 22px 34px}
+@media(min-width:900px){.proof{padding:40px 44px 44px}}
+.proof .top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 32px;margin-bottom:22px}
+.proof h2{color:var(--ink)}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.rating b{font-family:"Archivo Black",Arial,sans-serif;font-weight:400;font-size:56px;line-height:.9;letter-spacing:-.02em;color:var(--ground)}
+.rating span{font-size:17px;font-weight:600}
+.rating .stars svg{display:block}
+.quotes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:860px){.quotes{grid-template-columns:repeat(3,1fr);gap:34px}}
+.quotes li{border-top:3px solid var(--ink);padding-top:16px}
+.quotes blockquote{margin:0 0 10px;font-size:19px;line-height:1.45;font-weight:500}
+.quotes cite{font-style:normal;font-weight:700;font-size:14px;letter-spacing:.11em;text-transform:uppercase;color:#514B39}
+
+/* contact */
+.contact{margin-top:60px}
+.contact .wrap{display:grid;grid-template-columns:1fr;gap:26px;padding:0 0 8px}
+@media(min-width:900px){.contact .wrap{grid-template-columns:7fr 5fr;gap:48px;align-items:end}}
+.contact .big{display:inline-flex;align-items:center;min-height:66px;margin-top:12px;font-family:"Archivo Black",Arial,sans-serif;font-weight:400;font-size:clamp(36px,5.6vw,82px);line-height:1;letter-spacing:-.03em;color:var(--accent);text-decoration:none;white-space:nowrap}
+.contact .big:hover{color:var(--chalk)}
+.contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 20px;font-size:17px;line-height:1.5}
+.contact dt{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:var(--accent);padding-top:3px}
+.contact dd{margin:0}
+.foot{margin-top:56px;border-top:3px solid var(--rule)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding:18px 0 32px;font-size:16px;color:#DDE4F6}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">BRUMAR Construction</a>
+    <span class="hours">Open 24 hours, every day</span>
+    <a class="tel" href="tel:+14167860604">(416) 786-0604</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-title">
+      <p class="kicker">Tile installation and bathroom renovation, Brantford, Ontario</p>
+      <h1>Tile floors and bathrooms in Brantford.</h1>
+    </div>
+    <div class="hero-side">
+      <p>Porcelain tile floors, full tile showers and bathroom tile work, laid by Bruno.</p>
+      <div class="hero-actions">
+        <a class="btn" href="tel:+14167860604">Call (416) 786-0604</a>
+        <a class="btn line" href="#samples">See the samples</a>
+      </div>
+      <p class="rate">
+        <b>5.0</b>
+        <span class="stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="#F4C63F"><path d="M12 2l3 6.6 7.2.7-5.4 4.8 1.6 7-6.4-3.8-6.4 3.8 1.6-7L2 9.3 9.2 8.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="#F4C63F"><path d="M12 2l3 6.6 7.2.7-5.4 4.8 1.6 7-6.4-3.8-6.4 3.8 1.6-7L2 9.3 9.2 8.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="#F4C63F"><path d="M12 2l3 6.6 7.2.7-5.4 4.8 1.6 7-6.4-3.8-6.4 3.8 1.6-7L2 9.3 9.2 8.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="#F4C63F"><path d="M12 2l3 6.6 7.2.7-5.4 4.8 1.6 7-6.4-3.8-6.4 3.8 1.6-7L2 9.3 9.2 8.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="#F4C63F"><path d="M12 2l3 6.6 7.2.7-5.4 4.8 1.6 7-6.4-3.8-6.4 3.8 1.6-7L2 9.3 9.2 8.6z"/></svg>
+        </span>
+        <span>from 50 Google reviews</span>
+      </p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="specimens" aria-label="Photos of tile work from the Brumar Construction Google listing">
+      <figure class="spec a">
+        <div class="shot"><img src="assets/img/marble-floor-bath.jpg" width="1600" height="716" alt="Marble-look tile floor, freestanding tub and glass shower with a black hex tile floor."></div>
+        <figcaption class="cap"><b>Marble-look tile floor</b><span>Floor</span></figcaption>
+      </figure>
+      <figure class="spec b">
+        <div class="shot"><img src="assets/img/hex-floor-shower.jpg" width="1000" height="1556" alt="Black hex tile shower floor and a marble-look herringbone shower wall with black fixtures." loading="lazy"></div>
+        <figcaption class="cap"><b>Black hex shower floor</b><span>Shower</span></figcaption>
+      </figure>
+      <figure class="spec c">
+        <div class="shot"><img src="assets/img/white-hex-bath.jpg" width="800" height="1776" alt="White hex tile bathroom floor, marble-look tile shower wall and a glass panel." loading="lazy"></div>
+        <figcaption class="cap"><b>White hex tile floor</b><span>Floor</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="wrap" id="samples">
+    <section aria-labelledby="samples-title">
+      <div class="sec-head">
+        <h2 id="samples-title">What Bruno lays</h2>
+        <p>Tile installation and bathroom renovation for homes in Brantford, from quote to finish.</p>
+      </div>
+      <ul class="samples">
+        <li>
+          <h3>Tile floors</h3>
+          <p>Porcelain tile flooring for bathrooms, ensuites and main bathrooms.</p>
+        </li>
+        <li>
+          <h3>Tile showers</h3>
+          <p>Tiled shower walls and shower floors, including full 4x8 tile shower walls.</p>
+        </li>
+        <li>
+          <h3>Bathroom renovations</h3>
+          <p>Tile work for full bathroom renovations, from quote to finish.</p>
+        </li>
+        <li>
+          <h3>Fireplace tile</h3>
+          <p>Tile work around fireplaces.</p>
+        </li>
+        <li>
+          <h3>Kitchen tile</h3>
+          <p>Kitchen floors, tile backsplashes and wall tile.</p>
+        </li>
+        <li>
+          <h3>Counters and backsplashes</h3>
+          <p>Tile and stone countertop installation, including backsplashes.</p>
+        </li>
+      </ul>
+      <ul class="tiletypes" aria-label="Tile he works with">
+        <li>Porcelain</li><li>Ceramic</li><li>Marble</li><li>Granite</li><li>Glass</li><li>Stone</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section class="proof" aria-labelledby="proof-title">
+      <div class="top">
+        <h2 id="proof-title">What clients wrote</h2>
+        <div class="rating">
+          <b>5.0</b>
+          <div>
+            <span class="stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#1C3FA6"><path d="M12 2l3 6.6 7.2.7-5.4 4.8 1.6 7-6.4-3.8-6.4 3.8 1.6-7L2 9.3 9.2 8.6z"/></svg>
+              <svg viewBox="0 0 24 24" fill="#1C3FA6"><path d="M12 2l3 6.6 7.2.7-5.4 4.8 1.6 7-6.4-3.8-6.4 3.8 1.6-7L2 9.3 9.2 8.6z"/></svg>
+              <svg viewBox="0 0 24 24" fill="#1C3FA6"><path d="M12 2l3 6.6 7.2.7-5.4 4.8 1.6 7-6.4-3.8-6.4 3.8 1.6-7L2 9.3 9.2 8.6z"/></svg>
+              <svg viewBox="0 0 24 24" fill="#1C3FA6"><path d="M12 2l3 6.6 7.2.7-5.4 4.8 1.6 7-6.4-3.8-6.4 3.8 1.6-7L2 9.3 9.2 8.6z"/></svg>
+              <svg viewBox="0 0 24 24" fill="#1C3FA6"><path d="M12 2l3 6.6 7.2.7-5.4 4.8 1.6 7-6.4-3.8-6.4 3.8 1.6-7L2 9.3 9.2 8.6z"/></svg>
+            </span>
+            <div><span>from 50 Google reviews</span></div>
+          </div>
+        </div>
+      </div>
+      <ul class="quotes">
+        <li>
+          <blockquote>"Bruno was quick to respond by coming within 3 days of us contacting him. He was patient with our questions and actually listened to us and answered the questions we had."</blockquote>
+          <cite>Kate French, Google review</cite>
+        </li>
+        <li>
+          <blockquote>"Bruno is awesome to work with, friendly, detailed and efficient during every project! If you are looking for an expert in tile he's definitely the best!"</blockquote>
+          <cite>Amanda Macleod, Google review</cite>
+        </li>
+        <li>
+          <blockquote>"Bruno was a professional from quote to finish on the installation of porcelain tile flooring for ensuite and main bathroom. His experience was evident in his quality of work."</blockquote>
+          <cite>Donna-Lee Bigras, Google review</cite>
+        </li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Call Bruno</h2>
+        <a class="big" href="tel:+14167860604">(416) 786-0604</a>
+      </div>
+      <dl>
+        <dt>Business</dt><dd>BRUMAR Construction<br>Tile installation and bathroom renovation</dd>
+        <dt>Address</dt><dd>159 Marlborough St<br>Brantford, ON N3S 4S8</dd>
+        <dt>Hours</dt><dd>Open 24 hours, every day</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>BRUMAR Construction, Brantford, Ontario</span>
+    <span>Phone (416) 786-0604</span>
+  </div>
+</footer>
+
+</body>
+</html>
