@@ -97,7 +97,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .head-phone:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 
 /* ---------- Hero ---------- */
-.hero { background: var(--sand); padding-bottom: 0; }
+.hero { background: var(--sand); padding-bottom: 0; overflow-x: clip; }
 .hero-grid {
   display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(1.5rem, 3vw, 3rem);
   align-items: stretch; padding-bottom: clamp(2rem, 4vw, 4rem);
