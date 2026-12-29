@@ -11,10 +11,11 @@
   Reference: Héloïse Thibodeau Architecte, https://htarchitecte.com/ (Awwwards Site of the Day, 14 Oct 2024).
   What is taken from it: a pure white ground, near-black type, Swiss order, small mono labels, wide white margins
   around one big project image, a clean gallery feel.
-  Ground: #FFFFFF. Surface: #F1F1EF. Ink: #212122. Muted: #63636A. Accent: cobalt #1E4DD8.
+  Ground: #FFFFFF. Surface: #F1F1EF. Ink: #212122. Muted: #6B6B6E. Accent: cobalt #1E4DD8.
   Accent rule: the call button and the big phone number only.
   Type: Manrope 800 for display, Manrope 500 for text, IBM Plex Mono 500 for labels. Shape: square corners, no hairlines.
   One grade for every photo on this page: clean neutral, bright, crisp (g4 in src/tools/photos.py).
+  Photos: p1 blue tile shower and p4 tiler at work only (see facts.md).
   Facts: Google listing for Heritage Tile Installation & Bathroom Renovation, checked 2026-12-29. See facts.md.
 -->
 <style>
@@ -50,15 +51,18 @@ ul{list-style:none}
 .tel:hover{background:#1740B8}
 
 .hero{padding-top:clamp(28px,4.2vw,60px)}
-h1{font-weight:800;font-size:clamp(46px,8.2vw,132px);line-height:.95;letter-spacing:-.04em;max-width:13ch}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 40px;margin-top:clamp(26px,3.4vw,46px);padding-top:clamp(20px,2.4vw,30px);background:linear-gradient(var(--surface),var(--surface)) top left / 100% 14px no-repeat}
+h1{font-weight:800;font-size:clamp(46px,8.2vw,132px);line-height:.95;letter-spacing:-.04em;max-width:13ch;overflow-wrap:break-word}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 40px;margin-top:clamp(26px,3.4vw,46px)}
 .facts strong{display:block;font-weight:800;font-size:21px;letter-spacing:-.02em;line-height:1.25;margin-top:6px}
 .big-photo{margin-top:clamp(36px,5vw,76px)}
-.big-photo img{width:100%;max-width:1100px;margin-inline:auto}
+.big-photo img{width:100%;max-width:760px;margin-inline:auto}
 
-.pair{margin-top:clamp(28px,4vw,56px)}
-.pair .grid{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:clamp(16px,2.2vw,28px);align-items:end}
-.pair img{width:100%}
+.pair{margin-top:clamp(36px,5vw,72px)}
+.pair .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4.4vw,72px);align-items:center}
+.pair img{width:100%;max-width:420px}
+.pair h2{font-weight:800;font-size:clamp(30px,3.4vw,50px);line-height:1.02;letter-spacing:-.035em;margin:14px 0 22px;max-width:16ch}
+.pair p{max-width:44ch;font-size:19px}
+.pair .source{margin-top:20px;font-size:17px;color:var(--muted)}
 
 .services{background:var(--surface);margin-top:var(--pad);padding:var(--pad) 0}
 .services .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:clamp(24px,4.6vw,72px);align-items:start}
@@ -85,6 +89,7 @@ h1{font-weight:800;font-size:clamp(46px,8.2vw,132px);line-height:.95;letter-spac
   .facts{grid-template-columns:1fr;gap:12px}
   .pair .grid,.services .grid,.voice .grid{grid-template-columns:1fr}
   .services h2{max-width:18ch}
+  .voice .buy{max-width:none}
 }
 @media (max-width:520px){
   .wrap{width:calc(100% - 36px)}
@@ -116,14 +121,19 @@ h1{font-weight:800;font-size:clamp(46px,8.2vw,132px);line-height:.95;letter-spac
     </div>
   </div>
 
-  <figure class="wrap big-photo"><img src="assets/img/l4-a.jpg" width="1310" height="982" alt="A finished marble-look tiled shower with a niche, a rain head and a hand shower."></figure>
+  <figure class="wrap big-photo"><img src="assets/img/l4-a.jpg" width="1400" height="1825" alt="A shower clad in glossy deep blue glazed tile with a white bench and a white niche."></figure>
 
-  <div class="wrap pair">
-    <div class="grid">
-      <img src="assets/img/l4-b.jpg" width="1400" height="1825" alt="A shower clad in glossy deep blue glazed tile with a white bench and a white niche." loading="lazy">
-      <img src="assets/img/l4-c.jpg" width="630" height="1095" alt="A tiler in a branded sweater laying a blue waterproofing sheet on front steps." loading="lazy">
+  <section class="pair" aria-labelledby="std-h">
+    <div class="wrap grid">
+      <img src="assets/img/l4-b.jpg" width="630" height="1095" alt="A tiler in a branded sweater laying a blue waterproofing sheet on front steps." loading="lazy">
+      <div>
+        <p class="label" id="std-h">The standard</p>
+        <h2>Each joint carefully tooled by hand.</h2>
+        <p>Precision matters, especially when working with large-format porcelain panels. Tightening the levelling wedges helps maintain consistent alignment and a flat, even surface throughout the installation.</p>
+        <p class="source">Posted by Heritage Tile on its Google listing</p>
+      </div>
     </div>
-  </div>
+  </section>
 
   <section class="services" aria-labelledby="svc-h">
     <div class="wrap grid">
