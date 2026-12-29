@@ -68,7 +68,7 @@ sub(
 # 5. One eyebrow fewer in the two middle sections, and headings that say something.
 sub(
     '<p class="eyebrow">What we sell and fit</p>\n    <h2 id="range-h">Three kinds of floor, sold and installed.</h2>',
-    '<h2 id="range-h">Sold and fitted by the same crew.</h2>',
+    '<h2 id="range-h">Sold and installed by the same crew.</h2>',
     "range heading",
 )
 sub(
@@ -102,10 +102,36 @@ css = """
 .hero-rating{margin-top:10px;font-size:16px;color:var(--muted)}
 .hero-rating .stars{color:var(--green);letter-spacing:2px;margin-right:6px}
 .shot img{height:clamp(320px,52vh,640px);object-position:center 24%}
-.owner-grid img{object-position:center 30%}
+.owner-grid img{object-position:center 20%}
+.quotes .quote{display:flex;flex-direction:column}
+.quote footer{margin-top:auto;padding-top:16px}
 @media (max-width:960px){.top-in{grid-template-columns:1fr auto}}
+@media (max-width:560px){.eb-sep{display:none}.eb-line{display:block}}
 """
 sub("</style>", css + "</style>", "css append")
+
+
+# 9. Pass 3: keep each time unbroken on the phone, stair proof under the reviews heading.
+sub(
+    'Open Mon to Fri 9 am to 6 pm, Sat 10 am to 5 pm. Closed Sunday.',
+    'Open Mon to Fri 9&nbsp;am to 6&nbsp;pm, Sat 10&nbsp;am to 5&nbsp;pm. Closed Sunday.',
+    "hours nbsp",
+)
+sub(
+    '<p>“Ozi and his crew did an outstanding job.”</p>',
+    '<p>“I especially liked the attention to detail in the areas around the stairs and curved walls.”</p>',
+    "tom quote",
+)
+sub(
+    '<p class="eyebrow">Flooring store and installer · Mississauga, Ontario</p>',
+    '<p class="eyebrow"><span>Flooring store and installer</span><span class="eb-sep"> · </span><span class="eb-line">Mississauga, Ontario</span></p>',
+    "hero eyebrow",
+)
+sub(
+    '<section class="wrap shot" aria-label="Staircase and floor in a Mississauga home">',
+    '<section class="wrap shot" aria-label="Curved oak staircase and matching oak floor from OZ FLOORS">',
+    "shot aria-label",
+)
 
 p.write_text(s)
 print("patched4 v2", p)
