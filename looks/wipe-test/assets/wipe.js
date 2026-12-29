@@ -35,7 +35,7 @@
     var fromLine = Math.abs((e.clientX - b.left) - (pos / 100) * b.width);
     if (fromLine > 22) apply(frac(e.clientX));
     dragging = true;
-    el.classList.add('dragging');
+    el.classList.add('dragging', 'is-pointer');
     try { el.setPointerCapture(e.pointerId); } catch (err) {}
     try { el.focus({ preventScroll: true }); } catch (err) { el.focus(); }
     e.preventDefault();
@@ -66,6 +66,7 @@
     else if (e.key === 'PageDown') next = pos - 10;
     else if (e.key === 'PageUp') next = pos + 10;
     if (next === null) return;
+    el.classList.remove('is-pointer');
     stopNudge();
     apply(next);
     e.preventDefault();
@@ -75,6 +76,7 @@
   if (!window.PointerEvent) {
     el.addEventListener('touchstart', function (e) {
       if (!e.touches.length) return;
+      el.classList.add('is-pointer');
       stopNudge();
       var b = frame.getBoundingClientRect();
       var x = e.touches[0].clientX;
