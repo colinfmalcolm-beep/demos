@@ -104,6 +104,7 @@ css = """
 .shot img{height:clamp(320px,52vh,640px);object-position:center 24%}
 .owner-grid img{object-position:center 20%}
 .quotes .quote{display:flex;flex-direction:column}
+.facts li{flex-direction:column;align-items:flex-start;gap:4px}
 .quote footer{margin-top:auto;padding-top:16px}
 @media (max-width:960px){.top-in{grid-template-columns:1fr auto}}
 @media (max-width:560px){.eb-sep{display:none}.eb-line{display:block}}
@@ -131,6 +132,13 @@ sub(
     '<section class="wrap shot" aria-label="Staircase and floor in a Mississauga home">',
     '<section class="wrap shot" aria-label="Curved oak staircase and matching oak floor from OZ FLOORS">',
     "shot aria-label",
+)
+
+# 10. Pass 4: facts cells stack the same way, plain sub-line.
+sub(
+    '<li><strong>Stairs and trim</strong>Work named in reviews</li>',
+    '<li><strong>Stairs and trim</strong>Curved walls too</li>',
+    "facts sub",
 )
 
 p.write_text(s)
