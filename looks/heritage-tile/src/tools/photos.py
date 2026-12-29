@@ -94,4 +94,4 @@ for old in glob.glob(os.path.join(OUT, "*.jpg")):
         os.remove(old)
         print("removed stale", os.path.basename(old))
 for name, src, box, out_w, grade in PHOTOS:
-    make(name, src, box, out_w, grade)
+    make(src, name, box, out_w, grade)
