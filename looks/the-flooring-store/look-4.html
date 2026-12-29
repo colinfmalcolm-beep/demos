@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>The Flooring Store | Floors and tile, set in Brantford</title>
+<!--
+  THE FLOORING STORE, LOOK 4: SLATE SERIF
+  Reference: VONDER, https://www.vonder.ai/ (Awwwards Site of the Day, 28 Dec 2026).
+  What is taken: a calm slate ground, a very large pale high-contrast serif masthead split in two so one
+  wide photo sits between the halves, small quiet caps in the top bar, one italic line under it.
+  Ground slate #5E6A73 (cool grey of the vinyl plank sample, deepened). Ink #F8F7F4. Deep ink #12181D.
+  Accent oak #D9A25F, used on the call button and nothing else.
+  Type: Prata 400 for display, Red Hat Text 400/500/600 and italic for text. Square corners.
+  Photos: p04 bathroom (l4-a), p07 slab wall (l4-b). One grade g4 per page.
+  Facts: Google listing for The Flooring Store, 250 King George Rd, Brantford. See facts.md.
+-->
+<style>
+@font-face{font-family:"Prata";src:url("assets/fonts/prata-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Red Hat Text";src:url("assets/fonts/red-hat-text-400.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Red Hat Text";src:url("assets/fonts/red-hat-text-400-italic.woff2") format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+:root{
+  --ground:#5E6A73; --deep:#12181D; --ink:#F8F7F4; --muted:#DDE1E3; --accent:#D9A25F; --on-accent:#17150F;
+  --shell:1280px; --pad:clamp(20px,4.2vw,60px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Red Hat Text",system-ui,sans-serif;font-size:18px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2,h3,p,figure,blockquote,ul{margin:0;padding:0}
+ul{list-style:none}
+.wrap{width:min(100% - 2 * var(--pad),var(--shell));margin-inline:auto}
+.top{padding:22px 0 6px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase}
+.tel{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:17px;letter-spacing:.02em;white-space:nowrap}
+.tel:hover{color:var(--accent)}
+/* hero */
+.hero{padding:clamp(10px,2vw,26px) 0 clamp(36px,5vw,72px);text-align:center}
+.mast{font-family:"Prata",serif;font-weight:400;font-size:clamp(44px,8.6vw,132px);line-height:.95;letter-spacing:-.02em}
+.mast span{display:block}
+.hero-fig{position:relative;z-index:2;width:min(100%,860px);margin:clamp(-26px,-1.9vw,-8px) auto clamp(-20px,-1.5vw,-6px)}
+.hero-fig img{width:100%;aspect-ratio:2/1;object-fit:cover}
+.hero-sub{position:relative;z-index:3;width:min(100%,860px);margin:0 auto}
+.hero-sub .lead{font-style:italic;font-size:19px;color:var(--muted);max-width:34em;margin:clamp(12px,1.6vw,20px) auto 0}
+.hero-sub .rating{margin-top:16px;font-size:17px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px}
+.hero-sub .rating b{color:var(--ink);font-weight:600;font-size:19px}
+.hero-sub .btn{margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;background:var(--deep);color:var(--ink);font-weight:600;font-size:17px;letter-spacing:.01em}
+.btn:hover{background:#0A0F13}
+.btn.accent{background:var(--accent);color:var(--on-accent)}
+.btn.accent:hover{background:#E4B274}
+/* sell */
+.sell{padding:clamp(34px,5vw,72px) 0;border-top:1px solid rgba(248,247,244,.28)}
+.sell h2{font-family:"Prata",serif;font-weight:400;font-size:clamp(30px,3.6vw,52px);line-height:1.1;text-align:center;margin-bottom:clamp(22px,3vw,44px)}
+.sell-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px) clamp(28px,5vw,88px)}
+.sell-list li{padding-top:16px;border-top:1px solid rgba(248,247,244,.28);display:grid;grid-template-columns:1fr;gap:6px}
+.sell-list li:first-child{grid-column:1 / -1}
+.sell-list h3{font-family:"Prata",serif;font-weight:400;font-size:clamp(24px,2.5vw,36px);line-height:1.15;letter-spacing:-.01em}
+.sell-list p{color:var(--muted);font-size:17px;max-width:34em}
+/* review */
+.review{background:var(--deep);padding:clamp(34px,5vw,80px) 0}
+.review-grid{display:grid;grid-template-columns:.62fr 1.38fr;gap:clamp(24px,4vw,72px);align-items:center}
+.review-fig img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.review blockquote p{font-family:"Prata",serif;font-weight:400;font-size:clamp(25px,3vw,44px);line-height:1.26;letter-spacing:-.005em}
+.review blockquote p::before{content:"\201C"}
+.review blockquote p::after{content:"\201D"}
+.by{margin-top:20px;color:#AEB6BC;font-size:17px}
+.by b{color:var(--ink);font-weight:600}
+/* visit */
+.visit{padding:clamp(36px,5vw,80px) 0}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,72px);align-items:start}
+.visit h2{font-family:"Prata",serif;font-weight:400;font-size:clamp(32px,3.8vw,56px);line-height:1.06;margin-bottom:18px}
+.addr{font-size:21px;font-weight:600;line-height:1.45}
+.addr span{display:block;color:var(--muted);font-weight:400;font-size:18px}
+.visit p.fine{color:var(--muted);font-size:17px;margin-top:14px;max-width:28em}
+.visit .btn{margin-top:22px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;font-size:18px;border-bottom:1px solid rgba(248,247,244,.28)}
+.hours li span:first-child{color:var(--muted)}
+.hours li.closed span:last-child{color:var(--muted)}
+/* call */
+.call{background:var(--deep);padding:clamp(32px,4.6vw,68px) 0}
+.call-grid{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 40px}
+.call h2{font-family:"Prata",serif;font-weight:400;font-size:clamp(28px,3.4vw,54px);line-height:1.08;max-width:14em}
+.call p{color:#AEB6BC;font-size:17px;margin-top:10px;max-width:26em}
+.bigphone{display:inline-flex;align-items:center;min-height:64px;font-family:"Prata",serif;font-size:clamp(30px,4.4vw,62px);line-height:1;color:var(--ink);white-space:nowrap}
+.bigphone:hover{color:var(--accent)}
+footer{padding:0 0 32px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;color:var(--muted);font-size:16px}
+footer b{color:var(--ink);font-weight:600}
+@media (max-width:900px){
+  .hero-fig{margin:10px auto 0;width:100%}
+  .hero-fig img{aspect-ratio:4/3}
+  .sell-list{grid-template-columns:1fr}
+  .review-grid,.visit-grid{grid-template-columns:1fr}
+  .review-fig{max-width:320px}
+}
+@media (max-width:520px){
+  .brand{font-size:14px;letter-spacing:.08em}
+  .tel{font-size:15px}
+  .btn{width:100%;padding:0 18px}
+  .lead{font-size:17px}
+  .bigphone{font-size:clamp(26px,8.6vw,38px)}
+}
+</style>
+</head>
+<body id="top">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">The Flooring Store</a>
+    <a class="tel" href="tel:+15197588690">(519) 758-8690</a>
+  </div>
+</header>
+<main>
+  <section class="hero wrap">
+    <h1 class="mast"><span>Floors and tile,</span></h1>
+    <figure class="hero-fig">
+      <img src="assets/img/l4-a.jpg" width="1600" height="800" alt="A finished bathroom with a tiled shower, dark wood-look floor and grey vanity." fetchpriority="high">
+    </figure>
+    <div class="hero-sub">
+      <h1 class="mast"><span>set in Brantford.</span></h1>
+      <p class="lead">Hardwood, laminate, ceramic tile and vinyl plank from a shop on King George Road that takes the time to get the room right.</p>
+      <p class="rating"><span><b>4.8</b> from 25 Google reviews</span><span>Open Wednesday to Saturday</span></p>
+      <a class="btn accent" href="tel:+15197588690">Call (519) 758-8690</a>
+    </div>
+  </section>
+
+  <section class="sell wrap">
+    <h2>What we sell</h2>
+    <ul class="sell-list">
+      <li><h3>Hardwood</h3><p>Plank floors for living rooms, halls and stairs, in warm brown finishes like the boards on the shop floor.</p></li>
+      <li><h3>Ceramic tile</h3><p>Tile and large slabs in marble and stone looks, for floors, showers and walls.</p></li>
+      <li><h3>Laminate</h3><p>Planks that wipe clean, for busy kitchens and basements.</p></li>
+      <li><h3>Vinyl plank</h3><p>Luxury vinyl plank on the display wall, named in the Google reviews.</p></li>
+      <li><h3>Area rugs</h3><p>Rugs for bedrooms, hallways and living rooms.</p></li>
+    </ul>
+  </section>
+
+  <section class="review">
+    <div class="wrap review-grid">
+      <figure class="review-fig"><img src="assets/img/l4-b.jpg" width="900" height="1600" alt="Black, white and grey marble-look slabs on a tall showroom wall." loading="lazy"></figure>
+      <div>
+        <blockquote><p>The Flooring Store was the perfect find for my renovation. Ravi talked me through all options available and was great at helping me combine everything I wanted to stay within budget. I got hardwood and tile from Ravi.</p></blockquote>
+        <p class="by"><b>J Van</b>, five stars on Google</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit wrap">
+    <div class="visit-grid">
+      <div>
+        <h2>Find the shop</h2>
+        <p class="addr">250 King George Rd<span>Brantford, ON N3R 5L5</span></p>
+        <p class="fine">Wheelchair accessible entrance and parking lot. No website: the shop takes orders by phone and in person.</p>
+        <a class="btn" href="tel:+15197588690">Call (519) 758-8690</a>
+      </div>
+      <ul class="hours">
+        <li class="closed"><span>Monday</span><span>Closed</span></li>
+        <li class="closed"><span>Tuesday</span><span>Closed</span></li>
+        <li><span>Wednesday</span><span>10 AM to 5 PM</span></li>
+        <li><span>Thursday</span><span>10 AM to 5 PM</span></li>
+        <li><span>Friday</span><span>10 AM to 5 PM</span></li>
+        <li><span>Saturday</span><span>10 AM to 3 PM</span></li>
+        <li class="closed"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="call">
+    <div class="wrap call-grid">
+      <div>
+        <h2>Bring a photo of the room.</h2>
+        <p>Call the shop and tell Ravi what you are working on.</p>
+      </div>
+      <a class="bigphone" href="tel:+15197588690">(519) 758-8690</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><span><b>The Flooring Store</b> · 250 King George Rd, Brantford, ON N3R 5L5</span><span>(519) 758-8690</span></div>
+</footer>
+</body>
+</html>
