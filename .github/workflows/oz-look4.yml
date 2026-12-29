@@ -35,9 +35,12 @@ jobs:
         run: |
           {
             set -x
-            mkdir -p /tmp/site/looks/oz-floors/look-4
+            mkdir -p /tmp/site/looks/oz-floors
             cp -r looks/oz-floors/assets /tmp/site/looks/oz-floors/assets
-            cp looks/oz-floors/src/look-4/index.html /tmp/site/looks/oz-floors/look-4/index.html
+            for n in 1 2 3 4 5; do
+              mkdir -p /tmp/site/looks/oz-floors/look-$n
+              cp looks/oz-floors/src/look-$n/index.html /tmp/site/looks/oz-floors/look-$n/index.html
+            done
             python looks/oz-floors/src/tools/patch.py /tmp/site/looks/oz-floors
             python looks/oz-floors/src/tools/patch2.py /tmp/site/looks/oz-floors
             python looks/oz-floors/src/tools/patch3.py /tmp/site/looks/oz-floors
