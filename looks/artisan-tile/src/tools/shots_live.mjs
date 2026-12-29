@@ -21,7 +21,7 @@ function audit() {
   });
   const imgs = Array.from(document.images).map(i => ({ src: (i.getAttribute('src') || '').split('/').pop(), nw: i.naturalWidth, dw: Math.round(i.getBoundingClientRect().width), ok: i.complete && i.naturalWidth > 0 }));
   const faces = Array.from(document.fonts).map(f => ({ family: f.family.replace(/["']/g, ''), weight: f.weight, status: f.status }));
-  const txts = Array.from(document.querySelectorAll('span,p,div,li,strong,b,dd,dt'))
+  const txts = Array.from(document.querySelectorAll('a,span,p,div,li,strong,b,dd,dt'))
     .filter(e => { const t = (e.textContent || '').trim(); return vis(e) && t.length > 1 && t.length < 48 && e.querySelectorAll('a,img,svg').length === 0; })
     .map(e => ({ t: (e.textContent || '').trim().replace(/ +/g, ' '), r: e.getBoundingClientRect() })).sort((a, b) => a.r.top - b.r.top);
   const rating = txts.find(o => o.t === '5.0 from 43 Google reviews');
