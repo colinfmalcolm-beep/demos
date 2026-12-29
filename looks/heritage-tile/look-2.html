@@ -15,6 +15,7 @@
   Accent rule: every action is a black block with paper text; orange is the ground, not the accent.
   Type: Archivo Black 400 for display, Archivo 500/700 for text. Shape: square corners, no hairlines, no shadows.
   One grade for every photo on this page: vivid and warm toward the paper colour (g2 in src/tools/photos.py).
+  Photos: p1 blue tile shower and p4 tiler at work only (see facts.md).
   Facts: Google listing for Heritage Tile Installation & Bathroom Renovation, checked 2026-12-29. See facts.md.
 -->
 <style>
@@ -27,7 +28,6 @@
   --paper:#FFF6EA;
   --ink:#111111;
   --dim:#FFD9B0;
-  --deep:#3A1B00;
   --pad:clamp(60px,8vw,116px);
 }
 *{box-sizing:border-box}
@@ -53,7 +53,7 @@ ul{list-style:none}
 .meta b{color:var(--ground);font-weight:700}
 
 .hero{padding-top:clamp(30px,4.4vw,60px)}
-h1{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(44px,9vw,150px);line-height:.86;letter-spacing:-.02em;text-transform:uppercase;max-width:15ch}
+h1{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(44px,9vw,150px);line-height:.86;letter-spacing:-.02em;text-transform:uppercase;max-width:15ch;overflow-wrap:break-word}
 .lede{margin-top:clamp(22px,3vw,40px);max-width:44ch;font-size:19px;font-weight:700}
 
 .band{width:100%;max-width:1500px;margin:clamp(30px,4vw,60px) auto 0}
@@ -68,11 +68,10 @@ h1{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(44px,9
 .svc span{font-size:17px;color:var(--dim)}
 
 .review{padding:var(--pad) 0 0}
-.review .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,4.6vw,72px);align-items:center}
+.review .wrap{display:block}
 .review .lbl{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:17px;letter-spacing:.1em;text-transform:uppercase}
-.review blockquote{font-weight:700;font-size:clamp(26px,3vw,46px);line-height:1.02;letter-spacing:-.015em;text-transform:uppercase;margin-top:14px}
+.review blockquote{font-weight:700;font-size:clamp(28px,3.6vw,58px);line-height:1.0;letter-spacing:-.015em;text-transform:uppercase;margin-top:14px;max-width:24ch}
 .review cite{display:block;margin-top:22px;font-style:normal;font-weight:700;font-size:17px}
-.review img{width:100%;max-width:640px;margin-left:auto}
 
 .call{background:var(--black);color:var(--paper);margin-top:var(--pad);padding:var(--pad) 0 clamp(36px,4.6vw,56px)}
 .call .grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:end}
@@ -87,16 +86,15 @@ h1{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(44px,9
 
 @media (max-width:860px){
   .svc{grid-template-columns:1fr}
-  .review .grid,.call .grid{grid-template-columns:1fr}
-  .review img{margin-left:0;max-width:560px}
+  .call .grid{grid-template-columns:1fr}
   .call img{margin-left:0;max-width:260px}
   .call .info{grid-template-columns:1fr;gap:14px}
 }
 @media (max-width:520px){
   .wrap{width:calc(100% - 36px)}
-  h1{font-size:clamp(40px,12.6vw,56px)}
+  h1{font-size:clamp(34px,9.8vw,46px)}
   .tel{padding:0 14px;font-size:16px}
-  .review blockquote{font-size:clamp(23px,7vw,30px)}
+  .review blockquote{font-size:clamp(23px,6.6vw,30px)}
 }
 </style>
 </head>
@@ -134,13 +132,10 @@ h1{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(44px,9
   </section>
 
   <section class="review" aria-labelledby="rev-h">
-    <div class="wrap grid">
-      <div>
-        <p class="lbl" id="rev-h">Google review</p>
-        <blockquote>&ldquo;We hired Heritage Tile for a bathroom tiling project and couldn&rsquo;t be happier with the results. Great workmanship, good attention to detail, and everything was left clean when the job was finished.&rdquo;</blockquote>
-        <cite>Adam Yablonovsky, Google review</cite>
-      </div>
-      <img src="assets/img/l2-b.jpg" width="1360" height="1056" alt="A finished marble-look tiled shower with a niche, a rain head and a hand shower." loading="lazy">
+    <div class="wrap">
+      <p class="lbl" id="rev-h">Google review</p>
+      <blockquote>&ldquo;We hired Heritage Tile for a bathroom tiling project and couldn&rsquo;t be happier with the results. Great workmanship, good attention to detail, and everything was left clean when the job was finished.&rdquo;</blockquote>
+      <cite>Adam Yablonovsky, Google review</cite>
     </div>
   </section>
 </main>
@@ -156,7 +151,7 @@ h1{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(44px,9
         <p>Google<strong>5.0 from 36 reviews</strong></p>
       </div>
     </div>
-    <img src="assets/img/l2-c.jpg" width="640" height="1099" alt="A tiler laying a blue waterproofing sheet on front steps." loading="lazy">
+    <img src="assets/img/l2-b.jpg" width="640" height="1099" alt="A tiler laying a blue waterproofing sheet on front steps." loading="lazy">
     <p class="foot">Heritage Tile Installation &amp; Bathroom Renovation. Tile contractor and bathroom remodeler in Hamilton, Ontario.</p>
   </div>
 </section>
