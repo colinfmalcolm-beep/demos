@@ -4,22 +4,14 @@ Run from the repo root. Pulls the raw photos from the listing photo URLs at orig
 then crops (25 percent by area), applies one grade per look and writes
 looks/stepx/assets/img/l{look}-{name}.jpg. Needs Pillow.
 """
-import os, sys, traceback, urllib.request, shutil
+import os, sys, urllib.request
 from PIL import Image, ImageEnhance
 
 RAW = "/tmp/stepx-raw"
 OUT = "looks/stepx/assets/img"
-LOG = "looks/stepx/src/tools/last-run.log"
 os.makedirs(RAW, exist_ok=True)
 os.makedirs(OUT, exist_ok=True)
 CHROME_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-
-
-def log(msg):
-    print(msg, flush=True)
-    with open(LOG, "a") as f:
-        f.write(str(msg) + "\n")
-
 
 # STEPX EPOXY's own photos on its Google listing, at original size (=s0). p numbers follow facts.md.
 BASE = "https://lh3.googleusercontent.com/gps-cs-s/"
@@ -88,7 +80,7 @@ def download():
     for fn, url in PHOTOS.items():
         p = os.path.join(RAW, fn)
         if os.path.exists(p) and os.path.getsize(p) > 100000 and open(p, "rb").read(2) == b"\xff\xd8":
-            log("cached " + fn)
+            print("cached", fn, flush=True)
             continue
         err = None
         for ua in (CHROME_UA, "Mozilla/5.0"):
@@ -98,33 +90,23 @@ def download():
                 if len(data) < 50000 or data[:2] != b"\xff\xd8":
                     raise RuntimeError("unexpected body %d bytes" % len(data))
                 open(p, "wb").write(data)
-                log("GET %s %d bytes via %s" % (fn, len(data), ua[:24]))
+                print("GET", fn, len(data), "bytes", flush=True)
                 err = None
                 break
             except Exception as e:
                 err = e
-                log("fail %s %s -> %r" % (fn, ua[:24], e))
+                print("fail", fn, repr(e), flush=True)
         if err is not None:
             raise SystemExit("download failed for " + fn)
 
 
-try:
-    if os.path.exists(LOG):
-        os.remove(LOG)
-    log("Pillow " + Image.__version__)
-    download()
-    for name, (src, cw, ch, x, y, size, look, q) in JOBS.items():
-        im = Image.open(os.path.join(RAW, src))
-        w, h = im.size
-        if cw > w or ch > h or x + cw > w or y + ch > h:
-            raise SystemExit("bad crop for %s: source is %dx%d" % (name, w, h))
-        crop = grade(im.crop((x, y, x + cw, y + ch)), look).resize(size, Image.LANCZOS)
-        out = os.path.join(OUT, name + ".jpg")
-        crop.save(out, quality=q, optimize=True, progressive=True)
-        log("OK %s %dx%d %d bytes" % (name, size[0], size[1], os.path.getsize(out)))
-    log("ALL DONE")
-except SystemExit:
-    raise
-except Exception:
-    log(traceback.format_exc())
-    sys.exit(1)
+download()
+for name, (src, cw, ch, x, y, size, look, q) in JOBS.items():
+    im = Image.open(os.path.join(RAW, src))
+    w, h = im.size
+    if cw > w or ch > h or x + cw > w or y + ch > h:
+        sys.exit("bad crop for %s: source is %dx%d" % (name, w, h))
+    crop = grade(im.crop((x, y, x + cw, y + ch)), look).resize(size, Image.LANCZOS)
+    out = os.path.join(OUT, name + ".jpg")
+    crop.save(out, quality=q, optimize=True, progressive=True)
+    print("OK", name, "%dx%d" % size, os.path.getsize(out), "bytes", flush=True)
