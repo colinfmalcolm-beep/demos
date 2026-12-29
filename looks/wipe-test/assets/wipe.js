@@ -1,6 +1,7 @@
 (function () {
   var el = document.getElementById('wipe');
   if (!el) return;
+  var frame = el.querySelector('.frame') || el;
 
   var pos = 50;
   var dragging = false;
@@ -23,14 +24,14 @@
   }
 
   function frac(clientX) {
-    var b = el.getBoundingClientRect();
+    var b = frame.getBoundingClientRect();
     return ((clientX - b.left) / b.width) * 100;
   }
 
   el.addEventListener('pointerdown', function (e) {
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     stopNudge();
-    var b = el.getBoundingClientRect();
+    var b = frame.getBoundingClientRect();
     var fromLine = Math.abs((e.clientX - b.left) - (pos / 100) * b.width);
     if (fromLine > 22) apply(frac(e.clientX));
     dragging = true;
@@ -75,7 +76,7 @@
     el.addEventListener('touchstart', function (e) {
       if (!e.touches.length) return;
       stopNudge();
-      var b = el.getBoundingClientRect();
+      var b = frame.getBoundingClientRect();
       var x = e.touches[0].clientX;
       var fromLine = Math.abs((x - b.left) - (pos / 100) * b.width);
       if (fromLine > 22) apply(((x - b.left) / b.width) * 100);
