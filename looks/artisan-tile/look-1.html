@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Artisan Tile | Tile set straight in Brantford, Ontario</title>
+<!--
+  ARTISAN TILE, LOOK 1: LIMESTONE GRID
+  Reference: Marvell Tile & Stone, https://marvellco.com.au/ (Awwwards Site of the Day, 7 May 2026, Humaan).
+  What is taken from it: a pale stone ground, a light-weight grotesque set very large with tight tracking,
+  a lot of empty space, and photos that sit as calm blocks instead of cards.
+  Ground: limestone #E8E5DF with a drawn tile-joint grid. Ink: #35311F. Accent: glaze green #2F5B4A, used only on the call button and the open dot.
+  Type: Hanken Grotesk 300 for display, 400/600 for text. Shape: square corners. No hairlines; joints are 2px grid lines.
+  One grade for every photo on this page: warm the whites toward #E8E5DF, lift shadows slightly (grade1 in src/tools/photos.py).
+  Facts: Google listing for ArtisanTile, 50 Allenby Ave, Brantford, checked 2026-12-29. See facts.md.
+-->
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk-300-normal.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{
+  --ground:#E8E5DF;
+  --surface:#F4F2ED;
+  --ink:#35311F;
+  --muted:#655F4F;
+  --accent:#2F5B4A;
+  --accent-light:#9CC9B1;
+  --joint:rgba(53,49,31,.09);
+  --pad:clamp(56px,8vw,120px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--ink);font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:18px;line-height:1.5;
+  background-color:var(--ground);
+  background-image:linear-gradient(var(--joint) 2px,transparent 2px),linear-gradient(90deg,var(--joint) 2px,transparent 2px);
+  background-size:112px 112px;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1320px,100% - 44px);margin-inline:auto}
+h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
+
+/* header: name, phone, rating and hours all sit on the first screen */
+.top{padding:14px 0 0}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.brand{order:1;flex:1 1 auto;display:inline-flex;align-items:center;min-height:48px;font-weight:700;font-size:17px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+.place{order:3;display:none;font-size:17px;color:var(--muted)}
+.tel{order:2;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;background:var(--accent);color:#fff;font-weight:600;font-size:18px;text-decoration:none;white-space:nowrap;letter-spacing:.01em}
+.tel:hover{background:var(--ink)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;padding:6px 0 0;font-size:16px;font-weight:600;letter-spacing:.01em}
+.rating{display:inline-flex;align-items:center;gap:8px;min-height:28px}
+.stars{display:inline-flex;gap:2px;color:var(--ink)}
+.stars svg{width:15px;height:15px;display:block}
+.hours{display:inline-flex;align-items:center;gap:8px;min-height:28px}
+.dot{width:10px;height:10px;background:var(--accent);display:inline-block}
+@media(min-width:820px){
+  .top{padding-top:20px}
+  .place{order:2;display:block;flex:1 1 auto}
+  .brand{flex:0 0 auto}
+  .tel{order:3;padding:0 24px}
+}
+
+/* hero */
+.hero{padding:clamp(24px,4vw,48px) 0 var(--pad)}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:28px}
+.kicker{font-size:16px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+h1{font-weight:300;font-size:clamp(50px,8.5vw,146px);line-height:.95;letter-spacing:-.04em;text-wrap:balance}
+h1 em{font-style:normal;display:block;color:var(--accent)}
+.lead{margin-top:26px;max-width:44ch;font-size:clamp(19px,1.5vw,22px);line-height:1.45;color:var(--ink)}
+.hero-fig{margin-top:6px}
+.hero-fig img{width:100%;height:auto}
+@media(min-width:900px){
+  .hero-grid{grid-template-columns:7fr 5fr;gap:clamp(32px,4.5vw,72px);align-items:start}
+  .hero-copy{padding-top:clamp(10px,3vw,44px)}
+  .hero-fig{margin-top:0}
+}
+
+/* section heading */
+.sec-head{display:grid;grid-template-columns:1fr;gap:10px 40px;margin-bottom:clamp(24px,3vw,40px)}
+.sec-head h2{font-weight:300;font-size:clamp(36px,5vw,76px);line-height:1;letter-spacing:-.03em}
+.sec-head p{max-width:44ch;color:var(--muted);font-size:18px}
+@media(min-width:860px){.sec-head{grid-template-columns:1.1fr .9fr;align-items:end}}
+
+/* services */
+.services{padding:0 0 var(--pad)}
+.svc{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.svc li{display:grid;grid-template-columns:52px 1fr;gap:0 16px;align-items:baseline;padding:26px 0 28px;border-bottom:2px solid rgba(53,49,31,.22)}
+.svc .num{grid-row:1 / span 2}
+.svc h3,.svc p{grid-column:2}
+.svc .num{font-weight:300;font-size:22px;color:var(--muted);letter-spacing:.02em}
+.svc h3{font-weight:600;font-size:clamp(24px,2.6vw,36px);line-height:1.1;letter-spacing:-.015em}
+.svc p{margin-top:8px;max-width:56ch;color:var(--muted);font-size:18px}
+@media(min-width:820px){
+  .svc li{grid-template-columns:90px 1.05fr 1fr;gap:0 32px;padding:32px 0 34px}
+  .svc .num{grid-row:auto}
+  .svc p{grid-column:3;margin-top:4px}
+  .svc h3{grid-column:2}
+}
+
+/* statement with tall photo */
+.statement{padding:0 0 var(--pad)}
+.st-grid{display:grid;grid-template-columns:1fr;gap:32px}
+.st-fig img{width:100%;height:auto}
+.quote{margin-top:22px;padding-left:22px;border-left:5px solid var(--accent);font-size:clamp(21px,2vw,28px);line-height:1.35;font-weight:400;letter-spacing:-.01em;max-width:34ch}
+.quote cite{display:block;margin-top:14px;font-style:normal;font-size:16px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.st-copy h2{font-weight:300;font-size:clamp(34px,4.6vw,68px);line-height:1;letter-spacing:-.03em;margin-bottom:22px}
+.st-copy p{max-width:50ch;color:var(--muted);margin-bottom:16px}
+.st-copy p strong{color:var(--ink);font-weight:600}
+@media(min-width:900px){
+  .st-grid{grid-template-columns:5fr 7fr;gap:clamp(36px,5vw,84px);align-items:start}
+  .st-fig{max-width:520px;justify-self:end;width:100%}
+  .st-copy{padding-top:clamp(20px,5vw,80px)}
+}
+
+/* rooms: one wide shot and two tall ones, offset, no captions */
+.rooms{padding:0 0 var(--pad)}
+.rooms-grid{display:grid;grid-template-columns:1fr;gap:22px}
+.rooms-grid figure img{width:100%;height:auto}
+@media(min-width:820px){
+  .rooms-grid{grid-template-columns:1.25fr .9fr .9fr;gap:clamp(18px,2.4vw,36px);align-items:start}
+  .rooms-grid .rb{margin-top:clamp(40px,7vw,110px)}
+}
+
+/* reviews */
+.reviews{padding:0 0 var(--pad)}
+.score{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;margin-bottom:clamp(22px,3vw,36px)}
+.score b{font-weight:300;font-size:clamp(72px,10vw,132px);line-height:.85;letter-spacing:-.04em}
+.score span{font-size:clamp(18px,1.6vw,22px);font-weight:600}
+.score .stars svg{width:20px;height:20px}
+.quotes{display:grid;grid-template-columns:1fr;gap:0}
+.quotes figure{padding:26px 0 28px;border-top:2px solid rgba(53,49,31,.22)}
+.quotes blockquote{font-size:clamp(20px,1.9vw,26px);line-height:1.38;letter-spacing:-.01em;max-width:40ch}
+.quotes figcaption{margin-top:14px;font-size:16px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+@media(min-width:860px){
+  .quotes{grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px)}
+  .quotes figure{border-top:3px solid var(--ink);padding-top:24px}
+}
+
+/* contact */
+.contact{background:var(--ink);color:var(--ground);margin-top:8px}
+.contact .wrap{display:grid;grid-template-columns:1fr;gap:32px;padding:var(--pad) 0}
+.contact h2{font-weight:300;font-size:clamp(34px,4.4vw,64px);line-height:1.02;letter-spacing:-.03em;color:#fff;margin-bottom:18px}
+.big{display:inline-flex;align-items:center;min-height:60px;font-weight:300;font-size:clamp(38px,5.6vw,80px);line-height:1;letter-spacing:-.03em;color:var(--accent-light);text-decoration:none;border-bottom:4px solid var(--accent-light);padding-bottom:6px}
+.big:hover{color:#fff;border-color:#fff}
+.contact dl{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;font-size:18px;line-height:1.45;align-content:start}
+.contact dt{font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-light);padding-top:3px}
+.contact dd{color:#F1EEE8}
+.foot{border-top:2px solid rgba(232,229,223,.22);background:var(--ink);color:var(--ground)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding:18px 0 28px;font-size:16px;color:#CFCBBE}
+@media(min-width:900px){
+  .contact .wrap{grid-template-columns:7fr 5fr;gap:clamp(36px,5vw,80px);align-items:end}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">Artisan Tile</a>
+    <p class="place">Brantford, Ontario</p>
+    <a class="tel" href="tel:+16475295181">(647) 529-5181</a>
+  </div>
+  <div class="wrap meta">
+    <span class="rating">
+      <span class="stars" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.5 5.4 5.9.7-4.4 4.1 1.2 5.8L10 14.8 4.8 17.6 6 11.8 1.6 7.7l5.9-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.5 5.4 5.9.7-4.4 4.1 1.2 5.8L10 14.8 4.8 17.6 6 11.8 1.6 7.7l5.9-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.5 5.4 5.9.7-4.4 4.1 1.2 5.8L10 14.8 4.8 17.6 6 11.8 1.6 7.7l5.9-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.5 5.4 5.9.7-4.4 4.1 1.2 5.8L10 14.8 4.8 17.6 6 11.8 1.6 7.7l5.9-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.5 5.4 5.9.7-4.4 4.1 1.2 5.8L10 14.8 4.8 17.6 6 11.8 1.6 7.7l5.9-.7z"/></svg></span>
+      <span>5.0 from 43 Google reviews</span>
+    </span>
+    <span class="hours"><i class="dot" aria-hidden="true"></i>Open 24 hours, every day</span>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Tile installation and bathroom renovation</p>
+        <h1 id="h1-title">Tile set straight, in Brantford.</h1>
+        <p class="lead">Bathroom renovations, tiled showers and kitchen backsplashes, set by hand and finished with care. Tell us about your room and get a clear quote.</p>
+      </div>
+      <figure class="hero-fig">
+        <img src="assets/img/l1-hero.jpg" width="1500" height="1956" alt="Walk-in shower tiled in white marble-look tile with a wood-look tile wall, a recessed shelf and a linear drain." fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="svc-title">What we set</h2>
+        <p>Tile work for houses around Brantford, from one kitchen backsplash to a whole bathroom.</p>
+      </div>
+      <ol class="svc">
+        <li>
+          <span class="num" aria-hidden="true">01</span>
+          <h3>Bathroom renovations</h3>
+          <p>Tile for full bathroom renovations, from the first quote to the last grout line.</p>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">02</span>
+          <h3>Tiled showers</h3>
+          <p>Shower walls and shower floors with proper waterproofing, niches, benches, mosaic floors and glass shower doors.</p>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">03</span>
+          <h3>Kitchen backsplashes</h3>
+          <p>Tile set to the cabinet line, with clean cuts around outlets, counters and window trim.</p>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">04</span>
+          <h3>Tile floors</h3>
+          <p>Bathroom, ensuite and kitchen floors, laid out and set level from the first row.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="statement" aria-labelledby="st-title">
+    <div class="wrap st-grid">
+      <figure class="st-fig">
+        <img src="assets/img/l1-setting.jpg" width="1000" height="1585" alt="A tiler spreading thin-set and setting mosaic tile mat with a notched trowel and levelling clips." loading="lazy">
+      </figure>
+      <div class="st-copy">
+        <h2 id="st-title">The detail is the work.</h2>
+        <p><strong>Artisan Tile is a tile installation and bathroom renovation contractor.</strong> The jobs are small enough for the owner to be on site, and the finish is checked up close: drain openings, cuts, edges and grout.</p>
+        <blockquote class="quote">
+          &ldquo;Precision is in the details. From carefully shaping and polishing exposed drain openings to achieving clean, precise cuts and finishes, every step matters.&rdquo;
+          <cite>Artisan Tile, from the owner</cite>
+        </blockquote>
+        <p style="margin-top:22px">Open 24 hours, every day. Call and leave the room, the tile you have in mind and your address in Brantford.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rooms" aria-label="Recent tile work">
+    <div class="wrap rooms-grid">
+      <figure>
+        <img src="assets/img/l1-splash.jpg" width="1400" height="982" alt="Kitchen backsplash in cream stacked tile under warm under-cabinet lighting, with white cabinets and a wood counter." loading="lazy">
+      </figure>
+      <figure class="rb">
+        <img src="assets/img/l1-shower.jpg" width="1300" height="1637" alt="Shower in cream linear tile with a pebble mosaic floor and a small hex tile bathroom floor beside it." loading="lazy">
+      </figure>
+      <figure>
+        <img src="assets/img/l1-green.jpg" width="1100" height="1434" alt="Shower with a green-grey stacked tile accent wall, white tile surround and a curtain rod." loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="rev-title">What customers say</h2>
+        <p>Reviews left on the Artisan Tile Google listing.</p>
+      </div>
+      <div class="score">
+        <b>5.0</b>
+        <span class="stars" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.5 5.4 5.9.7-4.4 4.1 1.2 5.8L10 14.8 4.8 17.6 6 11.8 1.6 7.7l5.9-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.5 5.4 5.9.7-4.4 4.1 1.2 5.8L10 14.8 4.8 17.6 6 11.8 1.6 7.7l5.9-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.5 5.4 5.9.7-4.4 4.1 1.2 5.8L10 14.8 4.8 17.6 6 11.8 1.6 7.7l5.9-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.5 5.4 5.9.7-4.4 4.1 1.2 5.8L10 14.8 4.8 17.6 6 11.8 1.6 7.7l5.9-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.6l2.5 5.4 5.9.7-4.4 4.1 1.2 5.8L10 14.8 4.8 17.6 6 11.8 1.6 7.7l5.9-.7z"/></svg></span>
+        <span>from 43 Google reviews</span>
+      </div>
+      <div class="quotes">
+        <figure>
+          <blockquote>&ldquo;Artisan Tile did an amazing job on our bathroom renovation. The tile work came out beautiful, everything was clean and precise, and you can tell they take pride in their work.&rdquo;</blockquote>
+          <figcaption>Adam Yablonovsky, Google review</figcaption>
+        </figure>
+        <figure>
+          <blockquote>&ldquo;The workmanship was excellent, everything was done with attention to detail, and the finished result turned out better than expected.&rdquo;</blockquote>
+          <figcaption>David Yablonovsky, Google review</figcaption>
+        </figure>
+        <figure>
+          <blockquote>&ldquo;They were prompt, punctual, polite, and work quickly. The outcome is fantastic. We recommend them very highly without any hesitation.&rdquo;</blockquote>
+          <figcaption>Eric Irvine, Google review</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div>
+      <h2 id="contact-title">Call Artisan Tile</h2>
+      <a class="big" href="tel:+16475295181">(647) 529-5181</a>
+    </div>
+    <dl>
+      <dt>Where</dt><dd>50 Allenby Ave<br>Brantford, ON N3S 1R2</dd>
+      <dt>Hours</dt><dd>Open 24 hours, every day</dd>
+      <dt>Work</dt><dd>Tile installation and bathroom renovation</dd>
+    </dl>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Artisan Tile, Brantford, Ontario</span>
+    <span>Phone (647) 529-5181</span>
+  </div>
+</footer>
+
+</body>
+</html>
