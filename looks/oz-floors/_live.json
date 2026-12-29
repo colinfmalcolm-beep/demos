@@ -5,10 +5,6 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "schibsted-grotesk-700-normal.woff2",
-    "status": 200
-   },
-   {
     "file": "public-sans-400-normal.woff2",
     "status": 200
    },
@@ -18,6 +14,10 @@
    },
    {
     "file": "public-sans-600-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "schibsted-grotesk-700-normal.woff2",
     "status": 200
    }
   ],
@@ -151,7 +151,7 @@
     "left": 124
    },
    "hours": {
-    "txt": "Open Mon to Fri 9 am to 6 pm, Sat 10 am to 5 pm. C",
+    "txt": "Open Mon to Fri 9 am to 6 pm, Sat 10 am to 5 pm. C",
     "top": 487,
     "bottom": 511,
     "left": 124
@@ -170,11 +170,11 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "schibsted-grotesk-700-normal.woff2",
+    "file": "schibsted-grotesk-500-normal.woff2",
     "status": 200
    },
    {
-    "file": "schibsted-grotesk-500-normal.woff2",
+    "file": "public-sans-400-normal.woff2",
     "status": 200
    },
    {
@@ -182,7 +182,7 @@
     "status": 200
    },
    {
-    "file": "public-sans-400-normal.woff2",
+    "file": "schibsted-grotesk-700-normal.woff2",
     "status": 200
    }
   ],
@@ -246,13 +246,13 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 4063,
-    "bottom": 4119
+    "top": 4089,
+    "bottom": 4145
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4507,
-    "bottom": 4551
+    "top": 4533,
+    "bottom": 4577
    }
   ],
   "ctas": [
@@ -261,7 +261,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4814,
+  "totalH": 4840,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -297,7 +297,7 @@
     "left": 20
    },
    "hours": {
-    "txt": "Open Mon to Fri 9 am to 6 pm, Sat 10 am to 5 pm. C",
+    "txt": "Open Mon to Fri 9 am to 6 pm, Sat 10 am to 5 pm. C",
     "top": 418,
     "bottom": 466,
     "left": 20
