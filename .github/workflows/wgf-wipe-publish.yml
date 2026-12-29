@@ -1,0 +1,57 @@
+name: Publish wipe slider test
+
+on:
+  push:
+    paths:
+      - .github/workflows/wgf-wipe-publish.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download the wipe-test zip
+        shell: bash
+        run: |
+          set -euo pipefail
+          page="https://tmpfiles.org/weAOEntHWP4s/wipe-test.zip"
+          ok=0
+          for i in 1 2 3 4 5 6; do
+            href=$(curl -fsSL -A "Mozilla/5.0" "$page" | grep -oE 'https://tmpfiles\.org/dl/[^"]+' | head -1 || true)
+            if [ -n "$href" ] && curl -fsSL -A "Mozilla/5.0" "$href" -o /tmp/wipe-test.zip; then ok=1; break; fi
+            sleep 10
+          done
+          test "$ok" = 1
+          echo "45b3bc742552feb3c700da9269dd7cf768182a085d331aab076d07ab87687b0a  /tmp/wipe-test.zip" | sha256sum -c -
+
+      - name: Put the page in looks/wipe-test
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf looks/wipe-test
+          unzip -q /tmp/wipe-test.zip -d looks
+          cd looks/wipe-test
+          cat <<'SUMS' | sha256sum -c -
+          73b2504644f7e22320873edf89dd2aa6a7c147742fe82a69a18e30c962e64625  ./index.html
+          f7068b527c9e0d4f912358b0f8a8e5ccac0246a3e4a19fa7d2fcefabd6d7171f  ./assets/wipe.js
+          0f8fc13e3018d4f2c5865dc003e4ef1434f4324c3395bcf368385bc033330b16  ./assets/stairs-before.jpg
+          4c316fd61549a23258a83fa49e3196969fc8c5584d7086f8a6018dff9a68dfff  ./assets/stairs-after.jpg
+          SUMS
+
+      - name: Commit the wipe slider test page
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/wipe-test
+          git commit -m "Add wipe slider test page"
+          git push origin HEAD:main
