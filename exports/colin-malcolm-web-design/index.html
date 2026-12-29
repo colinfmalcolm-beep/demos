@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Colin Malcolm Web Design | Websites for Guelph trades and shops</title>
-<meta name="description" content="Websites for Guelph trades and shops. One-page sites built by hand by Colin Malcolm, from $500 flat. Call or text (519) 362-7934.">
+<meta name="description" content="Websites for Guelph trades and shops. One-page sites built by hand by Colin Malcolm, for $500 flat. Call or text (519) 362-7934.">
 <meta name="theme-color" content="#D2202B">
-<link rel="preload" href="../assets/fonts/archivo-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/newsreader-400-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/archivo-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/archivo-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/newsreader-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/archivo-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 <style>
-@font-face{font-family:'Archivo';src:url('../assets/fonts/archivo-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Archivo';src:url('../assets/fonts/archivo-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'Archivo';src:url('../assets/fonts/archivo-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'Archivo';src:url('../assets/fonts/archivo-700-normal.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'Newsreader';src:url('../assets/fonts/newsreader-400-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:'IBM Plex Mono';src:url('../assets/fonts/ibm-plex-mono-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Archivo';src:url('./assets/fonts/archivo-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Archivo';src:url('./assets/fonts/archivo-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Archivo';src:url('./assets/fonts/archivo-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Archivo';src:url('./assets/fonts/archivo-700-normal.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Newsreader';src:url('./assets/fonts/newsreader-400-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url('./assets/fonts/ibm-plex-mono-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
 :root{
   --red:#D2202B; --red-dark:#A6131D; --ink:#111110; --mute:#6B665E; --paper:#FFFFFF; --wash:#F2EFE9; --border:2px solid #111110;
 }
@@ -49,7 +49,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .topbar .call-btn .long{display:none}
 
 /* hero */
-.hero{padding:14px 0 40px}
+.hero{padding:12px 0 40px}
 .eyebrow{color:var(--red);margin-bottom:10px}
 .eyebrow span{display:block}
 .hero-hl{margin:0;color:var(--red);font-weight:600;font-size:56px;line-height:0.93;letter-spacing:-0.038em}
@@ -59,11 +59,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .hl-ul{display:block;width:100%;max-width:7.6em;height:0.19em;margin-top:0.01em}
 .hl-ul svg{display:block;width:100%;height:100%;overflow:visible}
 .hl-ul path{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;vector-effect:non-scaling-stroke}
-.hero-lead{margin-top:14px;font-size:17px;line-height:1.42;max-width:30em}
+.hero-lead{margin-top:12px;font-size:17px;line-height:1.42;max-width:30em}
 .hero-lead strong{font-weight:600}
 .hero-lead .dim{color:var(--mute)}
 .hero-about{margin-top:12px;font-size:17px;line-height:1.45;color:var(--mute);max-width:34em}
-.hero-cta{margin-top:18px;display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.hero-cta{margin-top:12px;display:flex;flex-direction:column;align-items:stretch;gap:8px}
 .hero-cta .call-btn{height:60px;font-size:19px;padding:0 20px;gap:10px}
 .hero-cta .call-btn svg{width:20px;height:20px}
 .cta-note{color:var(--red)}
@@ -162,7 +162,7 @@ section{padding:46px 0}
   .topbar-in{height:88px;gap:24px}
   .brand{flex-direction:row;gap:8px;font-size:19px;align-items:baseline}
   .nav{display:flex;gap:30px;margin-left:auto}
-  .nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500;font-size:17px;color:var(--ink);position:relative}
+  .nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 4px;text-decoration:none;font-weight:500;font-size:17px;color:var(--ink);position:relative}
   .nav a:hover{color:var(--red)}
   .topbar .call-btn{height:52px;padding:0 24px;font-size:18px;gap:10px}
   .topbar .call-btn .long{display:inline}
@@ -216,14 +216,21 @@ section{padding:46px 0}
   .price-foot{font-size:20px;margin-top:30px;padding-top:20px}
   .final{padding:96px 0 88px;margin-top:24px}
   .final-label{margin-bottom:20px}
-  .final-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,0.85fr);column-gap:80px;align-items:end}
-  .final-h{font-size:clamp(60px,6.4vw,96px)}
+  .final-h{font-size:clamp(56px,6vw,72px)}
   .final-about{font-size:20px;margin-top:24px}
-  .final-cta{margin-top:0;align-items:flex-start;gap:14px}
+  .final-cta{align-items:flex-start;gap:14px}
   .btn-inv{height:86px;font-size:26px;padding:0 34px;align-self:stretch;text-align:center;gap:12px}
   .btn-inv svg{width:24px;height:24px}
   .foot{padding:28px 0 40px}
   .foot-in{flex-direction:row;align-items:baseline;justify-content:space-between;gap:24px;font-size:17px}
+}
+@media (min-width:760px) and (max-width:999px){
+  .nav{gap:14px}
+}
+@media (min-width:1100px){
+  .final-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,0.75fr);column-gap:80px;align-items:end}
+  .final-h{font-size:clamp(44px,4.8vw,70px)}
+  .final-cta{margin-top:0}
 }
 </style>
 </head>
@@ -299,8 +306,8 @@ section{padding:46px 0}
         <div class="chrome" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mono url">t-and-t-nail-salon-demo-r48rkw.freebuff.site</span></div>
         <div class="screen">
           <picture>
-            <source media="(max-width: 759px)" srcset="../assets/img-neu/tt-390.webp">
-            <img src="../assets/img-neu/tt-1440.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the T and T Nail Salon demo site, with a black, pink and cream design, the shop name and a call button.">
+            <source media="(max-width: 759px)" srcset="./assets/img-neu/tt-390-v2.webp">
+            <img src="./assets/img-neu/tt-1440-v2.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the T and T Nail Salon demo site, with a black, pink and cream design, the shop name, phone number and opening hours.">
           </picture>
         </div>
       </div>
@@ -311,7 +318,7 @@ section{padding:46px 0}
         <div class="demo-id"><span class="mono demo-num">02</span><h3 class="demo-title">Cravable <span class="serif">Arrangements</span></h3></div>
         <div class="demo-meta">
           <p class="mono demo-cat">Gift shop, Guelph</p>
-          <p class="demo-desc">Chocolate bouquets, candy boxes and edible gift baskets, with shop hours and a call button.</p>
+          <p class="demo-desc">Chocolate bouquets, explosion boxes and edible gift baskets, with shop hours and a call button.</p>
           <a class="demo-link" href="https://cravable-arrangements-demo-rphydu.freebuff.site" target="_blank" rel="noopener">Open the live demo <span aria-hidden="true">&#8599;</span></a>
         </div>
       </div>
@@ -319,8 +326,8 @@ section{padding:46px 0}
         <div class="chrome" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mono url">cravable-arrangements-demo-rphydu.freebuff.site</span></div>
         <div class="screen">
           <picture>
-            <source media="(max-width: 759px)" srcset="../assets/img-neu/cravable-390.webp">
-            <img src="../assets/img-neu/cravable-1440.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the Cravable Arrangements demo site, with a bold black and red headline and a photo of a chocolate bouquet.">
+            <source media="(max-width: 759px)" srcset="./assets/img-neu/cravable-390-v2.webp">
+            <img src="./assets/img-neu/cravable-1440-v2.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the Cravable Arrangements demo site, with a bold black and red headline and a photo of a chocolate bouquet.">
           </picture>
         </div>
       </div>
@@ -339,8 +346,8 @@ section{padding:46px 0}
         <div class="chrome" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mono url">colinfmalcolm-beep.github.io/demos/exports/sonas-beauty</span></div>
         <div class="screen">
           <picture>
-            <source media="(max-width: 759px)" srcset="../assets/img-neu/sonas-390.webp">
-            <img src="../assets/img-neu/sonas-1440.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the Sona's Beauty demo site, with a soft pink ground, a serif headline and a photo of styled hair.">
+            <source media="(max-width: 759px)" srcset="./assets/img-neu/sonas-390-v2.webp">
+            <img src="./assets/img-neu/sonas-1440-v2.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the Sona's Beauty demo site, with a soft pink ground, a serif headline and a photo of styled hair.">
           </picture>
         </div>
       </div>
@@ -359,8 +366,8 @@ section{padding:46px 0}
         <div class="chrome" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mono url">complete-elite-flooring-demo-3a88bg.freebuff.site</span></div>
         <div class="screen">
           <picture>
-            <source media="(max-width: 759px)" srcset="../assets/img-neu/elite-390.webp">
-            <img src="../assets/img-neu/elite-1440.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the Complete Elite Flooring demo site, with a full-width photo of herringbone hardwood and the headline laid by Jesse.">
+            <source media="(max-width: 759px)" srcset="./assets/img-neu/elite-390-v2.webp">
+            <img src="./assets/img-neu/elite-1440-v2.webp" width="1440" height="2600" loading="lazy" decoding="async" alt="Top of the Complete Elite Flooring demo site, with a full-width photo of herringbone hardwood and the headline Hardwood, tile and vinyl.">
           </picture>
         </div>
       </div>
@@ -416,13 +423,13 @@ section{padding:46px 0}
   <div class="wrap">
     <div class="sec-head">
       <p class="mono sec-label"><span class="mark" aria-hidden="true"></span>Price</p>
-      <h2 class="sec-title">From $500,<span class="serif">flat.</span></h2>
+      <h2 class="sec-title">$500<span class="serif">flat.</span></h2>
       <p class="sec-note">One page, one price, agreed before I start. No hourly billing and no surprises at the end.</p>
     </div>
     <div class="price-grid">
       <div class="price-block">
         <span class="price-num">$500</span>
-        <span class="price-t">Flat, for your first site.</span>
+        <span class="price-t">Flat for your first site.</span>
         <span class="price-d">The full page, written, designed and built by hand, then put online for you.</span>
       </div>
       <div class="price-block">
