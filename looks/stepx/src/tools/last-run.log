@@ -1,0 +1,13 @@
+ffmpeg: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
+GET p2.jpg 621326 bytes via Mozilla/5.0 (Windows NT  =s0
+GET p4.jpg 929134 bytes via Mozilla/5.0 (Windows NT  =s0
+GET p5.jpg 2461672 bytes via Mozilla/5.0 (Windows NT  =s0
+GET p6.jpg 718411 bytes via Mozilla/5.0 (Windows NT  =s0
+GET p9.jpg 265333 bytes via Mozilla/5.0 (Windows NT  =s0
+ffmpeg failed for l1-hero: argument)
+[vf#0:0 @ 0x5556849e1c00] Terminating thread with return code -22 (Invalid argument)
+[vost#0:0/mjpeg @ 0x5556849e8b00] [enc:mjpeg @ 0x5556849e9180] Could not open encoder before EOF
+[vost#0:0/mjpeg @ 0x5556849e8b00] Task finished with error code: -22 (Invalid argument)
+[vost#0:0/mjpeg @ 0x5556849e8b00] Terminating thread with return code -22 (Invalid argument)
+[out#0/image2 @ 0x5556849e8780] Nothing was written into output file, because at least one of its streams received no packets.
+
