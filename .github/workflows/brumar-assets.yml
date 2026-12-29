@@ -1,0 +1,89 @@
+name: brumar-assets
+on:
+  push:
+    paths:
+      - '.github/workflows/brumar-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Pillow
+        run: pip install pillow
+      - name: Build photos and fonts for looks/brumar-flooring
+        run: |
+          python - <<'PY'
+          import io, os, re, urllib.request
+          from PIL import Image
+
+          OUT_IMG = 'looks/brumar-flooring/assets/img'
+          OUT_FONT = 'looks/brumar-flooring/assets/fonts'
+          os.makedirs(OUT_IMG, exist_ok=True)
+          os.makedirs(OUT_FONT, exist_ok=True)
+
+          UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+          LH = 'https://lh3.googleusercontent.com/gps-cs-s/'
+
+          # Google listing photos for Brumar Construction (place id ChIJ-8MPfjdlLIgRHW-UF9pUOt0), fetched at original size.
+          # name: (photo id, crop box in original px or None, target width)
+          photos = {
+              'patterned-floor-bath.jpg': ('ALf8eb4xfVsqFeN3u4vjNk2UI5NJGxYnUfV0T6RGPg8UhfEtVKfD7v-SEImkMEAjV8WYh9OV3LCJTFYaZvEBFD5l--Nk1Tn37O5aS9CPp9g7ToNFbCL_t4GZY9xZv2CPMia_5yhvCTrhYTYH0slP', None, 1200),
+              'marble-floor-bath.jpg': ('ALf8eb7mmv30z5gYunjGpnjKpt1BGI5UKfeXgmv2PdHxCgIXG8s92U2j0wbWIHj2uxqdQl9aSB78PKclC2DGMPA4I38551UPOcJTD94ML-RlWgDUOsceuecpKSNqDHMa3UhwGVO8UOmDA4Z1i5hK', (0, 0, 4000, 1790), 1600),
+              'hex-floor-shower.jpg': ('ALf8eb6P-cFbyRdAzygd5deoYo1e5kuODZTJ-MYRKbUbDTx7q4zOSaQ70CH9IRSD_mUc_EZQVgHGW7dfKmBY1axAE0X5QZRLsw_EtGUyWxq_TXGpQIEZjbsWzU_Bow_375dDvynvkX_zETXJxW4Q', (0, 0, 2120, 3300), 1000),
+              'white-hex-bath.jpg': ('ALf8eb5eIY2tf-vo5TQ2_fep0PHrTQ5ZURNh94zXxkhcD4oB3OdFzuvAcYF7rnDZr8aYucahLVkxP_TksF3svbLkGxh4V3sTjynEIJl-2FBVbb_rmZNR-MSFqYb6fHTgPSz_RAfCP6Zx7g', None, 800),
+              'marble-shower.jpg': ('ALf8eb6qR0b_MR0l8fZfYIO2l09Gl1XvDO_wiszlPXwyDhOZZyLM8USd0dRNqJNiJBMLEs33mwo5_Y9bWae773pQ-Y_iykW_o4z8Fdu34V5NgafffkLwZeGH2ihPBo8HxGCqTa1GtWxg8tXjMEQ', (0, 240, 3000, 4000), 1000),
+          }
+          for name, (pid, crop, width) in photos.items():
+              req = urllib.request.Request(LH + pid + '=s0-rj', headers={'User-Agent': UA, 'Referer': 'https://www.google.com/maps/'})
+              im = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=60).read())).convert('RGB')
+              if crop:
+                  im = im.crop(crop)
+              h = round(im.height * width / im.width)
+              if im.width > width:
+                  im = im.resize((width, h), Image.LANCZOS)
+              out = os.path.join(OUT_IMG, name)
+              im.save(out, 'JPEG', quality=86, optimize=True, progressive=True)
+              print(name, im.size, os.path.getsize(out))
+
+          families = [
+              ('Anton', 'Anton'),
+              ('Public+Sans:wght@400;600;700', 'Public Sans'),
+              ('Syne:wght@700;800', 'Syne'),
+              ('Big+Shoulders+Display:wght@700;800', 'Big Shoulders Display'),
+              ('Karla:wght@400;600;700', 'Karla'),
+              ('Work+Sans:wght@400;500;600', 'Work Sans'),
+              ('Bodoni+Moda:opsz,wght@6..96,500;6..96,700', 'Bodoni Moda'),
+              ('Libre+Franklin:wght@400;600;700', 'Libre Franklin'),
+              ('Archivo+Black', 'Archivo Black'),
+              ('Schibsted+Grotesk:wght@400;500;600;700', 'Schibsted Grotesk'),
+          ]
+          for query, fam in families:
+              css_url = 'https://fonts.googleapis.com/css2?family=' + query + '&display=swap'
+              css = urllib.request.urlopen(urllib.request.Request(css_url, headers={'User-Agent': UA}), timeout=60).read().decode()
+              blocks = re.findall(r'/\* ([\w-]+) \*/\s*@font-face\s*\{(.*?)\}', css, re.S)
+              for subset, body in blocks:
+                  if subset != 'latin':
+                      continue
+                  w = re.search(r'font-weight:\s*([^;]+);', body).group(1).strip()
+                  style = re.search(r'font-style:\s*([^;]+);', body).group(1).strip()
+                  u = re.search(r'url\((https://[^)]+)\)', body).group(1)
+                  fn = '%s-%s-%s.woff2' % (fam.lower().replace(' ', '-'), w.lower().replace(' ', '-'), style)
+                  data = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=60).read()
+                  open(os.path.join(OUT_FONT, fn), 'wb').write(data)
+                  print('font', fn, len(data))
+          PY
+      - name: Commit assets and remove this workflow
+        run: |
+          git config user.name 'brumar-bot'
+          git config user.email 'brumar-bot@users.noreply.github.com'
+          git add -f looks/brumar-flooring/assets
+          git rm -q .github/workflows/brumar-assets.yml
+          git commit -m 'Add BRUMAR look assets: listing photos and self-hosted fonts'
+          git push
