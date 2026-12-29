@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>STEPX EPOXY | Epoxy floors for garages, shops and showrooms in Brampton</title>
+<!--
+  STEPX EPOXY, LOOK 2: SIGNAL YELLOW
+  Reference: Impero, https://www.weareimpero.com/ (Awwwards Site of the Day level).
+  What is taken: one flat high-visibility colour field, a very heavy condensed uppercase headline,
+  and a photo band cut on a slant with small tracked caps above it.
+  Ground: acid high-vis yellow #E6F222 (site-marker colour). Ink #0B0C08. Muted on acid #24270A.
+  Black blocks #0B0C08 with acid or off-white text. Action rule: every button is a black block on acid
+  or an acid block on black. No other colour.
+  Type: Anton 400 uppercase for display, Space Mono 400/700 for text. Square corners, no rules.
+  Photos: p9 red and black metallic floor (l2-hero), p2 black and white swirl (l2-swirl), p4 brick porch and step (l2-porch).
+  One grade g2 per page.
+  Facts: Google listing for STEPX EPOXY, 32 Fulmer Rd, Brampton, read 2026-12-29. See facts.md.
+-->
+<style>
+@font-face{font-family:"Anton";src:url("assets/fonts/anton-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Mono";src:url("assets/fonts/space-mono-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Mono";src:url("assets/fonts/space-mono-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{
+  --acid:#E6F222; --ink:#0B0C08; --ink-soft:#24270A; --paper:#F3F5E2; --paper-muted:#A9AD8C;
+  --shell:1320px; --pad:clamp(20px,4.2vw,56px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--acid);color:var(--ink);font-family:"Space Mono",monospace;font-size:17px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.on-dark :focus-visible{outline-color:var(--acid)}
+h1,h2,h3,p,figure,blockquote,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+.wrap{width:min(100% - 2 * var(--pad),var(--shell));margin-inline:auto}
+.mono{font-family:"Space Mono",monospace;font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;line-height:1.4}
+.display{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;line-height:.9;letter-spacing:.005em}
+/* top bar */
+.top{padding:12px 0 10px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-family:"Anton",sans-serif;font-size:26px;letter-spacing:.02em;line-height:1;display:inline-flex;align-items:center;min-height:46px;text-transform:uppercase}
+.logo small{font-family:"Space Mono",monospace;font-weight:400;font-size:15px;letter-spacing:.04em;display:none;margin-left:16px;text-transform:none}
+.tel{display:inline-flex;align-items:center;min-height:46px;padding:0 16px;background:var(--ink);color:var(--acid);font-family:"Space Mono",monospace;font-weight:700;font-size:16px;letter-spacing:.02em;white-space:nowrap}
+.tel:hover{background:var(--paper);color:var(--ink)}
+/* hero */
+.hero{padding:clamp(14px,3vw,40px) 0 0}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:20px}
+.hero h1{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(46px,9.3vw,148px);line-height:.88;letter-spacing:.004em;text-transform:uppercase;text-wrap:balance}
+.hero-side{display:flex;flex-wrap:wrap;align-items:flex-end;gap:18px 28px}
+.hero-side .facts p{font-size:17px;line-height:1.45;max-width:26em;font-weight:700}
+.hero-side .facts span{display:block;font-weight:400;color:var(--ink-soft)}
+.rate{display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+.rate b{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(46px,4.4vw,66px);line-height:.84}
+.rate span{font-size:16px;font-weight:700;line-height:1.25;max-width:8em;display:inline-block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;background:var(--ink);color:var(--acid);font-family:"Space Mono",monospace;font-weight:700;font-size:18px;letter-spacing:.02em;white-space:nowrap}
+.btn:hover{background:var(--paper);color:var(--ink)}
+/* ticker */
+.ticker{width:100vw;margin-left:calc(50% - 50vw);margin-top:clamp(22px,3.4vw,44px);background:var(--ink);color:var(--acid);overflow:hidden;transform:skewY(-2.2deg)}
+.ticker .row{display:flex;gap:34px;white-space:nowrap;padding:12px 0;font-family:"Anton",sans-serif;font-size:clamp(17px,1.7vw,24px);letter-spacing:.04em;text-transform:uppercase;line-height:1.1}
+.ticker .row span i{font-style:normal;color:var(--paper);margin-right:34px}
+/* slanted photo */
+.slant{width:100vw;margin-left:calc(50% - 50vw);overflow:hidden;margin-top:-2px;background:var(--acid)}
+.slant img{width:100%;height:clamp(240px,46vw,620px);object-fit:cover;object-position:center 55%;transform:skewY(-2.2deg);transform-origin:center}
+/* dark section */
+.dark{background:var(--ink);color:var(--paper)}
+.dark .wrap{width:min(100% - 2 * var(--pad),var(--shell));margin-inline:auto}
+.sys{padding:clamp(46px,6vw,92px) 0 clamp(40px,5.4vw,80px)}
+.sys h2{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(38px,5.4vw,84px);line-height:.9;letter-spacing:.004em;text-transform:uppercase;color:var(--acid);max-width:13em;text-wrap:balance}
+.sys .kicker{color:var(--paper-muted);margin-bottom:16px}
+.rows{margin-top:clamp(24px,3.6vw,52px);display:grid;gap:10px}
+.rows li{display:grid;grid-template-columns:70px 1fr 1.1fr;gap:8px 28px;align-items:baseline;padding:18px 22px;background:#14160E}
+.rows .n{color:var(--acid);font-family:"Space Mono",monospace;font-weight:700;font-size:16px}
+.rows h3{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(28px,3.4vw,52px);line-height:.95;letter-spacing:.01em;text-transform:uppercase;color:var(--paper)}
+.rows p{color:var(--paper-muted);font-size:16px;line-height:1.5}
+.svc-line{margin-top:22px;color:var(--paper-muted);font-size:16px;line-height:1.6}
+.svc-line b{color:var(--acid);font-weight:700}
+/* review */
+.review{background:var(--acid);padding:clamp(46px,6vw,92px) 0}
+.review-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(26px,5vw,76px);align-items:center}
+.review img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.review blockquote{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(28px,3.5vw,54px);line-height:1.06;letter-spacing:.005em;text-transform:uppercase;text-wrap:pretty}
+.review blockquote::before{content:"\201C"}
+.review blockquote::after{content:"\201D"}
+.review .by{margin-top:18px;font-size:16px;font-weight:700}
+.review .by span{font-weight:400;color:var(--ink-soft)}
+.review .kicker{margin-bottom:18px;color:var(--ink-soft)}
+/* porch split */
+.porch{background:var(--acid);padding:0 0 clamp(46px,6vw,92px)}
+.porch-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:clamp(26px,5vw,76px);align-items:center}
+.porch img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.porch h2{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(36px,4.6vw,74px);line-height:.92;letter-spacing:.005em;text-transform:uppercase;text-wrap:balance}
+.porch .kicker{margin-bottom:16px;color:var(--ink-soft)}
+.porch p{margin-top:18px;font-size:17px;max-width:30em}
+.porch p + p{margin-top:12px}
+/* call band */
+.call{background:var(--ink);color:var(--paper);padding:clamp(46px,6vw,96px) 0}
+.call-grid{display:grid;grid-template-columns:1fr auto;gap:26px clamp(26px,4vw,64px);align-items:end}
+.call .kicker{color:var(--paper-muted);margin-bottom:16px}
+.call h2{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(38px,5vw,80px);line-height:.9;letter-spacing:.005em;text-transform:uppercase;color:var(--paper);text-wrap:balance}
+.call .addr{margin-top:22px;font-size:18px;line-height:1.55;color:var(--paper)}
+.call .addr span{display:block;color:var(--paper-muted)}
+.call .hours{margin-top:10px;font-size:17px;color:var(--paper)}
+.call .hours span{display:block;color:var(--paper-muted);font-size:16px;max-width:34em;margin-top:4px}
+.bigphone{display:inline-flex;align-items:center;min-height:64px;font-family:"Anton",sans-serif;font-size:clamp(40px,7vw,104px);line-height:.9;letter-spacing:.01em;color:var(--acid);white-space:nowrap}
+.bigphone:hover{color:var(--paper)}
+.call .btn{background:var(--acid);color:var(--ink);margin-top:26px}
+.call .btn:hover{background:var(--paper)}
+footer{background:var(--ink);color:var(--paper-muted);padding:0 0 34px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:15px}
+footer b{color:var(--paper);font-weight:700}
+@media (min-width:900px){
+  .logo small{display:inline}
+  .hero-grid{grid-template-columns:1.5fr .5fr;align-items:end;gap:36px}
+  .hero-side{flex-direction:column;align-items:flex-start;gap:22px;padding-bottom:6px}
+}
+@media (max-width:900px){
+  .review-grid,.porch-grid,.call-grid{grid-template-columns:1fr}
+  .review img{max-width:420px}
+  .porch img{max-width:420px}
+  .rows li{grid-template-columns:44px 1fr;gap:4px 12px}
+  .rows li p{grid-column:2}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{padding-top:10px}
+  .hero h1{font-size:clamp(38px,12.2vw,54px);line-height:.9}
+  .hero-grid{gap:14px}
+  .hero-side .facts p{display:none}
+  .hero-side{gap:12px;align-items:center}
+  .hero-side .btn{width:100%;padding:0 12px;font-size:17px}
+  .rate b{font-size:44px}
+  .slant img{height:46vw;min-height:190px}
+  .rows li{padding:16px 16px}
+  .rows h3{font-size:30px}
+  .logo{font-size:23px}
+  .tel{font-size:15px;padding:0 12px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">STEPX EPOXY<small>32 Fulmer Rd, Brampton, ON</small></a>
+    <a class="tel" href="tel:+16474035801">(647) 403-5801</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero" aria-labelledby="h">
+    <div class="wrap hero-grid">
+      <h1 id="h">Epoxy floors for garages, shops and showrooms.</h1>
+      <div class="hero-side">
+        <p class="rate"><b>5.0</b><span>from 24 Google reviews</span></p>
+        <p class="facts"><b>Open 24 hours.</b><span>Flooring contractor, 32 Fulmer Rd, Brampton.</span></p>
+        <a class="btn" href="tel:+16474035801">Call (647) 403-5801</a>
+      </div>
+    </div>
+    <div class="ticker" aria-hidden="true">
+      <div class="row"><span><i>&#9679;</i>Metallic</span><span><i>&#9679;</i>Flake</span><span><i>&#9679;</i>Quartz</span><span><i>&#9679;</i>Solid epoxy</span><span><i>&#9679;</i>Open 24 hours</span><span><i>&#9679;</i>Brampton, ON</span><span><i>&#9679;</i>5.0 from 24 Google reviews</span></div>
+    </div>
+    <div class="slant">
+      <img src="assets/img/l2-hero.jpg" width="1440" height="810" alt="A dark red and black metallic epoxy floor in a room with white walls." fetchpriority="high">
+    </div>
+  </section>
+
+  <section class="dark sys on-dark" aria-labelledby="h-sys">
+    <div class="wrap">
+      <p class="mono kicker">The systems</p>
+      <h2 id="h-sys">Four epoxy systems. One crew from Brampton.</h2>
+      <ul class="rows">
+        <li><span class="n">01</span><h3>Metallic</h3><p>Metallic epoxy, one of the four systems named in the STEPX listing.</p></li>
+        <li><span class="n">02</span><h3>Flake</h3><p>Flake epoxy, the finish named in the listing and in the reviews.</p></li>
+        <li><span class="n">03</span><h3>Quartz</h3><p>Quartz epoxy, named in the STEPX listing description.</p></li>
+        <li><span class="n">04</span><h3>Solid</h3><p>Solid epoxy, the fourth system in the listing description.</p></li>
+      </ul>
+      <p class="svc-line">Also on the Google listing: <b>Install flooring</b>, <b>Concrete epoxy floor installation</b>, <b>Concrete floor polishing</b>, <b>Commercial floor coating</b>.</p>
+    </div>
+  </section>
+
+  <section class="review" aria-labelledby="h-rev">
+    <div class="wrap review-grid">
+      <figure><img src="assets/img/l2-swirl.jpg" width="600" height="800" alt="Close view of a black and white metallic swirl epoxy floor against a wall." loading="lazy" decoding="async"></figure>
+      <div>
+        <p class="mono kicker">From the Google reviews</p>
+        <blockquote id="h-rev">Got my garage down in metallic and couldn't be happier with the results the floor shines and I get compliments each time</blockquote>
+        <p class="by">hartej Kullar <span>, Google review</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="porch" aria-labelledby="h-porch">
+    <div class="wrap porch-grid">
+      <figure><img src="assets/img/l2-porch.jpg" width="640" height="854" alt="A brick house entrance with a glazed front door and a concrete porch step." loading="lazy" decoding="async"></figure>
+      <div>
+        <p class="mono kicker">Homes and businesses</p>
+        <h2 id="h-porch">Floors that take hot tires, chemicals and stains.</h2>
+        <p>STEPX Epoxy installs metallic, flake, quartz and solid epoxy systems for residential, commercial and industrial spaces, the listing says.</p>
+        <p>Floors resist stains, hot-tire pickup, chemicals and heavy impacts. Every project includes expert prep, professional equipment and high-grade resins. Local, insured and detail-driven.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="call on-dark" aria-labelledby="h-call">
+    <div class="wrap call-grid">
+      <div>
+        <p class="mono kicker">Visit or call</p>
+        <h2 id="h-call">Tell STEPX about the floor.</h2>
+        <p class="addr">32 Fulmer Rd<span>Brampton, ON L7A 4L9, Canada</span></p>
+        <p class="hours">Open 24 hours. <span>Every day, per the listing. New Year's Eve and New Year's Day might affect these hours.</span></p>
+        <a class="btn" href="tel:+16474035801">Call (647) 403-5801</a>
+      </div>
+      <a class="bigphone" href="tel:+16474035801">(647) 403-5801</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><span><b>STEPX EPOXY</b> &middot; 32 Fulmer Rd, Brampton, ON L7A 4L9</span><span>Flooring contractor &middot; 5.0 from 24 Google reviews</span></div>
+</footer>
+</body>
+</html>
