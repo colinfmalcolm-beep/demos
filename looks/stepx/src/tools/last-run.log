@@ -1,13 +1,24 @@
-ffmpeg: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
-GET p2.jpg 621326 bytes via Mozilla/5.0 (Windows NT  =s0
-GET p4.jpg 929134 bytes via Mozilla/5.0 (Windows NT  =s0
-GET p5.jpg 2461672 bytes via Mozilla/5.0 (Windows NT  =s0
-GET p6.jpg 718411 bytes via Mozilla/5.0 (Windows NT  =s0
-GET p9.jpg 265333 bytes via Mozilla/5.0 (Windows NT  =s0
-ffmpeg failed for l1-hero: argument)
-[vf#0:0 @ 0x5556849e1c00] Terminating thread with return code -22 (Invalid argument)
-[vost#0:0/mjpeg @ 0x5556849e8b00] [enc:mjpeg @ 0x5556849e9180] Could not open encoder before EOF
-[vost#0:0/mjpeg @ 0x5556849e8b00] Task finished with error code: -22 (Invalid argument)
-[vost#0:0/mjpeg @ 0x5556849e8b00] Terminating thread with return code -22 (Invalid argument)
-[out#0/image2 @ 0x5556849e8780] Nothing was written into output file, because at least one of its streams received no packets.
-
+Pillow 13.0.0
+GET p2.jpg 621326 bytes via Mozilla/5.0 (Windows NT 
+GET p4.jpg 929134 bytes via Mozilla/5.0 (Windows NT 
+GET p5.jpg 2461672 bytes via Mozilla/5.0 (Windows NT 
+GET p6.jpg 718411 bytes via Mozilla/5.0 (Windows NT 
+GET p9.jpg 2744033 bytes via Mozilla/5.0 (Windows NT 
+OK l1-hero 1440x810 89236 bytes
+OK l1-entry 1100x1100 160315 bytes
+OK l1-flake 960x720 147942 bytes
+OK l2-hero 1440x810 88890 bytes
+OK l2-swirl 600x800 62341 bytes
+OK l2-porch 640x854 139625 bytes
+OK l3-entry 1000x1000 139140 bytes
+OK l3-flake 960x720 150195 bytes
+OK l3-swirl 480x640 45327 bytes
+OK l3-red 900x900 73315 bytes
+OK l4-hero 1440x810 74650 bytes
+OK l4-entry 1100x1100 163307 bytes
+OK l4-swirl 480x640 44439 bytes
+OK l5-hero 1440x810 88650 bytes
+OK l5-entry 1000x1000 134785 bytes
+OK l5-swirl 480x640 44202 bytes
+OK l5-flake 960x720 148667 bytes
+ALL DONE
