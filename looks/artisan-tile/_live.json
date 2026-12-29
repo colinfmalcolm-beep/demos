@@ -1,0 +1,1596 @@
+{
+ "1": [
+  {
+   "vp": 1440,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 img/l1-hero.jpg",
+    "404 img/l1-setting.jpg",
+    "404 fonts/hanken-grotesk-300-normal.woff2",
+    "FAILED fonts/hanken-grotesk-300-normal.woff2",
+    "404 fonts/hanken-grotesk-600-normal.woff2",
+    "FAILED fonts/hanken-grotesk-600-normal.woff2",
+    "404 img/l1-shower.jpg",
+    "404 fonts/hanken-grotesk-400-normal.woff2",
+    "FAILED fonts/hanken-grotesk-400-normal.woff2",
+    "404 img/l1-splash.jpg",
+    "404 fonts/hanken-grotesk-700-normal.woff2",
+    "FAILED fonts/hanken-grotesk-700-normal.woff2",
+    "404 img/l1-green.jpg"
+   ],
+   "sw": 1425,
+   "cw": 1425,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l1-hero.jpg",
+     "nw": 0,
+     "dw": 523,
+     "ok": false
+    },
+    {
+     "src": "l1-setting.jpg",
+     "nw": 0,
+     "dw": 520,
+     "ok": false
+    },
+    {
+     "src": "l1-splash.jpg",
+     "nw": 0,
+     "dw": 513,
+     "ok": false
+    },
+    {
+     "src": "l1-shower.jpg",
+     "nw": 0,
+     "dw": 369,
+     "ok": false
+    },
+    {
+     "src": "l1-green.jpg",
+     "nw": 0,
+     "dw": 369,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Hanken Grotesk",
+     "weight": "300",
+     "status": "error"
+    },
+    {
+     "family": "Hanken Grotesk",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Hanken Grotesk",
+     "weight": "600",
+     "status": "error"
+    },
+    {
+     "family": "Hanken Grotesk",
+     "weight": "700",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 4472
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 20,
+     "bottom": 68,
+     "h": 48
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 100
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 102
+    }
+   },
+   "captions": [],
+   "totalH": 4500
+  },
+  {
+   "vp": 1280,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 img/l1-hero.jpg",
+    "404 fonts/hanken-grotesk-700-normal.woff2",
+    "FAILED fonts/hanken-grotesk-700-normal.woff2",
+    "404 fonts/hanken-grotesk-300-normal.woff2",
+    "FAILED fonts/hanken-grotesk-300-normal.woff2",
+    "404 fonts/hanken-grotesk-600-normal.woff2",
+    "FAILED fonts/hanken-grotesk-600-normal.woff2",
+    "404 img/l1-setting.jpg",
+    "404 img/l1-shower.jpg",
+    "404 img/l1-green.jpg",
+    "404 img/l1-splash.jpg",
+    "404 fonts/hanken-grotesk-400-normal.woff2",
+    "FAILED fonts/hanken-grotesk-400-normal.woff2"
+   ],
+   "sw": 1265,
+   "cw": 1265,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l1-hero.jpg",
+     "nw": 0,
+     "dw": 485,
+     "ok": false
+    },
+    {
+     "src": "l1-setting.jpg",
+     "nw": 0,
+     "dw": 482,
+     "ok": false
+    },
+    {
+     "src": "l1-splash.jpg",
+     "nw": 0,
+     "dw": 475,
+     "ok": false
+    },
+    {
+     "src": "l1-shower.jpg",
+     "nw": 0,
+     "dw": 342,
+     "ok": false
+    },
+    {
+     "src": "l1-green.jpg",
+     "nw": 0,
+     "dw": 342,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Hanken Grotesk",
+     "weight": "300",
+     "status": "error"
+    },
+    {
+     "family": "Hanken Grotesk",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Hanken Grotesk",
+     "weight": "600",
+     "status": "error"
+    },
+    {
+     "family": "Hanken Grotesk",
+     "weight": "700",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 4214
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 20,
+     "bottom": 68,
+     "h": 48
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 100
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 102
+    }
+   },
+   "captions": [],
+   "totalH": 4242
+  },
+  {
+   "vp": 390,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 img/l1-hero.jpg",
+    "404 fonts/hanken-grotesk-400-normal.woff2",
+    "FAILED fonts/hanken-grotesk-400-normal.woff2",
+    "404 fonts/hanken-grotesk-700-normal.woff2",
+    "FAILED fonts/hanken-grotesk-700-normal.woff2",
+    "404 img/l1-setting.jpg",
+    "404 fonts/hanken-grotesk-300-normal.woff2",
+    "FAILED fonts/hanken-grotesk-300-normal.woff2",
+    "404 img/l1-splash.jpg",
+    "404 fonts/hanken-grotesk-600-normal.woff2",
+    "FAILED fonts/hanken-grotesk-600-normal.woff2",
+    "404 img/l1-shower.jpg",
+    "404 img/l1-green.jpg"
+   ],
+   "sw": 375,
+   "cw": 375,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l1-hero.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l1-setting.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l1-splash.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l1-shower.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l1-green.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Hanken Grotesk",
+     "weight": "300",
+     "status": "error"
+    },
+    {
+     "family": "Hanken Grotesk",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Hanken Grotesk",
+     "weight": "600",
+     "status": "error"
+    },
+    {
+     "family": "Hanken Grotesk",
+     "weight": "700",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 6172
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 70,
+     "bottom": 118,
+     "h": 48
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 172
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 204
+    }
+   },
+   "captions": [],
+   "totalH": 6230
+  }
+ ],
+ "2": [
+  {
+   "vp": 1440,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 fonts/archivo-800-normal.woff2",
+    "FAILED fonts/archivo-800-normal.woff2",
+    "404 fonts/archivo-600-normal.woff2",
+    "FAILED fonts/archivo-600-normal.woff2",
+    "404 fonts/ibm-plex-mono-500-normal.woff2",
+    "FAILED fonts/ibm-plex-mono-500-normal.woff2",
+    "404 img/l2-hero.jpg",
+    "404 fonts/archivo-500-normal.woff2",
+    "FAILED fonts/archivo-500-normal.woff2",
+    "404 img/l2-stone.jpg",
+    "404 fonts/archivo-900-normal.woff2",
+    "FAILED fonts/archivo-900-normal.woff2",
+    "404 img/l2-splash.jpg"
+   ],
+   "sw": 1425,
+   "cw": 1425,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l2-hero.jpg",
+     "nw": 0,
+     "dw": 600,
+     "ok": false
+    },
+    {
+     "src": "l2-stone.jpg",
+     "nw": 0,
+     "dw": 702,
+     "ok": false
+    },
+    {
+     "src": "l2-splash.jpg",
+     "nw": 0,
+     "dw": 575,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Archivo",
+     "weight": "500",
+     "status": "error"
+    },
+    {
+     "family": "Archivo",
+     "weight": "600",
+     "status": "error"
+    },
+    {
+     "family": "Archivo",
+     "weight": "800",
+     "status": "error"
+    },
+    {
+     "family": "Archivo",
+     "weight": "900",
+     "status": "error"
+    },
+    {
+     "family": "IBM Plex Mono",
+     "weight": "500",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 3891
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 20,
+     "bottom": 68,
+     "h": 48
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 102
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 104
+    }
+   },
+   "captions": [],
+   "totalH": 3919
+  },
+  {
+   "vp": 1280,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 img/l2-hero.jpg",
+    "404 fonts/archivo-500-normal.woff2",
+    "FAILED fonts/archivo-500-normal.woff2",
+    "404 fonts/archivo-900-normal.woff2",
+    "FAILED fonts/archivo-900-normal.woff2",
+    "404 fonts/ibm-plex-mono-500-normal.woff2",
+    "FAILED fonts/ibm-plex-mono-500-normal.woff2",
+    "404 fonts/archivo-800-normal.woff2",
+    "FAILED fonts/archivo-800-normal.woff2",
+    "404 fonts/archivo-600-normal.woff2",
+    "FAILED fonts/archivo-600-normal.woff2",
+    "404 img/l2-splash.jpg",
+    "404 img/l2-stone.jpg"
+   ],
+   "sw": 1265,
+   "cw": 1265,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l2-hero.jpg",
+     "nw": 0,
+     "dw": 556,
+     "ok": false
+    },
+    {
+     "src": "l2-stone.jpg",
+     "nw": 0,
+     "dw": 650,
+     "ok": false
+    },
+    {
+     "src": "l2-splash.jpg",
+     "nw": 0,
+     "dw": 532,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Archivo",
+     "weight": "500",
+     "status": "error"
+    },
+    {
+     "family": "Archivo",
+     "weight": "600",
+     "status": "error"
+    },
+    {
+     "family": "Archivo",
+     "weight": "800",
+     "status": "error"
+    },
+    {
+     "family": "Archivo",
+     "weight": "900",
+     "status": "error"
+    },
+    {
+     "family": "IBM Plex Mono",
+     "weight": "500",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 3631
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 20,
+     "bottom": 68,
+     "h": 48
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 102
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 104
+    }
+   },
+   "captions": [],
+   "totalH": 3659
+  },
+  {
+   "vp": 390,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 img/l2-hero.jpg",
+    "404 fonts/archivo-900-normal.woff2",
+    "FAILED fonts/archivo-900-normal.woff2",
+    "404 fonts/archivo-600-normal.woff2",
+    "FAILED fonts/archivo-600-normal.woff2",
+    "404 fonts/ibm-plex-mono-500-normal.woff2",
+    "FAILED fonts/ibm-plex-mono-500-normal.woff2",
+    "404 fonts/archivo-800-normal.woff2",
+    "FAILED fonts/archivo-800-normal.woff2",
+    "404 fonts/archivo-500-normal.woff2",
+    "FAILED fonts/archivo-500-normal.woff2",
+    "404 img/l2-stone.jpg",
+    "404 img/l2-splash.jpg"
+   ],
+   "sw": 375,
+   "cw": 375,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l2-hero.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l2-stone.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l2-splash.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Archivo",
+     "weight": "500",
+     "status": "error"
+    },
+    {
+     "family": "Archivo",
+     "weight": "600",
+     "status": "error"
+    },
+    {
+     "family": "Archivo",
+     "weight": "800",
+     "status": "error"
+    },
+    {
+     "family": "Archivo",
+     "weight": "900",
+     "status": "error"
+    },
+    {
+     "family": "IBM Plex Mono",
+     "weight": "500",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 5482
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 70,
+     "bottom": 118,
+     "h": 48
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 174
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 206
+    }
+   },
+   "captions": [],
+   "totalH": 5540
+  }
+ ],
+ "3": [
+  {
+   "vp": 1440,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 fonts/unbounded-800-normal.woff2",
+    "FAILED fonts/unbounded-800-normal.woff2",
+    "404 fonts/unbounded-600-normal.woff2",
+    "FAILED fonts/unbounded-600-normal.woff2",
+    "404 fonts/work-sans-600-normal.woff2",
+    "FAILED fonts/work-sans-600-normal.woff2",
+    "404 img/l3-hero.jpg",
+    "404 fonts/unbounded-700-normal.woff2",
+    "FAILED fonts/unbounded-700-normal.woff2",
+    "404 fonts/work-sans-400-normal.woff2",
+    "FAILED fonts/work-sans-400-normal.woff2",
+    "404 img/l3-green.jpg",
+    "404 img/l3-craft.jpg",
+    "404 img/l3-marble.jpg"
+   ],
+   "sw": 1425,
+   "cw": 1425,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l3-hero.jpg",
+     "nw": 0,
+     "dw": 1425,
+     "ok": false
+    },
+    {
+     "src": "l3-marble.jpg",
+     "nw": 0,
+     "dw": 421,
+     "ok": false
+    },
+    {
+     "src": "l3-craft.jpg",
+     "nw": 0,
+     "dw": 421,
+     "ok": false
+    },
+    {
+     "src": "l3-green.jpg",
+     "nw": 0,
+     "dw": 421,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Unbounded",
+     "weight": "600",
+     "status": "error"
+    },
+    {
+     "family": "Unbounded",
+     "weight": "700",
+     "status": "error"
+    },
+    {
+     "family": "Unbounded",
+     "weight": "800",
+     "status": "error"
+    },
+    {
+     "family": "Work Sans",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Work Sans",
+     "weight": "600",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 4664
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 18,
+     "bottom": 64,
+     "h": 46
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 96
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 98
+    }
+   },
+   "captions": [],
+   "totalH": 4692
+  },
+  {
+   "vp": 1280,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 img/l3-hero.jpg",
+    "404 fonts/work-sans-400-normal.woff2",
+    "FAILED fonts/work-sans-400-normal.woff2",
+    "404 fonts/work-sans-600-normal.woff2",
+    "FAILED fonts/work-sans-600-normal.woff2",
+    "404 fonts/unbounded-700-normal.woff2",
+    "FAILED fonts/unbounded-700-normal.woff2",
+    "404 fonts/unbounded-800-normal.woff2",
+    "FAILED fonts/unbounded-800-normal.woff2",
+    "404 fonts/unbounded-600-normal.woff2",
+    "FAILED fonts/unbounded-600-normal.woff2",
+    "404 img/l3-green.jpg",
+    "404 img/l3-marble.jpg",
+    "404 img/l3-craft.jpg"
+   ],
+   "sw": 1265,
+   "cw": 1265,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l3-hero.jpg",
+     "nw": 0,
+     "dw": 1265,
+     "ok": false
+    },
+    {
+     "src": "l3-marble.jpg",
+     "nw": 0,
+     "dw": 390,
+     "ok": false
+    },
+    {
+     "src": "l3-craft.jpg",
+     "nw": 0,
+     "dw": 390,
+     "ok": false
+    },
+    {
+     "src": "l3-green.jpg",
+     "nw": 0,
+     "dw": 390,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Unbounded",
+     "weight": "600",
+     "status": "error"
+    },
+    {
+     "family": "Unbounded",
+     "weight": "700",
+     "status": "error"
+    },
+    {
+     "family": "Unbounded",
+     "weight": "800",
+     "status": "error"
+    },
+    {
+     "family": "Work Sans",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Work Sans",
+     "weight": "600",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 4262
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 18,
+     "bottom": 64,
+     "h": 46
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 96
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 98
+    }
+   },
+   "captions": [],
+   "totalH": 4290
+  },
+  {
+   "vp": 390,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 img/l3-hero.jpg",
+    "404 fonts/work-sans-400-normal.woff2",
+    "FAILED fonts/work-sans-400-normal.woff2",
+    "404 fonts/unbounded-700-normal.woff2",
+    "FAILED fonts/unbounded-700-normal.woff2",
+    "404 img/l3-craft.jpg",
+    "404 img/l3-marble.jpg",
+    "404 img/l3-green.jpg",
+    "404 fonts/unbounded-600-normal.woff2",
+    "FAILED fonts/unbounded-600-normal.woff2",
+    "404 fonts/unbounded-800-normal.woff2",
+    "FAILED fonts/unbounded-800-normal.woff2",
+    "404 fonts/work-sans-600-normal.woff2",
+    "FAILED fonts/work-sans-600-normal.woff2"
+   ],
+   "sw": 375,
+   "cw": 375,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l3-hero.jpg",
+     "nw": 0,
+     "dw": 375,
+     "ok": false
+    },
+    {
+     "src": "l3-marble.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l3-craft.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l3-green.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Unbounded",
+     "weight": "600",
+     "status": "error"
+    },
+    {
+     "family": "Unbounded",
+     "weight": "700",
+     "status": "error"
+    },
+    {
+     "family": "Unbounded",
+     "weight": "800",
+     "status": "error"
+    },
+    {
+     "family": "Work Sans",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Work Sans",
+     "weight": "600",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 4885
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 12,
+     "bottom": 58,
+     "h": 46
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 88
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 120
+    }
+   },
+   "captions": [],
+   "totalH": 4943
+  }
+ ],
+ "4": [
+  {
+   "vp": 1440,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 fonts/libre-franklin-500-normal.woff2",
+    "FAILED fonts/libre-franklin-500-normal.woff2",
+    "404 img/l4-band.jpg",
+    "404 fonts/archivo-black-400-normal.woff2",
+    "FAILED fonts/archivo-black-400-normal.woff2",
+    "404 img/l4-craft.jpg",
+    "404 img/l4-cream.jpg",
+    "404 fonts/libre-franklin-700-normal.woff2",
+    "FAILED fonts/libre-franklin-700-normal.woff2",
+    "404 img/l4-dark.jpg"
+   ],
+   "sw": 1425,
+   "cw": 1425,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l4-band.jpg",
+     "nw": 0,
+     "dw": 1425,
+     "ok": false
+    },
+    {
+     "src": "l4-dark.jpg",
+     "nw": 0,
+     "dw": 526,
+     "ok": false
+    },
+    {
+     "src": "l4-cream.jpg",
+     "nw": 0,
+     "dw": 699,
+     "ok": false
+    },
+    {
+     "src": "l4-craft.jpg",
+     "nw": 0,
+     "dw": 572,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Archivo Black",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Libre Franklin",
+     "weight": "500",
+     "status": "error"
+    },
+    {
+     "family": "Libre Franklin",
+     "weight": "700",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 4867
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 10,
+     "bottom": 56,
+     "h": 46
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 100
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 104
+    }
+   },
+   "captions": [],
+   "totalH": 4895
+  },
+  {
+   "vp": 1280,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 img/l4-band.jpg",
+    "404 fonts/libre-franklin-500-normal.woff2",
+    "FAILED fonts/libre-franklin-500-normal.woff2",
+    "404 fonts/archivo-black-400-normal.woff2",
+    "FAILED fonts/archivo-black-400-normal.woff2",
+    "404 fonts/libre-franklin-700-normal.woff2",
+    "FAILED fonts/libre-franklin-700-normal.woff2",
+    "404 img/l4-dark.jpg",
+    "404 img/l4-craft.jpg",
+    "404 img/l4-cream.jpg"
+   ],
+   "sw": 1265,
+   "cw": 1265,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l4-band.jpg",
+     "nw": 0,
+     "dw": 1265,
+     "ok": false
+    },
+    {
+     "src": "l4-dark.jpg",
+     "nw": 0,
+     "dw": 487,
+     "ok": false
+    },
+    {
+     "src": "l4-cream.jpg",
+     "nw": 0,
+     "dw": 648,
+     "ok": false
+    },
+    {
+     "src": "l4-craft.jpg",
+     "nw": 0,
+     "dw": 530,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Archivo Black",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Libre Franklin",
+     "weight": "500",
+     "status": "error"
+    },
+    {
+     "family": "Libre Franklin",
+     "weight": "700",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 4538
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 10,
+     "bottom": 56,
+     "h": 46
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 100
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 104
+    }
+   },
+   "captions": [],
+   "totalH": 4566
+  },
+  {
+   "vp": 390,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 img/l4-band.jpg",
+    "404 fonts/libre-franklin-500-normal.woff2",
+    "FAILED fonts/libre-franklin-500-normal.woff2",
+    "404 fonts/libre-franklin-700-normal.woff2",
+    "FAILED fonts/libre-franklin-700-normal.woff2",
+    "404 fonts/archivo-black-400-normal.woff2",
+    "FAILED fonts/archivo-black-400-normal.woff2",
+    "404 img/l4-dark.jpg",
+    "404 img/l4-cream.jpg",
+    "404 img/l4-craft.jpg"
+   ],
+   "sw": 375,
+   "cw": 375,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l4-band.jpg",
+     "nw": 0,
+     "dw": 375,
+     "ok": false
+    },
+    {
+     "src": "l4-dark.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l4-cream.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l4-craft.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Archivo Black",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Libre Franklin",
+     "weight": "500",
+     "status": "error"
+    },
+    {
+     "family": "Libre Franklin",
+     "weight": "700",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 4894
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 64,
+     "bottom": 110,
+     "h": 46
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 172
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 202
+    }
+   },
+   "captions": [],
+   "totalH": 4952
+  }
+ ],
+ "5": [
+  {
+   "vp": 1440,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 fonts/figtree-600-normal.woff2",
+    "FAILED fonts/figtree-600-normal.woff2",
+    "404 fonts/figtree-400-normal.woff2",
+    "FAILED fonts/figtree-400-normal.woff2",
+    "404 fonts/bricolage-grotesque-800-normal.woff2",
+    "FAILED fonts/bricolage-grotesque-800-normal.woff2",
+    "404 img/l5-stone.jpg",
+    "404 img/l5-splash.jpg",
+    "404 img/l5-marble.jpg",
+    "404 img/l5-hero.jpg",
+    "404 fonts/bricolage-grotesque-700-normal.woff2",
+    "FAILED fonts/bricolage-grotesque-700-normal.woff2"
+   ],
+   "sw": 1425,
+   "cw": 1425,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l5-hero.jpg",
+     "nw": 0,
+     "dw": 784,
+     "ok": false
+    },
+    {
+     "src": "l5-stone.jpg",
+     "nw": 0,
+     "dw": 399,
+     "ok": false
+    },
+    {
+     "src": "l5-splash.jpg",
+     "nw": 0,
+     "dw": 459,
+     "ok": false
+    },
+    {
+     "src": "l5-marble.jpg",
+     "nw": 0,
+     "dw": 399,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Bricolage Grotesque",
+     "weight": "700",
+     "status": "error"
+    },
+    {
+     "family": "Bricolage Grotesque",
+     "weight": "800",
+     "status": "error"
+    },
+    {
+     "family": "Figtree",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Figtree",
+     "weight": "600",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 3571
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 10,
+     "bottom": 56,
+     "h": 46
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 99
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 103
+    }
+   },
+   "captions": [],
+   "totalH": 3599
+  },
+  {
+   "vp": 1280,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 img/l5-hero.jpg",
+    "404 fonts/figtree-400-normal.woff2",
+    "FAILED fonts/figtree-400-normal.woff2",
+    "404 fonts/bricolage-grotesque-700-normal.woff2",
+    "FAILED fonts/bricolage-grotesque-700-normal.woff2",
+    "404 fonts/bricolage-grotesque-800-normal.woff2",
+    "FAILED fonts/bricolage-grotesque-800-normal.woff2",
+    "404 fonts/figtree-600-normal.woff2",
+    "FAILED fonts/figtree-600-normal.woff2",
+    "404 img/l5-stone.jpg",
+    "404 img/l5-marble.jpg",
+    "404 img/l5-splash.jpg"
+   ],
+   "sw": 1265,
+   "cw": 1265,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l5-hero.jpg",
+     "nw": 0,
+     "dw": 696,
+     "ok": false
+    },
+    {
+     "src": "l5-stone.jpg",
+     "nw": 0,
+     "dw": 370,
+     "ok": false
+    },
+    {
+     "src": "l5-splash.jpg",
+     "nw": 0,
+     "dw": 425,
+     "ok": false
+    },
+    {
+     "src": "l5-marble.jpg",
+     "nw": 0,
+     "dw": 370,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Bricolage Grotesque",
+     "weight": "700",
+     "status": "error"
+    },
+    {
+     "family": "Bricolage Grotesque",
+     "weight": "800",
+     "status": "error"
+    },
+    {
+     "family": "Figtree",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Figtree",
+     "weight": "600",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 3329
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 10,
+     "bottom": 56,
+     "h": 46
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 99
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 103
+    }
+   },
+   "captions": [],
+   "totalH": 3357
+  },
+  {
+   "vp": 390,
+   "status": 200,
+   "errs": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "failed": [
+    "404 fonts/figtree-600-normal.woff2",
+    "FAILED fonts/figtree-600-normal.woff2",
+    "404 img/l5-splash.jpg",
+    "404 fonts/figtree-400-normal.woff2",
+    "FAILED fonts/figtree-400-normal.woff2",
+    "404 fonts/bricolage-grotesque-700-normal.woff2",
+    "FAILED fonts/bricolage-grotesque-700-normal.woff2",
+    "404 img/l5-marble.jpg",
+    "404 fonts/bricolage-grotesque-800-normal.woff2",
+    "FAILED fonts/bricolage-grotesque-800-normal.woff2",
+    "404 img/l5-stone.jpg",
+    "404 img/l5-hero.jpg"
+   ],
+   "sw": 375,
+   "cw": 375,
+   "overflow": false,
+   "small": [],
+   "minFont": 16,
+   "imgs": [
+    {
+     "src": "l5-hero.jpg",
+     "nw": 0,
+     "dw": 375,
+     "ok": false
+    },
+    {
+     "src": "l5-stone.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l5-splash.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    },
+    {
+     "src": "l5-marble.jpg",
+     "nw": 0,
+     "dw": 331,
+     "ok": false
+    }
+   ],
+   "faces": [
+    {
+     "family": "Bricolage Grotesque",
+     "weight": "700",
+     "status": "error"
+    },
+    {
+     "family": "Bricolage Grotesque",
+     "weight": "800",
+     "status": "error"
+    },
+    {
+     "family": "Figtree",
+     "weight": "400",
+     "status": "error"
+    },
+    {
+     "family": "Figtree",
+     "weight": "600",
+     "status": "error"
+    }
+   ],
+   "first": {
+    "name": {
+     "t": "Artisan Tile, Brantford, Ontario",
+     "bottom": 4633
+    },
+    "tel": {
+     "txt": "(647) 529-5181",
+     "href": "tel:+16475295181",
+     "top": 64,
+     "bottom": 110,
+     "h": 46
+    },
+    "rating": {
+     "t": "5.0 from 43 Google reviews",
+     "bottom": 171
+    },
+    "hours": {
+     "t": "Open 24 hours, every day",
+     "bottom": 201
+    }
+   },
+   "captions": [],
+   "totalH": 4691
+  }
+ ]
+}
