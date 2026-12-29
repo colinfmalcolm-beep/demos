@@ -23,10 +23,10 @@ function audit() {
   const faces = Array.from(document.fonts).map(f => ({ family: f.family.replace(/["']/g, ''), weight: f.weight, status: f.status }));
   const txts = Array.from(document.querySelectorAll('span,p,div,li,strong,b,dd,dt'))
     .filter(e => { const t = (e.textContent || '').trim(); return vis(e) && t.length > 1 && t.length < 48 && e.querySelectorAll('a,img,svg').length === 0; })
-    .map(e => ({ t: (e.textContent || '').trim().replace(/\s+/g, ' '), r: e.getBoundingClientRect() })).sort((a, b) => a.r.top - b.r.top);
-  const rating = txts.find(o => /^5\.0 from 43 Google reviews$/.test(o.t));
-  const hours = txts.find(o => /^Open 24 hours, every day$/i.test(o.t));
-  const nameEl = txts.find(o => /artisan\s?tile/i.test(o.t));
+    .map(e => ({ t: (e.textContent || '').trim().replace(/ +/g, ' '), r: e.getBoundingClientRect() })).sort((a, b) => a.r.top - b.r.top);
+  const rating = txts.find(o => o.t === '5.0 from 43 Google reviews');
+  const hours = txts.find(o => o.t.toLowerCase() === 'open 24 hours, every day');
+  const nameEl = txts.find(o => /artisan ?tile/i.test(o.t));
   const tel = Array.from(document.querySelectorAll('a[href^="tel"]')).filter(vis).map(a => ({ txt: a.textContent.trim(), href: a.getAttribute('href'), top: Math.round(a.getBoundingClientRect().top), bottom: Math.round(a.getBoundingClientRect().bottom), h: Math.round(a.getBoundingClientRect().height) }))[0] || null;
   const first = {
     name: nameEl ? { t: nameEl.t, bottom: Math.round(nameEl.r.bottom) } : null,
