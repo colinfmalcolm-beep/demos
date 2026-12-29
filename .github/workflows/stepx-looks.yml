@@ -1,0 +1,58 @@
+name: stepx-looks
+on:
+  push:
+    paths:
+      - 'looks/stepx/src/tools/getfonts.py'
+      - 'looks/stepx/src/tools/photos.py'
+      - '.github/workflows/stepx-looks.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure ffmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -1
+      - name: Fonts
+        run: python3 looks/stepx/src/tools/getfonts.py
+      - name: Photos
+        run: python3 looks/stepx/src/tools/photos.py
+      - name: Check assets are present
+        run: |
+          ls -la looks/stepx/assets/fonts
+          ls -la looks/stepx/assets/img
+          for f in look-1.html look-2.html look-3.html look-4.html look-5.html styles.md facts.md; do
+            test -s "looks/stepx/$f"
+          done
+      - name: Commit assets
+        run: |
+          git config user.name 'stepx-bot'
+          git config user.email 'stepx-bot@users.noreply.github.com'
+          git add -f looks/stepx/assets
+          if git diff --cached --quiet; then echo 'nothing to commit'; else git commit -m 'Add STEPX EPOXY look assets (fonts and photos)'; git pull --rebase origin main; git push; fi
+      - name: Check looks live
+        run: |
+          BASE='https://colinfmalcolm-beep.github.io/demos/looks/stepx'
+          for n in 1 2 3 4 5; do
+            ok=0
+            for i in $(seq 1 30); do
+              code=$(curl -sS -m 20 -o /tmp/look-$n.html -w '%{http_code}' "$BASE/look-$n.html?v=$RANDOM")
+              if [ "$code" = "200" ] && grep -q 'noindex, nofollow' /tmp/look-$n.html && grep -q "assets/img/l$n-" /tmp/look-$n.html; then ok=1; break; fi
+              sleep 8
+            done
+            echo "look-$n live: $ok"
+            if [ "$ok" != "1" ]; then exit 1; fi
+          done
+          for a in $(grep -ho 'assets/[a-z]*/[a-z0-9-]*\.\(jpg\|woff2\)' /tmp/look-*.html | sort -u); do
+            code=$(curl -sS -m 20 -o /dev/null -w '%{http_code}' "$BASE/$a")
+            echo "$code $a"
+            if [ "$code" != "200" ]; then exit 1; fi
+          done
