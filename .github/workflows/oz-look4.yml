@@ -1,0 +1,77 @@
+name: oz-look4
+on:
+  push:
+    paths:
+      - 'looks/oz-floors/src/tools/patch4.py'
+      - 'looks/oz-floors/src/tools/shots4.mjs'
+      - '.github/workflows/oz-look4.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Python deps
+        run: pip install pillow
+      - name: Fonts
+        run: python looks/oz-floors/src/tools/getfonts.py
+      - name: Photos
+        run: python looks/oz-floors/src/tools/photos.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Playwright
+        run: |
+          npm init -y >/dev/null 2>&1 || true
+          npm i playwright@1.49.1
+          npx playwright install chromium --with-deps
+      - name: Stage and shoot look 4
+        run: |
+          mkdir -p /tmp/site/looks/oz-floors/look-4
+          cp -r looks/oz-floors/assets /tmp/site/looks/oz-floors/assets
+          cp looks/oz-floors/src/look-4/index.html /tmp/site/looks/oz-floors/look-4/index.html
+          python looks/oz-floors/src/tools/patch.py /tmp/site/looks/oz-floors
+          python looks/oz-floors/src/tools/patch2.py /tmp/site/looks/oz-floors
+          python looks/oz-floors/src/tools/patch3.py /tmp/site/looks/oz-floors
+          python looks/oz-floors/src/tools/patch4.py /tmp/site/looks/oz-floors
+          cd /tmp/site
+          python -m http.server 3004 --bind 127.0.0.1 >/tmp/http.log 2>&1 &
+          sleep 2
+          cd "$GITHUB_WORKSPACE"
+          node looks/oz-floors/src/tools/shots4.mjs
+      - name: Publish export
+        run: |
+          mkdir -p exports/oz-floors/assets/img exports/oz-floors/assets/fonts
+          sed 's|\.\./assets/|assets/|g' /tmp/site/looks/oz-floors/look-4/index.html > exports/oz-floors/index.html
+          cp looks/oz-floors/assets/img/stair.jpg looks/oz-floors/assets/img/racks-close.jpg exports/oz-floors/assets/img/
+          cp looks/oz-floors/assets/fonts/schibsted-grotesk-500-normal.woff2 looks/oz-floors/assets/fonts/schibsted-grotesk-700-normal.woff2 looks/oz-floors/assets/fonts/public-sans-400-normal.woff2 looks/oz-floors/assets/fonts/public-sans-600-normal.woff2 exports/oz-floors/assets/fonts/
+          ls -la exports/oz-floors exports/oz-floors/assets/img exports/oz-floors/assets/fonts
+      - name: Commit look shots and export
+        run: |
+          git config user.name 'oz-bot'
+          git config user.email 'oz-bot@users.noreply.github.com'
+          git add -f looks/oz-floors/look-4-1440.png looks/oz-floors/look-4-390.png looks/oz-floors/look-4-390-first.png looks/oz-floors/_report4.json
+          git add -f exports/oz-floors
+          if git diff --cached --quiet; then echo 'nothing to commit'; else git commit -m 'Export OZ FLOORS look 4 and refresh its shots'; git pull --rebase origin main; git push; fi
+      - name: Check live page
+        run: |
+          URL='https://colinfmalcolm-beep.github.io/demos/exports/oz-floors/'
+          want=$(sha1sum exports/oz-floors/index.html | cut -d' ' -f1)
+          ok=0
+          for i in $(seq 1 40); do
+            got=$(curl -sS -m 20 "$URL?v=$RANDOM$i" | sha1sum | cut -d' ' -f1)
+            echo "live check $i: $got (want $want)"
+            if [ "$got" = "$want" ]; then ok=1; break; fi
+            sleep 10
+          done
+          if [ "$ok" != "1" ]; then echo 'live page not fresh yet'; fi
+          BASE="$URL" OUT="looks/oz-floors/" PREFIX="live" REPORT="looks/oz-floors/_live.json" node looks/oz-floors/src/tools/shots4.mjs
+          git add -f looks/oz-floors/live-1440.png looks/oz-floors/live-390.png looks/oz-floors/live-390-first.png looks/oz-floors/live-_live.json 2>/dev/null || true
+          git add -f looks/oz-floors/live-1440.png looks/oz-floors/live-390.png looks/oz-floors/live-390-first.png looks/oz-floors/_live.json
+          if git diff --cached --quiet; then echo 'nothing to commit'; else git commit -m 'Live check: OZ FLOORS look 4 export'; git pull --rebase origin main; git push; fi
