@@ -14,7 +14,8 @@
   Ground: #104F89 with a fine grain. Surface: #0C3D6A. Ink: #F7F1E3. Muted: #D7E2EE. Brass: #C9A35A. Dark ink on brass: #0E1A2B.
   Accent rule: the call buttons and the review band only; every brass block carries dark ink.
   Type: Bodoni Moda 600 for display, Karla 400/700 for text. Shape: square corners, no hairlines.
-  Photos: p1 blue tile shower in the hero, p4 tiler at work beside the shop text, cropped 21 and 29 percent. One grade for both (g5 in src/tools/photos.py).
+  Photos: p1 blue tile shower in the hero, p4 tiler at work beside the shop text, cropped 21 and 29 percent.
+  One grade for both (g5 in src/tools/photos.py): deeper, lower exposure so the lamp glare in the tiler photo sits down.
   Facts: Google listing for Heritage Tile Installation & Bathroom Renovation, checked 2026-12-29. See facts.md.
 -->
 <style>
@@ -35,7 +36,7 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--ground);color:var(--ink);font-family:"Karla",system-ui,sans-serif;font-weight:400;font-size:18px;line-height:1.6}
 /* fine grain over the whole page: gives the blue ground and the brass band a material feel */
-body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.2;mix-blend-mode:soft-light;
+body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.3;mix-blend-mode:soft-light;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
@@ -54,9 +55,9 @@ ul{list-style:none}
 .tel{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;background:linear-gradient(180deg,var(--brass-hi),var(--accent));color:var(--dark);font-weight:700;font-size:17px;white-space:nowrap}
 .tel:hover{background:var(--brass-hi)}
 
-/* hero: copy left, finished shower photo runs to the right edge; on a phone the photo follows the meta line */
-.hero{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);align-items:start;margin-top:clamp(16px,2.6vw,40px)}
-.hero-copy{justify-self:end;width:100%;padding:0 clamp(24px,4vw,72px) 0 max(24px,calc((100vw - 1360px)/2))}
+/* hero: copy left, finished shower photo runs to the right edge; head at the photo top, meta on the photo bottom line */
+.hero{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);align-items:stretch;margin-top:clamp(16px,2.6vw,40px)}
+.hero-copy{justify-self:end;width:100%;display:flex;flex-direction:column;justify-content:space-between;padding:0 clamp(24px,4vw,72px) clamp(4px,.8vw,12px) max(24px,calc((100vw - 1360px)/2))}
 .kicker{font-size:16px;color:var(--muted);margin-bottom:clamp(12px,1.8vw,22px)}
 h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,112px);line-height:.98;letter-spacing:-.01em;max-width:12ch;overflow-wrap:break-word}
 .hero-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;margin-top:clamp(18px,2.4vw,32px);font-size:17px;color:var(--muted)}
@@ -76,16 +77,16 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
 
 .services{background:var(--surface);margin-top:var(--pad);padding:var(--pad) 0}
 .services h2{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(34px,4vw,62px);line-height:1.02;margin:0 0 clamp(24px,3.4vw,46px);max-width:16ch}
-.svc li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:6px clamp(20px,4vw,56px);align-items:baseline;padding:clamp(16px,2vw,28px) 0}
-.svc strong{display:block;font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(32px,3.9vw,64px);line-height:1.0;letter-spacing:-.005em}
-.svc li:first-child strong{font-size:clamp(38px,4.8vw,82px)}
-.svc span{display:block;font-size:18px;color:var(--ink);opacity:.9;max-width:32ch;line-height:1.5;justify-self:end;text-align:right}
-@media (min-width:861px){.svc li:nth-child(even) strong{padding-left:clamp(0px,4.5vw,72px)}}
+/* services set like a wall of glazed tiles: one colour, 10px grout joints, the name over its line inside each tile */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.svc li{background:var(--ground);min-height:clamp(170px,15vw,214px);padding:clamp(20px,2.4vw,34px);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.svc strong{display:block;font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(27px,2.8vw,42px);line-height:1.02;letter-spacing:-.005em}
+.svc span{display:block;font-size:17px;color:var(--ink);opacity:.9;max-width:30ch;line-height:1.45}
 
 /* the one loud brass band: a verbatim Google review, type only */
 .review{background:linear-gradient(108deg,#B88F45 0%,#E4C587 38%,#C9A35A 58%,#B58B42 100%);color:var(--dark);padding:clamp(56px,8vw,116px) 0}
 .review .label{color:var(--dark)}
-.review blockquote{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(32px,4.4vw,68px);line-height:1.04;margin-top:14px;max-width:24ch}
+.review blockquote{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(32px,4.2vw,62px);line-height:1.04;margin-top:14px;max-width:23ch}
 .review cite{display:block;margin-top:clamp(20px,2.6vw,32px);font-style:normal;font-weight:700;font-size:18px}
 
 .call{padding:var(--pad) 0 clamp(30px,4vw,52px)}
@@ -96,8 +97,7 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
 
 @media (prefers-reduced-motion:no-preference){
   .hero-copy > *{animation:rise .6s cubic-bezier(.2,.6,.2,1) both}
-  .hero-copy .kicker{animation-delay:.04s}
-  .hero-copy h1{animation-delay:.1s}
+  .hero-copy .hero-head{animation-delay:.06s}
   .hero-copy .hero-meta{animation-delay:.18s}
   .hero-photo img{animation:reveal .9s cubic-bezier(.2,.6,.2,1) both}
   @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
@@ -106,12 +106,12 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
 
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;margin-top:0}
-  .hero-copy{padding:clamp(14px,3vw,24px) 18px 22px;justify-self:start}
+  .hero-copy{display:block;padding:clamp(14px,3vw,24px) 18px 22px;justify-self:start}
   .hero-photo img{width:100vw}
   .shop .grid{grid-template-columns:1fr}
   .shop-photo img{margin-left:0;max-width:280px}
-  .svc li{grid-template-columns:1fr;gap:2px}
-  .svc span{text-align:left;justify-self:start;max-width:38ch}
+  .svc{grid-template-columns:1fr;gap:8px}
+  .svc li{min-height:0;padding:22px 20px;gap:10px}
   .call .big{font-size:clamp(38px,10vw,60px)}
 }
 @media (max-width:520px){
@@ -121,8 +121,8 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
   .hero-meta strong{font-size:18px}
   .tel{padding:0 14px;font-size:16px}
   .brand strong{font-size:27px}
-  .review blockquote{font-size:clamp(26px,7.4vw,34px)}
-  .svc strong{font-size:clamp(30px,8.6vw,38px)}
+  .review blockquote{font-size:clamp(26px,7.2vw,32px)}
+  .svc strong{font-size:clamp(26px,7.4vw,32px)}
   .call .big{font-size:clamp(36px,10.4vw,44px)}
 }
 </style>
@@ -140,8 +140,10 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
 <main>
   <section class="hero" aria-labelledby="hero-h">
     <div class="hero-copy">
-      <p class="kicker">Tile and bathroom renovation, 27 Bold St, Hamilton</p>
-      <h1 id="hero-h">Hand-set tile for Hamilton bathrooms.</h1>
+      <div class="hero-head">
+        <p class="kicker">Tile and bathroom renovation, 27 Bold St</p>
+        <h1 id="hero-h">Hand-set tile for Hamilton bathrooms.</h1>
+      </div>
       <p class="hero-meta"><strong>5.0 on Google</strong><span>36 reviews</span><span>Open 24 hours, every day</span></p>
     </div>
     <figure class="hero-photo"><img src="assets/img/l5-a.jpg" width="1480" height="1929" alt="A shower clad in glossy deep blue glazed tile with a white bench and a white niche."></figure>
@@ -179,8 +181,8 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
   <section class="review" aria-labelledby="rev-h">
     <div class="wrap">
       <p class="label" id="rev-h">Google review</p>
-      <blockquote>&ldquo;We hired Michael and his team for a bathroom renovation and he exceeded our expectations, the detail work is immaculate ( mitered corners filled with resin ) all of the lines are perfect, everything is flush.&rdquo;</blockquote>
-      <cite>Andrew Electrician, Google review</cite>
+      <blockquote>&ldquo;Very happy with the tile work from Heritage Tile. Everything turned out exactly how we wanted. The installation was clean, precise, and professionally done.&rdquo;</blockquote>
+      <cite>David Yablonovsky, Google review</cite>
     </div>
   </section>
 </main>
