@@ -6,19 +6,19 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "karla-700-normal.woff2",
-    "status": 200
-   },
-   {
-    "file": "newsreader-400-italic.woff2",
-    "status": 200
-   },
-   {
     "file": "karla-400-normal.woff2",
     "status": 200
    },
    {
+    "file": "karla-700-normal.woff2",
+    "status": 200
+   },
+   {
     "file": "newsreader-400-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "newsreader-400-italic.woff2",
     "status": 200
    }
   ],
@@ -73,23 +73,23 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 563,
-    "bottom": 619
+    "top": 601,
+    "bottom": 657
    },
    {
     "txt": "(416) 919-1386",
-    "top": 2111,
-    "bottom": 2155
+    "top": 2149,
+    "bottom": 2193
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2758,
-    "bottom": 2814
+    "top": 2796,
+    "bottom": 2852
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3965,
-    "bottom": 4021
+    "top": 4068,
+    "bottom": 4124
    }
   ],
   "ctas": [
@@ -98,7 +98,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4232,
+  "totalH": 4332,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -131,11 +131,11 @@
     "status": 200
    },
    {
-    "file": "karla-700-normal.woff2",
+    "file": "newsreader-400-normal.woff2",
     "status": 200
    },
    {
-    "file": "newsreader-400-normal.woff2",
+    "file": "karla-700-normal.woff2",
     "status": 200
    },
    {
@@ -194,23 +194,23 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 416,
-    "bottom": 472
+    "top": 454,
+    "bottom": 510
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1672,
-    "bottom": 1716
+    "top": 1748,
+    "bottom": 1792
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2119,
-    "bottom": 2175
+    "top": 2195,
+    "bottom": 2251
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3597,
-    "bottom": 3653
+    "top": 3701,
+    "bottom": 3757
    }
   ],
   "ctas": [
@@ -219,7 +219,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4322,
+  "totalH": 4426,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -252,15 +252,15 @@
     "status": 200
    },
    {
+    "file": "bricolage-grotesque-800-normal.woff2",
+    "status": 200
+   },
+   {
     "file": "ibm-plex-sans-600-normal.woff2",
     "status": 200
    },
    {
     "file": "bricolage-grotesque-600-normal.woff2",
-    "status": 200
-   },
-   {
-    "file": "bricolage-grotesque-800-normal.woff2",
     "status": 200
    }
   ],
@@ -300,7 +300,7 @@
   "h1Font": "Bricolage, \"Arial Narrow\", Arial, sans-serif",
   "h1Weight": "800",
   "h1Lines": 2,
-  "h1Top": 389,
+  "h1Top": 351,
   "tel": [
    {
     "txt": "Call (416) 919-1386",
@@ -314,30 +314,30 @@
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1759,
-    "bottom": 1803
+    "top": 1790,
+    "bottom": 1834
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 3051,
-    "bottom": 3107
+    "top": 3115,
+    "bottom": 3171
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3747,
-    "bottom": 3803
+    "top": 3811,
+    "bottom": 3867
    },
    {
     "txt": "(416) 919-1386",
-    "top": 3609,
-    "bottom": 3653
+    "top": 3673,
+    "bottom": 3717
    }
   ],
   "ctas": [
    "Call (416) 919-1386"
   ],
   "overlap": [],
-  "totalH": 3994,
+  "totalH": 4128,
   "imgs": [
    {
     "src": "dining.jpg",
@@ -366,11 +366,7 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "bricolage-grotesque-600-normal.woff2",
-    "status": 200
-   },
-   {
-    "file": "ibm-plex-sans-600-normal.woff2",
+    "file": "bricolage-grotesque-800-normal.woff2",
     "status": 200
    },
    {
@@ -378,7 +374,11 @@
     "status": 200
    },
    {
-    "file": "bricolage-grotesque-800-normal.woff2",
+    "file": "ibm-plex-sans-600-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "bricolage-grotesque-600-normal.woff2",
     "status": 200
    }
   ],
@@ -427,28 +427,28 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 480,
-    "bottom": 536
+    "top": 518,
+    "bottom": 574
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1643,
-    "bottom": 1687
+    "top": 1681,
+    "bottom": 1725
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 3753,
-    "bottom": 3809
+    "top": 3817,
+    "bottom": 3873
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 4249,
-    "bottom": 4305
+    "top": 4313,
+    "bottom": 4369
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4697,
-    "bottom": 4741
+    "top": 4761,
+    "bottom": 4805
    }
   ],
   "ctas": [
@@ -457,7 +457,7 @@
    "See the store"
   ],
   "overlap": [],
-  "totalH": 5044,
+  "totalH": 5107,
   "imgs": [
    {
     "src": "dining.jpg",
@@ -498,11 +498,11 @@
     "status": 200
    },
    {
-    "file": "hanken-grotesk-300-normal.woff2",
+    "file": "hanken-grotesk-500-normal.woff2",
     "status": 200
    },
    {
-    "file": "hanken-grotesk-500-normal.woff2",
+    "file": "hanken-grotesk-300-normal.woff2",
     "status": 200
    }
   ],
@@ -557,37 +557,35 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 605,
-    "bottom": 661
+    "top": 643,
+    "bottom": 699
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1742,
-    "bottom": 1786
+    "top": 1780,
+    "bottom": 1824
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2355,
-    "bottom": 2411
+    "top": 2393,
+    "bottom": 2449
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3716,
-    "bottom": 3772
+    "top": 3754,
+    "bottom": 3810
    },
    {
     "txt": "(416) 919-1386",
-    "top": 3575,
-    "bottom": 3619
+    "top": 3613,
+    "bottom": 3657
    }
   ],
   "ctas": [
-   "Call (416) 919-1386",
-   "Call (416) 919-1386",
-   "Get directions"
+   "Call (416) 919-1386"
   ],
   "overlap": [],
-  "totalH": 3951,
+  "totalH": 3989,
   "imgs": [
    {
     "src": "dining.jpg",
@@ -610,6 +608,10 @@
   "failed": [],
   "fontStatus": [
    {
+    "file": "figtree-400-normal.woff2",
+    "status": 200
+   },
+   {
     "file": "hanken-grotesk-700-normal.woff2",
     "status": 200
    },
@@ -619,10 +621,6 @@
    },
    {
     "file": "hanken-grotesk-300-normal.woff2",
-    "status": 200
-   },
-   {
-    "file": "figtree-400-normal.woff2",
     "status": 200
    },
    {
@@ -681,28 +679,28 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 460,
-    "bottom": 516
+    "top": 498,
+    "bottom": 554
    },
    {
     "txt": "(416) 919-1386",
-    "top": 2119,
-    "bottom": 2163
+    "top": 2157,
+    "bottom": 2201
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2592,
-    "bottom": 2648
+    "top": 2630,
+    "bottom": 2686
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 4273,
-    "bottom": 4329
+    "top": 4311,
+    "bottom": 4367
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4701,
-    "bottom": 4745
+    "top": 4739,
+    "bottom": 4783
    }
   ],
   "ctas": [
@@ -711,7 +709,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 5008,
+  "totalH": 5046,
   "imgs": [
    {
     "src": "dining.jpg",
@@ -734,11 +732,11 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "public-sans-400-normal.woff2",
+    "file": "schibsted-grotesk-500-normal.woff2",
     "status": 200
    },
    {
-    "file": "schibsted-grotesk-500-normal.woff2",
+    "file": "public-sans-400-normal.woff2",
     "status": 200
    },
    {
@@ -795,28 +793,28 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 505,
-    "bottom": 561
+    "top": 543,
+    "bottom": 599
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1874,
-    "bottom": 1918
+    "top": 1912,
+    "bottom": 1956
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2475,
-    "bottom": 2531
+    "top": 2513,
+    "bottom": 2569
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3781,
-    "bottom": 3837
+    "top": 3819,
+    "bottom": 3875
    },
    {
     "txt": "(416) 919-1386",
-    "top": 3638,
-    "bottom": 3682
+    "top": 3676,
+    "bottom": 3720
    }
   ],
   "ctas": [
@@ -825,7 +823,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4015,
+  "totalH": 4053,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -848,15 +846,15 @@
   "failed": [],
   "fontStatus": [
    {
+    "file": "public-sans-400-normal.woff2",
+    "status": 200
+   },
+   {
     "file": "public-sans-600-normal.woff2",
     "status": 200
    },
    {
     "file": "schibsted-grotesk-500-normal.woff2",
-    "status": 200
-   },
-   {
-    "file": "public-sans-400-normal.woff2",
     "status": 200
    },
    {
@@ -909,28 +907,28 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 436,
-    "bottom": 492
+    "top": 474,
+    "bottom": 530
    },
    {
     "txt": "(416) 919-1386",
-    "top": 1896,
-    "bottom": 1940
+    "top": 1934,
+    "bottom": 1978
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2345,
-    "bottom": 2401
+    "top": 2383,
+    "bottom": 2439
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 3941,
-    "bottom": 3997
+    "top": 3979,
+    "bottom": 4035
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4386,
-    "bottom": 4430
+    "top": 4424,
+    "bottom": 4468
    }
   ],
   "ctas": [
@@ -939,7 +937,7 @@
    "Get directions"
   ],
   "overlap": [],
-  "totalH": 4693,
+  "totalH": 4731,
   "imgs": [
    {
     "src": "stair.jpg",
@@ -962,19 +960,19 @@
   "failed": [],
   "fontStatus": [
    {
-    "file": "work-sans-600-normal.woff2",
-    "status": 200
-   },
-   {
     "file": "big-shoulders-display-800-normal.woff2",
     "status": 200
    },
    {
-    "file": "work-sans-400-normal.woff2",
+    "file": "work-sans-600-normal.woff2",
     "status": 200
    },
    {
     "file": "big-shoulders-display-700-normal.woff2",
+    "status": 200
+   },
+   {
+    "file": "work-sans-400-normal.woff2",
     "status": 200
    }
   ],
@@ -1023,35 +1021,35 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 874,
-    "bottom": 930
+    "top": 912,
+    "bottom": 968
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2510,
-    "bottom": 2556
+    "top": 2548,
+    "bottom": 2594
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 3047,
-    "bottom": 3103
+    "top": 3085,
+    "bottom": 3141
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 4499,
-    "bottom": 4555
+    "top": 4537,
+    "bottom": 4593
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4344,
-    "bottom": 4389
+    "top": 4382,
+    "bottom": 4427
    }
   ],
   "ctas": [
    "Call (416) 919-1386"
   ],
   "overlap": [],
-  "totalH": 4799,
+  "totalH": 4837,
   "imgs": [
    {
     "src": "dining.jpg",
@@ -1078,15 +1076,15 @@
     "status": 200
    },
    {
+    "file": "big-shoulders-display-700-normal.woff2",
+    "status": 200
+   },
+   {
     "file": "work-sans-600-normal.woff2",
     "status": 200
    },
    {
     "file": "work-sans-400-normal.woff2",
-    "status": 200
-   },
-   {
-    "file": "big-shoulders-display-700-normal.woff2",
     "status": 200
    }
   ],
@@ -1135,28 +1133,28 @@
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 564,
-    "bottom": 620
+    "top": 602,
+    "bottom": 658
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 1988,
-    "bottom": 2032
+    "top": 2026,
+    "bottom": 2070
    },
    {
     "txt": "Call Ozi at (416) 919-1386",
-    "top": 2441,
-    "bottom": 2497
+    "top": 2479,
+    "bottom": 2535
    },
    {
     "txt": "Call (416) 919-1386",
-    "top": 4267,
-    "bottom": 4323
+    "top": 4305,
+    "bottom": 4361
    },
    {
     "txt": "(416) 919-1386",
-    "top": 4712,
-    "bottom": 4756
+    "top": 4750,
+    "bottom": 4794
    }
   ],
   "ctas": [
@@ -1164,7 +1162,7 @@
    "Call (416) 919-1386"
   ],
   "overlap": [],
-  "totalH": 5015,
+  "totalH": 5053,
   "imgs": [
    {
     "src": "dining.jpg",
