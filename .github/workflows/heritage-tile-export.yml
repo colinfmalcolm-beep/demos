@@ -1,0 +1,26 @@
+name: heritage-tile-export
+on:
+  push:
+    paths:
+      - '.github/workflows/heritage-tile-export.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build export folder
+        run: |
+          mkdir -p exports/heritage-tile/assets/img exports/heritage-tile/assets/fonts
+          cp looks/heritage-tile/look-1.html exports/heritage-tile/index.html
+          cp looks/heritage-tile/assets/img/l1-a.jpg exports/heritage-tile/assets/img/l1-a.jpg
+          for f in schibsted-grotesk-500-normal schibsted-grotesk-600-normal public-sans-400-normal public-sans-600-normal; do cp "looks/heritage-tile/assets/fonts/$f.woff2" exports/heritage-tile/assets/fonts/; done
+      - name: Commit export
+        run: |
+          git config user.name 'heritage-bot'
+          git config user.email 'heritage-bot@users.noreply.github.com'
+          git add -A exports/heritage-tile
+          if git diff --cached --quiet; then echo 'nothing to commit'; else git commit -m 'Add Heritage Tile export (Look 1, final)'; git pull --rebase origin main; git push; fi
