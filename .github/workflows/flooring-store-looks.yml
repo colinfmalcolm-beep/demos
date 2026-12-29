@@ -1,0 +1,51 @@
+name: flooring-store-looks
+on:
+  push:
+    paths:
+      - 'looks/the-flooring-store/src/tools/getfonts.py'
+      - 'looks/the-flooring-store/src/tools/photos.py'
+      - '.github/workflows/flooring-store-looks.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Python deps
+        run: pip install pillow
+      - name: Fonts
+        run: python looks/the-flooring-store/src/tools/getfonts.py
+      - name: Photos
+        run: python looks/the-flooring-store/src/tools/photos.py
+      - name: Check assets are present
+        run: |
+          ls -la looks/the-flooring-store/assets/fonts
+          ls -la looks/the-flooring-store/assets/img
+          for f in look-1.html look-2.html look-3.html look-4.html look-5.html; do
+            test -s "looks/the-flooring-store/$f"
+          done
+      - name: Commit assets
+        run: |
+          git config user.name 'fs-bot'
+          git config user.email 'fs-bot@users.noreply.github.com'
+          git add -f looks/the-flooring-store/assets
+          if git diff --cached --quiet; then echo 'nothing to commit'; else git commit -m 'Add The Flooring Store look assets (fonts and photos)'; git pull --rebase origin main; git push; fi
+      - name: Check looks live
+        run: |
+          BASE='https://colinfmalcolm-beep.github.io/demos/looks/the-flooring-store'
+          for n in 1 2 3 4 5; do
+            ok=0
+            for i in $(seq 1 30); do
+              code=$(curl -sS -m 20 -o /tmp/look-$n.html -w '%{http_code}' "$BASE/look-$n.html?v=$RANDOM")
+              if [ "$code" = "200" ] && grep -q 'noindex, nofollow' /tmp/look-$n.html && grep -q 'assets/img/l' /tmp/look-$n.html; then ok=1; break; fi
+              sleep 8
+            done
+            echo "look-$n live: $ok"
+            if [ "$ok" != "1" ]; then exit 1; fi
+          done
