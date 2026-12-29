@@ -64,7 +64,7 @@ All photos come from the Heritage Tile Google listing (photo IDs in `src/tools/p
 - p1: blue glazed tile shower with a white bench and a niche (3024x4032)
 - p4: a tiler in a branded sweater laying a blue waterproofing membrane on front steps (720x1280)
 
-Three other listing photos are not used. The marble-look shower (p5, 1600x1200) shows hanging wires inside its niche that cannot be cropped out within the 30 percent limit. Two more (a marble-and-ribbed-wood shower and a grey marble shower) show open plumbing cut-outs and a hanging shower arm, so they read as an unfinished job. Each look crops 20 to 28 percent off each frame, applies one grade to every photo on that page, and never shows a photo wider than its own pixels. No stock, no AI images, no upscaling.
+Three other listing photos are not used. The marble-look shower (p5, 1600x1200) shows hanging wires inside its niche that cannot be cropped out within the 30 percent limit. Two more (a marble-and-ribbed-wood shower and a grey marble shower) show open plumbing cut-outs and a hanging shower arm, so they read as an unfinished job. Each look crops 20 to 30 percent off each frame, applies one grade to every photo on that page, and never shows a photo wider than its own pixels. No stock, no AI images, no upscaling.
 
 ## Could not verify
 
