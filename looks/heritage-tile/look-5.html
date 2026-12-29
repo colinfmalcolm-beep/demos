@@ -14,7 +14,7 @@
   Ground: #104F89 with a fine grain. Surface: #0C3D6A. Ink: #F7F1E3. Muted: #D7E2EE. Brass: #C9A35A. Dark ink on brass: #0E1A2B.
   Accent rule: the call buttons and the review band only; every brass block carries dark ink.
   Type: Bodoni Moda 600 for display, Karla 400/700 for text. Shape: square corners, no hairlines.
-  Photos: p1 blue tile shower in the hero, p4 tiler at work beside the shop text, cropped 21 and 29 percent.
+  Photos: p1 blue tile shower in the hero, p4 tiler at work beside the shop text, cropped 21 and 29.5 percent.
   One grade for both (g5 in src/tools/photos.py): deeper, lower exposure so the lamp glare in the tiler photo sits down.
   Facts: Google listing for Heritage Tile Installation & Bathroom Renovation, checked 2026-12-29. See facts.md.
 -->
@@ -36,7 +36,7 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--ground);color:var(--ink);font-family:"Karla",system-ui,sans-serif;font-weight:400;font-size:18px;line-height:1.6}
 /* fine grain over the whole page: gives the blue ground and the brass band a material feel */
-body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.3;mix-blend-mode:soft-light;
+body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.38;mix-blend-mode:overlay;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
@@ -55,13 +55,15 @@ ul{list-style:none}
 .tel{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;background:linear-gradient(180deg,var(--brass-hi),var(--accent));color:var(--dark);font-weight:700;font-size:17px;white-space:nowrap}
 .tel:hover{background:var(--brass-hi)}
 
-/* hero: copy left, finished shower photo runs to the right edge; head at the photo top, meta on the photo bottom line */
+/* hero: copy left, finished shower photo runs to the right edge; head at the photo top, call action on the photo bottom line */
 .hero{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);align-items:stretch;margin-top:clamp(16px,2.6vw,40px)}
 .hero-copy{justify-self:end;width:100%;display:flex;flex-direction:column;justify-content:space-between;padding:0 clamp(24px,4vw,72px) clamp(4px,.8vw,12px) max(24px,calc((100vw - 1360px)/2))}
 .kicker{font-size:16px;color:var(--muted);margin-bottom:clamp(12px,1.8vw,22px)}
 h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,112px);line-height:.98;letter-spacing:-.01em;max-width:12ch;overflow-wrap:break-word}
 .hero-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;margin-top:clamp(18px,2.4vw,32px);font-size:17px;color:var(--muted)}
 .hero-meta strong{font-weight:700;font-size:19px;color:var(--ink)}
+.hero-call{display:inline-flex;align-self:flex-start;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:linear-gradient(180deg,var(--brass-hi),var(--accent));color:var(--dark);font-weight:700;font-size:18px;white-space:nowrap}
+.hero-call:hover{background:var(--brass-hi)}
 .hero-photo{overflow:hidden}
 .hero-photo img{width:100%;height:auto}
 
@@ -77,16 +79,17 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
 
 .services{background:var(--surface);margin-top:var(--pad);padding:var(--pad) 0}
 .services h2{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(34px,4vw,62px);line-height:1.02;margin:0 0 clamp(24px,3.4vw,46px);max-width:16ch}
-/* services set like a wall of glazed tiles: one colour, 10px grout joints, the name over its line inside each tile */
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.svc li{background:var(--ground);min-height:clamp(170px,15vw,214px);padding:clamp(20px,2.4vw,34px);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
-.svc strong{display:block;font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(27px,2.8vw,42px);line-height:1.02;letter-spacing:-.005em}
-.svc span{display:block;font-size:17px;color:var(--ink);opacity:.9;max-width:30ch;line-height:1.45}
+/* services laid like a running-bond wall of glazed tiles: one colour, 10px grout joints, half tiles at the row ends */
+.svc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px}
+.svc li{grid-column:span 6;background:var(--ground);min-height:clamp(150px,12vw,184px);padding:clamp(20px,2.2vw,32px);display:flex;flex-direction:column;justify-content:flex-start;gap:10px}
+.svc li.half{grid-column:span 3;min-height:0;padding:0}
+.svc strong{display:block;font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(28px,2.9vw,44px);line-height:1.02;letter-spacing:-.005em}
+.svc span{display:block;font-size:17px;color:var(--ink);opacity:.9;max-width:36ch;line-height:1.45}
 
 /* the one loud brass band: a verbatim Google review, type only */
 .review{background:linear-gradient(108deg,#B88F45 0%,#E4C587 38%,#C9A35A 58%,#B58B42 100%);color:var(--dark);padding:clamp(56px,8vw,116px) 0}
 .review .label{color:var(--dark)}
-.review blockquote{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(32px,4.2vw,62px);line-height:1.04;margin-top:14px;max-width:23ch}
+.review blockquote{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(34px,4.4vw,66px);line-height:1.04;margin-top:14px;max-width:30ch}
 .review cite{display:block;margin-top:clamp(20px,2.6vw,32px);font-style:normal;font-weight:700;font-size:18px}
 
 .call{padding:var(--pad) 0 clamp(30px,4vw,52px)}
@@ -96,9 +99,7 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
 .foot{margin-top:clamp(28px,3.6vw,44px);font-size:16px;color:var(--muted)}
 
 @media (prefers-reduced-motion:no-preference){
-  .hero-copy > *{animation:rise .6s cubic-bezier(.2,.6,.2,1) both}
-  .hero-copy .hero-head{animation-delay:.06s}
-  .hero-copy .hero-meta{animation-delay:.18s}
+  .hero-copy .hero-head{animation:rise .6s cubic-bezier(.2,.6,.2,1) both;animation-delay:.06s}
   .hero-photo img{animation:reveal .9s cubic-bezier(.2,.6,.2,1) both}
   @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
   @keyframes reveal{from{opacity:0;transform:scale(1.03)}to{opacity:1;transform:none}}
@@ -107,11 +108,13 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;margin-top:0}
   .hero-copy{display:block;padding:clamp(14px,3vw,24px) 18px 22px;justify-self:start}
+  .hero-call{display:none}
   .hero-photo img{width:100vw}
   .shop .grid{grid-template-columns:1fr}
   .shop-photo img{margin-left:0;max-width:280px}
-  .svc{grid-template-columns:1fr;gap:8px}
-  .svc li{min-height:0;padding:22px 20px;gap:10px}
+  .svc{grid-template-columns:1fr;gap:8px;width:100vw;margin-left:calc(50% - 50vw)}
+  .svc li{grid-column:auto;min-height:0;padding:22px 18px;gap:8px}
+  .svc li.half{display:none}
   .call .big{font-size:clamp(38px,10vw,60px)}
 }
 @media (max-width:520px){
@@ -121,7 +124,8 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
   .hero-meta strong{font-size:18px}
   .tel{padding:0 14px;font-size:16px}
   .brand strong{font-size:27px}
-  .review blockquote{font-size:clamp(26px,7.2vw,32px)}
+  .review blockquote{font-size:clamp(26px,7vw,32px)}
+  .shop-photo img{max-width:230px}
   .svc strong{font-size:clamp(26px,7.4vw,32px)}
   .call .big{font-size:clamp(36px,10.4vw,44px)}
 }
@@ -143,8 +147,9 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
       <div class="hero-head">
         <p class="kicker">Tile and bathroom renovation, 27 Bold St</p>
         <h1 id="hero-h">Hand-set tile for Hamilton bathrooms.</h1>
+        <p class="hero-meta"><strong>5.0 on Google</strong><span>36 reviews</span><span>Open 24 hours, every day</span></p>
       </div>
-      <p class="hero-meta"><strong>5.0 on Google</strong><span>36 reviews</span><span>Open 24 hours, every day</span></p>
+      <a class="hero-call" href="tel:+12263878662">Call Michael: (226) 387-8662</a>
     </div>
     <figure class="hero-photo"><img src="assets/img/l5-a.jpg" width="1480" height="1929" alt="A shower clad in glossy deep blue glazed tile with a white bench and a white niche."></figure>
   </section>
@@ -170,10 +175,14 @@ h1{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(52px,7.4vw,11
       <ul class="svc">
         <li><strong>Bathroom renovation</strong><span>Showers, vanities, tubs and tile.</span></li>
         <li><strong>Tiled showers</strong><span>Benches, niches and mitered corners filled with resin.</span></li>
+        <li class="half" aria-hidden="true"></li>
         <li><strong>Floors and walls</strong><span>Cut, set and grouted clean.</span></li>
+        <li class="half" aria-hidden="true"></li>
         <li><strong>Kitchen backsplashes</strong><span>Cut and set to the counter.</span></li>
         <li><strong>Large-format porcelain</strong><span>Set with levelling wedges for a flat, even surface.</span></li>
+        <li class="half" aria-hidden="true"></li>
         <li><strong>Marble and natural stone</strong><span>Custom cuts to fit the room.</span></li>
+        <li class="half" aria-hidden="true"></li>
       </ul>
     </div>
   </section>
