@@ -1,0 +1,97 @@
+name: Import JDR Home Finishes photos and fonts
+
+on:
+  push:
+    paths:
+      - .github/workflows/import-jdr-home-finishes.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: pip install pillow==13.0.0
+
+      - name: Fetch originals, fonts and licences, check hashes
+        run: |
+          set -euo pipefail
+          SRC=/tmp/jdr-src
+          F=exports/jdr-home-finishes/assets
+          mkdir -p "$SRC" "$F/img" "$F/fonts/licenses"
+          curl -fsSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5K2rnD3iSO05TTos0SF-w-RQ8v9VWY-_eX3kXRbDNND6-79oAbdQ8QqlTfMsiWmyZaSbGKB1w8uOFjfPWyISNbK_FQLM450q8fecAIaq7ze9yzWSZMqHEcqxVmhEJEXfja8FZtug=s0" -o "$SRC/A.jpg"
+          curl -fsSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4pQaJ4-RdYT4Yv0lCyhFhhbak2EsAa-m68MqnDnud1PHsi9PgA2VyV--3Ccvh-wGQ0sCc5eAEb9KoeRFTwS4yzC-8dXi_wXGekJXzoTj_qLfWt6yCEwnWh33Q88-Z8ZYF3NVE3=s0" -o "$SRC/C.jpg"
+          curl -fsSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7YClf0dyU5sjKHx941lGaxhzU2jEBRvtV4XL6Q7GtjIp6G-99_tUCq3KM_czoLWQ6yUqyIMroLRxi-6pw7tSWwh-_Kac3J-gceL0jxbyrPvw1C9IaABUIESyMQ1nrdLJiJU2KvGkQUDCcu=s0" -o "$SRC/E.jpg"
+          curl -fsSL "https://fonts.gstatic.com/s/bodonimoda/v28/aFTQ7PxzY382XsXX63LUYJSKSKg.woff2" -o "$F/fonts/bodoni-moda-latin.woff2"
+          curl -fsSL "https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2" -o "$F/fonts/schibsted-grotesk-latin.woff2"
+          curl -fsSL "https://raw.githubusercontent.com/google/fonts/main/ofl/bodonimoda/OFL.txt" -o "$F/fonts/licenses/OFL-BodoniModa.txt"
+          curl -fsSL "https://raw.githubusercontent.com/google/fonts/main/ofl/schibstedgrotesk/OFL.txt" -o "$F/fonts/licenses/OFL-SchibstedGrotesk.txt"
+          cat > /tmp/hashes.txt <<'HASHES'
+          6db393d8f22f1e030992472e4083af04e8598180fa0385870728eb097f72c10d  /tmp/jdr-src/A.jpg
+          4bea2d1fea72a8287865281b7275090e4f2ddb1854e3b98e774893eeacbf2985  /tmp/jdr-src/C.jpg
+          f92e797442607e39fa46bcbd17bf369b33bb80981238bfacdf69a2426664fcce  /tmp/jdr-src/E.jpg
+          c032219ef636f7b4932f7d1dc91bdab602c970f090770b546bea4effaab3463c  exports/jdr-home-finishes/assets/fonts/bodoni-moda-latin.woff2
+          4c8b93f431d462c696e12b9d6a033feb3394d36e66e781357c496b95d8a75e05  exports/jdr-home-finishes/assets/fonts/schibsted-grotesk-latin.woff2
+          931dfe2e0cd3c9443295f5c1d754b8a8403bf060df50c1d5900267ade83d0046  exports/jdr-home-finishes/assets/fonts/licenses/OFL-BodoniModa.txt
+          3b4f3063b6ac7c1e403e2c4a5e8ef3a58190ff83ed7b15af66511858699139ce  exports/jdr-home-finishes/assets/fonts/licenses/OFL-SchibstedGrotesk.txt
+          HASHES
+          sha256sum -c /tmp/hashes.txt
+
+      - name: Crop and grade photos
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from PIL import Image, ImageEnhance
+          SRC = '/tmp/jdr-src'
+          OUT = 'exports/jdr-home-finishes/assets/img'
+          def crop_frac(img, l, t, r, b):
+              w, h = img.size
+              return img.crop((int(w*l), int(h*t), int(w*(1-r)), int(h*(1-b))))
+          def grade(img, sat=0.87, con=1.05, bri=0.93):
+              img = ImageEnhance.Color(img).enhance(sat)
+              img = ImageEnhance.Contrast(img).enhance(con)
+              img = ImageEnhance.Brightness(img).enhance(bri)
+              return img
+          jobs = [
+              ('hero-staircase.jpg', 'E.jpg', (0.12, 0.08, 0.08, 0.12), 1400),
+              ('work-kitchen.jpg', 'A.jpg', (0.20, 0.24, 0.04, 0.06), 1600),
+              ('work-island.jpg', 'C.jpg', (0.12, 0.19, 0.08, 0.10), 1000),
+          ]
+          for name, src, (l, t, r, b), ow in jobs:
+              im = Image.open(f'{SRC}/{src}').convert('RGB')
+              im2 = crop_frac(im, l, t, r, b)
+              cw, ch = im2.size
+              if cw > ow:
+                  im2 = im2.resize((ow, round(ch*ow/cw)), Image.LANCZOS)
+              im2 = grade(im2)
+              im2.save(f'{OUT}/{name}', 'JPEG', quality=84, optimize=True, progressive=True)
+              print(name, im2.size)
+          PY
+          cd exports/jdr-home-finishes/assets/img
+          cat > /tmp/imghashes.txt <<'HASHES'
+          d280ef5c9f15600c40f921fe1460668d4a670a3249a42a7b196d64920f74888b  hero-staircase.jpg
+          2de4c5b863b67c3db9c7e47d08fce7edd95363f6d6c14a36d559573ecad4739f  work-island.jpg
+          849266c8196af2dc344852fd24bb406a478fcef19be6eb781f66ba1690bdf26e  work-kitchen.jpg
+          HASHES
+          sha256sum -c /tmp/imghashes.txt
+
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f .github/workflows/import-jdr-home-finishes.yml
+          git add -A exports/jdr-home-finishes .github/workflows/import-jdr-home-finishes.yml
+          git commit -m "Add JDR Home Finishes demo photos and fonts (workflow removes itself after the commit)"
+          git push origin main
