@@ -12,10 +12,10 @@
   What is taken from it: a pale stoneware ground and dark ink only, material photos run large and calm,
   quiet type with a lot of empty space.
   Ground: #E9E8E2. Surface: #F4F3EE. Ink: #2C2B2A. Muted: #5A5751. Accent: glazed blue #1F4E6B,
-  used on the call buttons and the rating figure only.
+  used on the call buttons, the rating figure and one phrase in the standard block only.
   Type: Schibsted Grotesk 500/600 for display, Public Sans 400/600 for text. Shape: square corners, no hairlines.
-  One grade for every photo on this page: warm toward the ground, lower exposure, gentle contrast (g1 in src/tools/photos.py).
-  Photos: p1 blue tile shower in the hero (21 percent crop), p4 tiler at work in the standard block (29.5 percent crop).
+  One grade for the photo: warm toward the ground, lower exposure, gentle contrast (g1 in src/tools/photos.py).
+  Photo: p1 blue tile shower in the hero only (21 percent crop). No second photo; the standard block is type only.
   Facts: Google listing for Heritage Tile Installation & Bathroom Renovation, checked 2026-12-29. See facts.md.
 -->
 <style>
@@ -75,13 +75,12 @@ h1{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(46
 .tiles strong{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(30px,4vw,64px);line-height:1.04;letter-spacing:-.03em}
 .tiles span{font-size:18px;color:var(--muted)}
 
-/* the standard: a spread; the owner's words lead large and the tiler photo sits on their bottom line */
+/* the standard: type only. The owner's words are the whole visual, with one phrase in glazed blue */
 .standard{background:var(--surface);margin-top:var(--pad);padding:var(--pad) 0}
-.standard .grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr);gap:clamp(28px,5vw,84px);align-items:end}
-.standard h2{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(34px,4.4vw,68px);line-height:1;letter-spacing:-.03em;margin-bottom:24px;max-width:17ch}
-.standard p{max-width:46ch;font-size:19px}
-.standard .source{margin-top:22px;font-size:16px;color:var(--muted)}
-.standard img{width:100%;max-width:clamp(240px,24vw,320px);margin-left:auto}
+.standard h2{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(26px,3vw,46px);line-height:1.1;letter-spacing:-.025em;color:var(--muted);max-width:26ch}
+.standard .joint{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(34px,5.2vw,88px);line-height:1.02;letter-spacing:-.035em;margin-top:clamp(18px,2.4vw,30px);max-width:20ch}
+.standard .joint em{font-style:normal;color:var(--accent)}
+.standard .source{margin-top:clamp(22px,3vw,36px);font-size:16px;color:var(--muted)}
 
 .review{padding-top:var(--pad)}
 .review blockquote{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(30px,3.7vw,56px);line-height:1.08;letter-spacing:-.025em;max-width:32ch}
@@ -101,8 +100,6 @@ h1{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(46
   .hero-photo img{width:100%}
   .tiles li{display:block}
   .tiles span{display:block;margin-top:4px}
-  .standard .grid{grid-template-columns:1fr}
-  .standard img{margin-left:0}
 }
 @media (max-width:520px){
   .wrap{width:calc(100% - 36px)}
@@ -111,6 +108,7 @@ h1{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(46
   .hero-meta{gap:4px 18px}
   .hero-meta > span:not(.score){font-size:16px}
   .tel{padding:0 16px;font-size:16px}
+  .standard .joint{font-size:clamp(30px,8.4vw,38px);max-width:none}
   .review blockquote{font-size:clamp(24px,6.8vw,30px)}
 }
 </style>
@@ -144,7 +142,7 @@ h1{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(46
   <div class="wrap">
     <section class="tiles" aria-label="What we tile">
       <ul>
-        <li><strong>Bathroom renovation</strong><span>Showers, vanities, tubs and tile.</span></li>
+        <li><strong>Bathroom renovation</strong><span>Showers, vanities and tubs, set square and tiled.</span></li>
         <li><strong>Tiled showers</strong><span>Benches, niches and mitered corners filled with resin.</span></li>
         <li><strong>Floors and walls</strong><span>Cut, set and grouted clean.</span></li>
         <li><strong>Kitchen backsplashes</strong><span>Cut and set to the counter.</span></li>
@@ -155,13 +153,10 @@ h1{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(46
   </div>
 
   <section class="standard" aria-labelledby="std-h">
-    <div class="wrap grid">
-      <div>
-        <h2 id="std-h">The finishing touches make all the difference.</h2>
-        <p>Each joint carefully tooled by hand to achieve consistent lines and a clean, uniform finish. Quality tile work comes down to patience, technique and attention to detail.</p>
-        <p class="source">Posted by Heritage Tile on its Google listing</p>
-      </div>
-      <img src="assets/img/l1-b.jpg" width="640" height="908" alt="A tiler in a branded sweater laying a blue waterproofing sheet on front steps." loading="lazy">
+    <div class="wrap">
+      <h2 id="std-h">The finishing touches make all the difference.</h2>
+      <p class="joint">Each joint carefully tooled by hand to achieve consistent lines and a <em>clean, uniform finish.</em> Quality tile work comes down to patience, technique and attention to detail.</p>
+      <p class="source">Posted by Heritage Tile on its Google listing</p>
     </div>
   </section>
 
