@@ -51,8 +51,8 @@ a{color:inherit}
 .poster{width:100%}
 .poster .eye{padding:0 20px 10px;font-size:16px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--sand)}
 .poster h1{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;line-height:.82;letter-spacing:-.005em}
-.poster .w1{display:block;font-size:clamp(110px,24.5vw,360px);margin-left:-.02em}
-.poster .w2{display:block;font-size:clamp(62px,17.5vw,250px);color:var(--sand);text-align:right;margin-right:-.02em}
+.poster .w1{display:block;font-size:clamp(110px,24.5vw,360px);margin-left:0}
+.poster .w2{display:block;font-size:clamp(62px,17.5vw,250px);color:var(--sand);text-align:right;margin-right:0}
 .poster .w3{display:block;font-size:clamp(54px,10.6vw,150px);padding-left:20px}
 .hero-foot{display:grid;grid-template-columns:1fr;gap:20px;padding:28px 20px 0;align-items:end}
 .hero-foot p{font-size:clamp(18px,1.9vw,22px);line-height:1.4;max-width:30ch;font-weight:500}
@@ -61,8 +61,10 @@ a{color:inherit}
 
 /* ticker */
 .ticker{background:var(--sand);color:var(--bg);overflow:hidden;padding:12px 0;border-top:3px solid var(--bg);border-bottom:3px solid var(--bg)}
-.ticker-track{display:flex;width:max-content;animation:slide 42s linear infinite}
-.ticker span{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;font-size:clamp(26px,3vw,38px);letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;padding-right:18px}
+.ticker-track{display:flex;width:max-content}
+.ticker-set{display:flex;margin:0;padding:0}
+.ticker-set li{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;font-size:clamp(26px,3vw,38px);line-height:1.1;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;padding-left:26px}
+.ticker-set li::after{content:"·";padding-left:26px}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* sections */
@@ -100,6 +102,9 @@ a{color:inherit}
 
 @media (max-width:819px){
   .hero{min-height:0;gap:44px;padding-bottom:48px}
+  .poster .w1{font-size:clamp(84px,23vw,110px)}
+  .poster .w2{font-size:clamp(42px,14vw,58px);padding-right:6px}
+  .poster .w3{font-size:clamp(42px,10vw,56px);padding-left:20px}
 }
 @media (min-width:820px){
   .hero-foot{grid-template-columns:1fr auto;gap:40px;padding-inline:24px}
@@ -113,9 +118,14 @@ a{color:inherit}
   .poster .w3{animation-delay:.2s}
   .hero-foot{animation-delay:.3s}
   @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+  .ticker-track{animation:slide 50s linear infinite}
 }
 @media (prefers-reduced-motion:reduce){
-  .ticker-track{animation:none}
+  .ticker-track{width:auto}
+  .ticker-set{flex-wrap:wrap;row-gap:2px;padding-right:26px}
+  .ticker-set li{white-space:normal}
+  .ticker-set + .ticker-set{display:none}
+  .ticker-set li:last-child::after{content:none}
 }
 </style>
 </head>
@@ -130,7 +140,7 @@ a{color:inherit}
 <main id="main">
   <section class="hero">
     <div class="poster">
-      <p class="eye">Flooring store, Stoney Creek, Ontario</p>
+      <p class="eye">Flooring store, Stoney Creek</p>
       <h1>
         <span class="w1">Miran</span>
         <span class="w2">Carpets</span>
@@ -145,8 +155,26 @@ a{color:inherit}
 
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-      <span>Solid and engineered hardwood · Vinyl plank and sheet · Laminate · Broadloom carpet · Area rugs · Tile · Cork and bamboo · Carpet binding and repair · </span>
-      <span>Solid and engineered hardwood · Vinyl plank and sheet · Laminate · Broadloom carpet · Area rugs · Tile · Cork and bamboo · Carpet binding and repair · </span>
+      <ul class="ticker-set">
+        <li>Solid and engineered hardwood</li>
+        <li>Vinyl plank and sheet</li>
+        <li>Laminate</li>
+        <li>Broadloom carpet</li>
+        <li>Area rugs</li>
+        <li>Tile</li>
+        <li>Cork and bamboo</li>
+        <li>Carpet binding and repair</li>
+      </ul>
+      <ul class="ticker-set">
+        <li>Solid and engineered hardwood</li>
+        <li>Vinyl plank and sheet</li>
+        <li>Laminate</li>
+        <li>Broadloom carpet</li>
+        <li>Area rugs</li>
+        <li>Tile</li>
+        <li>Cork and bamboo</li>
+        <li>Carpet binding and repair</li>
+      </ul>
     </div>
   </div>
 
