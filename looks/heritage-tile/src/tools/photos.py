@@ -1,5 +1,5 @@
 # Heritage Tile look photos: fetch the business's own Google listing originals,
-# crop 20 to 28 percent, apply ONE grade per look, never upscale.
+# crop 20 to 30 percent, apply ONE grade per look, never upscale.
 import os, glob, urllib.request
 from PIL import Image, ImageEnhance
 
@@ -86,7 +86,7 @@ PHOTOS = [
  ("l4-b.jpg", "p4", (0.05, 0.05, 0.95, 0.93), 630, g4),
  # Look 5 (blue and brass): tall blue shower, tiler tighter on the work
  ("l5-a.jpg", "p1", (0.05, 0.05, 0.95, 0.93), 1480, g5),
- ("l5-b.jpg", "p4", (0.0, 0.26, 0.96, 1.0), 640, g5),
+ ("l5-b.jpg", "p4", (0.0, 0.25, 0.94, 1.0), 640, g5),
 ]
 keep = {name for name, *_ in PHOTOS}
 for old in glob.glob(os.path.join(OUT, "*.jpg")):
