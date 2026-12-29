@@ -60,12 +60,11 @@ Reviews and review replies name the owner as "Michael". No surname is verified, 
 
 ## Photos
 
-All photos come from the Heritage Tile Google listing (photo IDs in `src/tools/photos.py`; 42 photos on the listing; three of them are used):
+All photos come from the Heritage Tile Google listing (photo IDs in `src/tools/photos.py`, 42 photos on the listing; two of them are used, in every look):
 - p1: blue glazed tile shower with a white bench and a niche (3024x4032)
 - p4: a tiler in a branded sweater laying a blue waterproofing membrane on front steps (720x1280)
-- p5: finished marble-look tiled shower with a niche, shower head and hand shower (1600x1200)
 
-Two listing photos (a marble-and-ribbed-wood shower and a grey marble shower) are not used: they show open plumbing cut-outs and a hanging shower arm, so they read as an unfinished job. Each look crops 20 to 28 percent off each frame, applies one grade to every photo on that page, and never shows a photo wider than its own pixels. No stock, no AI images, no upscaling.
+Three other listing photos are not used. The marble-look shower (p5, 1600x1200) shows hanging wires inside its niche that cannot be cropped out within the 30 percent limit. Two more (a marble-and-ribbed-wood shower and a grey marble shower) show open plumbing cut-outs and a hanging shower arm, so they read as an unfinished job. Each look crops 20 to 28 percent off each frame, applies one grade to every photo on that page, and never shows a photo wider than its own pixels. No stock, no AI images, no upscaling.
 
 ## Could not verify
 
