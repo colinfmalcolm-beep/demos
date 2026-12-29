@@ -1,0 +1,17 @@
++ mkdir -p /tmp/site/looks/oz-floors/look-4
++ cp -r looks/oz-floors/assets /tmp/site/looks/oz-floors/assets
++ cp looks/oz-floors/src/look-4/index.html /tmp/site/looks/oz-floors/look-4/index.html
++ python looks/oz-floors/src/tools/patch.py /tmp/site/looks/oz-floors
+Traceback (most recent call last):
+  File "/home/runner/work/demos/demos/looks/oz-floors/src/tools/patch.py", line 23, in <module>
+    patch("look-1", [
+  File "/home/runner/work/demos/demos/looks/oz-floors/src/tools/patch.py", line 7, in patch
+    s = p.read_text()
+        ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/site/looks/oz-floors/look-1/index.html'
