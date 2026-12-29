@@ -23,16 +23,18 @@ Checked on 2026-12-29 against the live Google Maps listing (place_id `ChIJVwKaXj
 1. "Precision matters, especially when working with large-format porcelain panels. Tightening the levelling wedges helps maintain consistent alignment and a flat, even surface throughout the installation."
 2. "The finishing touches make all the difference. Each joint carefully tooled by hand to achieve consistent lines and a clean, uniform finish. Quality tile work comes down to patience, technique and attention to detail."
 
+Look 1 sets post 2 as its standard block: the first sentence is the heading, the rest is the body word for word, with "clean, uniform finish." in the accent blue. Look 5 uses post 2 in its shop block. The levelling-wedges line on the pages ("Levelled with wedges for a flat, even surface.") comes from post 1.
+
 ## Services on the pages
 
 Taken from the business name, the categories, the owner posts, the services listed on the business's archived website (7 Jan 2025), and what reviewers say the business did:
 
-- Bathroom renovation (category "Bathroom remodeler"; reviews of 2025-02-13 and 2023)
+- Bathroom renovation (category "Bathroom remodeler"; vanity, shower and bathtub installation on the listing-service mirrors; reviews of 2025-02-13 and 2023). Look 1 line: "Showers, vanities and tubs, set square and tiled." (Bathroom renovation category plus vanity, shower and bathtub installation.)
 - Tile installation: floors, walls, showers, backsplashes (categories; owner posts)
-- Tiled showers, including benches, niches and mitered corners (review of 2025-02-13; listing photos)
+- Tiled showers, including benches, niches and mitered corners (review of 2025-02-13; listing photos). Look 1 line: "Benches, niches and mitered corners filled with resin." (Andrew Electrician review: "mitered corners filled with resin".)
 - Large-format porcelain panels (owner post)
 - Marble and natural stone, porcelain, ceramic; porcelain slab (archived website service list; photos)
-- Kitchen backsplash; flooring; grout; shower tile repair; bathroom tile repair; tile design (archived website service list)
+- Kitchen backsplash; flooring; grout; shower tile repair; bathroom tile repair; tile design (archived website service list). Look 1 line "Cut, set and grouted clean." comes from the grout and flooring services. Other look lines on the pages: "Porcelain, ceramic and stone." (archived website service list); "Custom cuts to fit the room." (Stefan Terziev review: "custom cut tile pieces to fit the space"); "Cut and set to the counter." (kitchen backsplash service).
 - Bathroom design, vanity, shower and bathtub installation (listing-service mirrors: ProScore)
 
 No prices, no years in business, no licence numbers, no insurance or warranty claims, no staff titles and no email are used: none are verified. The archived website's email and claims are not used.
@@ -60,9 +62,11 @@ Reviews and review replies name the owner as "Michael". No surname is verified, 
 
 ## Photos
 
-All photos come from the Heritage Tile Google listing (photo IDs in `src/tools/photos.py`, 42 photos on the listing; two of them are used, in every look):
+All photos come from the Heritage Tile Google listing (photo IDs in `src/tools/photos.py`, 42 photos on the listing; two of them are used across the looks):
 - p1: blue glazed tile shower with a white bench and a niche (3024x4032)
 - p4: a tiler in a branded sweater laying a blue waterproofing membrane on front steps (720x1280)
+
+Look 1 (the pick, final) uses only p1, the blue glazed shower, once, at a 21 percent crop. The tiler photo p4 was removed from Look 1 in round 4: its lamp glare, paint bucket and cords cannot be cropped out together inside the 20 to 30 percent rule, and a type-led block (the owner's post) is better than a weak photo. Looks 2 to 5 still use p1 and p4, each photo once per look.
 
 Three other listing photos are not used. The marble-look shower (p5, 1600x1200) shows hanging wires inside its niche that cannot be cropped out within the 30 percent limit. Two more (a marble-and-ribbed-wood shower and a grey marble shower) show open plumbing cut-outs and a hanging shower arm, so they read as an unfinished job. Each look crops 20 to 30 percent off each frame, applies one grade to every photo on that page, and never shows a photo wider than its own pixels. No stock, no AI images, no upscaling.
 
