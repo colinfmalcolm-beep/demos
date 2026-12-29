@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Carriera Flooring | Floors laid to fit the house</title>
+<!--
+  CARRIERA FLOORING, LOOK 5: SCATTERED INDEX (unusual grid)
+  Reference: Studio Freight, https://studiofreight.com/ (Awwwards Site of the Day level).
+  What is taken: a quiet pale ground, one centred serif statement in a lot of space, small plain
+  chrome along the top and bottom edges, and photographs scattered across an uneven grid with
+  wide gaps instead of rows of equal cards.
+  Ground #DFE7DA. Ink #101410. Muted #4A564C.
+  Accent brick #B23A22, used on the call buttons, the rating figure and the big phone only.
+  Type: Prata 400 for display, Space Grotesk 400/500 for text, JetBrains Mono 400 for small labels.
+  Square corners, no rules.
+  Photos: c03 oak stair (l5-stair), c02 sunlit maple room (l5-room), c09 oak close-up (l5-close),
+  c00 grey plank room (l5-floor), c08 walnut corner (l5-hall). One grade g5 per page.
+  Facts: Google listing for Carriera Flooring, 1295 Beacham Ct, Milton, read 2026-12-29. See facts.md.
+-->
+<style>
+@font-face{font-family:"Prata";src:url("assets/fonts/prata-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("assets/fonts/space-grotesk-var.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("assets/fonts/jetbrains-mono-var.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
+:root{
+  --ground:#DFE7DA; --ink:#101410; --muted:#4A564C;
+  --accent:#B23A22; --on-accent:#FBF5F0;
+  --shell:1240px; --pad:clamp(20px,4.5vw,64px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Space Grotesk",sans-serif;font-size:18px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3,p,figure,blockquote,ul,dl,dd,dt{margin:0;padding:0}
+ul{list-style:none}
+.wrap{width:min(100% - 2 * var(--pad),var(--shell));margin-inline:auto}
+.serif{font-family:"Prata",serif;font-weight:400;line-height:1.12;letter-spacing:-.01em}
+.mono{font-family:"JetBrains Mono",monospace;font-weight:400;font-size:16px;letter-spacing:.01em;line-height:1.5}
+/* top bar */
+.top{padding:12px 0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 24px}
+.brand{display:inline-flex;align-items:center;min-height:48px;font-weight:600;font-size:17px;letter-spacing:.01em;white-space:nowrap}
+.nav{display:none;gap:6px 34px;align-items:center}
+.nav a{display:inline-flex;align-items:center;min-height:48px;font-family:"JetBrains Mono",monospace;font-size:16px;color:var(--ink)}
+.nav a:hover{color:var(--accent)}
+.tel{display:inline-flex;align-items:center;min-height:48px;padding:0 2px;font-weight:600;font-size:17px;white-space:nowrap;color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:5px}
+.tel:hover{color:var(--accent)}
+/* centred statement */
+.hero{padding:clamp(30px,5.6vh,72px) 0 clamp(34px,5vw,64px);text-align:center}
+.hero-k{color:var(--muted);margin-bottom:18px}
+.hero-h{font-size:clamp(38px,6vw,92px);max-width:13em;margin-inline:auto;text-wrap:balance}
+.hero-meta{margin-top:clamp(24px,3.4vh,44px);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 30px}
+.rate{display:flex;align-items:baseline;gap:10px}
+.rate b{font-family:"Prata",serif;font-weight:400;font-size:clamp(40px,3.8vw,56px);line-height:1;color:var(--accent);letter-spacing:-.01em}
+.rate span{font-size:16px;line-height:1.3;color:var(--muted);text-align:left}
+.hero-meta .hrs{font-size:17px;line-height:1.45;color:var(--muted);text-align:left}
+.hero-meta .hrs b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;border-radius:0;background:var(--accent);color:var(--on-accent);font-weight:600;font-size:18px;white-space:nowrap}
+.btn:hover{background:var(--ink)}
+/* scattered grid */
+.gallery{padding-bottom:clamp(48px,7vw,104px);display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(28px,4vw,56px) 24px;align-items:start}
+.g{min-width:0}
+.g img{width:100%}
+.svc{margin-top:24px;display:grid;gap:6px}
+.svc li{display:flex;align-items:center;min-height:52px;padding:0 20px;background:rgba(16,20,16,.06);font-weight:500;font-size:17px}
+.g.g-a{grid-column:1 / span 4}
+.g.g-b{grid-column:6 / span 5;margin-top:clamp(0px,5vw,72px)}
+.g.g-c{grid-column:11 / span 2}
+.g.g-d{grid-column:2 / span 3}
+.g.g-e{grid-column:7 / span 4;margin-top:clamp(0px,4vw,56px)}
+.g.g-e img{max-width:554px}
+/* quote */
+.quote-band{padding:clamp(40px,6vw,88px) 0;text-align:center}
+.quote{font-family:"Prata",serif;font-weight:400;font-size:clamp(26px,3.4vw,52px);line-height:1.2;letter-spacing:-.01em;max-width:19em;margin-inline:auto;text-wrap:pretty}
+.quote::before{content:"\201C"}
+.quote::after{content:"\201D"}
+.by{margin-top:18px;color:var(--muted)}
+.by b{color:var(--ink);font-weight:600}
+/* details and hours */
+.info{padding-bottom:clamp(56px,8vw,112px)}
+.info .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px clamp(32px,6vw,96px);align-items:start}
+.info .serif{font-size:clamp(32px,4vw,56px);max-width:12em}
+.rows{margin-top:26px;display:grid;gap:0}
+.rows li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:14px 0;font-size:18px;align-items:baseline}
+.rows li span:first-child{color:var(--muted)}
+.rows li b{font-weight:600}
+.hnote{margin-top:16px;color:var(--muted);font-size:16px;max-width:32em}
+.side{margin-top:6px}
+.bigphone{display:inline-flex;align-items:center;min-height:72px;font-family:"Prata",serif;font-size:clamp(38px,4.4vw,62px);line-height:1;color:var(--accent);white-space:nowrap}
+.bigphone:hover{color:var(--ink)}
+.side p{color:var(--muted);font-size:17px;max-width:26em;margin-top:14px}
+.side .btn{margin-top:24px}
+footer{padding:24px 0 40px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+footer b{color:var(--ink);font-weight:600}
+@media (min-width:1000px){.nav{display:flex}}
+@media (max-width:900px){
+  .gallery{grid-template-columns:1fr 1fr;gap:36px 20px}
+  .g.g-a,.g.g-b,.g.g-c,.g.g-d,.g.g-e{grid-column:auto;margin-top:0}
+  .g.g-b{margin-top:56px}
+  .g.g-e{margin-top:32px}
+  .info .wrap{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:17px}
+  .gallery{grid-template-columns:1fr;gap:40px}
+  .g.g-b,.g.g-e{margin-top:0}
+  .g.g-e img{max-width:none}
+  .hero-h{font-size:clamp(36px,9.8vw,44px)}
+  .hero-meta{gap:14px;flex-direction:column;align-items:center}
+  .hero-meta .btn{width:100%}
+  .rate span,.hero-meta .hrs{text-align:center}
+  .brand{font-size:17px}
+  .tel{font-size:16px}
+  .side .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Carriera Flooring</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#hours">Hours</a>
+    </nav>
+    <a class="tel" href="tel:+14168716676">(416) 871-6676</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero wrap" aria-labelledby="h">
+    <p class="mono hero-k">Flooring contractor &middot; Milton, Ontario</p>
+    <h1 class="serif hero-h" id="h">Floors laid to fit the house.</h1>
+    <div class="hero-meta">
+      <p class="rate"><b>4.6</b><span>from 18 Google reviews</span></p>
+      <p class="hrs"><b>Mon to Fri 8 a.m. to 8 p.m.</b><br>Sat and Sun 10 a.m. to 6 p.m.</p>
+      <a class="btn" href="tel:+14168716676">Call (416) 871-6676</a>
+    </div>
+  </section>
+
+  <section class="gallery wrap" id="work" aria-label="Recent work">
+    <figure class="g g-a">
+      <img src="assets/img/l5-stair.jpg" width="720" height="960" alt="An oak stair with white risers, an oak handrail and black spindles." loading="lazy" decoding="async">
+    </figure>
+    <figure class="g g-b">
+      <img src="assets/img/l5-room.jpg" width="1200" height="900" alt="Sunlit maple strip flooring across an empty room with red walls." loading="lazy" decoding="async">
+    </figure>
+    <figure class="g g-c">
+      <img src="assets/img/l5-close.jpg" width="900" height="900" alt="Fresh oak plank flooring against a white wall." loading="lazy" decoding="async">
+    </figure>
+    <figure class="g g-d">
+      <img src="assets/img/l5-floor.jpg" width="720" height="960" alt="Grey wide-plank flooring in an empty room with a fireplace." loading="lazy" decoding="async">
+    </figure>
+    <figure class="g g-e">
+      <img src="assets/img/l5-hall.jpg" width="554" height="416" alt="Dark wood flooring at a corner with white trim." loading="lazy" decoding="async">
+    </figure>
+  </section>
+
+  <section class="quote-band wrap" id="reviews" aria-labelledby="q">
+    <blockquote class="quote" id="q">The quality of their work is second to none, and our floors look absolutely stunning.</blockquote>
+    <p class="by mono"><b>alan wokson</b>, Google review</p>
+  </section>
+
+  <section class="info" id="hours" aria-labelledby="ih">
+    <div class="wrap">
+      <div>
+        <p class="mono" style="color:var(--muted);margin-bottom:14px">What we do</p>
+        <h2 class="serif" id="ih">Scratches, dents and worn boards, put right.</h2>
+        <ul class="svc">
+          <li>Install flooring</li>
+          <li>Wood floor installation</li>
+          <li>Stair flooring</li>
+          <li>Baseboard installation</li>
+        </ul>
+        <p class="hnote">We also replace damaged or missing floorboards, repair scratches, dents and worn areas, and match stain on touch-ups to restore the look of an existing hardwood floor.</p>
+      </div>
+      <div class="side">
+        <p class="mono" style="color:var(--muted);margin-top:0">Hours and address</p>
+        <ul class="rows">
+          <li><span>Monday to Friday</span><b>8 a.m. to 8 p.m.</b></li>
+          <li><span>Saturday and Sunday</span><b>10 a.m. to 6 p.m.</b></li>
+          <li><span>Address</span><b>1295 Beacham Ct, Milton, ON L9T 9J2</b></li>
+        </ul>
+        <p class="hnote">Hours can differ on New Year's Eve and New Year's Day.</p>
+        <a class="bigphone" href="tel:+14168716676">(416) 871-6676</a>
+        <p>Carriera Flooring, flooring contractor in Milton, Ontario. 4.6 from 18 Google reviews.</p>
+        <a class="btn" href="tel:+14168716676">Call (416) 871-6676</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap mono"><span><b>Carriera Flooring</b> &middot; 1295 Beacham Ct, Milton, ON L9T 9J2</span><span>4.6 from 18 Google reviews</span></div>
+</footer>
+</body>
+</html>
