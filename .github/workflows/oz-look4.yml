@@ -33,34 +33,21 @@ jobs:
           npx playwright install chromium --with-deps
       - name: Stage and shoot look 4
         run: |
-          {
-            set -x
-            mkdir -p /tmp/site/looks/oz-floors
-            cp -r looks/oz-floors/assets /tmp/site/looks/oz-floors/assets
-            for n in 1 2 3 4 5; do
-              mkdir -p /tmp/site/looks/oz-floors/look-$n
-              cp looks/oz-floors/src/look-$n/index.html /tmp/site/looks/oz-floors/look-$n/index.html
-            done
-            python looks/oz-floors/src/tools/patch.py /tmp/site/looks/oz-floors
-            python looks/oz-floors/src/tools/patch2.py /tmp/site/looks/oz-floors
-            python looks/oz-floors/src/tools/patch3.py /tmp/site/looks/oz-floors
-            python looks/oz-floors/src/tools/patch4.py /tmp/site/looks/oz-floors
-            cd /tmp/site
-            python -m http.server 3004 --bind 127.0.0.1 >/tmp/http.log 2>&1 &
-            sleep 2
-            cd "$GITHUB_WORKSPACE"
-            node looks/oz-floors/src/tools/shots4.mjs
-          } > /tmp/step9.log 2>&1
-      - name: Debug log
-        if: always()
-        run: |
-          git config user.name 'oz-bot'
-          git config user.email 'oz-bot@users.noreply.github.com'
-          cp /tmp/step9.log looks/oz-floors/_debug.log 2>/dev/null || echo 'no log' > looks/oz-floors/_debug.log
-          git add -f looks/oz-floors/_debug.log
-          git commit -m 'debug log' || true
-          git pull --rebase origin main || true
-          git push || true
+          mkdir -p /tmp/site/looks/oz-floors
+          cp -r looks/oz-floors/assets /tmp/site/looks/oz-floors/assets
+          for n in 1 2 3 4 5; do
+            mkdir -p /tmp/site/looks/oz-floors/look-$n
+            cp looks/oz-floors/src/look-$n/index.html /tmp/site/looks/oz-floors/look-$n/index.html
+          done
+          python looks/oz-floors/src/tools/patch.py /tmp/site/looks/oz-floors
+          python looks/oz-floors/src/tools/patch2.py /tmp/site/looks/oz-floors
+          python looks/oz-floors/src/tools/patch3.py /tmp/site/looks/oz-floors
+          python looks/oz-floors/src/tools/patch4.py /tmp/site/looks/oz-floors
+          cd /tmp/site
+          python -m http.server 3004 --bind 127.0.0.1 >/tmp/http.log 2>&1 &
+          sleep 2
+          cd "$GITHUB_WORKSPACE"
+          node looks/oz-floors/src/tools/shots4.mjs
       - name: Publish export
         run: |
           mkdir -p exports/oz-floors/assets/img exports/oz-floors/assets/fonts
