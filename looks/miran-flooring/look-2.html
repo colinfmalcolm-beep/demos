@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Miran Carpets &amp; Flooring | Carpet and floors in Stoney Creek since 1965</title>
+<meta name="description" content="Miran Carpets &amp; Flooring, 325 Barton St Unit 2, Stoney Creek. Carpet, hardwood, vinyl, laminate and tile, supplied and installed since 1965. Call (905) 662-2333.">
+<!--
+  LOOK 2 NOTES
+  Reference: Aesop, https://www.aesop.com
+  Why it works: Aesop sells craft without shouting. Warm dark brown and bone, a measured
+  single column, serif headings with italics for character, plain sans for facts, and long
+  vertical pauses. Product detail and store detail carry the story instead of badges or
+  banners. The calm makes the shop feel sure of itself.
+  Ground colour: deep walnut #2A211C, bone text #F2E6D6, brass accent #D9A85F.
+  Type pairing: Newsreader (display serif, roman and italic) with Karla (body sans).
+  Reason: the serif gives a 1965 shop a crafted, longstanding voice. Karla keeps hours,
+  phone and address plain and easy to read on a phone.
+  Layout idea: narrow column under an arch. The hero is a bone-coloured arch-topped panel,
+  like a doorway, centred in a single 660px column. Everything below flows down that one
+  column at a slow pace, separated by space and 3px rules, never cards.
+  Photos: none. No usable listing photos could be retrieved (see facts.md), so this page
+  is type-led.
+-->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700%3B1,6..72,400..700&family=Karla:wght@400..700&display=swap');
+:root{--bg:#2A211C;--bone:#F2E6D6;--brass:#D9A85F;--soft:rgba(242,230,214,.28);--ink:#2A211C}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--bone);font-family:"Karla",system-ui,sans-serif;font-size:18px;line-height:1.65}
+h1,h2,p,ul,dl,dd,address{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit}
+.col{width:min(660px,100% - 44px);margin-inline:auto}
+.label{font-size:16px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+:focus-visible{outline:4px solid var(--brass);outline-offset:4px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--bone);color:var(--ink);padding:14px 20px;font-size:16px}
+.skip:focus{left:12px;top:12px;z-index:9}
+
+.top{padding:20px 0}
+.top-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top .name{font-family:"Newsreader",Georgia,serif;font-size:21px;line-height:1.2}
+.top-call{display:inline-flex;align-items:center;min-height:44px;font-size:16px;letter-spacing:.06em;text-decoration:none;border-bottom:3px solid var(--brass);padding:4px 2px;white-space:nowrap}
+.top .name{max-width:20ch}
+.top-call:hover{color:var(--brass)}
+
+/* arch hero */
+.arch{background:var(--bone);color:var(--ink);border-radius:999px 999px 0 0;padding:clamp(84px,16vw,150px) 24px 48px;text-align:center;margin-top:8px}
+.arch .label{color:#8A5A22}
+.arch h1{font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:clamp(42px,7.6vw,68px);line-height:1.02;letter-spacing:-.015em;margin-top:20px}
+.arch h1 em{font-style:italic;color:#8A5A22}
+.arch .phone{display:inline-flex;align-items:center;min-height:56px;margin-top:26px;font-family:"Newsreader",Georgia,serif;font-size:clamp(28px,5vw,40px);line-height:1.1;text-decoration:none;border-bottom:3px solid var(--ink);padding:2px 2px 4px}
+.arch .phone:hover{color:#8A5A22;border-color:#8A5A22}
+.arch .sub{margin-top:18px;font-size:17px}
+
+/* sections */
+section{padding-top:clamp(56px,9vw,92px)}
+.statement{font-family:"Newsreader",Georgia,serif;font-size:clamp(28px,4.4vw,40px);line-height:1.2;letter-spacing:-.01em}
+.statement em{font-style:italic;color:var(--brass)}
+.body{margin-top:18px;max-width:46ch}
+h2.sec{font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:clamp(30px,4.8vw,44px);line-height:1.12;letter-spacing:-.01em;margin-bottom:22px}
+h2.sec em{font-style:italic;color:var(--brass)}
+
+.rows{margin:0;border-top:3px solid var(--soft)}
+.rows div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:16px 0;border-bottom:3px solid var(--soft)}
+.rows dt{font-size:18px}
+.rows dd{font-weight:700;font-size:18px}
+
+.svc li{padding:14px 0;border-bottom:3px solid var(--soft);font-size:19px;display:flex;gap:14px;align-items:baseline}
+.svc li::before{content:"";flex:0 0 auto;width:9px;height:9px;border-radius:50%;background:var(--brass);transform:translateY(-3px)}
+.svc li:first-child{border-top:3px solid var(--soft)}
+.note{margin-top:20px;font-size:17px;color:rgba(242,230,214,.82)}
+
+.addr{font-style:normal;font-size:20px;line-height:1.55;margin-top:4px}
+.addr a{display:inline-flex;align-items:center;min-height:44px;border-bottom:3px solid var(--brass);text-decoration:none;margin-top:8px;font-size:17px}
+.addr a:hover{color:var(--brass)}
+
+.rating{margin-top:22px;font-size:16px;letter-spacing:.04em;color:rgba(242,230,214,.82)}
+
+/* contact */
+.contact{padding-bottom:clamp(56px,9vw,92px)}
+.contact .btn{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-top:26px;padding:22px 26px;min-height:72px;background:var(--bone);color:var(--ink);text-decoration:none;border-radius:2px}
+.contact .btn:hover{background:var(--brass)}
+.contact .btn .big{font-family:"Newsreader",Georgia,serif;font-size:clamp(28px,4.6vw,38px);line-height:1.1}
+.contact .btn .small{font-size:16px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.contact .after{margin-top:16px;font-size:17px}
+
+.foot{border-top:3px solid var(--soft);padding:26px 0 40px}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:16px;letter-spacing:.03em;color:rgba(242,230,214,.82)}
+
+@media (prefers-reduced-motion:no-preference){
+  .arch{animation:open .8s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes open{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="col top-row">
+    <span class="name">Miran Carpets &amp; Flooring</span>
+    <a class="top-call" href="tel:+19056622333">(905) 662-2333</a>
+  </div>
+</header>
+<main id="main" class="col">
+  <section class="arch">
+    <p class="label">Stoney Creek, Ontario</p>
+    <h1>Carpets and floors, <em>since 1965.</em></h1>
+    <a class="phone" href="tel:+19056622333">(905) 662-2333</a>
+    <p class="sub">Monday to Friday, 9 am to 4 pm. Closed weekends.</p>
+  </section>
+
+  <section>
+    <p class="statement">Talk to the shop <em>before</em> you buy a floor.</p>
+    <p class="body">Call with your room. We quote the job, supply the flooring and install it. Homes and businesses, across Stoney Creek and Hamilton.</p>
+  </section>
+
+  <section>
+    <h2 class="sec">Hours</h2>
+    <dl class="rows">
+      <div><dt>Monday to Friday</dt><dd>9 am to 4 pm</dd></div>
+      <div><dt>Saturday and Sunday</dt><dd>Closed</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h2 class="sec">What we <em>do</em></h2>
+    <ul class="svc">
+      <li>Residential and commercial flooring</li>
+      <li>Solid and engineered hardwood</li>
+      <li>Vinyl plank and vinyl sheet</li>
+      <li>Laminate</li>
+      <li>Broadloom carpet and area rugs</li>
+      <li>Tile, cork and bamboo</li>
+      <li>Carpet binding, repair and installation</li>
+    </ul>
+    <p class="note">We supply the flooring and we install it.</p>
+  </section>
+
+  <section>
+    <h2 class="sec">Where we <em>work</em></h2>
+    <p class="statement" style="font-size:clamp(26px,4vw,34px)">Stoney Creek and Hamilton.</p>
+    <address class="addr">
+      325 Barton St, Unit 2<br>
+      Stoney Creek, ON L8E 2K8<br>
+      <a href="https://www.google.com/maps/place/?q=place_id:ChIJozj24_ubLIgRhmHH7WZ01gg" rel="noopener">Directions on Google Maps</a>
+    </address>
+    <p class="rating">4.9 on Google from 35 reviews</p>
+  </section>
+
+  <section class="contact">
+    <h2 class="sec">Call <em>us.</em></h2>
+    <p class="body">Tell us the room. Ask for a quote on supply and install.</p>
+    <a class="btn" href="tel:+19056622333">
+      <span class="big">(905) 662-2333</span>
+      <span class="small">Call the shop</span>
+    </a>
+    <p class="after">Miran Carpets &amp; Flooring, 325 Barton St, Unit 2, Stoney Creek.</p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="col foot-row">
+    <span>Miran Carpets &amp; Flooring</span>
+    <span>Stoney Creek, Ontario</span>
+  </div>
+</footer>
+</body>
+</html>
