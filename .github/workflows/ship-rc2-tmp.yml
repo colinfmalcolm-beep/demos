@@ -1,0 +1,34 @@
+name: ship rc2 tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-rc2-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Fetch and unpack payload
+        run: |
+          set -e
+          curl -fsSL -o /tmp/payload.b64 "https://envs.sh/TLmaAHID.b64"
+          echo "c5faf364f59769de7884db68e2c2e78b67c3ae017981503ecc6526adadf41b23  /tmp/payload.b64" | sha256sum -c -
+          base64 -d /tmp/payload.b64 > /tmp/payload.tar.xz
+          tar -xJf /tmp/payload.tar.xz -C "$GITHUB_WORKSPACE"
+          git status --short
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git rm -q looks/royal-city-plumbing/assets/img/rc-kitchen-900.webp
+          git add looks/royal-city-plumbing/look-3.html looks/royal-city-plumbing/assets/img/rc-kitchen-1200.webp looks/royal-city-plumbing/assets/img/rc-kitchen-800.webp
+          git commit -m "Royal City look 3: type in the field over the 1200 frame, 1200x1120 kitchen crop, Google review line"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
