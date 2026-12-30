@@ -23,7 +23,7 @@ Fact source: `exports/oz-floors/index.html` exists and is the only source used. 
 
 | Stem | Source | Crop | Web widths | Look | Shows |
 | --- | --- | --- | --- | --- | --- |
-| oz-stair | stair.jpg (1800x2152), focus 68,45 | 1506x1800 | 1160, 760, 480, 360 | 4 | Curved oak staircase and matching oak floor; the crop leans right to drop most of the side table |
+| oz-stair | stair.jpg (1800x2152), focus 100,100 (right and bottom edge) | 1506x1800 | 1160, 760, 480, 360 | 4 | Curved oak stair bullnose and matching oak floor. The band shows only the curved tread and the floor: no table leg, no dark object behind the balusters |
 | oz-racks | racks-close.jpg (1400x1625), focus 55,40 | 1212x1407 | 760, 480 | 2 | The rack wall of hardwood, laminate and luxury vinyl plank sample boards |
 
 Looks 1, 3 and 5 are type led.
@@ -42,7 +42,7 @@ Looks 1, 3 and 5 are type led.
 
 | Look | Name | Ground | Accent | Display face | Body face | Shape |
 | --- | --- | --- | --- | --- | --- | --- |
-| L1 | White Note | white #FFFFFF | ultramarine #2B5CE6 | Bakbak One 400 | Instrument Sans | Brand with a short colour bar; left hero statement; three floor types in three columns; reviews in three columns; owner split; visit split. Type led |
+| L1 | White Note | white #FFFFFF | ultramarine #2B5CE6 | Bakbak One 400 | Instrument Sans | Left hero statement; three floor types in three columns; reviews in three columns; owner split; visit split. Type led |
 | L2 | Yellow Field | yellow #F4C430 | black #16150F | Krona One 400 caps | Geist | Flat yellow field; hero copy left, the rack-wall photo filling the right column; black range block with three floor types; owner; reviews; black visit block |
 | L3 | Giant Letters | ink-navy #0E1630 | ruby #F04E6E | Gasoek One 400 caps | Commissioner | Giant "OZ" letters cropped by the wrap; headline, lead, Call and hours under them; range list with 4px rules; reviews; visit. Type led |
 | L4 | Black Sheet | black #0F0F0E | orange #FF6A2B | Righteous 400 | Lexend | Headline, then a row of three small text columns (place, lead, Call and hours); the stair photo as a wide band; range as ruled rows; reviews; visit |

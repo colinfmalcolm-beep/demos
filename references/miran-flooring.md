@@ -16,7 +16,7 @@ Rebuilt from zero 30 Dec 2026, replacing the earlier set 3 looks (FREITAG, Aesop
 
 - Reference URL: https://onepagelove.com/wallspace. Screenshot: `docs/references/mf-wallspace-onepagelove.jpg`.
 - What made it good: condensed caps with a white box behind every line, and a bar index of nav items.
-- How it is used: warm light grey #E9E7E2 ground, Squada One 400 caps and Barlow. Header row; split hero with the boxed teal caps headline "Floors, supplied and installed." left (one white slab per line) and a navy call card right ("Talk to the shop", "Call the shop.", phone, quote line); ruled two-column floor list; "Where we work." with address and directions button. (First pass had a numbered bar index and a separate bottom call band; changed on Colin's live review, 30 Dec 2026: numbered nav items are banned, and one slab per line fixes the highlight.)
+- How it is used: warm light grey #E9E7E2 ground, Squada One 400 caps and Barlow. Header row; split hero with the boxed teal caps headline "Floors, supplied and installed." left (one white slab per line) and a navy call card right ("Talk to the shop", "Call the shop.", phone, quote line); ruled two-column floor list; "Where we work." with address and directions button (fixed 30 Dec 2026: the heading top lines up with the address column). (First pass had a numbered bar index and a separate bottom call band; changed on Colin's live review, 30 Dec 2026: numbered nav items are banned, and one slab per line fixes the highlight.)
 
 ## Look 3: Inset Panel
 
@@ -28,7 +28,7 @@ Rebuilt from zero 30 Dec 2026, replacing the earlier set 3 looks (FREITAG, Aesop
 
 - Reference URL: https://onepagelove.com/blair-miller. Screenshot: `docs/references/mf-blair-miller-onepagelove.jpg`.
 - What made it good: a gridded ground with one narrow centred sheet column carrying all the content.
-- How it is used: stone grey ground #E3E1DC with 4px grout lines every 96px, one narrow near-white sheet with a 4px ink border centred on the grid, Geologica 800 and Mulish. Everything sits inside the sheet with the same inner padding on every row, including the header (fixed 30 Dec 2026: the header row had no side padding at 1440): header row, hero "One team from quote to finished floor." with brick Call button and hours, floor list in two columns, note, "Where we work.", and the closing "Talk to the shop before you buy a floor." with the brick phone.
+- How it is used: stone grey ground #E3E1DC with 4px grout lines every 96px, one narrow near-white sheet with a 4px ink border centred on the grid, Geologica 800 and Mulish. Everything sits inside the sheet with the same inner padding on every row, including the header and the hero (fixed 30 Dec 2026: the header row and the hero had no side padding at 1440): header row, hero "One team from quote to finished floor." with brick Call button and hours, floor list in two columns, note, "Where we work.", and the closing "Talk to the shop before you buy a floor." with the brick phone.
 
 ## Look 5: Split Slab
 
