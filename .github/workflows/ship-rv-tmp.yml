@@ -1,0 +1,31 @@
+name: ship-rv-tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-rv-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch and unpack payload
+        run: |
+          set -e
+          curl -fsSL -o /tmp/payload.b64 "https://envs.sh/63QXkPxm.b64"
+          echo "6989531c3665c7beb937e28c73fcc26ffaf0a08ed9a9eabd9d963faba46d7110  /tmp/payload.b64" | sha256sum -c -
+          base64 -d /tmp/payload.b64 > /tmp/payload.tar.xz
+          tar -xJf /tmp/payload.tar.xz -C "$GITHUB_WORKSPACE"
+          git status --short
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git add looks/rumours-vintage docs/references-index.md references/rumours-vintage.md docs/references/rv-antica-fenice-venezia-onepagelove.jpg docs/references/rv-black-truffle-onepagelove.jpg docs/references/rv-esooko-onepagelove.jpg docs/references/rv-finery-onepagelove.jpg docs/references/rv-pursuit-yourself-onepagelove.jpg
+          git commit -m "Add Rumours Vintage looks set (from zero), references and index entries"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
