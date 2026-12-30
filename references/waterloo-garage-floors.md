@@ -90,3 +90,5 @@ Photos, from the owner's four Google photos in the export: wgf-garage (hero-gara
 - Change 30 Dec 2026 (second pass): Look 2 garage photo crop retried at 30 percent from the top edge (wgf-try): the hose, tools, shelving and towel remain in frame, so the look stays type led.
 
 - Change 30 Dec 2026 (one-edge crop pass): no clean unused export photo (porch-before-after has a cup, a can and a bucket). Look 2 photo is back from hero-garage.jpg, cut as a band off the top (top 575px removed: bikes, tools, shelving, hose and towel out; 1440 x 384 kept: the finished grey flake floor only). Shown as a wrap-width band under the hero (wgf-floor-{1100,760,480}.webp).
+
+- Change 30 Dec 2026 (review): Look 2 floor band dropped; the thin grey strip read as a sample chip, not a floor. Look 2 is the type-led centred hero again with no photo; the wgf-floor-* files are deleted.
