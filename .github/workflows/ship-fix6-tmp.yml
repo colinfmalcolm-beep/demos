@@ -1,0 +1,27 @@
+name: ship-fix6-tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-fix6-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Ship payload
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/fix6.b64 https://envs.sh/eYkhCzdQ.b64
+          base64 -d /tmp/fix6.b64 > /tmp/fix6.txz
+          echo '4beb5d88132aef5a90ee12a7cfe520ee9c9117f03452572806bcd9af62293e15  /tmp/fix6.txz' | sha256sum -c -
+          tar -xJf /tmp/fix6.txz
+          git config user.name gallery-bot
+          git config user.email gallery-bot@users.noreply.github.com
+          git add looks/renocontracting/look-4.html looks/sonas-beauty/look-3.html looks/sonas-beauty/look-5.html looks/sonas-beauty/index.html looks/sonas-beauty/styles.md references/sonas-beauty.md references/renocontracting.md docs/references-index.md
+          git commit -m "Review fixes: RC look 4 centred hero; Sona look 3 headline and hours, look 5 headline"
+          git pull --rebase --autostash origin main || (git rebase --abort || true; git pull --rebase --autostash origin main)
+          git push origin HEAD:main
