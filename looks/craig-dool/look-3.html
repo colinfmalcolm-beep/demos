@@ -14,7 +14,7 @@
   Ground #080D14. Panel #101A26. Ink #EDF3FA. Muted #93A4B8.
   Accent ice blue #5AB0FF, used on the labels, the rating, the phone and the call buttons only.
   Type: Anton 400 uppercase for display, Barlow for text. Square corners, no rules.
-  Photos: c06 company truck (l3-truck), c04 concrete walkway (l3-walk). No other look uses these photos. One grade g3.
+  Photos: c04 new concrete walkway (l3-walk), tall frame in the hero. No other look uses this photo. One grade g3.
   Facts: Google listing for Craig Dool Property Maintenance, (519) 362-0609, read 2026-12-30. See facts.md.
 -->
 <style>
@@ -55,8 +55,7 @@ ul{list-style:none}
 .rate{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
 .rate b{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(42px,4vw,58px);line-height:.95;letter-spacing:.01em;color:var(--accent)}
 .rate span{font-size:17px;line-height:1.35;color:var(--muted)}
-.hours-line{font-size:17px;line-height:1.55;color:var(--muted)}
-.hours-line b{color:var(--ink);font-weight:600}
+.addr-line{font-size:17px;line-height:1.55;color:var(--muted)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;border-radius:0;background:var(--accent);color:var(--on-accent);font-family:"Barlow",sans-serif;font-weight:700;font-size:18px;letter-spacing:.02em;white-space:nowrap}
 .btn:hover{background:var(--ink)}
 .facts .btn{margin-top:6px}
@@ -70,13 +69,11 @@ section{scroll-margin-top:12px}
 .svc li{padding:13px 0 15px;font-size:17px;line-height:1.5;color:var(--muted)}
 .svc li b{display:block;font-family:"Barlow",sans-serif;font-weight:700;font-size:20px;letter-spacing:.01em;line-height:1.3;color:var(--ink)}
 .svc li b::before{content:"+ ";color:var(--accent)}
-/* work row */
-.row{padding-top:clamp(44px,5.6vw,84px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4.4vw,72px);align-items:stretch}
-.row .txtb{background:var(--panel);padding:clamp(22px,3vw,46px);display:flex;flex-direction:column;justify-content:center}
-.row figure img{width:100%;max-width:480px}
-.row figure{display:flex}
+/* work panel */
+.row{padding-top:clamp(44px,5.6vw,84px);display:grid;grid-template-columns:1fr}
+.row .txtb{background:var(--panel);padding:clamp(26px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
 .row .sec-h{font-size:clamp(28px,3.2vw,46px)}
-.row .quote{font-family:"Barlow",sans-serif;font-weight:400;font-size:clamp(20px,2.1vw,27px);line-height:1.5;letter-spacing:-.005em;margin-top:14px;text-wrap:pretty}
+.row .quote{font-family:"Barlow",sans-serif;font-weight:400;font-size:clamp(20px,2.1vw,27px);line-height:1.5;letter-spacing:-.005em;margin-top:14px;max-width:56em;text-wrap:pretty}
 .quote::before{content:"\201C"}
 .quote::after{content:"\201D"}
 .by{margin-top:14px;font-size:16px;color:var(--muted)}
@@ -106,7 +103,6 @@ footer b{color:var(--ink);font-weight:600}
 @media (max-width:900px){
   .hero .wrap{grid-template-columns:1fr;gap:22px}
   .hero-pic{width:100%;max-width:420px}
-  .row{grid-template-columns:1fr}
   .visit .wrap{grid-template-columns:1fr}
 }
 @media (max-width:700px){
@@ -139,11 +135,11 @@ footer b{color:var(--ink);font-weight:600}
         <p class="lead">Craig Dool Property Maintenance is a contractor at 65 Duke St in Guelph. The work takes in grading and drainage, fences, concrete, decks and general construction.</p>
         <div class="facts">
           <p class="rate"><b>4.8</b><span>from 26 Google reviews</span></p>
-          <p class="hours-line"><b>Open 24 hours, every day.</b></p>
+          <p class="addr-line">65 Duke St, Guelph, Ontario</p>
           <a class="btn" href="tel:+15193620609">Call (519) 362-0609</a>
         </div>
       </div>
-      <figure class="hero-pic"><img src="assets/img/l3-truck.jpg" width="720" height="960" alt="A black pickup truck with the company name on the door, parked on a street." fetchpriority="high"></figure>
+      <figure class="hero-pic"><img src="assets/img/l3-walk.jpg" width="720" height="960" alt="A new concrete walkway poured beside a brick house and garage door." fetchpriority="high"></figure>
     </div>
   </section>
 
@@ -151,17 +147,16 @@ footer b{color:var(--ink);font-weight:600}
     <p class="label">What we do</p>
     <h2 class="sec-h anton" id="what">The work we take on.</h2>
     <ul class="svc">
-      <li><b>Grading and drainage</b>Grading and drainage work in yards, as customers describe it in their reviews.</li>
-      <li><b>Fence construction</b>Wood fences built along the yard, from posts to boards.</li>
-      <li><b>Concrete work</b>Concrete flatwork, including a stamped concrete sidewalk.</li>
-      <li><b>Deck construction</b>Named as the service a customer hired for, in their review.</li>
-      <li><b>General construction</b>General construction work, listed as a service by a customer.</li>
-      <li><b>Property maintenance</b>The trade in the business name, run by Craig Dool.</li>
+      <li><b>Grading and drainage</b>Yard grading and drainage, to level the ground and move water away.</li>
+      <li><b>Fence construction</b>Wood fences built from posts to boards.</li>
+      <li><b>Concrete work</b>Concrete walkways and sidewalks, including stamped concrete.</li>
+      <li><b>Deck construction</b>Decks built from the posts up.</li>
+      <li><b>General construction</b>General construction work on homes and yards.</li>
+      <li><b>Property maintenance</b>Ongoing upkeep and repair around a property.</li>
     </ul>
   </section>
 
   <section class="row wrap" aria-labelledby="walk">
-    <figure><img src="assets/img/l3-walk.jpg" width="720" height="960" alt="A new concrete walkway poured beside a brick house and garage door." loading="lazy" decoding="async"></figure>
     <div class="txtb">
       <p class="label">On the job</p>
       <h2 class="sec-h anton" id="walk">A stamped concrete sidewalk.</h2>
