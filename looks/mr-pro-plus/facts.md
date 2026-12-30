@@ -78,7 +78,7 @@ Twelve listing photos could be viewed signed out (the grid does not load more th
 | Source | What it shows | Size | Used as | Look |
 |---|---|---|---|---|
 | s00 | Finished white kitchen with an island and flowers, seen straight on | 3024x4032 | l1-kitchen.jpg 720x960, crop 3024x4032, grade g1 (black and white) | 1 |
-| s01 | Finished white kitchen with a stainless fridge, stove and microwave | 3024x4032 | l2-kitchen.jpg 720x360, crop 3024x1512 at y 1080, grade g2 | 2 |
+| s01 | Finished white kitchen with a stainless fridge, stove and microwave | 3024x4032 | l2-kitchen.jpg 1200x600, crop 3024x1512 at y 1260, grade g2 | 2 |
 | s02 | Finished bathroom with a vanity and a glass shower, marble-look walls | 3024x4032 | l3-bath.jpg 1440x1440, crop 3024x3024 at y 300, grade g3 | 3 |
 | s03 | Finished glass shower with a toilet beside it | 3024x4032 | l4-shower.jpg 640x960, crop 2688x4032 at x 168, grade g4 | 4 |
 | s04 | Finished bathroom seen through the doorway | 2160x3840 | l4-bath.jpg 640x960, crop 2160x3240 at y 330, grade g4 | 4 |
@@ -97,7 +97,7 @@ Each look copies the page shape of one named example: same section order, same h
 | Look | Example copied (file) | Shape copied |
 |---|---|---|
 | 1 | **Orvante Agency** (`orvante-agency.md`) | Paper hero with the tall photo on the right and a huge uppercase display title top left, small about block and dark pill button under it, stats frame bottom left, pill nav top left and dark pill button top right; full-width black bar of tracked labels; black statement section with label, heading and one big centred quote; black bordered trust panel with fact cards; visit block; footer. |
-| 2 | **Wild Pil** (`wild-pill-hero.md`) | One-screen white hero: thin nav with brand, links and location; a giant single word whose middle letter is replaced by a photo window (RE [photo] MODEL); bottom row with a drop-cap paragraph holding the rating, a 1px rule and one black pill call button; then the work list, a pale band for the review, visit, footer. |
+| 2 | **Wild Pil** (`wild-pill-hero.md`) | One-screen white hero: thin nav with brand, links and location; a giant single word whose middle letter is replaced by a photo window (RE [photo] MODEL); bottom row with the rating on one line, a 1px rule and one squared black call button; then the work list, a pale band for the review, visit, footer. |
 | 3 | **Agent Wave** (`agent-wave.md`) | One dark viewport filled by a full-bleed photo with a gradient scrim; three-part header (brand with mark, pill nav, white pill button); centred bottom copy with a badge, a two-line masked serif/sans headline, short lede and a solid plus a ghost button; a three-item stats strip along the foot of the photo; below on black: work list, a slightly lighter band for the review, visit, footer. |
 | 4 | **Smoothie Slider** (`smoothie-slider.md`) | Full-viewport two-slide slider: each slide is a colour flood with a giant word behind a tall centred photo floating in the middle; overlay top bar with brand, tabs and phone; corner arrow buttons; a bottom-centre rating line and tracked call button; a small clip-path wipe between slides; a pale warm ground below for work list, review band, visit, footer. |
 | 5 | **3D Jack Portfolio** (`3d-jack-portfolio-hero.md`) | Full-screen hero: one thin uppercase nav row, one massive condensed uppercase headline running edge to edge, one portrait photo standing centred in front of the headline; bottom bar with a short uppercase paragraph and rating left and a solid pill button right; then a full-width marquee strip, About, Services, and the closing review and visit blocks. |
@@ -113,7 +113,7 @@ Where each look departs from its example, and why:
 How these differ from the old skeleton (the five looks of the earlier demo sets): the old skeleton was the same page every time: a thin top bar with the name and phone, a two-column hero with headline, rating and call button on the left and one photo on the right, a services band, one review band, an hours-and-address block and a footer. Here no two looks share a page skeleton:
 
 - Look 1 puts the photo on the right of a paper hero but adds a pill nav, a stats frame, a black label bar and a bordered trust panel before a black visit block, with no two-column text hero.
-- Look 2 has no side-by-side hero at all: one huge word with a photo window inside it fills the screen, and the call button sits at the foot of the screen beside a drop-cap paragraph.
+- Look 2 has no side-by-side hero at all: one huge word with a photo window inside it fills the screen, and the call button sits at the foot of the screen beside the rating line.
 - Look 3 has no headline above the photo: the photo is the whole first screen, the copy sits on it, and the stats run along its bottom edge.
 - Look 4 is a two-slide slider first and a page second; the first screen is a coloured stage with floating photos, tabs and arrows, and the giant words are the services, not a sentence.
 - Look 5 puts the headline behind the photo rather than beside it, adds a marquee strip and big-name service rows, and moves the rating and short pitch to a bottom bar.

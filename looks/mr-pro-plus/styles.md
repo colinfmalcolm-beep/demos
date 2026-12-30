@@ -16,12 +16,13 @@ All fonts are self-hosted woff2 in assets/fonts, built by src/tools/getfonts.py.
 
 ## Look 2 | look-2.html | White, Figtree only | Wild Pil shape
 - Example copied: `.../examples/wild-pill-hero.md` (Wild Pil).
-- Taken: one-screen white hero; thin nav (brand, Work/Reviews/Visit, "Kitchener, Ontario"); one giant word with a photo window standing in for its middle letters; bottom row of drop-cap paragraph holding the rating, a 1px rule and a black pill call button; below: work list, pale review band, visit, footer.
+- Taken: one-screen white hero; thin nav (brand, Work/Reviews/Visit, "Kitchener, Ontario"); one giant word with a photo window standing in for its middle letters; bottom row of the rating ("4.8 from 21 Google reviews", one line), a 1px rule and a squared black call button (4px radius); below: work list, pale review band, visit, footer.
+- Picked: Colin picked Look 2; it is the export at exports/mr-pro-plus/.
 - Ground #FFFFFF. Ink #1D1D1D. Secondary #3A3A3A. Rule #A9A9A6. Band #F2F2F0. Button #1B1B1B. No accent colour.
 - Type: Figtree alone (800 giant word and headings, 500/600/700 the rest).
-- Layout: top bar | white hero: word "RE [photo] MODEL" (aria-label "Remodel"; window 2:1 with l2-kitchen 720x360, static), bottom row: paragraph "4.8 from 21 Google reviews." + text, 1px rule, black pill "Call (226) 789-8147" | white work section: h2 "The work we take on.", six items | band #F2F2F0: label "From the reviews", h2 "Professional, on time and detail-oriented.", Hadi quote (from "The team was professional"), attribution | white visit: h2 "Call for a free estimate.", address, hours, phone, button | footer.
+- Layout: top bar | white hero: word "RE [photo] MODEL" (aria-label "Remodel"; window 2:1 with l2-kitchen 1200x600, static), bottom row: rating "4.8 from 21 Google reviews" (one line), 1px rule, squared black "Call (226) 789-8147" | white work section: h2 "The work we take on.", lead with "Serving Kitchener, Waterloo, Cambridge and the GTA.", six items | band #F2F2F0: label "From the reviews", h2 "Professional, on time and detail-oriented.", Hadi quote (from "The team was professional"), attribution | white visit: h2 "Call for a free estimate.", address, hours, phone, button | footer.
 - Headline: "RE[photo]MODEL", reads Remodel. Mobile stacks the word as RE / photo / MODEL.
-- Photo: s01, l2-kitchen.jpg, grade g2.
+- Photo: s01, l2-kitchen.jpg 1200x600 (crop at y 1260), grade g2.
 
 ## Look 3 | look-3.html | Black with full-bleed photo | Agent Wave shape
 - Example copied: `.../examples/agent-wave.md` (Agent Wave).
