@@ -14,16 +14,16 @@ Facts come from `facts.md`. Nothing is invented: no prices, promises, metrics or
 | Text type | Public Sans | Figtree | Barlow | Work Sans | Karla |
 | Font files | archivo.woff2, public-sans.woff2 | bricolage-grotesque.woff2, figtree.woff2 | anton.woff2, barlow-400/600/700.woff2 | newsreader.woff2, work-sans.woff2 | manrope.woff2, karla.woff2 |
 | Headline | GRADING, FENCES AND CONCRETE. | Grading, fences, concrete and decks. | GRADING, FENCES AND CONCRETE. | Grading, fences, concrete and decks. | Grading, fences and concrete in Guelph. |
-| Photos | c05 trench excavation (hero) | c03 backyard grading and forms, c06 company truck | c04 new concrete walkway (hero) | c02 cedar fence in daylight | c00 finished stone edge (tight crop), c07 basement kitchenette |
+| Photos | c05 trench excavation (hero) | c04 new concrete walkway (hero) | c03 deck build with laser level (hero) | c02 cedar fence in daylight | c00 finished stone edge (tight crop), c07 basement kitchenette |
 | Grade | g1 | g2 | g3 | g4 | g5 |
 
 ## What each look takes from its reference
 
 **Look 1, type-led, Studio Dumbar.** One full-colour ground with an oversized uppercase display line owning the left of the hero and a tall work photo sharing the row at the right (with the short "On the job" note under it), the small name and phone in the top bar, the facts and the call button under the headline, then a black slab band for the work list, a bone review band, and the hours and phone on the orange ground.
 
-**Look 2, photo-led, Vestre.** Bright daylight on a pale sky ground: a plain sentence-case headline with the facts in a narrow column beside it, then two big landscape photographs run edge to edge as a pair, the same height, with no gap (the yard being levelled, then the company truck). Work list in two columns, a cool blue-grey review band, then hours and phone.
+**Look 2, photo-led, Vestre.** Bright daylight on a pale sky ground: a plain sentence-case headline with the facts in a narrow column beside it, then one big daylight photograph of finished work (the new concrete walkway) under the headline. Work list in two columns, a cool blue-grey review band, then hours and phone.
 
-**Look 3, dark, Active Theory.** A blue-black ground with a tall condensed uppercase display line, a bright photo of the new concrete walkway held at the right of the hero, ice-blue labels and marks, a two-column work list, a dark panel carrying Michelle Tyldesley's review, a panel review band, then hours and phone.
+**Look 3, dark, Active Theory.** A blue-black ground with a tall condensed uppercase display line, a bright photo of the deck build filling the right column of the hero, ice-blue labels and marks, a two-column work list, a dark panel carrying Michelle Tyldesley's review, a panel review band, then hours and phone.
 
 **Look 4, light, Herman Miller.** A clean white ground, a considered Newsreader serif display line, deep teal kept for the buttons, rating, phone and small labels. The work list sits in the left column beside one tall daylight photograph of the finished cedar fence on the right, then a wash review band, then hours and phone.
 
@@ -39,7 +39,8 @@ Facts come from `facts.md`. Nothing is invented: no prices, promises, metrics or
 - No review summary is quoted. The plain line "Review topics on the listing: large jobs, professional team, straight shooter, pricing." has no quote marks and sits under a real review with the reviewer's name.
 - One heading per review band. No band carries two review headings.
 - First screen at 1440x900 and at 390x664 shows the name, the tap-to-call phone, the 4.8 rating and the call button with the headline.
-- No stack of empty ground taller than about 100px.
+- Hero photos show work: finished daylight work in Looks 2 and 4, the trench in Look 1, the deck build in Look 3, the finished stone edge in Look 5. No hero photo is a truck or a van.
+- No stack of empty ground taller than about 100px. Every hero photo fills its column; no dead area beside or under it.
 - Body text 16px or more (smallest is 16px), every link or button at least 48px high.
 - No em dashes or other non-ASCII characters in the source; quotes marks in CSS, middot as `&middot;`.
 - Square corners on every button, no decorative rules, no numbered nav, no logo-led hero, no bento grid, no cream plus serif, no dark plus neon.
@@ -49,5 +50,5 @@ Facts come from `facts.md`. Nothing is invented: no prices, promises, metrics or
 
 - Pages: `look-1.html` to `look-5.html`, `facts.md`, `styles.md`.
 - `src/tools/getfonts.py` fetches the 12 woff2 files into `assets/fonts/`.
-- `src/tools/photos.py` fetches the listing photos at original size and writes the 7 crops into `assets/img/`, and removes any crop that is no longer in its list.
+- `src/tools/photos.py` fetches the listing photos at original size and writes the 6 crops into `assets/img/`, and removes any crop that is no longer in its list.
 - `.github/workflows/craig-dool-looks.yml` runs both tools on push, commits `assets/`, and checks the pages and every asset return 200 on the live site.
