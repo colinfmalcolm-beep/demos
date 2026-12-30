@@ -7,28 +7,31 @@ Facts come from `facts.md`. Nothing is invented: no prices, promises, metrics or
 | --- | --- | --- | --- | --- | --- |
 | Idea | Type-led | Photo-led | Dark | Light | One strong idea |
 | Reference | Muuto, muuto.com | Dinesen, dinesen.com | Order, order.design | Ferm Living, fermliving.com | Bakken & Baeck, bakkenbaeck.com |
-| Ground | Umber #46382F | Pale birch #EFE9D9 | Black #121212 | White #FFFFFF | Powder blue #C5D8EE |
-| Ink / muted | #F4EDE2 / #CDBBA9 | #1C1E19 / #59564A | #F0EDE4 / #A29C8F | #1A1714 / #60584F | #10233F / #31456A |
+| Ground | Umber #46382F | Pale mist #E7ECE8 | Black #121212 | White #FFFFFF | Powder blue #C5D8EE |
+| Ink / muted | #F4EDE2 / #CDBBA9 | #1C1E19 / #4F554D | #F0EDE4 / #A29C8F | #1A1714 / #60584F | #10233F / #31456A |
 | Accent | Powder blue #B9D3F1 | Forest green #2C5844 | Gold #D9A441 | Claret #7A2A3A | Navy #10233F (powder on the dark band) |
-| Display type | Urbanist 800, lowercase | Cormorant Garamond 600 | Azeret Mono 700 | Fraunces 600 | Instrument Sans 700 |
-| Text type | Lexend | Mulish | DM Mono | Plus Jakarta Sans | Familjen Grotesk |
+| Display type | Urbanist 800, lowercase | Young Serif 400 | Source Sans 3 700 | Lora 600 | Geist 700 |
+| Text type | Lexend | Mulish | Source Sans 3 400, DM Mono 400 for small labels only | Plus Jakarta Sans | Familjen Grotesk |
 | Headline | floors, stairs and tile. | New floors and stairs, fitted to the house. | Your floor, from the subfloor up. | A new floor and a stair to match. | Willy's Flooring is a flooring contractor in Kitchener. We lay laminate and vinyl, rebuild stairs and repair subfloors. |
 | Photos | c05 kitchen, c08 black oak stair | c00 herringbone and fireplace, c09 living and dining room | c03 stair and plank floor, c06 marble-look tile hall | c04 bay window herringbone room | c02 herringbone room, c01 hallway oak plank |
 | Grade | g1 | g2 | g3 | g4 | g5 |
+| Font files | urbanist.woff2, lexend.woff2 | young-serif.woff2, mulish.woff2 | source-sans-3.woff2, dm-mono-400.woff2 | lora.woff2, plus-jakarta-sans.woff2 | geist.woff2, familjen-grotesk.woff2 |
 
 ## What each look takes from its reference
 
 **Look 1, type-led, Muuto.** One giant lowercase word in a second colour owns the top of a deep ground; small name and phone in the top bar; one tall finished-room photo pinned to the right edge of the hero with the facts beside it, and the call button hung at the photo's bottom edge. Lower down: the work list with square powder bullets, the stair story with Luba Vasiluk's review, a darker review band, then hours and phone.
 
-**Look 2, photo-led, Dinesen.** Pale ground, serif display line with the facts in a narrow column beside it, then two tall photographs run edge to edge as a pair, the same height, with no gap. Quiet serif service titles, then a single review band carrying R C's review in full, then hours and phone.
+**Look 2, photo-led, Dinesen.** Pale mist ground, one sturdy low-contrast serif line (Young Serif) with the facts in a narrow column beside it, then two tall photographs run edge to edge as a pair, the same height, with no gap. Service titles in the same serif at 22px, then a single review band carrying R C's review in full, then hours and phone.
 
-**Look 3, dark, Order.** Near-black ground, every label in brackets in mono, a bright framed photo at the top right, a two-column mono service list, a photo beside a dark text panel for the one job story, a panel band with Anupam Sharma's review, and gold kept for labels, rating, phone and buttons.
+**Look 3, dark, Order.** Near-black ground, every small label in brackets in DM Mono, a bright framed photo at the top right, headings, body and the two-column service list in Source Sans 3 at 17px or more, a photo beside a dark text panel for the one job story, a panel band with Anupam Sharma's review, and gold kept for labels, rating, phone and buttons.
 
-**Look 4, light, Ferm Living.** White ground, soft serif display line, one room photograph held large beside a short customer quote, with the call button anchored at the photo's bottom edge. Services in two columns, a wash band with Anupam Sharma's review on the painting and bathroom work, then hours and phone.
+**Look 4, light, Ferm Living.** White ground, soft Lora serif display line, one room photograph held large beside a short customer quote, with the call button anchored at the photo's bottom edge. Services in two columns, a wash band with Anupam Sharma's review on the painting and bathroom work, then hours and phone.
 
-**Look 5, one strong idea, Bakken & Baeck.** The whole first screen is one plain-spoken statement in big sans on powder blue, with the facts stacked at its right. Under it a single shelf band on the grid: photo, navy panel listing the work, photo. Then the review in full, and a full-width navy sign-off band with the phone and hours.
+**Look 5, one strong idea, Bakken & Baeck.** The whole first screen is one plain-spoken statement in big Geist sans on powder blue, with the facts stacked at its right. Under it a single shelf band on the grid: photo, navy panel listing the work, photo, with an 18px gutter so the panel never touches or covers a photo. Then the review in full, and a full-width navy sign-off band with the phone and hours.
 
 ## Rules held on all five
+
+- Fonts: none of the families Colin bans is set or loaded on any page. Look 1 Urbanist + Lexend; Look 2 Young Serif + Mulish; Look 3 Source Sans 3 + DM Mono 400 (small labels only); Look 4 Lora + Plus Jakarta Sans; Look 5 Geist + Familjen Grotesk. Final font files are listed in the table above.
 
 - Facts only: name, phone, 4.7 from 55 Google reviews, hours, service area, the eight services and the quotes listed in `facts.md`.
 - No street address is shown, because the listing has none. The pages say Westmount, Kitchener and the surrounding area.
@@ -44,6 +47,6 @@ Facts come from `facts.md`. Nothing is invented: no prices, promises, metrics or
 ## Files and tools
 
 - Pages: `look-1.html` to `look-5.html`, `facts.md`, `styles.md`.
-- `src/tools/getfonts.py` fetches the 11 woff2 files into `assets/fonts/`.
+- `src/tools/getfonts.py` fetches the 10 woff2 files into `assets/fonts/`.
 - `src/tools/photos.py` fetches the 9 listing photos at original size and writes the 9 crops into `assets/img/`.
 - `.github/workflows/willys-looks.yml` runs both tools on push, commits `assets/`, and checks the pages and every asset return 200 on the live site.
