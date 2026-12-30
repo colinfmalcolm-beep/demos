@@ -1,0 +1,22 @@
+<!-- starters/call-bar.html
+     Shared phone call bar. Copy once, just before </body>.
+     Shows only on phones (760px and narrower), pinned to the bottom edge.
+     Add class="st-has-callbar" to <body> so the bar never covers the footer.
+     Replace {{TEL}} and {{PHONE}} with the business facts.
+     One phone mention only: the button. No plain number beside it.
+-->
+<style>
+  .st-callbar { display: none; }
+  @media (max-width: 760px) {
+    body.st-has-callbar { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+    .st-callbar {
+      display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+      background: var(--st-paper); border-top: 1px solid var(--st-line);
+    }
+    .st-callbar .st-btn { width: 100%; min-height: 56px; font-size: 18px; }
+  }
+</style>
+<div class="st-callbar" role="region" aria-label="Call the business">
+  <a class="st-btn" href="tel:{{TEL}}">Call {{PHONE}}</a>
+</div>

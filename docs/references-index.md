@@ -1,6 +1,53 @@
 # References index
 
-Real gallery references used for overnight sets 4 to 6. Each look that copies a reference names it in the HTML comment at the top of the page, and in `leads/overnight-2026-12-30.md`.
+Where the designs came from, for every business the repo has built: the five-look sets in `looks/` and the shipped sites in `exports/`. One block per look: business, reference URL, what made it good, style sheet. Backfilled 30 Dec 2026.
+
+Related docs:
+
+- `docs/design-sources.md`: the allowed design sources (galleries, trade sources, open templates) and the rules.
+- `docs/critics-protocol.md`: how critics judge a set.
+- `docs/look-brief.md`: the brief every look follows, including the source rule and the required reading.
+- `docs/references/*.jpg`: gallery screenshots for sets 4 to 6.
+
+## Businesses
+
+Each file holds one block per look. MotionSites looks name the design file; gallery looks name the live reference and URL; shipped sites name the site the export docs record.
+
+| Business | Slug | Looks recorded | Sources named in the look briefs | File |
+|---|---|---|---|---|
+| AM Building Solutions | `am-building` | five-look set | MotionSites `vell-lookbook.md`; MotionSites `lumen-roof-hero.md`; MotionSites `reelmark-v2.md`; MotionSites `vasari-vhs-hero.md`; MotionSites `freight-scroll-hero.md` | [`references/am-building.md`](references/am-building.md) |
+| Artisan Tile | `artisan-tile` | five-look set | [Marvell Tile & Stone](https://marvellco.com.au); [Edifis](https://edifis.ca/en); [UNION©](https://unionconstruction.ca); [Composites.archi](https://www.composites.archi); [Goldkant Interior](https://goldkant.de) | [`references/artisan-tile.md`](references/artisan-tile.md) |
+| Brumar Flooring | `brumar-flooring` | five-look set | [FREITAG](https://freitag.ch); [Koto](https://koto.studio); [Locomotive](https://locomotive.ca); [Build in Amsterdam](https://www.buildinamsterdam.com); [Pangram Pangram Foundry](https://pangrampangram.com) | [`references/brumar-flooring.md`](references/brumar-flooring.md) |
+| Carriera Flooring | `carriera-flooring` | five-look set | [Mutina](https://www.mutina.it); [Bureau Borsche](https://bureauborsche.com); [Zajno](https://www.zajno.com); [Kvadrat](https://www.kvadrat.dk); [Studio Freight](https://studiofreight.com) | [`references/carriera-flooring.md`](references/carriera-flooring.md) |
+| Craig Dool Property Maintenance | `craig-dool` | five-look set | [Studio Dumbar](https://www.studiodumbar.com); [Vestre](https://vestre.com); [Active Theory](https://activetheory.net); [Herman Miller](https://www.hermanmiller.com); [Reform](https://www.reformcph.com) | [`references/craig-dool.md`](references/craig-dool.md) |
+| Heritage Tile | `heritage-tile` | five-look set | [MIRAGE porcelain stoneware](https://mirage.it/it/it); [Composites.archi](https://composites.archi); [Bélanger Salach Architecture 60](https://60.belangersalach.ca); [Héloïse Thibodeau Architecte](https://htarchitecte.com); [The Blue Desert](https://thebluedesert.com) | [`references/heritage-tile.md`](references/heritage-tile.md) |
+| JJ Painting | `jj-painting` | five-look set | MotionSites `axon.md`; MotionSites `facet-glass-hero.md`; MotionSites `folio-books-hero.md`; MotionSites `honey-bee.md`; MotionSites `laptop-portfolio.md` | [`references/jj-painting.md`](references/jj-painting.md) |
+| Miran Flooring | `miran-flooring` | five-look set | [FREITAG](https://freitag.ch); [Aesop](https://www.aesop.com); [Kinfolk](https://www.kinfolk.com); [Locomotive](https://locomotive.ca); [Koto](https://koto.studio) | [`references/miran-flooring.md`](references/miran-flooring.md) |
+| Mr. PRO+ Contractor | `mr-pro-plus` | five-look set | MotionSites `orvante-agency.md`; MotionSites `wild-pill-hero.md`; MotionSites `agent-wave.md`; MotionSites `smoothie-slider.md`; MotionSites `3d-jack-portfolio-hero.md` | [`references/mr-pro-plus.md`](references/mr-pro-plus.md) |
+| Renew Renovation | `renew-renovation` | five-look set | [Studio Dumbar](https://www.studiodumbar.com); [Vestre](https://vestre.com); [Active Theory](https://activetheory.net); [Herman Miller](https://www.hermanmiller.com); [Reform](https://www.reformcph.com) | [`references/renew-renovation.md`](references/renew-renovation.md) |
+| Royal City Plumbing | `royal-city-plumbing` | five-look set | MotionSites `axon.md`; MotionSites `facet-glass-hero.md`; MotionSites `folio-books-hero.md`; MotionSites `honey-bee.md`; MotionSites `laptop-portfolio.md` | [`references/royal-city-plumbing.md`](references/royal-city-plumbing.md) |
+| Seona's African Braids | `seonas-braids` | five-look set | [Studio Dumbar](https://www.studiodumbar.com); [Vestre](https://vestre.com); [Active Theory](https://activetheory.net); [Herman Miller](https://www.hermanmiller.com); [Reform](https://www.reformcph.com) | [`references/seonas-braids.md`](references/seonas-braids.md) |
+| STEPX Epoxy | `stepx` | five-look set | [SolidNature](https://solidnature.com); [Impero](https://www.weareimpero.com); [Pentagram](https://www.pentagram.com); [teenage engineering](https://teenage.engineering); [COLLINS](https://www.wearecollins.com) | [`references/stepx.md`](references/stepx.md) |
+| The Flooring Store | `the-flooring-store` | five-look set | [Fitosauna](https://fitosauna.com); [Casa Momo](https://www.casamomo.at); [Monument](https://monument.tv); [VONDER](https://www.vonder.ai); [SANTAL](https://santalarch.com) | [`references/the-flooring-store.md`](references/the-flooring-store.md) |
+| Tortuga Landscaping | `tortuga-landscaping` | five-look set | MotionSites `axon.md`; MotionSites `folio-books-hero.md`; MotionSites `moss-island.md`; [Islandscapes](https://onepagelove.com/islandscapes); [Big Lawn Shark](https://onepagelove.com/big-lawn-shark) | [`references/tortuga-landscaping.md`](references/tortuga-landscaping.md) |
+| White Wall Renovation Group | `white-wall-renovation` | five-look set | [Tegra](https://onepagelove.com/tegra); [Pearl Tiling](https://onepagelove.com/pearl-tiling); [Rockmaster](https://onepagelove.com/rockmaster); [Alt Studios](https://onepagelove.com/alt-studios); [Stromma Projekt](https://onepagelove.com/stromma-projekt) | [`references/white-wall-renovation.md`](references/white-wall-renovation.md) |
+| Willy's Flooring | `willys-flooring` | five-look set | [Muuto](https://www.muuto.com); [Dinesen](https://dinesen.com); [Order](https://order.design); [Ferm Living](https://www.fermliving.com); [Bakken & Baeck](https://bakkenbaeck.com) | [`references/willys-flooring.md`](references/willys-flooring.md) |
+| Wolfs Flooring and Renovations | `wolfs-flooring` | five-look set | [Build in Amsterdam](https://www.buildinamsterdam.com); [Tekla](https://www.teklafabrics.com); [basement.studio](https://basement.studio); [Freitag](https://www.freitag.ch); [DixonBaxi](https://www.dixonbaxi.com) | [`references/wolfs-flooring.md`](references/wolfs-flooring.md) |
+| York Custom Renovators | `york-custom` | five-look set | [Equal Parts](https://onepagelove.com/equal-parts); [WT Cabinet Fittings](https://onepagelove.com/wt-cabinet-fittings); [Wood Shed Production](https://onepagelove.com/wood-shed-production); [Home Societe](https://onepagelove.com/home-societe); [Mood Furniture](https://onepagelove.com/mood-furniture) | [`references/york-custom.md`](references/york-custom.md) |
+| Guelph Cellphones | `guelph-cellphones` | shipped site | https://urbak.ch/ (URBAK, Geneva phone repair, refurbished phone and buyback shop, Awwwards nominee) | [`references/guelph-cellphones.md`](references/guelph-cellphones.md) |
+| Mike's Renovation | `mikes-renovation` | shipped site | https://constructionsbylucas.com.au/ (Constructions by Lucas, a Melbourne carpenter doing decking, fencing, pergolas and renovations) | [`references/mikes-renovation.md`](references/mikes-renovation.md) |
+| RenoContracting | `renocontracting` | shipped site | https://dlfcontracting.ca/ (DLF Contracting). Layout references also studied: Telha Clarke and Studio Dado (Awwwards Site of the Day) | [`references/renocontracting.md`](references/renocontracting.md) |
+| Sunrise Brothers | `sunrise-brothers` | shipped site | https://marvellco.com.au/ (Marvell Tile & Stone, Awwwards Site of the Day 2026). Design record: `exports/sunrise-brothers/README.md` | [`references/sunrise-brothers.md`](references/sunrise-brothers.md) |
+| Wall FX | `wallfx` | shipped site | https://actioninterior.com (Action Interior, cabinet refinishing studio, North Vancouver) | [`references/wallfx.md`](references/wallfx.md) |
+| Waterloo Garage Floors | `waterloo-garage-floors` | shipped site | https://www.forgegs.com/ (Forge). Owner's favourite reference: Complete Elite Flooring (Google listing, no site URL recorded) | [`references/waterloo-garage-floors.md`](references/waterloo-garage-floors.md) |
+
+## Notes
+
+- `looks/dj-hardwood`, `looks/oz-floors`, `looks/renocontracting`, `looks/the-patch`, `looks/waterloo-garage-floors` and `looks/wipe-test` hold screenshots or pages with no reference comment. Only the shipped docs of `renocontracting` and `waterloo-garage-floors` name a reference; DJ Hardwood, OZ Floors, The Patch and Wipe Test record none.
+- Exports with no recorded reference: `colin-malcolm-web-design`, `complete-elite` (named as a reference by Waterloo Garage Floors, no site URL), `dj-hardwood`, `kam-drywall`, `oz-floors`, `rumours-vintage`, `sonas-beauty`.
+- Some sets share a reference across businesses (Studio Dumbar, Vestre, Active Theory, Herman Miller, Reform on Craig Dool, Renew Renovation and Seona's African Braids; AXON, Facet Glass, Bookshop, Honey Bee and Laptop Dive on JJ Painting and Royal City Plumbing). Each block is still written per business.
+
+## Gallery references, sets 4 to 6
 
 Rule for sets 4 to 6: at least two of the five looks in each set come from a real gallery reference, not the MotionSites library. Gallery sources: onepagelove.com, godly.website, awwwards.com/websites, refero.design, or the top three companies in the same trade. Each reference has a URL, a screenshot saved in `docs/references/` and one line on what makes it good.
 
@@ -45,3 +92,5 @@ The other three looks in set 4 use MotionSites shapes: look 1 AXON (`axon.md`), 
 - look 5 (Mood Furniture): dark page, one wide photo band of an unfinished basement, the word "renovations." in amber laid over it, very little else at the top.
 
 Screenshots are the gallery preview images for each award page, saved 30 Dec 2026.
+
+`docs/references/` holds the gallery screenshots. `references/` holds the backfilled business cards (sets 1 to 3 and shipped sites).

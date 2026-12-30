@@ -1,0 +1,12 @@
+{
+  "name": "demos-ci",
+  "private": true,
+  "type": "module",
+  "description": "Checks for every folder under exports/: Lighthouse, axe, broken links, console errors, sideways scroll at 390.",
+  "dependencies": {
+    "axe-core": "4.10.2",
+    "chrome-launcher": "1.1.2",
+    "lighthouse": "12.2.1",
+    "playwright": "1.49.1"
+  }
+}

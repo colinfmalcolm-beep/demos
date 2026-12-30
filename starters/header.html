@@ -1,0 +1,37 @@
+<!-- starters/header.html
+     Shared header. Copy into the top of <body id="top">.
+     Replace the {{...}} placeholders with the business facts:
+       {{BUSINESS}}  the business name as it reads on the listing
+       {{TRADE}}     one short line, e.g. "Flooring, Guelph, Ontario"
+       {{TEL}}       tel: value, e.g. +15195550100
+       {{PHONE}}     the number as it reads on the listing
+     Needs starters/tokens.css and starters/type.css first.
+     One phone mention only: the Call button. No plain number beside it.
+-->
+<style>
+  .st-header { border-bottom: 1px solid var(--st-line); background: var(--st-paper); }
+  .st-header .st-wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px 20px; min-height: 72px; padding-top: 10px; padding-bottom: 10px;
+  }
+  .st-header .st-brand {
+    display: inline-flex; align-items: center; min-height: var(--st-tap);
+    font-family: var(--st-font-display); font-weight: 700; font-size: 19px;
+    line-height: 1.15; letter-spacing: -.01em; text-decoration: none;
+  }
+  .st-header .st-trade { display: none; font-size: var(--st-step--1); color: var(--st-muted); }
+  .st-header .st-head-right { display: flex; align-items: center; gap: 14px; flex: none; }
+  @media (min-width: 720px) {
+    .st-header .st-trade { display: block; margin-left: 4px; padding-left: 16px; border-left: 1px solid var(--st-line); }
+    .st-header .st-wrap { min-height: 84px; }
+  }
+</style>
+<header class="st-header">
+  <div class="st-wrap">
+    <a class="st-brand" href="#top">{{BUSINESS}}</a>
+    <span class="st-trade">{{TRADE}}</span>
+    <div class="st-head-right">
+      <a class="st-btn" href="tel:{{TEL}}">Call {{PHONE}}</a>
+    </div>
+  </div>
+</header>

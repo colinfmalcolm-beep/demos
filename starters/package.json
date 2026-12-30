@@ -1,0 +1,9 @@
+{
+  "name": "demos-starters",
+  "private": true,
+  "type": "module",
+  "description": "Shared page parts: colour tokens, type scale, header, call bar, footer and the one photo grade.",
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}

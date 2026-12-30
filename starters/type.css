@@ -1,0 +1,80 @@
+/* starters/type.css
+   Shared type scale for demo pages.
+   Fluid sizes clamp() between the phone width and the desktop width.
+   The floor is 16px: no step is smaller than 16px at any width.
+   A page keeps its own display face and body face (set --st-font-display and
+   --st-font-body in tokens.css) and may change the numbers, not the floor.
+*/
+:root {
+  --st-step--1: 16px;                           /* labels, captions, footnotes. Floor. */
+  --st-step-0: clamp(16px, 1.15vw, 18px);       /* body copy */
+  --st-step-1: clamp(19px, 1.5vw, 22px);        /* lede, standfirst */
+  --st-step-2: clamp(22px, 2.3vw, 30px);        /* h3, small headings */
+  --st-step-3: clamp(26px, 3.4vw, 42px);        /* h2, section headings */
+  --st-step-4: clamp(32px, 5.2vw, 60px);        /* large statement */
+  --st-step-5: clamp(38px, 7.6vw, 92px);        /* h1, first screen display */
+
+  --st-leading-tight: 1.04;
+  --st-leading-snug: 1.2;
+  --st-leading-body: 1.58;
+
+  --st-track-caps: .12em;                       /* tracked uppercase labels */
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--st-font-body);
+  font-size: var(--st-step-0);
+  line-height: var(--st-leading-body);
+  color: var(--st-ink);
+  background: var(--st-paper);
+}
+
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+
+h1 {
+  font-family: var(--st-font-display);
+  font-size: var(--st-step-5);
+  line-height: var(--st-leading-tight);
+  font-weight: 600;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+h2 {
+  font-family: var(--st-font-display);
+  font-size: var(--st-step-3);
+  line-height: var(--st-leading-snug);
+  font-weight: 600;
+  letter-spacing: -.015em;
+}
+h3 {
+  font-family: var(--st-font-display);
+  font-size: var(--st-step-2);
+  line-height: var(--st-leading-snug);
+  font-weight: 600;
+}
+
+.st-lede { font-size: var(--st-step-1); line-height: 1.45; color: var(--st-muted); max-width: 34em; }
+.st-small { font-size: var(--st-step--1); line-height: 1.5; }
+.st-muted { color: var(--st-muted); }
+
+/* Tracked uppercase label, 16px. Replaces the old 11px eyebrow habit. */
+.st-kicker {
+  font-family: var(--st-font-body);
+  font-size: var(--st-step--1);
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: var(--st-track-caps);
+  text-transform: uppercase;
+  color: var(--st-muted);
+}
+
+/* Simple vertical rhythm for a page that uses the starters */
+.st-section { padding: clamp(36px, 6vw, 88px) 0; }
+.st-stack > * + * { margin-top: clamp(12px, 1.5vw, 20px); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

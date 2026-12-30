@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Starters preview</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="type.css">
+<style>
+  /* Preview only. A real page adds its own first screen and its own art direction. */
+  .demo-hero { padding-top: clamp(28px, 5vw, 72px); padding-bottom: clamp(28px, 5vw, 72px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; justify-items: start; }
+  .demo-hero h1 { max-width: 100%; }
+</style>
+</head>
+<body id="top" class="st-has-callbar">
+
+<!-- starter: header.html -->
+<style>
+  .st-header { border-bottom: 1px solid var(--st-line); background: var(--st-paper); }
+  .st-header .st-wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px 20px; min-height: 72px; padding-top: 10px; padding-bottom: 10px;
+  }
+  .st-header .st-brand {
+    display: inline-flex; align-items: center; min-height: var(--st-tap);
+    font-family: var(--st-font-display); font-weight: 700; font-size: 19px;
+    line-height: 1.15; letter-spacing: -.01em; text-decoration: none;
+  }
+  .st-header .st-trade { display: none; font-size: var(--st-step--1); color: var(--st-muted); }
+  .st-header .st-head-right { display: flex; align-items: center; gap: 14px; flex: none; }
+  @media (min-width: 720px) {
+    .st-header .st-trade { display: block; margin-left: 4px; padding-left: 16px; border-left: 1px solid var(--st-line); }
+    .st-header .st-wrap { min-height: 84px; }
+  }
+</style>
+<header class="st-header">
+  <div class="st-wrap">
+    <a class="st-brand" href="#top">Example Trade Co.</a>
+    <span class="st-trade">Trade, Town, Ontario</span>
+    <div class="st-head-right">
+      <a class="st-btn" href="tel:+15195550100">Call (519) 555-0100</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="st-wrap demo-hero">
+    <p class="st-kicker">Preview page</p>
+    <h1>Shared parts, your own art direction.</h1>
+    <p class="st-lede">This page only shows the shared header, type scale, call bar and footer. The numbers are placeholders. A real page brings its own design.</p>
+    <p class="st-rate"><b>4.9</b> from 31 Google reviews</p>
+    <a class="st-btn" href="tel:+15195550100">Call (519) 555-0100</a>
+  </section>
+</main>
+
+<!-- starter: footer.html -->
+<style>
+  .st-footer { background: var(--st-dark); color: var(--st-on-dark); padding: clamp(32px, 5vw, 64px) 0; }
+  .st-footer .st-foot-grid { display: grid; gap: 24px; }
+  .st-footer .st-foot-name { font-family: var(--st-font-display); font-weight: 700; font-size: var(--st-step-2); line-height: 1.2; }
+  .st-footer .st-foot-trade { margin-top: 6px; color: var(--st-muted-on-dark); }
+  .st-footer h2 { font-size: var(--st-step--1); letter-spacing: var(--st-track-caps); text-transform: uppercase; color: var(--st-muted-on-dark); margin-bottom: 8px; font-family: var(--st-font-body); font-weight: 600; }
+  .st-footer p { font-size: var(--st-step--1); line-height: 1.55; }
+  .st-footer .st-hours { display: grid; grid-template-columns: auto 1fr; gap: 4px 18px; font-size: var(--st-step--1); }
+  .st-footer .st-rate { color: var(--st-muted-on-dark); font-size: var(--st-step--1); }
+  .st-footer .st-rate b { color: var(--st-on-dark); }
+  .st-footer .st-foot-act { margin-top: 14px; }
+  @media (min-width: 820px) {
+    .st-footer .st-foot-grid { grid-template-columns: 1.3fr 1fr 1fr; align-items: start; }
+  }
+</style>
+<footer class="st-footer">
+  <div class="st-wrap">
+    <div class="st-foot-grid">
+      <div>
+        <p class="st-foot-name">Example Trade Co.</p>
+        <p class="st-foot-trade">Trade, Town, Ontario</p>
+        <p class="st-rate"><b>4.9</b> from 31 Google reviews</p>
+        <p class="st-foot-act"><a class="st-btn" href="tel:+15195550100">Call (519) 555-0100</a></p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <p>1 Example Street, Town, ON A1A 1A1</p>
+      </div>
+      <div>
+        <h2>Hours</h2>
+        <dl class="st-hours">
+          <dt>Monday to Friday</dt><dd>9 a.m. to 5 p.m.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- starter: call-bar.html -->
+<style>
+  .st-callbar { display: none; }
+  @media (max-width: 760px) {
+    body.st-has-callbar { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+    .st-callbar {
+      display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+      background: var(--st-paper); border-top: 1px solid var(--st-line);
+    }
+    .st-callbar .st-btn { width: 100%; min-height: 56px; font-size: 18px; }
+  }
+</style>
+<div class="st-callbar" role="region" aria-label="Call the business">
+  <a class="st-btn" href="tel:+15195550100">Call (519) 555-0100</a>
+</div>
+
+</body>
+</html>

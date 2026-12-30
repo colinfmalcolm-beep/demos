@@ -1,0 +1,46 @@
+<!-- starters/footer.html
+     Shared footer. Copy at the end of <main> or after it.
+     Replace the {{...}} placeholders with the business facts:
+       {{BUSINESS}}, {{TRADE}}, {{ADDRESS}}, {{RATING}}, {{COUNT}}
+       {{HOURS_DAYS}}, {{HOURS_TIME}}   e.g. "Monday to Friday" / "9 a.m. to 5 p.m."
+       {{TEL}}, {{PHONE}}
+     Facts come from the Google listing only. No invented hours or promises.
+     One phone mention only: the Call button. No plain number beside it.
+-->
+<style>
+  .st-footer { background: var(--st-dark); color: var(--st-on-dark); padding: clamp(32px, 5vw, 64px) 0; }
+  .st-footer .st-foot-grid { display: grid; gap: 24px; }
+  .st-footer .st-foot-name { font-family: var(--st-font-display); font-weight: 700; font-size: var(--st-step-2); line-height: 1.2; }
+  .st-footer .st-foot-trade { margin-top: 6px; color: var(--st-muted-on-dark); }
+  .st-footer h2 { font-size: var(--st-step--1); letter-spacing: var(--st-track-caps); text-transform: uppercase; color: var(--st-muted-on-dark); margin-bottom: 8px; font-family: var(--st-font-body); font-weight: 600; }
+  .st-footer p { font-size: var(--st-step--1); line-height: 1.55; }
+  .st-footer .st-hours { display: grid; grid-template-columns: auto 1fr; gap: 4px 18px; font-size: var(--st-step--1); }
+  .st-footer .st-rate { color: var(--st-muted-on-dark); font-size: var(--st-step--1); }
+  .st-footer .st-rate b { color: var(--st-on-dark); }
+  .st-footer .st-foot-act { margin-top: 14px; }
+  @media (min-width: 820px) {
+    .st-footer .st-foot-grid { grid-template-columns: 1.3fr 1fr 1fr; align-items: start; }
+  }
+</style>
+<footer class="st-footer">
+  <div class="st-wrap">
+    <div class="st-foot-grid">
+      <div>
+        <p class="st-foot-name">{{BUSINESS}}</p>
+        <p class="st-foot-trade">{{TRADE}}</p>
+        <p class="st-rate"><b>{{RATING}}</b> from {{COUNT}} Google reviews</p>
+        <p class="st-foot-act"><a class="st-btn" href="tel:{{TEL}}">Call {{PHONE}}</a></p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <p>{{ADDRESS}}</p>
+      </div>
+      <div>
+        <h2>Hours</h2>
+        <dl class="st-hours">
+          <dt>{{HOURS_DAYS}}</dt><dd>{{HOURS_TIME}}</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</footer>
