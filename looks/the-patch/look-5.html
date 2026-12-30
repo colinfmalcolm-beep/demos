@@ -1,210 +1,228 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>The Patch, Guelph | Bring your clothes in. Shop the racks.</title>
-  <meta name="description" content="The Patch is a vintage buy, sell and trade boutique in downtown Guelph. Bring your clothes in for cash or store credit, or shop the racks at 31 and 135 Wyndham St N.">
-  <link rel="preload" href="assets/fonts/bricolage-grotesque-normal-200800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/fonts.css">
-  <link rel="stylesheet" href="assets/base.css">
-  <link rel="stylesheet" href="assets/look-5.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Patch, Guelph | Turn your wardrobe into cash</title>
+<meta name="description" content="The Patch is a vintage buy, sell and trade boutique in downtown Guelph since 1991. Sell your clothes for 30% cash or 40% store credit, or shop the racks at 31 and 135 Wyndham St N.">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:"Anton";src:url("assets/fonts/anton-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url("assets/fonts/schibsted-grotesk-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url("assets/fonts/schibsted-grotesk-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("assets/fonts/ibm-plex-mono-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+/* Look 5: Wardrobe system. Source: Rysa, https://onepagelove.com/rysa
+   Palette: paper #EFF0EE, ink #111614, muted #59605C, orange #F2500B, dark #111614.
+   Type: Anton 400 caps, Schibsted Grotesk 400/600, IBM Plex Mono 500 labels. Square corners, no rules. */
+:root{
+  --bg:#EFF0EE; --ink:#111614; --muted:#59605C; --orange:#F2500B; --dark:#111614; --light:#F4F2EC; --white:#FFFFFF;
+  --tall:"Anton", Impact, sans-serif; --sans:"Schibsted Grotesk", "Segoe UI", sans-serif; --mono:"IBM Plex Mono", Consolas, monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:#EFF0EE;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,blockquote,figure,dl,dd,dt{margin:0;padding:0}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{width:min(1200px, 100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--orange);color:#fff;padding:12px 18px;z-index:99}
+.skip:focus{left:12px}
+
+/* Mast */
+.mast .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 12px}
+.mast .brand{font-family:var(--tall);font-size:38px;line-height:1;letter-spacing:.01em;text-transform:uppercase;text-decoration:none;color:var(--ink);min-height:48px;display:inline-flex;align-items:center}
+.mast .loc{font-family:var(--mono);font-size:16px;line-height:1.35;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);text-align:right}
+
+/* Hero */
+.hero{padding:clamp(8px,1.6vw,20px) 0 clamp(36px,5vw,64px)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-family:var(--tall);font-weight:400;text-transform:uppercase;font-size:clamp(56px,7.4vw,116px);line-height:.9;letter-spacing:.005em;margin:0}
+.hero h1 .or{color:var(--orange)}
+.hero .lede{margin-top:20px;font-size:19px;line-height:1.55;color:#2C322F;max-width:31em}
+.hero .proof{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:22px}
+.rate{display:flex;align-items:baseline;gap:10px}
+.rate strong{font-weight:600;font-size:46px;line-height:1;letter-spacing:-.02em;color:var(--orange)}
+.rate span{font-size:16px;color:var(--muted)}
+.hero .hours{font-size:16px;line-height:1.45;color:var(--ink);max-width:28em}
+.hero .hours b{font-weight:600}
+.hero .act{margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;background:var(--dark);color:var(--light);font-family:var(--sans);font-weight:600;font-size:18px;text-decoration:none;border-radius:0;white-space:nowrap;text-align:center}
+.btn:hover{background:#000}
+.shot img{width:100%;aspect-ratio:3 / 4;object-fit:cover;object-position:50% 50%;border-radius:0;background:#DCDDD9}
+
+/* Quiet strip at the foot of the first screen */
+.strip{background:var(--dark);color:var(--light)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 32px;padding:20px 0 22px}
+.strip b{display:block;font-family:var(--mono);font-weight:500;font-size:16px;letter-spacing:.04em;text-transform:uppercase;color:var(--orange)}
+.strip span{display:block;margin-top:4px;font-size:16px;line-height:1.45;color:#D8D6CF}
+
+/* Bands */
+section{padding:clamp(52px,7vw,100px) 0}
+.kick{font-family:var(--mono);font-weight:500;font-size:16px;letter-spacing:.04em;text-transform:uppercase;color:var(--orange)}
+h2{font-family:var(--tall);font-weight:400;text-transform:uppercase;font-size:clamp(38px,5vw,72px);line-height:.94;letter-spacing:.005em;margin-top:12px;max-width:15em;text-wrap:balance}
+.lede{margin-top:18px;font-size:19px;line-height:1.55;color:#2C322F;max-width:36em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.step{background:var(--white);padding:26px 24px 28px}
+.step em{display:block;font-style:normal;font-family:var(--tall);font-size:52px;line-height:.9;color:var(--orange)}
+.step h3{font-family:var(--sans);font-weight:600;font-size:23px;margin:10px 0 6px;letter-spacing:-.01em}
+.step p{font-size:17px;color:var(--muted)}
+.darkband{background:var(--dark);color:var(--light)}
+.bignums{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.bignum{border-top:4px solid var(--orange);padding-top:16px}
+.bignum b{display:block;font-family:var(--tall);font-weight:400;font-size:clamp(84px,13vw,176px);line-height:.86;color:var(--orange)}
+.bignum span{display:block;margin-top:10px;font-family:var(--sans);font-weight:600;font-size:24px;color:var(--light)}
+.bignum small{display:block;font-size:16px;color:#A9ADA8;margin-top:2px}
+.darkband .lede{color:#C9CCC6}
+.darkband .act{margin-top:30px}
+.darkband .btn{background:var(--orange);color:#FFFFFF}
+.darkband .btn:hover{background:#D94406}
+.shops{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.shop{background:var(--white);padding:28px 26px 30px}
+.shop h3{font-weight:600;font-size:26px;letter-spacing:-.01em}
+.shop .addr{margin-top:6px;font-size:17px}
+.shop dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin-top:14px;font-size:16px}
+.shop dt{font-weight:600}
+.shop dd{color:var(--muted)}
+.shop .act{margin-top:20px}
+.shop a.text{display:inline-flex;align-items:center;min-height:48px;font-weight:600;font-size:17px;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.quote{background:var(--white);padding:26px 24px}
+.quote p{font-size:19px;line-height:1.5}
+.quote footer{margin-top:12px;font-family:var(--mono);font-size:16px;color:var(--muted)}
+.note{margin-top:20px;font-size:16px;color:var(--muted)}
+footer.site{background:var(--dark);color:var(--light);padding:44px 0 52px}
+footer.site .row{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+footer.site .brand{font-family:var(--tall);font-size:34px;line-height:1;text-transform:uppercase}
+footer.site p{font-size:16px;color:#A9ADA8}
+footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:var(--orange);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+footer.site .btn{background:var(--light);color:var(--dark)}
+
+@media (max-width:920px){
+  .hero .grid{grid-template-columns:1fr}
+  .hero .shot{max-width:560px}
+  .strip .wrap{grid-template-columns:1fr}
+  .steps,.shops,.quotes,.bignums{grid-template-columns:1fr}
+  .btn{width:100%}
+  .darkband .btn{width:100%}
+  footer.site .btn{width:100%}
+}
+@media (max-width:560px){
+  .mast .loc{font-size:16px;max-width:15em}
+  .mast .brand{font-size:32px;white-space:nowrap}
+  .hero{padding-top:4px}
+  .hero h1{font-size:50px}
+  .hero .lede{margin-top:14px;font-size:17px;line-height:1.5}
+  .hero .proof{margin-top:14px}
+  .hero .hours{margin-top:10px}
+  .hero .act{margin-top:16px}
+  .hero .shot img{aspect-ratio:4 / 5}
+}
+</style>
 </head>
-<body class="l5">
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-  <div class="wrap head-row">
+
+<div class="mast" id="top">
+  <div class="wrap row">
     <a class="brand" href="#top">The Patch</a>
-    <nav class="nav" aria-label="Main">
-      <a href="#sell">Sell</a>
-      <a href="#shop">Shop</a>
-      <a href="#visit">Visit</a>
-    </nav>
-    <a class="head-call" href="tel:+12267801488"><span class="call-word">Call</span> <span class="head-num">(226) 780-1488</span></a>
+    <p class="loc">Vintage buy, sell and trade, Guelph</p>
+  </div>
+</div>
+
+<header class="hero" aria-labelledby="h1">
+  <div class="wrap grid">
+    <div>
+      <h1 id="h1">Turn your wardrobe into <span class="or">cash.</span></h1>
+      <p class="lede">Bring your clothes to The Patch on Wyndham St N. Take 30% cash or 40% store credit, paid on the spot. Then shop the racks at 31 and 135 Wyndham St N.</p>
+      <div class="proof">
+        <p class="rate"><strong>4.5</strong><span>from 173 Google reviews</span></p>
+      </div>
+      <p class="hours" style="margin-top:12px"><b>Open 7 days at 31 Wyndham St N.</b> Mon-Wed 10 a.m. to 6 p.m., Thu-Sat 10 a.m. to 7 p.m., Sun 11 a.m. to 6 p.m.</p>
+      <p class="act"><a class="btn" href="tel:+12267801488">Call (226) 780-1488</a></p>
+    </div>
+    <div class="shot">
+      <img src="assets/img/l5-denim-1100.webp" srcset="assets/img/l5-denim-480.webp 480w, assets/img/l5-denim-760.webp 760w, assets/img/l5-denim-1100.webp 1100w" sizes="(max-width: 920px) 100vw, 520px" width="1100" height="1659" alt="A shelf of baseball caps above a rail of denim shirts at The Patch." fetchpriority="high" decoding="async">
+    </div>
   </div>
 </header>
 
-<main id="main">
-  <section class="hero wrap" id="top" aria-labelledby="l5-title">
-    <div class="top-meta">
-      <span>Guelph, Ontario</span>
-      <span>Buy · Sell · Trade</span>
-      <span>Since 1991</span>
-    </div>
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <h1 id="l5-title">Bring your clothes in. <span>Shop the racks.</span></h1>
-        <div class="actions">
-          <a class="action action-lime" href="#sell">
-            <span class="action-label">Sell your clothes</span>
-            <span class="action-title">Bring them in. Get cash or store credit.</span>
-            <span class="action-go" aria-hidden="true">→</span>
-          </a>
-          <a class="action action-cream" href="#shop">
-            <span class="action-label">Shop the racks</span>
-            <span class="action-title">Handpicked vintage clothing, bags and shoes.</span>
-            <span class="action-go" aria-hidden="true">→</span>
-          </a>
-        </div>
-        <div class="hero-contact">
-          <a class="btn btn-lime" href="tel:+12267801488">Call (226) 780-1488</a>
-          <p class="hours-inline"><span>Hours at 31 Wyndham</span> Mon-Wed 10-6 · Thu-Sat 10-7 · Sun 11-6</p>
-        </div>
-      </div>
-      <div class="windows">
-        <div class="win win-main">
-          <img src="assets/photos/tee.jpg" width="1247" height="1247" alt="A graphic tee, bright green trousers and a black shoulder bag styled on a mannequin at The Patch.">
-        </div>
-        <div class="win win-small">
-          <img src="assets/photos/rack.jpg" width="1330" height="2007" alt="A packed rail at The Patch with colourful vintage shirts and jackets above a rail of neutral pieces.">
-        </div>
-        <p class="win-tag">Two shops<br>on Wyndham</p>
-      </div>
-    </div>
-  </section>
+<div class="strip">
+  <div class="wrap">
+    <p><b>31 Wyndham St N</b><span>Guelph, ON N1H 4E5. Second shop at 135 Wyndham St N.</span></p>
+    <p><b>30% cash, 40% credit</b><span>Paid on the spot, based on our pricing. No consignment.</span></p>
+    <p><b>Since 1991</b><span>Vintage buy, sell and trade in downtown Guelph.</span></p>
+  </div>
+</div>
 
-  <div class="word-band" aria-label="What we carry">
-    <div class="wrap word-row">
-      <span>Cash or credit</span><span>Vintage clothing</span><span>Bags</span><span>Shoes</span><span>Two shops</span>
+<main id="main">
+
+<section aria-labelledby="how-title">
+  <div class="wrap">
+    <p class="kick">01 / Sell to us</p>
+    <h2 id="how-title">Bring it in. We price it. You choose.</h2>
+    <p class="lede">Bring in contemporary and vintage clothing. We look through it, price it and pay you on the spot. There is no consignment and no waiting.</p>
+    <div class="steps">
+      <div class="step"><em>01</em><h3>Bring</h3><p>Stop by with your clothing. Check @thepatchguelph for what we are taking now.</p></div>
+      <div class="step"><em>02</em><h3>We price</h3><p>We review your pieces and make an offer based on their quality, style and resale value.</p></div>
+      <div class="step"><em>03</em><h3>You choose</h3><p>Take 30% cash or 40% store credit, based on our pricing. Paid on the spot.</p></div>
     </div>
   </div>
+</section>
 
-  <section class="sell" id="sell" aria-labelledby="l5-sell-title">
-    <div class="wrap sell-grid">
-      <div class="sell-copy">
-        <p class="eyebrow eyebrow-lime">Sell to us</p>
-        <h2 id="l5-sell-title">Bring your clothes in. Choose cash or credit.</h2>
-        <p class="lead">We buy contemporary and vintage clothing, chosen for quality, style and longevity. There is no consignment and no waiting: we look through your clothes, price them and pay you on the spot.</p>
-        <div class="rates">
-          <div class="rate rate-lime">
-            <p class="rate-num">30%</p>
-            <p class="rate-name">cash</p>
-            <p class="rate-note">Paid on the spot.</p>
-          </div>
-          <div class="rate rate-cream">
-            <p class="rate-num">40%</p>
-            <p class="rate-name">store credit</p>
-            <p class="rate-note">Spend it on the racks.</p>
-          </div>
-        </div>
-        <p class="fine">Both rates are based on our pricing. Choose whichever suits you.</p>
-        <div class="steps">
-          <p><strong>Bring</strong> Stop by with your clothing. Check <a class="inline-link" href="https://www.instagram.com/thepatchguelph/" target="_blank" rel="noopener">@thepatchguelph</a> for what we are taking now.</p>
-          <p><strong>We price it</strong> We review your pieces and make an offer based on quality, style and resale value.</p>
-          <p><strong>You choose</strong> Take cash or store credit before you leave.</p>
-        </div>
-        <div class="sell-actions">
-          <a class="btn btn-lime" href="tel:+12267801488">Call to ask what we're buying</a>
-          <a class="btn btn-ghost" href="https://thepatchsolutions.com/" target="_blank" rel="noopener">Read the sell page</a>
-        </div>
-      </div>
-      <div class="sell-photo">
-        <img src="assets/photos/mannequins.jpg" width="1330" height="1774" alt="Two mannequins at The Patch wearing a patterned coat, a faux fur hat and a black skirt, with boots below.">
-      </div>
+<section class="darkband" aria-labelledby="offer-title">
+  <div class="wrap">
+    <p class="kick">02 / What you get</p>
+    <h2 id="offer-title" style="color:var(--light)">Two ways to get paid.</h2>
+    <p class="lede">Take cash today or take credit for the racks. Both are paid on the spot, based on our pricing.</p>
+    <div class="bignums">
+      <div class="bignum"><b>30%</b><span>cash</span><small>Paid on the spot, based on our pricing.</small></div>
+      <div class="bignum"><b>40%</b><span>store credit</span><small>Paid on the spot, based on our pricing.</small></div>
     </div>
-  </section>
+    <p class="act"><a class="btn" href="tel:+12267801488">Call (226) 780-1488</a></p>
+  </div>
+</section>
 
-  <section class="shop" id="shop" aria-labelledby="l5-shop-title">
-    <div class="wrap shop-head">
-      <div>
-        <p class="eyebrow eyebrow-lime">Shop the racks</p>
-        <h2 id="l5-shop-title">Two shops. One street. Plenty to dig through.</h2>
+<section aria-labelledby="visit-title">
+  <div class="wrap">
+    <p class="kick">03 / Visit</p>
+    <h2 id="visit-title">Two shops on Wyndham.</h2>
+    <div class="shops">
+      <div class="shop">
+        <h3>Shop 31</h3>
+        <p class="addr">31 Wyndham St N, Guelph, ON N1H 4E5</p>
+        <dl><dt>Mon-Wed</dt><dd>10 a.m. to 6 p.m.</dd><dt>Thu-Sat</dt><dd>10 a.m. to 7 p.m.</dd><dt>Sun</dt><dd>11 a.m. to 6 p.m.</dd></dl>
+        <p class="act"><a class="btn" href="tel:+12267801488">Call (226) 780-1488</a></p>
       </div>
-      <p class="shop-lede">Handpicked vintage clothing, bags and shoes, picked piece by piece. Start at 31 Wyndham, then walk up the street to 135 Wyndham. Both shops are open seven days a week.</p>
-    </div>
-    <div class="wrap shop-wide">
-      <img src="assets/photos/interior.jpg" width="3492" height="2184" alt="Inside The Patch in Guelph: mannequins in vintage outfits, racks of clothing and a rattan chair.">
-    </div>
-    <div class="wrap shop-grid">
-      <div class="shop-copy">
-        <h3>The racks change. The good stuff goes fast.</h3>
-        <p>Clothing, bags and shoes, chosen one piece at a time. Start at 31 Wyndham, then walk up the block to 135 Wyndham for a second look.</p>
-        <div class="shop-actions">
-          <a class="btn btn-cream" href="https://www.google.com/maps/search/?api=1&amp;query=The+Patch+31+Wyndham+St+N+Guelph+ON" target="_blank" rel="noopener">Get directions to 31 Wyndham</a>
-          <a class="btn btn-ghost" href="https://www.instagram.com/thepatchguelph/" target="_blank" rel="noopener">See new finds on Instagram</a>
-        </div>
-      </div>
-      <div class="shop-photo">
-        <img src="assets/photos/denim.jpg" width="1330" height="2007" alt="A rail of denim jackets and shirts at The Patch under a shelf of vintage caps.">
+      <div class="shop">
+        <h3>Shop 135</h3>
+        <p class="addr">135 Wyndham St N, Guelph, ON</p>
+        <dl><dt>Hours</dt><dd>Seven days a week, same as shop 31</dd></dl>
+        <p class="act"><a class="text" href="tel:+15198293755">Call shop 135 at (519) 829-3755</a></p>
       </div>
     </div>
-  </section>
+    <div class="quotes">
+      <blockquote class="quote"><p>"Probably one of my favourite thrift stores. I could make a trip to Guelph just to come here. You will always find something so unique, so beautiful. Great staff too, really helpful."</p><footer>Prathana, Google review</footer></blockquote>
+      <blockquote class="quote"><p>"Both of their locations have really cool pieces. I bought a bag and I love it. Staff was really nice too."</p><footer>Yaren, Google review</footer></blockquote>
+    </div>
+    <p class="note">4.5 from 173 Google reviews. Holiday hours: Dec 31, 11 a.m. to 4 p.m. Jan 1, closed. Call ahead on holidays.</p>
+  </div>
+</section>
 
-  <section class="reviews" aria-labelledby="l5-rev-title">
-    <div class="wrap">
-      <div class="rev-head">
-        <h2 id="l5-rev-title">4.5 / 5 from 173 Google reviews.</h2>
-        <p class="rev-note">A few words from people who shop and sell here.</p>
-      </div>
-      <div class="rev-grid">
-        <blockquote class="quote">
-          <p>"Probably one of my favourite thrift stores! I could specially make a trip to Guelph just to come here. You will always find something so unique so beautiful! Great staff too! Really helpful."</p>
-          <footer>Prathana · Google review</footer>
-        </blockquote>
-        <blockquote class="quote">
-          <p>"Both of their locations have really cool pieces. I bought a bag and I love it! Staff was really nice too!"</p>
-          <footer>Yaren · Google review</footer>
-        </blockquote>
-      </div>
-    </div>
-  </section>
-
-  <section class="visit" id="visit" aria-labelledby="l5-visit-title">
-    <div class="wrap">
-      <p class="eyebrow eyebrow-lime">Visit</p>
-      <h2 id="l5-visit-title">Come see what is on the racks.</h2>
-      <div class="visit-grid">
-        <div class="shop-card shop-card-cream">
-          <p class="card-label">Shop 31</p>
-          <h3>31 Wyndham St N</h3>
-          <p class="card-city">Guelph, ON N1H 4E5</p>
-          <p class="card-phone"><a href="tel:+12267801488">(226) 780-1488</a></p>
-          <dl class="hours-list">
-            <div><dt>Mon-Wed</dt><dd>10 a.m.-6 p.m.</dd></div>
-            <div><dt>Thu-Sat</dt><dd>10 a.m.-7 p.m.</dd></div>
-            <div><dt>Sun</dt><dd>11 a.m.-6 p.m.</dd></div>
-          </dl>
-          <p class="holiday">Holiday hours: Dec 31, 11 a.m.-4 p.m. Jan 1, closed. Call ahead on holidays.</p>
-          <div class="card-actions">
-            <a class="btn btn-cobalt" href="tel:+12267801488">Call the shop</a>
-            <a class="btn btn-outline-dark" href="https://www.google.com/maps/search/?api=1&amp;query=The+Patch+31+Wyndham+St+N+Guelph+ON" target="_blank" rel="noopener">Directions</a>
-          </div>
-        </div>
-        <div class="shop-card shop-card-navy">
-          <p class="card-label">Shop 135</p>
-          <h3>135 Wyndham St N</h3>
-          <p class="card-city">Guelph, ON</p>
-          <p class="card-phone"><a href="tel:+15198293755">(519) 829-3755</a></p>
-          <dl class="hours-list">
-            <div><dt>Mon-Fri</dt><dd>11 a.m.-6 p.m.</dd></div>
-            <div><dt>Sat</dt><dd>11 a.m.-7 p.m.</dd></div>
-            <div><dt>Sun</dt><dd>11 a.m.-6 p.m.</dd></div>
-          </dl>
-          <p class="holiday">Shop hours as posted on the 31 Wyndham Google listing, Oct 16, 2026.</p>
-          <div class="card-actions">
-            <a class="btn btn-lime" href="tel:+15198293755">Call shop 135</a>
-            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=The+Patch+135+Wyndham+St+N+Guelph+ON" target="_blank" rel="noopener">Directions</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
 
-<footer class="site-foot">
-  <div class="wrap foot-row">
+<footer class="site">
+  <div class="wrap row">
     <div>
-      <p class="foot-brand">The Patch</p>
-      <p>Vintage buy, sell and trade boutique in downtown Guelph since 1991.</p>
+      <p class="brand">The Patch</p>
+      <p>31 Wyndham St N, Guelph, ON N1H 4E5. Open 7 days.</p>
     </div>
-    <div class="foot-links">
-      <a class="tap-link" href="https://www.instagram.com/thepatchguelph/" target="_blank" rel="noopener">Instagram @thepatchguelph</a>
-      <a class="tap-link" href="https://thepatchsolutions.com/" target="_blank" rel="noopener">Sell page</a>
-      <a class="tap-link" href="https://www.google.com/maps/search/?api=1&amp;query=The+Patch+31+Wyndham+St+N+Guelph+ON" target="_blank" rel="noopener">Google listing</a>
-    </div>
+    <a class="ig" href="https://www.instagram.com/thepatchguelph/">Instagram @thepatchguelph</a>
+    <a class="btn" href="tel:+12267801488">Call (226) 780-1488</a>
   </div>
-  <div class="wrap foot-note"><p>Demo first look for review. Facts checked December 29, 2026.</p></div>
+  <div class="wrap" style="margin-top:20px"><p>Demo look for review. Facts from the Google listing, Dec 29 2026.</p></div>
 </footer>
 </body>
 </html>

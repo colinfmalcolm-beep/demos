@@ -34,6 +34,7 @@ Each file holds one block per look. MotionSites looks name the design file; gall
 | Willy's Flooring | `willys-flooring` | five-look set | [Muuto](https://www.muuto.com); [Dinesen](https://dinesen.com); [Order](https://order.design); [Ferm Living](https://www.fermliving.com); [Bakken & Baeck](https://bakkenbaeck.com) | [`references/willys-flooring.md`](references/willys-flooring.md) |
 | Wolfs Flooring and Renovations | `wolfs-flooring` | five-look set | [Build in Amsterdam](https://www.buildinamsterdam.com); [Tekla](https://www.teklafabrics.com); [basement.studio](https://basement.studio); [Freitag](https://www.freitag.ch); [DixonBaxi](https://www.dixonbaxi.com) | [`references/wolfs-flooring.md`](references/wolfs-flooring.md) |
 | York Custom Renovators | `york-custom` | five-look set | [Equal Parts](https://onepagelove.com/equal-parts); [WT Cabinet Fittings](https://onepagelove.com/wt-cabinet-fittings); [Wood Shed Production](https://onepagelove.com/wood-shed-production); [Home Societe](https://onepagelove.com/home-societe); [Mood Furniture](https://onepagelove.com/mood-furniture) | [`references/york-custom.md`](references/york-custom.md) |
+| The Patch | `the-patch` | five-look set (redo, set 7) | [Capricci Boutique](https://onepagelove.com/capricci-boutique); [80s Fever by Vogue](https://onepagelove.com/80s-fever-by-vogue); [The Curious Fox](https://onepagelove.com/the-curious-fox); [Ryodgie Barnatia](https://onepagelove.com/ryodgie-barnatia); [Rysa](https://onepagelove.com/rysa) | [`references/the-patch.md`](references/the-patch.md) |
 | Guelph Cellphones | `guelph-cellphones` | shipped site | https://urbak.ch/ (URBAK, Geneva phone repair, refurbished phone and buyback shop, Awwwards nominee) | [`references/guelph-cellphones.md`](references/guelph-cellphones.md) |
 | Mike's Renovation | `mikes-renovation` | shipped site | https://constructionsbylucas.com.au/ (Constructions by Lucas, a Melbourne carpenter doing decking, fencing, pergolas and renovations) | [`references/mikes-renovation.md`](references/mikes-renovation.md) |
 | RenoContracting | `renocontracting` | shipped site | https://dlfcontracting.ca/ (DLF Contracting). Layout references also studied: Telha Clarke and Studio Dado (Awwwards Site of the Day) | [`references/renocontracting.md`](references/renocontracting.md) |
@@ -43,7 +44,7 @@ Each file holds one block per look. MotionSites looks name the design file; gall
 
 ## Notes
 
-- `looks/dj-hardwood`, `looks/oz-floors`, `looks/renocontracting`, `looks/the-patch`, `looks/waterloo-garage-floors` and `looks/wipe-test` hold screenshots or pages with no reference comment. Only the shipped docs of `renocontracting` and `waterloo-garage-floors` name a reference; DJ Hardwood, OZ Floors, The Patch and Wipe Test record none.
+- `looks/dj-hardwood`, `looks/oz-floors`, `looks/renocontracting`, `looks/waterloo-garage-floors` and `looks/wipe-test` hold screenshots or pages with no reference comment. Only the shipped docs of `renocontracting` and `waterloo-garage-floors` name a reference; DJ Hardwood, OZ Floors and Wipe Test record none. The Patch looks were replaced on 30 Dec 2026 (set 7 below) and now name five references.
 - Exports with no recorded reference: `colin-malcolm-web-design`, `complete-elite` (named as a reference by Waterloo Garage Floors, no site URL), `dj-hardwood`, `kam-drywall`, `oz-floors`, `rumours-vintage`, `sonas-beauty`.
 - Some sets share a reference across businesses (Studio Dumbar, Vestre, Active Theory, Herman Miller, Reform on Craig Dool, Renew Renovation and Seona's African Braids; AXON, Facet Glass, Bookshop, Honey Bee and Laptop Dive on JJ Painting and Royal City Plumbing). Each block is still written per business.
 
@@ -67,6 +68,11 @@ Rule from set 5 on: no shape already used on am-building, mr-pro-plus, jj-painti
 | 6 York Custom Renovators | look 3 | Wood Shed Production (custom furniture) | https://onepagelove.com/wood-shed-production | `docs/references/wood-shed-production-onepagelove.jpg` | A dark full-bleed photo with a centred spaced-caps wordmark and a small ornament, then one centred column. The middle of the page stays empty and calm. |
 | 6 York Custom Renovators | look 4 | Home Societe (furniture designers) | https://onepagelove.com/home-societe | `docs/references/home-societe-onepagelove.jpg` | A split page: a tall photo on the left, a white panel on the right with a tiny label and a giant display word cropped large. Fashion-editor calm. |
 | 6 York Custom Renovators | look 5 | Mood Furniture (concept furniture) | https://onepagelove.com/mood-furniture | `docs/references/mood-furniture-onepagelove.jpg` | A dark page with one wide photo band and one big lowercase word in a bright colour laid over it. Almost nothing else, and it still says everything. |
+| 7 The Patch (redo) | look 1 | Capricci Boutique (boutique fashion) | https://onepagelove.com/capricci-boutique | `docs/references/capricci-boutique-onepagelove.jpg` | One full-screen boutique photo, the name set small and wide at the top, a quiet tracked-caps headline across the lower photo, and a dark facts bar at the foot holding rating, hours and the call button. |
+| 7 The Patch (redo) | look 2 | 80s Fever by Vogue (fashion lookbook) | https://onepagelove.com/80s-fever-by-vogue | `docs/references/80s-fever-by-vogue-onepagelove.jpg` | A loud 80s cover: one saturated cobalt field, a huge stacked condensed display word in three lines, and loose geometric shapes (squares, triangles, dots) scattered around the edges. |
+| 7 The Patch (redo) | look 3 | The Curious Fox (apparel store) | https://onepagelove.com/the-curious-fox | `docs/references/the-curious-fox-onepagelove.jpg` | A quiet label page: the name centred like a shop sign on a chalk page, tracked caps lines under it, then facts as small centred lines. It trusts the name and the words. |
+| 7 The Patch (redo) | look 4 | Ryodgie Barnatia (fashion label) | https://onepagelove.com/ryodgie-barnatia | `docs/references/ryodgie-barnatia-onepagelove.jpg` | A near-empty black page: tiny wordmark top-left, a structured grid, two low columns of text, one acid lime accent, and a tall image cell in the grid. |
+| 7 The Patch (redo) | look 5 | Rysa (wardrobe app) | https://onepagelove.com/rysa | `docs/references/rysa-onepagelove.jpg` | A light page: tall condensed logo top-left, a one-line promise top-right, a big friendly sans headline left, a treated image right, one dark square button and a quiet strip at the foot. |
 
 ## How set 4 used them
 
@@ -90,6 +96,18 @@ The other three looks in set 4 use MotionSites shapes: look 1 AXON (`axon.md`), 
 - look 3 (Wood Shed Production): full-bleed photo of a kitchen mid-renovation, darkened, a centred dark plate with a small ornament and spaced serif caps headline, rating and white call button.
 - look 4 (Home Societe): tall bathroom photo on the left, white panel on the right with a tiny label and a giant YORK word, then the usual sections below.
 - look 5 (Mood Furniture): dark page, one wide photo band of an unfinished basement, the word "renovations." in amber laid over it, very little else at the top.
+
+## How set 7 used them (The Patch redo)
+
+All five are gallery references, none used on any earlier set. The old The Patch pages and the old export are left alone; these are new files in `looks/the-patch/`.
+
+- look 1 (Capricci Boutique): near-black page, full-bleed shop interior photo (interior, from the Google listing), wide-tracked Caslon wordmark at the top, caps headline over the lower photo, black facts bar with 4.5 from 173 reviews, hours and a butter Call button. Bone and butter sections below: the 30% cash and 40% store credit blocks, three selling steps, reviews, two shop cards.
+- look 2 (80s Fever by Vogue): type-led cobalt page, SELL / SHOP / TRADE stacked in huge Bebas Neue with a sun-yellow middle line and a few pink and yellow squares, dots and triangles at the edges, sun Call button, hot pink facts strip. Tee photo sits in the sell section.
+- look 3 (The Curious Fox): chalk page, centred Bodoni shop-sign wordmark with bottle green text, tracked caps line, rating, hours and a red Call button; centred offers (30% / 40%), tall rack photo band, steps, quotes, two shop cards.
+- look 4 (Ryodgie Barnatia): near-empty black grid page, small Space Grotesk wordmark, mono labels, graphite headline "Two floors of second-hand gold.", acid lime rating figure and Call button, tall mannequins photo in the right grid cell, 2px rules for the grid rows and a lime call band.
+- look 5 (Rysa): light paper page, tall Anton wordmark, Schibsted headline "Turn your wardrobe into cash." with an orange last word, denim photo panel on the right, dark square Call button, and a dark strip at the foot with address, the 30% / 40% offer and since 1991.
+
+Style sheets and locked palettes: `looks/the-patch/styles.md`. Source comment at the top of each look file.
 
 Screenshots are the gallery preview images for each award page, saved 30 Dec 2026.
 
