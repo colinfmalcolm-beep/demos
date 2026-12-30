@@ -9,11 +9,11 @@
 <!--
   CRAIG DOOL PROPERTY MAINTENANCE, LOOK 1: SIGNAL ORANGE AND INK (type-led)
   Reference: Studio Dumbar, https://www.studiodumbar.com/ (Awwwards Site of the Day level).
-  What is taken: one full-colour ground with an oversized uppercase display line owning the top of the page,
-  a black slab band for the work list, square shapes, and the small name and phone in the top bar.
+  What is taken: one full-colour ground with an oversized uppercase display line owning the left of the page and a
+  tall work photo sharing the row, a black slab band for the work list, square shapes, and the small name and phone in the top bar.
   Ground #E8501E (signal orange). Ink #FFF6EC. Band #17181A. Accent ice #FFD9B8 used on small labels and marks only.
   Type: Archivo 800 uppercase for display, Public Sans for text. Square corners, no rules.
-  Photos: c05 trench excavation (l1-trench). No other look uses this photo. One grade g1.
+  Photos: c05 trench excavation (l1-trench), tall frame in the hero. No other look uses this photo. One grade g1.
   Facts: Google listing for Craig Dool Property Maintenance, (519) 362-0609, read 2026-12-30. See facts.md.
 -->
 <style>
@@ -44,17 +44,20 @@ ul{list-style:none}
 .tel:hover{color:var(--accent)}
 /* hero */
 .hero{padding-top:clamp(14px,2vw,30px)}
-.hero-h{font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(46px,8.6vw,140px);line-height:.9;letter-spacing:-.035em;text-transform:uppercase;color:var(--ink);margin-top:8px}
-.facts{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:clamp(20px,2.6vw,38px)}
-.f-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 28px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(22px,4vw,60px);align-items:start}
+.hero-h{font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(46px,7.2vw,112px);line-height:.9;letter-spacing:-.035em;text-transform:uppercase;color:var(--ink);margin-top:8px}
+.facts{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:clamp(18px,2.2vw,32px)}
 .rate{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
 .rate b{font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(42px,4vw,58px);line-height:.9;letter-spacing:-.03em;color:var(--ink)}
 .rate span{font-size:17px;line-height:1.3;color:var(--ink)}
-.hours-line{font-size:17px;line-height:1.5;color:var(--ink)}
-.hours-line b{color:var(--ink);font-weight:700}
+.addr-line{font-size:17px;line-height:1.5;color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 32px;border-radius:0;background:var(--deep);color:var(--on-deep);font-family:"Public Sans",sans-serif;font-weight:700;font-size:18px;letter-spacing:.01em;white-space:nowrap}
 .btn:hover{background:var(--ink);color:var(--deep)}
 .facts .btn{margin-top:8px}
+.hero-pic img{width:100%;max-width:470px}
+.hero-pic figcaption{margin-top:14px;max-width:470px}
+.hero-pic figcaption .sec-h{font-size:clamp(24px,2.5vw,36px);margin-top:6px}
+.hero-pic figcaption .note{margin-top:8px;color:var(--ink);font-size:17px;line-height:1.5}
 /* sections */
 section{scroll-margin-top:12px}
 .band-dark{background:var(--deep);color:var(--on-deep);margin-top:clamp(40px,5vw,76px);padding:clamp(40px,5.2vw,80px) 0}
@@ -67,11 +70,6 @@ section{scroll-margin-top:12px}
 .svc li b{display:flex;align-items:center;gap:12px;font-family:"Archivo",sans-serif;font-weight:700;font-size:21px;letter-spacing:.01em;line-height:1.2;text-transform:uppercase}
 .svc li b i{display:inline-block;width:10px;height:10px;background:var(--ground);flex:none}
 .svc li span{display:block;margin-top:5px;color:var(--deep-muted);font-size:17px;line-height:1.5}
-/* work row */
-.work{padding-top:clamp(40px,5.2vw,80px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4.2vw,72px);align-items:center}
-.work figure img{width:100%;max-width:460px}
-.work .sec-h{color:var(--ink)}
-.work p{margin-top:14px;color:var(--ink);font-size:18px;max-width:34em}
 /* review band */
 .band-paper{background:var(--paper);color:var(--deep);margin-top:clamp(40px,5vw,76px);padding:clamp(36px,4.8vw,72px) 0}
 .band-paper .eyebrow{color:#B33A12}
@@ -102,7 +100,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 footer b{color:var(--on-deep);font-weight:700}
 @media (min-width:960px){.top .mid{display:block}}
 @media (max-width:900px){
-  .work{grid-template-columns:1fr}
+  .hero .wrap{grid-template-columns:1fr;gap:20px}
   .visit .wrap{grid-template-columns:1fr}
 }
 @media (max-width:700px){
@@ -127,15 +125,25 @@ footer b{color:var(--on-deep);font-weight:700}
   </div>
 </header>
 <main id="top">
-  <section class="hero wrap" aria-labelledby="h">
-    <p class="eyebrow">Guelph, Ontario</p>
-    <h1 class="hero-h" id="h">Grading, fences and concrete.</h1>
-    <div class="facts">
-      <div class="f-top">
-        <p class="rate"><b>4.8</b><span>from 26 Google reviews</span></p>
-        <p class="hours-line"><b>Open 24 hours, every day.</b></p>
+  <section class="hero" aria-labelledby="h">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Guelph, Ontario</p>
+        <h1 class="hero-h" id="h">Grading, fences and concrete.</h1>
+        <div class="facts">
+          <p class="rate"><b>4.8</b><span>from 26 Google reviews</span></p>
+          <p class="addr-line">65 Duke St, Guelph, Ontario</p>
+          <a class="btn" href="tel:+15193620609">Call (519) 362-0609</a>
+        </div>
       </div>
-      <a class="btn" href="tel:+15193620609">Call (519) 362-0609</a>
+      <figure class="hero-pic">
+        <img src="assets/img/l1-trench.jpg" width="720" height="960" alt="A trench dug along a driveway, with an excavator and a worker in the hole." fetchpriority="high">
+        <figcaption>
+          <p class="eyebrow">On the job</p>
+          <h2 class="sec-h disp" id="trench">A trench, dug out and shored.</h2>
+          <p class="note">An excavator, a worker in the hole and a crew on site. Drainage work starts with the dig.</p>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -145,22 +153,13 @@ footer b{color:var(--on-deep);font-weight:700}
       <h2 class="sec-h disp" id="what">The work we take on.</h2>
       <p class="lead">Craig Dool Property Maintenance is a contractor at 65 Duke St in Guelph. The work covers grading and drainage, fences, concrete, decks and general construction.</p>
       <ul class="svc">
-        <li><b><i></i>Grading and drainage</b><span>Grading and drainage work in yards, as customers describe it in their reviews.</span></li>
-        <li><b><i></i>Fence construction</b><span>Wood fences built along the yard, from posts to boards.</span></li>
-        <li><b><i></i>Concrete work</b><span>Concrete flatwork, including a stamped concrete sidewalk.</span></li>
-        <li><b><i></i>Deck construction</b><span>Named as the service a customer hired for, in their review.</span></li>
-        <li><b><i></i>General construction</b><span>General construction work, listed as a service by a customer.</span></li>
-        <li><b><i></i>Property maintenance</b><span>The trade in the business name, run by Craig Dool.</span></li>
+        <li><b><i></i>Grading and drainage</b><span>Yard grading and drainage, to level the ground and move water away.</span></li>
+        <li><b><i></i>Fence construction</b><span>Wood fences built from posts to boards.</span></li>
+        <li><b><i></i>Concrete work</b><span>Concrete walkways and sidewalks, including stamped concrete.</span></li>
+        <li><b><i></i>Deck construction</b><span>Decks built from the posts up.</span></li>
+        <li><b><i></i>General construction</b><span>General construction work on homes and yards.</span></li>
+        <li><b><i></i>Property maintenance</b><span>Ongoing upkeep and repair around a property.</span></li>
       </ul>
-    </div>
-  </section>
-
-  <section class="work wrap" aria-labelledby="trench">
-    <figure><img src="assets/img/l1-trench.jpg" width="720" height="960" alt="A trench dug along a driveway, with an excavator and a worker in the hole." loading="lazy" decoding="async"></figure>
-    <div>
-      <p class="eyebrow">On the job</p>
-      <h2 class="sec-h disp" id="trench">A trench, dug out and shored.</h2>
-      <p>An excavator, a worker in the hole and a crew on site. Drainage work starts with the dig, and the customer reviews say the grading and drainage work is what they call Craig back for.</p>
     </div>
   </section>
 
