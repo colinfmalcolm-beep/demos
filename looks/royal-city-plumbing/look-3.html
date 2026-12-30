@@ -7,7 +7,7 @@
 <link rel="icon" href="data:,">
 <title>Royal City Plumbing | Guelph, Ontario</title>
 <!-- ROYAL CITY PLUMBING, LOOK 3, rebuilt from zero. Reference: Monarch Custom Homes (monarch.us). One idea copied: one big job photo carries the first screen, small caps nav, one display line, one square button, nothing else. Display: Saira Condensed 700. Body: Raleway. Labels: IBM Plex Mono. Three text colours only: field #0C1013, ink #F2F0EB, accent #FF5A2B.
-Composition (30 Dec 2026, round 4): type-led, no photo. The hero is the black field filling the first screen (min-height 100svh): top line at the top, then the headline (display line, two colours: ink and accent) at the bottom with the rating, the Call button and the scope line under it. Then the address band and the footer in the same 1200 box (.w = min(100%,1200px), text inset by --hpad). No image on the page: the fridge-centred kitchen crop and the bathroom work snapshot are both out; the shop has no photo that carries a hero.
+Composition (30 Dec 2026, round 4): type-led, no photo. The hero is the black field, only as tall as its content: top line, one gap shorter than a headline line, then the headline (display line, two colours: ink and accent), the rating, the Call button and the scope line. The Find us band starts right under the scope line, inside the first screen. Then the address band and the footer in the same 1200 box (.w = min(100%,1200px), text inset by --hpad). No image on the page: the fridge-centred kitchen crop and the bathroom work snapshot are both out; the shop has no photo that carries a hero.
 Scope line, checked on the owner's website royalcityplumbing.ca, 30 Dec 2026: home page lists Drain work, Fixtures, Water heater, Rough-in work; Gas Services page lists gas lines ("Installation of gas lines for major appliances, fireplaces and outdoor barbecues and fire pits"). The line "Drain work, fixtures, water heaters, rough-in work and gas lines." uses only those words; no invented services.
 Where band: address, phone, and one real Google review, quiet, from the listing (Dawn N: "I would give Shaun six stars, if I could..."). Palette, 30 Dec 2026 round 2: field #0C1013, band #1E2932 (lifted one clear step from #151B21), ink #F2F0EB, dim #C4C2BC (cream one step down, used for the review text only), accent #FF5A2B. Footer: "Royal City Plumbing" only (address and phone already in the band).
 Facts from Colin's brief, 30 Dec 2026: name, 4 Raspberry Lane, Guelph, (519) 835-4721, 5.0 from 37 Google reviews, and the review text from the business's Google Maps listing (place id 0x882b9b0779786813:0x6153236b7f1774b7). -->
@@ -33,11 +33,10 @@ h1,h2,p,figure{margin:0;padding:0}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:0;background:var(--acc);color:var(--field);font-family:var(--f);font-weight:600;font-size:17px;white-space:nowrap;flex:none}
 .btn:hover{filter:brightness(1.1)}
 
-/* hero: type-led, no photo. The field fills the first screen: top line at the top, the headline, rating, Call button and scope line at the bottom */
-.hero{background:var(--field);display:flex}
-.top{flex:1;display:flex;flex-direction:column;min-height:100svh;padding-top:clamp(8px,1.4vw,18px);padding-bottom:clamp(36px,4.4vw,64px)}
-.top .w{flex:1;display:flex;flex-direction:column}
-.tb{margin-top:auto;padding-top:clamp(48px,7vw,110px)}
+/* hero (30 Dec 2026, round 5): type-led, no photo, and the field is only as tall as its content. Top line, then one gap (clamp 48-110px, always shorter than a headline line), then the headline, rating, Call button and scope line, then a bottom pad. The Find us band starts right after, inside the first screen */
+.hero{background:var(--field)}
+.top{padding-top:clamp(8px,1.4vw,18px);padding-bottom:clamp(36px,4.4vw,64px)}
+.tb{padding-top:clamp(48px,7vw,110px)}
 .nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px}
 .brand{display:inline-flex;align-items:center;min-height:48px;font-family:var(--mono);font-size:16px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
 .nav .short{display:none}
