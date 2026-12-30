@@ -12,7 +12,7 @@ The lookup did not hit the stop condition: a business matches the number and the
 | Category | Contractor |
 | Rating | 4.8 from 26 Google reviews |
 | Street address | 65 Duke St, Guelph, ON N1E 5L1 |
-| Hours | Open 24 hours, every day (Monday to Sunday shown as Open 24 hours) |
+| Hours | Open 24 hours, every day (Monday to Sunday shown as Open 24 hours). On the pages this appears once, low on the page. |
 | Website | None ("Add website"). No other link on the listing except the phone number |
 | Owner | Craig Dool (owner replies are signed "Craig"; the business name carries his name) |
 | Place ID | 0x882b85574bde89b5:0x682ab6780d5fa4c3 |
@@ -36,11 +36,22 @@ Google showed "Hours might differ" for Thursday 31 December (New Year's Eve) and
 | Grading and drainage | Liverpool Renovation review: "Did tons of grading and drainage work" |
 | Fence construction | Liverpool Renovation review: "built us a beautiful fence"; photo c02 shows a new cedar fence |
 | Concrete work (stamped concrete sidewalk) | Michelle Tyldesley review: "Craig and crew completed a stamped concrete sidewalk for us last year"; photos c04 (new concrete walkway), c00 (stone edge), c03 (forms and laser level) |
-| Deck construction | Service tag on the Liverpool Renovation review: "Services: General construction, Deck construction" |
+| Deck construction | Service tag on the Liverpool Renovation review: "Services: General construction, Deck construction"; photo c03 shows deck posts and framing |
 | General construction | Service tag on the Liverpool Renovation review: "Services: General construction, Deck construction" |
 | Property maintenance | The trade in the business name |
 
 The listing's category is "Contractor". The pages do not claim any trade, licence, insurance, price or timeline beyond the above.
+
+Plain line on the pages for each service (no mention of reviews, customers or the listing):
+
+| Service | Line on the pages |
+| --- | --- |
+| Grading and drainage | Yard grading and drainage, to level the ground and move water away. |
+| Fence construction | Wood fences built from posts to boards. |
+| Concrete work | Concrete walkways and sidewalks, including stamped concrete. |
+| Deck construction | Decks built from the posts up. |
+| General construction | General construction work on homes and yards. |
+| Property maintenance | Ongoing upkeep and repair around a property. |
 
 ## Reviews quoted, word for word
 
@@ -66,16 +77,16 @@ The listing has 9 photos. Eight were captured at original size (c00 to c07 below
 
 | File | Size | What it shows | Where it is used |
 | --- | --- | --- | --- |
-| c00 | 1440x810 | Stone edge laid along a wooden fence, with fresh topsoil and a shovel | look 5, l5-edge |
-| c01 | 3120x4160 | Dark cabinets and a stone-pattern backsplash in a basement bar unit mid-fit | look 4, l4-bar |
-| c02 | 4160x3120 | New cedar privacy fence along a lawn | look 2, l2-fence |
+| c00 | 1440x810 | Stone edge laid along a wooden fence, with fresh topsoil | look 5, l5-edge (tight crop 740x465 of the finished edge: no broom, no rubble) |
+| c01 | 3120x4160 | Dark cabinets and a stone-pattern backsplash in a basement bar unit mid-fit | not used |
+| c02 | 4160x3120 | New cedar privacy fence along a lawn | look 4, l4-fence (crop leaves out the people at the right of the frame) |
 | c03 | 4160x3120 | Backyard with a laser level on a tripod, concrete forms, wheelbarrow and crew | look 2, l2-yard |
-| c04 | 3120x4160 | New concrete walkway poured beside a brick house and garage door | look 3, l3-walk |
-| c05 | 3120x4160 | Trench dug along a driveway, with an excavator and a worker in the hole | look 1, l1-trench |
-| c06 | 3120x4160 | Black pickup truck with the company name on the door | look 3, l3-truck |
+| c04 | 3120x4160 | New concrete walkway poured beside a brick house and garage door | look 3, l3-walk (hero) |
+| c05 | 3120x4160 | Trench dug along a driveway, with an excavator and a worker in the hole | look 1, l1-trench (hero) |
+| c06 | 3120x4160 | Black pickup truck with the company name and phone number on the door | look 2, l2-truck (daylight, landscape crop) |
 | c07 | 3120x4160 | Basement kitchenette with dark cabinets, stone-pattern backsplash and new plank flooring, mid-fit | look 5, l5-kitchenette |
 
-Every used photo appears in one look only and once in that look. No photo is shown larger than its saved size. Each crop removes 20 to 30 percent of the source by area (70 to 80 percent kept), checked in `src/tools/photos.py`.
+Every used photo appears in one look only and once in that look. No photo is shown larger than its saved size. Crops keep between 30 and 72 percent of the source area; `src/tools/photos.py` enforces a minimum of 25 percent and removes old crops that are no longer listed.
 
 ## Not verified, so not on any page
 
