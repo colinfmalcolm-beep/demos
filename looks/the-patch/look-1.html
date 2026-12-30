@@ -39,7 +39,7 @@ ul,ol{list-style:none}
 .hero-copy{padding:clamp(40px,7vw,96px) 20px clamp(40px,6vw,80px);text-align:center}
 .hero-copy .kick{font-size:16px;letter-spacing:.18em;text-transform:uppercase;color:var(--butter);margin-bottom:10px}
 .hero-copy h1{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(31px,5vw,70px);line-height:1.02;letter-spacing:.02em;color:var(--bone)}
-.bar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;padding:24px 48px;background:var(--ink)}
+.bar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;padding:24px max(20px,calc((100% - 1160px)/2));background:var(--ink)}
 .rate{display:flex;align-items:baseline;gap:10px}
 .rate strong{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1;color:var(--butter)}
 .rate span{font-size:16px;color:var(--muted)}
@@ -72,9 +72,9 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,52px);line-
 .step h3{font-family:var(--serif);font-weight:400;font-size:28px;margin:8px 0 8px}
 .step p{font-size:17px;color:var(--muted)}
 .quotes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px}
-.quote{background:var(--panel);padding:28px 26px;color:var(--bone)}
+.quote{background:var(--panel);padding:28px 26px;color:var(--bone);display:flex;flex-direction:column}
 .quote p{font-size:20px;line-height:1.45;color:var(--bone)}
-.quote footer{margin-top:14px;font-size:16px;color:var(--muted)}
+.quote footer{margin-top:auto;padding-top:14px;font-size:16px;color:var(--muted)}
 .shops{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}
 .shop{background:var(--white);padding:28px 26px;border-radius:0}
 .shop h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1}
@@ -145,18 +145,10 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
   </div>
 </section>
 
-<section class="bone" aria-labelledby="shop-title">
+<section class="bone" aria-labelledby="word-title">
   <div class="wrap">
-    <p class="kick">Shop the racks</p>
-    <h2 id="shop-title">Start at 31, walk up to 135.</h2>
-    <p class="lede">Handpicked vintage clothing, bags and shoes, picked piece by piece. Both shops are on Wyndham St N and both are open seven days a week.</p>
-  </div>
-</section>
-
-<section class="bone" aria-labelledby="word-title" style="padding-top:0">
-  <div class="wrap">
-    <p class="kick">Word on the street</p>
-    <h2 id="word-title">4.5 from 173 Google reviews.</h2>
+    <p class="kick">Reviews</p>
+    <h2 id="word-title">Word on the street.</h2>
     <div class="quotes">
       <blockquote class="quote"><p>"Probably one of my favourite thrift stores. I could make a trip to Guelph just to come here. You will always find something so unique, so beautiful. Great staff too, really helpful."</p><footer>Prathana, Google review</footer></blockquote>
       <blockquote class="quote"><p>"Both of their locations have really cool pieces. I bought a bag and I love it. Staff was really nice too."</p><footer>Yaren, Google review</footer></blockquote>
@@ -166,8 +158,9 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
 
 <section class="bone" aria-labelledby="visit-title" style="padding-top:0">
   <div class="wrap">
-    <p class="kick">Visit</p>
-    <h2 id="visit-title">Two shops on Wyndham.</h2>
+    <p class="kick">Shop the racks</p>
+    <h2 id="visit-title">Start at 31, walk up to 135.</h2>
+    <p class="lede">Handpicked vintage clothing, bags and shoes.</p>
     <div class="shops">
       <div class="shop">
         <h3>Shop 31</h3>
