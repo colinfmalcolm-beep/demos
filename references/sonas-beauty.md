@@ -51,3 +51,5 @@ All five: 4px rules or solid colour blocks only, square buttons, side-gutter wra
 To confirm with the owner: the weekly hours (above all Sunday 9 am to 7 pm) and 2026 holiday hours; prices; walk-in or phone booking only; whether a website, Facebook or Instagram page exists; whether all six services, including bridal hair, mehndi and makeup, are still offered and by appointment; whether the 4.9 rating and 73 review count are current; whether "Women-owned" is the right label.
 
 - Critique pass 30 Dec 2026: Look 1 now has the bridal curls photo (sb-updo) in the hero beside the headline; the six works are a tight ruled list with the first work larger; the lead no longer repeats "beauty salon" or "Guelph"; waxing and hands and feet keep their exact export facts in the new one-line list.
+
+- Final pass 30 Dec 2026: Look 1 reviews sit on a full-bleed plum band (white type, white rules, pale pink tags) between the white works list and the white visit block. Type sizes unchanged.

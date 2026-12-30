@@ -92,3 +92,5 @@ Footer on every look: brand, Google listing link, back to top. No phone, hours o
 - Body 16px or more. Taps 48px or more. No external requests.
 
 - Critique pass 30 Dec 2026: Look 1 now has the bridal curls photo (sb-updo) in the hero beside the headline; the six works are a tight ruled list with the first work larger; the lead no longer repeats "beauty salon" or "Guelph"; waxing and hands and feet keep their exact export facts in the new one-line list.
+
+- Final pass 30 Dec 2026: Look 1 reviews sit on a full-bleed plum band (white type, white rules, pale pink tags) between the white works list and the white visit block. Type sizes unchanged.

@@ -85,3 +85,5 @@ Footer on every look: brand, Google listing link, back to top. No phone, hours o
 - Body 16px or more. Taps 48px or more. `prefers-reduced-motion` respected. No external requests.
 
 - Critique pass 30 Dec 2026: Look 2 headline max size lowered so it sets as "COME SEE THE" / "BOARDS." at 1440 and 390; reviews heading changed from "They noticed the stairs." to "What customers say.".
+
+- Final pass 30 Dec 2026: Look 2 "Get directions" is now a solid button (solid yellow with ink text, like the Call button in the same row). A solid ink fill cannot show on the ink visit band.

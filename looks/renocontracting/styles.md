@@ -79,3 +79,5 @@ Footer on every look: brand, Google listing link, back to top. No phone, hours o
 - Body 16px or more. Taps 48px or more. `prefers-reduced-motion` respected. No external requests.
 
 - Critique pass 30 Dec 2026: Look 2 headline runs full width (clamp 42-112px) so the hero is filled; the maroon 4.9 / 28 band is deeper and the numerals bigger (clamp 80-204px); type scales now vary ("Allan." and "What people say." small, "What Allan does." and the contact heading big); basements line now "Wet basements made dry and finished, with a new floor."; bio opens "Allan owns Renocontracting and is on every job himself.".
+
+- Final pass 30 Dec 2026: Look 2 now has one photo, the shower niche (exports/renocontracting/assets/photos/shower-niche.jpg, 1600x1200, sharpest and the only clean one), in the last cell of the work grid beside the list, real size, with a caption. Not used: bath-vanity (bottle, towel), dining-room (chairs, table), kitchen (kettle, fridge magnets, towel), deck (dusk, bin in frame, railing post cut off).
