@@ -53,7 +53,7 @@ Not used: bridal-mehndi.jpg (a clear plastic bottle stands on the floor and a gl
 | L1 | White Studio | white #FFFFFF | plum #8E2A63 | Fredoka 600 | Kumbh Sans | Header row; hero with a colour phrase, Call and hours; "What Sona does." six blocks in three columns with 4px rules; three reviews in three columns; visit split. Type led |
 | L2 | Teal Wedding | deep teal #0D3B36 hero, aqua #DFF3EC body | aqua #DFF3EC, teal #0D3B36 | Baloo 2 700 | Catamaran | Teal hero band (headline with the closing phrase in aqua, lead, aqua Call button, hours); aqua body: six works in two columns with 4px rules, reviews in three columns; teal contact block |
 | L3 | Grey Folio | stone #E6E4E1 | ink #1B1B1B | Khand 700 caps | Hind | Header row; hero with "Bridal hair, mehndi and makeup.", Call and hours; split section: the bridal curls photo left, "What Sona does." six works and "Come to 61 Castlebury Drive." right; reviews in three columns |
-| L4 | Berry Stack | berry gradient #4A1038 to #9A1B5C | deep plum #2A0A24, soft pink #FFE9F3, pink #FF6AA8 | Staatliches 400 caps | Fira Sans | Berry gradient hero (big caps headline, lead, pink Call button, hours); deep plum band with six work cards; reviews in three cards on the gradient; plum contact block. Type led |
+| L4 | Berry Stack | flat berry #6E1245 (no gradient) | deep plum #2A0A24, soft pink #FFE9F3, pink #FF6AA8 | Staatliches 400 caps | Fira Sans | Berry header and hero (big caps headline, lead, pink Call button, hours); deep plum band with six work cards; reviews in three cards on berry; plum contact block. Type led |
 | L5 | Blush Centre | blush gradient #FFE4EE to #F3E7FF | white #FFFFFF cards, plum #7B2A5E | Prompt 600 | Lato | Centred hero "Threading, waxing, facials, massage and hair." (Call and hours); six white cards for the works; three white review cards; white visit band with address, directions and holiday note. Type led |
 
 Display faces used in earlier sets (not reused): Hanken Grotesk, Prata, Manrope, Anton, Source Sans 3, Figtree, Libre Caslon Text, Tenor Sans, Newsreader, Jost, Bricolage Grotesque, Caveat, Archivo Black, Unbounded, Big Shoulders Display, Plus Jakarta Sans, Space Grotesk, Syne, Poiret One, Rubik Mono One, Oswald, Josefin Sans, Anybody, Bebas Neue, Passion One, Familjen Grotesk, Space Mono, Titan One, League Gothic, Gabarito, Epilogue, Wix Madefor Display, Sora, Bungee, Squada One, Paytone One, Geologica, Dela Gothic One, Bakbak One, Krona One, Gasoek One, Righteous, Bowlby One, Rammetto One, Russo One, Lilita One, Fugaz One, Chango, Caprasimo (dropped).
@@ -74,9 +74,9 @@ Per-page line map:
 | Rating 4.9 on Google from 73 reviews | header | header | header | header | header |
 | Hours | hero | hero | hero | hero | hero |
 | Call (519) 362-0655 | hero button | hero button | hero button | hero button | hero button |
-| Lead | salon line | wedding line | "Threading and brows, done by Sona." | kinds list + "Not sure what to ask for? Call Sona." | "Plus mehndi and makeup for a wedding." |
+| Lead | salon line | wedding line | "Hair, makeup and henna (mehndi) for the wedding day." | kinds list + "Not sure what to ask for? Call Sona." | "Plus mehndi and makeup for a wedding." |
 | Six kinds of work | "What Sona does." | "What Sona does." | "What Sona does." | "What Sona does." | "What Sona does." |
-| Bridal line / photo | lead covers | h1 | h1 + photo | no | lead |
+| Bridal line / photo | lead covers | h1 | h1 + photo + lead | no | lead |
 | Reviews | three + Google link | three + Google link | three + Google link | three + Google link | three + Google link |
 | Address, directions, holiday note | visit | contact block | visit | contact block | visit band |
 | Women-owned | kick | kick | no | no | kick |
