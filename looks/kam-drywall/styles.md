@@ -56,9 +56,10 @@ The third export photo (work-basement.jpg) is cropped and left out: at page size
 
 ## Look 2: Quiet Ceiling (ref Block Living)
 
-- Ground: sand #E8DFD2. Ink deep green #1F3D33. Muted #5B5B4E. Accent deep green only.
-- Type: display **Gloock** 400 (high-contrast display serif, caps), body Onest 400 and 600.
-- Shape: centred editorial. Top bar: brand left, area centre, rating right. Centred caps serif headline over three or four lines, kick above, sub line, one deep green Call button and the hours line. Then the tray ceiling photo centred at its natural aspect, max 1000 wide, sitting at the foot of the hero. Then services in two columns with 2px green rules, reviews in three columns, a deep green call band, sand footer.
+- Fixed 30 Dec 2026 after Colin's live review: the sand ground and the Gloock serif were the banned cream plus serif default, so the ground and the display face changed together.
+- Ground: hi-vis yellow-green #D9E04F. Ink #14180A. Muted #3E4418. Accent ink only.
+- Type: display **Big Shoulders Display** 800 (condensed, caps), body Onest 400 and 600.
+- Shape: centred poster, kept from the first pass. Top bar: brand left, area centre, rating right. Centred condensed caps headline at poster size, kick above, sub line, one ink Call button and the hours line. Then the tray ceiling photo centred at its natural aspect, max 1000 wide, sitting at the foot of the hero. Then services in two columns with 2px ink rules, reviews in three columns, an ink call band, hi-vis footer with a 2px ink top rule. Facts unchanged.
 - Headline: "From bare studs to a wall ready for paint."
 - Phone first screen: brand, 5.0 from 23 Google reviews, headline, one Call button, hours line; photo under the copy.
 
@@ -82,7 +83,7 @@ The third export photo (work-basement.jpg) is cropped and left out: at page size
 
 - Ground: white #FFFFFF. Ink #111315. Muted #555E63. Accent slate blue #1D3E66 (Call buttons only).
 - Type: display **Syne** 800 (caps, wide), body Archivo 400 and 600.
-- Shape: editorial split. Top strip with a 2px ink rule: brand left, area centre, rating right. Hero in two columns: left, kick, a three-line caps headline at clamp size, Call button and hours; right, bottom-aligned sub paragraph and the owner line. Then a 2px rule and "What KAM does" as an editorial table: name in Syne 700 on the left, description on the right, 2px rules between rows. Then reviews: one lead quote in big Syne 700 caps-sentence, two small quotes in two columns, Google link. Then an ink call band with a slate blue Call button. White footer with a 2px rule. No photo.
+- Shape: editorial split. Top strip with a 2px ink rule: brand left, area centre, rating right. Hero in two columns (1.35fr .65fr, top-aligned): left, kick, a three-line caps headline at clamp size, Call button and hours; right, sub paragraph set level with the top of the headline and the owner line. Fixed 30 Dec 2026 after Colin's live review: the right column was bottom-aligned, which left a dead hole under the headline at 1440. Phone stacking and the bottom-aligned rule under 860px are unchanged. Then a 2px rule and "What KAM does" as an editorial table: name in Syne 700 on the left, description on the right, 2px rules between rows. Then reviews: one lead quote in big Syne 700 caps-sentence, two small quotes in two columns, Google link. Then an ink call band with a slate blue Call button. White footer with a 2px rule. No photo.
 - Headline: "Tell Kevyn what the job is."
 - Phone first screen: brand, rating, headline, one Call button, hours line.
 

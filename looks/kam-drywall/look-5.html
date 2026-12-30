@@ -28,12 +28,13 @@ h2{font-family:"Syne",sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,46px
 .rate b{font-weight:600;color:var(--ink)}
 
 /* Hero: editorial split */
-.hero{padding:clamp(26px,3.6vw,52px) 0 clamp(26px,3.6vw,50px)}
-.hero .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(22px,4vw,64px);align-items:end}
-.hero h1{font-family:"Syne",sans-serif;font-weight:800;font-size:clamp(38px,6vw,92px);line-height:.97;letter-spacing:-.02em;text-transform:uppercase;margin-top:12px;max-width:9em}
-.act{margin-top:clamp(20px,2.4vw,30px)}
+.hero{padding:clamp(26px,3vw,44px) 0 clamp(24px,3vw,40px)}
+.hero .grid{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(22px,3vw,48px);align-items:start}
+.hero h1{font-family:"Syne",sans-serif;font-weight:800;font-size:clamp(38px,4.8vw,74px);line-height:.98;letter-spacing:-.02em;text-transform:uppercase;margin-top:10px;max-width:11em}
+.act{margin-top:clamp(18px,2vw,26px)}
 .hrs{margin-top:12px;font:600 16px/1.4 "Archivo",sans-serif}
 .hrs span{font-weight:400;color:var(--muted)}
+.side{padding-top:clamp(0px,2.4vw,36px)}
 .side p{color:var(--body);max-width:30em}
 .side p + p{margin-top:12px}
 .side .note{font-size:18px}
@@ -80,6 +81,7 @@ h2{font-family:"Syne",sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,46px
 
 @media (max-width:860px){
   .hero .grid{grid-template-columns:1fr;align-items:start;gap:22px}
+  .side{padding-top:0}
   .rows li{grid-template-columns:1fr}
   .small{grid-template-columns:1fr;gap:20px}
 }
