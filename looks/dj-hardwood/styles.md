@@ -41,7 +41,7 @@ Looks 3 and 5 are type-led with no photo.
 
 - Palette: paper #FAF8F4, oak block #EADFCB, ink #15130E, green #2F5D3A (action colour), muted #5B554A.
 - Type: Hanken Grotesk 800 display; 600 labels; 400 text (17px).
-- Shape: split hero on paper. Left: mast (name, area, rating), the huge headline runs past the column edge into the oak block; sub line, Call button. Right: a full-height pale oak block with the bordered-floor photo filling its foot. On a phone: text first (name, rating, headline, sub, one Call button), then the photo on the oak block. Below: what Jim does in two lists with 2px ink rules, an oak "Samples come to you" band, three reviews on paper, an ink call band, paper footer. Square corners.
+- Shape: split hero on paper. Left: mast (name, area, rating), the huge headline, sub line, Call button. Right: the bordered-floor photo fills the full height of the hero column, so the two halves line up; the hero height is the height of the copy. At 1240px and below the copy comes first (name, rating, headline, sub, one Call button), then the photo under it at its natural 805:581 ratio, max 760 wide. Below: what Jim does in two lists with 2px ink rules, an oak "Samples come to you" band, three reviews on paper, an ink call band, paper footer. Square corners.
 - Headline: "Hardwood floors, laid by Jim."
 
 ## Look 2: Floor Frame (ref Kirk House)
@@ -62,14 +62,14 @@ Looks 3 and 5 are type-led with no photo.
 
 - Palette: espresso #1D1915, cream #F2EDE3, warm grey #A89D8C, sage #B7C2A2 (action colour), line #3A332B, ink text on sage #16130F.
 - Type: Figtree 800 caps line 1, Libre Caslon Text 400 line 2; Figtree 600 labels, Figtree 400 text.
-- Shape: two-column hero on espresso. Left: mast, rating, caps line 1 "FLOORS AND STAIRS," over serif line 2 "fitted by Jim.", paragraph, sage Call button, "More than 20 years on the tools." Right: the staircase photo in a 2px line frame with a small label tab on the top edge. On a phone: text first, one Call button, then the framed photo. Below: services in two lists with 2px line rules, a sage samples band, reviews with 2px line rules, a cream call band with an espresso button, espresso footer. Square corners.
+- Shape: two-column hero on espresso. Left: mast, rating, caps line 1 "FLOORS AND STAIRS," over serif line 2 "fitted by Jim.", paragraph, sage Call button, "More than 20 years on the tools." Right: the staircase photo in a 2px line frame. No caption on the photo. On a phone: text first, one Call button, then the framed photo. Below: services in two lists with 2px line rules, a sage samples band, reviews with 2px line rules, a cream call band with an espresso button, espresso footer. Square corners.
 - Headline: "Floors and stairs, fitted by Jim."
 
 ## Look 5: Wide Track (ref Hastings Architecture)
 
 - Palette: paper #FBFAF8, ink #141414, walnut #6E4A2E (action colour), muted #625C54.
 - Type: Tenor Sans 400 display (wide tracking); Figtree 600 labels, Figtree 400 text.
-- Shape: type-led, no photo. Top line: area left, rating right. Giant wide-tracked wordmark "D&J HARDWOOD" across the page. Under it the headline in Tenor Sans, then the owner paragraph, walnut Call button, and a short "Floors, stairs, samples" line. Then what Jim does in two lists with 2px ink rules, three reviews, a walnut call band, paper footer. Square corners.
+- Shape: type-led, no photo. Top line: area left, rating right. Giant wide-tracked wordmark "D&J HARDWOOD" across the page. Under it the headline in Tenor Sans, then the owner paragraph ("Jim owns D&J Hardwood. He brings the samples to your home, quotes the job and lays it with his crew."), walnut Call button, and a short "Floors, stairs, samples" line. Then what Jim does in two lists with 2px ink rules, three reviews, a walnut call band, paper footer. Square corners.
 - Headline: "More than 20 years laying floors."
 
 ## Rules checked on every page
@@ -78,6 +78,13 @@ Looks 3 and 5 are type-led with no photo.
 - Phone first screen (390x664): name, 5.0 from 52 Google reviews, the headline and exactly one Call button. No hours line, because no hours exist in the repo.
 - Inline SVG favicon on every page and the index.
 - Fonts in `assets/fonts/`: hanken-grotesk-400/600/800, prata-400, manrope-400/600, anton-400, source-sans-3-400/600, figtree-400/600/800, libre-caslon-text-400, tenor-sans-400.
+
+## Fix pass after Colin's live review, 30 Dec 2026
+
+- Look 4: the caption tag on the staircase photo is removed (captions on photos are banned). The frame stays; the photo alt text keeps the description.
+- Look 1 at desktop: the photo now fills the full height of the hero column, so no band sits above it. The left column is rebalanced: smaller headline, tighter spacing and the Call button sits right under the sub line. The photo uses object-fit cover at desktop (crop from the source stays within 20 to 30 percent: 25 percent at 1440). At 1240px and below the copy comes first and the photo sits under it at its natural ratio.
+- Look 5: the body line no longer repeats the headline. It now reads "Jim owns D&J Hardwood. He brings the samples to your home, quotes the job and lays it with his crew."
+- Looks 2 and 3 were not touched. Address and hours are still not in the repo, so they stay off all five pages.
 
 ## Open items
 
