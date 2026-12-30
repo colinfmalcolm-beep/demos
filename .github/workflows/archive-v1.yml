@@ -1,0 +1,47 @@
+# One-off helper: copies every finished site in exports/ and the three picked looks into archive/ as v1.
+name: archive-v1
+on:
+  push:
+    paths:
+      - '.github/workflows/archive-v1.yml'
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy exports and picked looks into archive/
+        run: |
+          set -e
+          mkdir -p archive
+          n=0
+          for d in exports/*/; do
+            s=$(basename "$d")
+            rm -rf "archive/$s-v1"
+            cp -r "$d" "archive/$s-v1"
+            n=$((n+1))
+          done
+          echo "copied $n exports"
+          cp looks/heritage-tile/look-1.html archive/heritage-tile-look-v1.html
+          cp looks/mr-pro-plus/look-2.html archive/mr-pro-plus-look-v1.html
+          cp looks/waterloo-garage-floors/look-1-1440.png archive/waterloo-garage-floors-look-v1.png
+          ls -la archive
+          test -f archive/mr-pro-plus-v1/index.html
+          test -f archive/heritage-tile-v1/index.html
+          test -f archive/heritage-tile-look-v1.html
+          test -f archive/mr-pro-plus-look-v1.html
+          test -f archive/waterloo-garage-floors-look-v1.png
+          diff -r exports/mr-pro-plus archive/mr-pro-plus-v1
+      - name: Commit archive
+        run: |
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git add -A -f archive
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m "Archive v1 copies of all 16 exports and the picked looks"
+            git pull --rebase --autostash origin main
+            git push
+          fi
