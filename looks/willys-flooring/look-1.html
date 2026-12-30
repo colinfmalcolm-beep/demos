@@ -11,7 +11,7 @@
   Reference: Muuto, https://www.muuto.com/ (Awwwards Site of the Day level).
   What is taken: the giant lowercase display word owns the top of the page on a deep ground,
   set in a second colour, with the small name and phone in the top bar; one tall finished-room
-  photo is pinned to the right edge of the hero, and the facts sit beside it.
+  photo sits at the right of the hero inside the frame, and the facts sit beside it.
   Ground #46382F. Ink #F4EDE2. Muted #CDBBA9. Deep band #3A2E27.
   Accent powder blue #B9D3F1, used on the display type, the rating, the phone and the call button only.
   Type: Urbanist 800 lowercase for display, Lexend for text. Square corners.
@@ -48,8 +48,8 @@ ul{list-style:none}
 .hero{padding-top:clamp(12px,1.8vw,26px)}
 .hero .eyebrow{margin-bottom:8px}
 .hero-h{font-family:"Urbanist",sans-serif;font-weight:800;font-size:clamp(54px,13.4vw,190px);line-height:.86;letter-spacing:-.05em;text-transform:lowercase;color:var(--accent)}
-.herow{display:flex;align-items:stretch;justify-content:space-between;gap:24px 40px;margin-top:clamp(16px,2.4vw,34px)}
-.facts{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:16px;padding-top:6px}
+.herow{display:flex;align-items:flex-start;justify-content:space-between;gap:24px 40px;margin-top:clamp(16px,2.4vw,34px)}
+.facts{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:10px;padding-top:6px}
 .f-top{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 .rate{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
 .rate b{font-family:"Urbanist",sans-serif;font-weight:800;font-size:clamp(46px,4.4vw,64px);line-height:.9;letter-spacing:-.03em;color:var(--accent)}
@@ -59,11 +59,12 @@ ul{list-style:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 32px;border-radius:0;background:var(--accent);color:var(--on-accent);font-family:"Lexend",sans-serif;font-weight:600;font-size:18px;letter-spacing:.01em;white-space:nowrap}
 .btn:hover{background:var(--ink)}
 .facts .btn{margin-top:8px}
-.hero-pic{flex:0 0 auto;width:clamp(240px,23vw,320px);margin-right:calc(-1 * ((100vw - min(100vw - 2 * var(--pad),var(--shell))) / 2))}
+.hero-pic{flex:0 0 auto;width:clamp(200px,19vw,250px)}
 .hero-pic img{width:100%}
 /* sections */
 section{scroll-margin-top:12px}
 .sec{padding-top:clamp(48px,6.4vw,92px)}
+.hero + .sec{padding-top:clamp(40px,5vw,68px)}
 .sec-h{font-size:clamp(36px,4.6vw,68px)}
 .lead{margin-top:16px;color:var(--muted);font-size:19px;max-width:38em}
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,56px);margin-top:28px}
@@ -106,7 +107,7 @@ footer b{color:var(--ink);font-weight:600}
 @media (max-width:900px){
   .herow{flex-direction:column;gap:22px}
   .hero-pic{width:100%;max-width:420px;margin-right:0}
-  .facts{width:100%;justify-content:flex-start}
+  .facts{width:100%}
   .story{grid-template-columns:1fr}
   .visit .wrap{grid-template-columns:1fr}
 }
