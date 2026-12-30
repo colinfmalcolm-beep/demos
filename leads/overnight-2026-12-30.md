@@ -2,7 +2,7 @@
 
 Six new prospects for Colin: trades in Guelph, Kitchener, Waterloo or Cambridge, 4.5 stars or more and 15 or more Google reviews, no website or a site that is clearly dead or outdated, and no business already in the repo. Every phone number was found on the Google Maps listing by searching the exact number (signed out, desktop Chrome, 30 Dec 2026). Hours, rating, review count and photo count were read from the same listing on that date. No business here was contacted.
 
-**Status: sets 1 (AM Building Solutions), 2 (J&J Painting), 3 (Royal City Plumbing and Gas Works) and 4 (Tortuga Landscaping) are built, live and verified. Set 5 and 6 are not built yet. Nothing here was exported and no critics were run.**
+**Status: sets 1 (AM Building Solutions), 2 (J&J Painting), 3 (Royal City Plumbing and Gas Works), 4 (Tortuga Landscaping) and 5 (White Wall Renovation Group) are built, live and verified. Set 6 is not built yet. Nothing here was exported and no critics were run.**
 
 Notes on the rules used: the map was searched for the trade words in each city (general contractor, drywall, painting, plumbing, roofing, landscaping, renovation, tile). Businesses with a live modern site were dropped. Of the businesses with no site, two passed every filter: AM Building Solutions and Jcc Plumbing (4.9, 38 reviews, Guelph), which has no listing photos at all, so it is held as a spare. The rest below have a site that is dead or clearly outdated, checked in a browser on 30 Dec 2026.
 
@@ -109,7 +109,24 @@ Live check (signed out, at 1440x900 and 390x664): name, phone, rating and a tap-
 - **Website status:** Dead. whitewallrenovation.ca returns a 404 "DEPLOYMENT_NOT_FOUND" page.
 - **Why he fits:** 5.0 from 19 reviews and 340 photos of floors, decks, fences and living rooms, with a site that no longer loads.
 - **Slug:** `white-wall-renovation`
-- **Set status:** not built yet.
+- **Photos used:** the 17 lead photos are the newest on the listing; several repeat (the deck, the dining room with the chandelier and the hallway each appear twice) and a few are soft phone shots. Four sharp, different photos are used: p15 (kitchen with dark cabinets and white tile backsplash) in look 1; p10 (new floor planks, close view) in look 2; p01 (wood deck with railings) in look 3; p11 (wood gate and fence) in look 4. Look 5 is text only. Each photo used once, none upscaled.
+- **Review quoted on every look:** Mohammed Alhadi, Google review (full text).
+- **Services on the looks (from the reviews and photos):** hardwood flooring, home renovations, decks, fences and gates, flooring detail.
+- **Set built:** 2 Jan 2027, after set 4. Look sources: every look is from a new gallery reference on onepagelove.com, because all 16 MotionSites shapes were already used on earlier sets (see `docs/references-index.md`): look 1 = Tegra, look 2 = Pearl Tiling, look 3 = Rockmaster, look 4 = Alt Studios, look 5 = Stromma Projekt. Fonts: Archivo + IBM Plex Mono (1), Bodoni Moda + Figtree + IBM Plex Mono (2), Anton + Archivo + IBM Plex Mono (3), Bricolage Grotesque + Figtree + IBM Plex Mono (4), Work Sans + IBM Plex Mono (5). Square buttons, no pills, no banned font, no purple.
+
+| Look | Gallery reference it copies | Link | Live check at 1440 and 390 |
+|---|---|---|---|
+| look 1 | Tegra (onepagelove.com/tegra): white page, red block wordmark, kitchen photo in a black rounded frame, red square buttons, red quote band | https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-1.html | pass |
+| look 2 | Pearl Tiling (onepagelove.com/pearl-tiling): paper page, giant striped W monogram, serif name to the right, round floor photo, hairline numbered rows | https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-2.html | pass |
+| look 3 | Rockmaster (onepagelove.com/rockmaster): red block with poster caps laid over the deck photo, black-and-white service cards, red quote block | https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-3.html | pass |
+| look 4 | Alt Studios (onepagelove.com/alt-studios): big stacked statements (two in red) beside a framed gate photo, thin rules | https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-4.html | pass |
+| look 5 | Stromma Projekt (onepagelove.com/stromma-projekt): paper page, small diamond mark, one centred sentence, vertical side label, text only | https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-5.html | pass |
+
+Early check (first screens only, 390 and 1440, screenshots viewed, judged as art director and as shop owner): all five passed. Fixes made before the full build: in look 3 the rating sat below the photo and missed the phone screen, so it moved into the red block; in look 4 the small top label was not a real link, so it became the brand link; in look 5 the vertical side label poked past the right edge at 1440; in look 1 the red caption on black was hard to read, so it was lightened. No look was cut.
+
+Live check (signed out, at 1440x900 and 390x664): name, phone, rating and a tap-to-call button sit in the first screen on all five; no text under 16px; every link and button at least 48px; no sideways scroll; no console errors; every image and font loads; no image shown wider than its file; ASCII only; no em dash or emoji. The live pages match the local files exactly.
+
+**My pick for White Wall Renovation Group: look 3.** The red block with "FLOORS YOU WALK ON. DECKS YOU LIVE ON." laid over the new deck makes one bold claim on a photo of his own work. It is the look an owner would show a friend.
 
 ## 5. Tortuga Landscaping
 
