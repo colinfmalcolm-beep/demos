@@ -7,7 +7,7 @@ Related docs:
 - `docs/design-sources.md`: the allowed design sources (galleries, trade sources, open templates) and the rules.
 - `docs/critics-protocol.md`: how critics judge a set.
 - `docs/look-brief.md`: the brief every look follows, including the source rule and the required reading.
-- `docs/references/*.jpg`: gallery screenshots for sets 4 to 8.
+- `docs/references/*.jpg`: gallery screenshots for sets 4 to 9.
 
 ## Businesses
 
@@ -41,11 +41,11 @@ Each file holds one block per look. MotionSites looks name the design file; gall
 | RenoContracting | `renocontracting` | shipped site | https://dlfcontracting.ca/ (DLF Contracting). Layout references also studied: Telha Clarke and Studio Dado (Awwwards Site of the Day) | [`references/renocontracting.md`](references/renocontracting.md) |
 | Sunrise Brothers | `sunrise-brothers` | shipped site | https://marvellco.com.au/ (Marvell Tile & Stone, Awwwards Site of the Day 2026). Design record: `exports/sunrise-brothers/README.md` | [`references/sunrise-brothers.md`](references/sunrise-brothers.md) |
 | Wall FX | `wallfx` | shipped site | https://actioninterior.com (Action Interior, cabinet refinishing studio, North Vancouver) | [`references/wallfx.md`](references/wallfx.md) |
-| Waterloo Garage Floors | `waterloo-garage-floors` | shipped site | https://www.forgegs.com/ (Forge). Owner's favourite reference: Complete Elite Flooring (Google listing, no site URL recorded) | [`references/waterloo-garage-floors.md`](references/waterloo-garage-floors.md) |
+| Waterloo Garage Floors | `waterloo-garage-floors` | shipped site; five-look set (from-zero rebuild, set 9) | Export: https://www.forgegs.com/ (Forge). Owner's favourite reference: Complete Elite Flooring (Google listing, no site URL recorded). Set 9: [No Limit](https://onepagelove.com/no-limit); [Northlandscapes](https://onepagelove.com/northlandscapes); [Concrete Calculator](https://onepagelove.com/concrete-calculator); [The Workshop 2023](https://onepagelove.com/the-workshop-2023); [XFit Workshop](https://onepagelove.com/xfit-workshop) | [`references/waterloo-garage-floors.md`](references/waterloo-garage-floors.md) |
 
 ## Notes
 
-- `looks/dj-hardwood`, `looks/oz-floors`, `looks/renocontracting`, `looks/waterloo-garage-floors` and `looks/wipe-test` hold screenshots or pages with no reference comment. Only the shipped docs of `renocontracting` and `waterloo-garage-floors` name a reference; DJ Hardwood, OZ Floors and Wipe Test record none. The Patch looks were replaced on 30 Dec 2026 (set 7 below) and now name five references.
+- `looks/dj-hardwood`, `looks/oz-floors`, `looks/renocontracting`, `looks/wipe-test` hold screenshots or pages with no reference comment; so did `looks/waterloo-garage-floors` until 30 Dec 2026, when its screenshots were replaced by a new five-look set (set 9 below) naming five references. DJ Hardwood, OZ Floors and Wipe Test record none. The Patch looks were replaced on 30 Dec 2026 (set 7 below) and now name five references.
 - Exports with no recorded reference: `colin-malcolm-web-design`, `complete-elite` (named as a reference by Waterloo Garage Floors, no site URL), `dj-hardwood`, `kam-drywall`, `oz-floors`, `sonas-beauty`. The `rumours-vintage` export still records none; the new looks in `looks/rumours-vintage/` name five references (set 8 below).
 - Some sets share a reference across businesses (Studio Dumbar, Vestre, Active Theory, Herman Miller, Reform on Craig Dool, Renew Renovation and Seona's African Braids; AXON, Facet Glass, Bookshop, Honey Bee and Laptop Dive on JJ Painting and Royal City Plumbing). Each block is still written per business.
 
@@ -79,6 +79,11 @@ Rule from set 5 on: no shape already used on am-building, mr-pro-plus, jj-painti
 | 8 Rumours Vintage (from zero) | look 3 | Pursuit Yourself (fashion) | https://onepagelove.com/pursuit-yourself | `docs/references/rv-pursuit-yourself-onepagelove.jpg` | A charcoal page where a 2px dashed box frames a heavy grotesque headline, a red square button and the facts sit under it, and a red band carries the big quote. Graphic and type-led, no photo needed. |
 | 8 Rumours Vintage (from zero) | look 4 | Antica Fenice Venezia (gondola workshop, Venice) | https://onepagelove.com/antica-fenice-venezia | `docs/references/rv-antica-fenice-venezia-onepagelove.jpg` | A pale grey page that stays quiet: a small outlined square monogram, spaced caps name, a centred serif headline, a centred paragraph and one centred photo band below. Calm and sure of itself. |
 | 8 Rumours Vintage (from zero) | look 5 | Finery (fashion, Brooklyn) | https://onepagelove.com/finery | `docs/references/rv-finery-onepagelove.jpg` | An off-white page with a friendly sans headline and grey paragraph on the left, two square buttons, and on the right one warm rose panel holding a photo card and colour cards. Warm and neighbourly. |
+| 9 Waterloo Garage Floors (from zero) | look 1 | No Limit | https://onepagelove.com/no-limit | `docs/references/wgf-no-limit-onepagelove.jpg` | A typed document: monospace caps, line numbers down the left margin, and one black bar used as the announcement. Plain, exact, like a work order. |
+| 9 Waterloo Garage Floors (from zero) | look 2 | Northlandscapes | https://onepagelove.com/northlandscapes | `docs/references/wgf-northlandscapes-onepagelove.jpg` | One big full-bleed photo, a spaced-caps wordmark centred at the top, a short line under it and one outlined box button in the middle. The photo does all the selling. |
+| 9 Waterloo Garage Floors (from zero) | look 3 | Concrete Calculator | https://onepagelove.com/concrete-calculator | `docs/references/wgf-concrete-calculator-onepagelove.jpg` | A speckled terrazzo ground with one white card on top, a tab row, labelled rows inside and a bright orange action. The speckle suits a flake floor. |
+| 9 Waterloo Garage Floors (from zero) | look 4 | The Workshop 2023 | https://onepagelove.com/the-workshop-2023 | `docs/references/wgf-the-workshop-onepagelove.jpg` | A pale quiet page: a small wordmark and a short paragraph top-left, then one big centred photo in the middle of a lot of air. |
+| 9 Waterloo Garage Floors (from zero) | look 5 | XFit Workshop | https://onepagelove.com/xfit-workshop | `docs/references/wgf-xfit-workshop-onepagelove.jpg` | A dark ground, a huge white condensed headline with a white highlight strip behind the key words, a red block button and an outlined ghost button beside it. Loud and clear. |
 
 ## How set 4 used them
 
@@ -114,6 +119,18 @@ All five are gallery references from onepagelove.com, none used on any earlier s
 - look 5 (Finery): paper page, "Hey Guelph, meet the racks." and grey paragraph left, ink Call and 2px outlined Find us buttons, then the goods heading in the same column so no dead band is left; rose panel right (max 450 wide) with the storefront photo card (1100 file at 418 wide on desktop), butter hours card, blue #4E93D6 address card and white review card. Below: white goods cards, butter consignment band, visit, ink footer.
 
 Style sheets and locked palettes: `looks/rumours-vintage/styles.md`. Source comment at the top of each look file.
+
+## How set 9 used them (Waterloo Garage Floors, from zero)
+
+All five are gallery references from onepagelove.com, none used on any earlier set. New files in `looks/waterloo-garage-floors/`; the export is left alone. Before this set the folder held screenshots only and no reference comment; the shipped export used Forge, which is not reused here. Facts come from `exports/waterloo-garage-floors/` (index, README, STYLE). Owner photos only: the daylight garage photo on Look 2, the stairs before/after pair on Look 4, the garage before/after pair on Look 5. Looks 1 and 3 are type-led with no photo.
+
+- look 1 (No Limit): paper page typed as a numbered work order in Space Mono and IBM Plex Mono. Rows 01 to 05 hold the name, Kitchener, 5.0 from 21 Google reviews, hours, and a black bar with the Call link; row 06 is the headline "Garage floors that still look new."; rows 07 to 11 what we coat; 12 to 13 the finish; 14 to 17 the three reviews; 18 the Google link. Black call band and mono footer.
+- look 2 (Northlandscapes): dark page, centred 1280 photo band of the daylight garage. Wordmark top centre; headline "One flake finish, four places in the house.", rating, hours and a 2px outlined Call box over the darkened foot of the photo. On a phone the text block comes first, then the photo. Below: coated in flake, four places (numbered, yellow), reviews, call band, footer.
+- look 3 (Concrete Calculator): type-led on a CSS speckle ground (ink, orange, yellow and teal flecks on light grey). Rubik headline "Floors, walls, stairs and porches, coated in flake.", facts, orange Call button, then one white card with a tab row (Garage floors active), labelled rows (finish, four places, owner) and a Call block; a second card holds the reviews; black call band.
+- look 4 (The Workshop 2023): pale cool page. Wordmark and town in the top bar; "Before, then after." with a short paragraph, rating, hours and a deep green Call button top-left; one centred 760 photo of the stairs before/after pair with Before and After tags; four places, the finish, reviews, deep green call band, ink footer.
+- look 5 (XFit Workshop): near-black page. Oswald caps headline "Still going strong four years on." with the last words on a white strip; red Call block and 2px outlined "See the work" button; rating and hours; the garage before/after pair as a 1100 band with Before and After tags; four places with red numbers, the finish, reviews, red call band, footer.
+
+Style sheets and locked palettes: `looks/waterloo-garage-floors/styles.md`. Source comment at the top of each look file.
 
 ## How set 7 used them (The Patch redo)
 
