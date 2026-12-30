@@ -14,7 +14,7 @@
 @font-face{font-family:"Karla";src:url("assets/fonts/karla-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 /* Look 3: Pattern sheet. Source: Pursuit Yourself, https://onepagelove.com/pursuit-yourself
    Palette: charcoal #232327, chalk #F3F1EB, poppy #E8452C, muted #A7A39A.
-   Type: Syne 700/800 display, Karla 400/700 text. Square corners, 2px dashed box, 2px rules. */
+   Type: Syne 700/800 display, Karla 400/700 text. Square corners, one 2px dashed box, no rules. */
 :root{
   --coal:#232327; --chalk:#F3F1EB; --poppy:#E8452C; --muted:#A7A39A; --ink:#1A1817; --dash:rgba(243,241,235,.5); --rule:rgba(243,241,235,.22);
   --display:"Syne", "Segoe UI", sans-serif; --sans:"Karla", "Segoe UI", sans-serif;
@@ -32,6 +32,7 @@ ul,ol{list-style:none}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 
 .mast .mastrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 10px}
+.loc{margin-top:0}
 .brand{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.01em;text-decoration:none;min-height:48px;display:inline-flex;align-items:center}
 .loc{font-family:var(--sans);font-weight:700;font-size:16px;color:var(--muted);text-align:right}
 
@@ -52,8 +53,8 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(38px,6vw,88px);lin
 
 section{padding:clamp(48px,7vw,96px) 0}
 h2{font-family:var(--display);font-weight:700;font-size:clamp(32px,4.4vw,60px);line-height:1.02;letter-spacing:-.02em;margin-top:10px;text-wrap:balance}
-.rows{margin-top:30px;border-top:2px solid var(--rule)}
-.grow{display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,1.4fr);gap:20px;padding:18px 0;border-bottom:2px solid var(--rule);align-items:baseline}
+.rows{margin-top:26px;display:grid;gap:26px}
+.grow{display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,1.4fr);gap:8px 20px;align-items:baseline}
 .grow em{font-style:normal;font-family:var(--sans);font-weight:700;font-size:17px;letter-spacing:.06em;color:var(--poppy)}
 .grow h3{font-family:var(--display);font-weight:700;font-size:26px;letter-spacing:-.015em;line-height:1.1}
 .grow p{font-size:17px;color:var(--muted)}
@@ -80,7 +81,7 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
   .bar .btn{grid-row:auto;width:100%}
   .rate{justify-content:flex-start}
   .hours{text-align:left}
-  .grow{grid-template-columns:44px 1fr;gap:4px 14px}
+  .grow{grid-template-columns:40px 1fr;gap:4px 14px}
   .grow p{grid-column:2}
   .visit{grid-template-columns:1fr}
   footer.site .btn{width:100%}
@@ -88,6 +89,9 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
 }
 @media (max-width:560px){
   h1{font-size:34px}
+  .mast .mastrow{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0;padding-bottom:6px}
+  .brand{font-size:20px;white-space:nowrap}
+  .loc{font-size:16px;font-weight:400;white-space:nowrap;text-align:left}
   .sheet{padding:20px 14px}
   .sheet .kick{letter-spacing:.08em}
   .bar{gap:8px}

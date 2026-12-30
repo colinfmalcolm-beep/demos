@@ -20,10 +20,10 @@ No reference research for Rumours existed before this set: `docs/references-inde
 
 - Source: Esooko, https://onepagelove.com/esooko
 - Screenshot: `docs/references/rv-esooko-onepagelove.jpg`
-- What made it good: a teal field, a short bold sentence-case statement set large and centred, two square buttons, then a row of tall cards (photo card, deep teal card, white card).
-- Palette: teal #0E7C7B, deep teal #0A4F4E, white #F7F6F2, ink #0A2F2E, lilac #CFC8FF (ink text on lilac).
+- What made it good: a teal field, a short bold sentence-case statement set large and centred, two square buttons, then a row of square cards (photo card, deep teal card, white card).
+- Palette: teal #0E7C7B, deep teal #0A4F4E, deeper teal #0B3B3A, white #F7F6F2 (call button, ink text), ink #0A2F2E, soft #D8F5F3. The first lilac button read purple on teal and was replaced with white.
 - Type: Archivo 800 display, Archivo 400 text. Square corners, 2px outline only.
-- Photo: rv-rack (rack, crop 20%, tall card in the row, shown max 420 wide).
+- Photo: rv-rack (rack, crop 20%, square card 370 wide at 1440, 4:5 on a phone; single 620 file at every size).
 - Headline: "Party dresses, denim and the odd surprise."
 
 ## Look 3: Pattern Sheet (type-led, no photo)
@@ -32,36 +32,38 @@ No reference research for Rumours existed before this set: `docs/references-inde
 - Screenshot: `docs/references/rv-pursuit-yourself-onepagelove.jpg`
 - What made it good: a dark ground, a 2px dashed box holding a heavy grotesque headline and a caps line, a square red button under the box, and a red band for the big quote.
 - Palette: charcoal #232327, chalk #F3F1EB, poppy #E8452C, muted #A7A39A, ink text on poppy #1A1817.
-- Type: Syne 700/800 display, Karla 400/700 text. Square corners, 2px dashed box and 2px rules.
+- Type: Syne 700/800 display, Karla 400/700 text. Square corners, one 2px dashed box, no rules. Goods are spaced numbered rows.
 - Photo: none. Type only.
 - Headline: "A packed little vintage shop on Quebec Street."
 
-## Look 4: Monogram (type-led first screen, one photo band)
+## Look 4: Pine and apricot (split hero with the photo)
 
 - Source: Antica Fenice Venezia, https://onepagelove.com/antica-fenice-venezia
 - Screenshot: `docs/references/rv-antica-fenice-venezia-onepagelove.jpg`
-- What made it good: a pale grey page with a small outlined square monogram, spaced caps name, a centred serif headline, a centred paragraph, and the photo band lower down.
-- Palette: mist #ECEBE7, ink #2A2A26, muted #6F6C65, brass #8A6416, white #FFFFFF on brass, mist2 #E3E2DD footer.
+- What made it good: a small outlined square monogram, spaced caps name, a centred serif headline and a centred paragraph. The shape is kept; the first mist, serif and brass palette read as the banned cream plus serif plus gold look, so it changed to deep pine green with apricot.
+- Palette: pine #0F3B32, deep pine #0B2E27, light #F3F0E6, muted #A7C2B8, apricot #F2AE7E, pine text on apricot #0F3B32.
 - Type: Prata 400 display, Public Sans 400/600 text. Square corners, 2px outline only.
-- Photo: rv-rack (rack, crop 20%, centred portrait band, shown max 560 wide).
+- Photo: rv-rack (rack, crop 20%, right half of the hero, 605 wide at 1440 on the 620 file, 390 on a phone on the 440 file).
 - Headline: "Party dresses, denim and the odd surprise."
+- Goods: six items in two columns, each with a one-line description.
 
 ## Look 5: Wardrobe Board (type-led first screen with collage, one photo card)
 
 - Source: Finery, https://onepagelove.com/finery
 - Screenshot: `docs/references/rv-finery-onepagelove.jpg`
 - What made it good: an off-white page, a friendly sans headline and grey paragraph on the left, two square buttons, and on the right a rose panel holding a photo card and colour cards.
-- Palette: paper #F7F5F0, ink #1D1D1F, grey #626266, rose #EE9A8B, butter #F2D06B, sky #A9C7E8, white #FFFFFF.
+- Palette: paper #F7F5F0, ink #1D1D1F, grey #626266, rose #EE9A8B, butter #F2D06B, blue #4E93D6, white #FFFFFF, ink text on blue. The first sky #A9C7E8 read periwinkle beside the butter and was changed to a clear blue.
 - Type: Hanken Grotesk 500 display, 400 text, 700 labels. Square corners, 2px outline only.
-- Photo: rv-front (storefront, crop 20%, card in the rose panel, shown max 560 wide, file 480/760 at 468 wide).
+- Photo: rv-front (storefront, crop 20%, card in the rose panel, 418 wide at 1440 on the 1100 file, 326 wide on a phone on the 480 file via picture source).
+- Shape notes: the goods heading sits in the left hero column so no dead band is left under the hero text; the rose panel is max 450 wide with the hours, address and quote cards full width.
 - Headline: "Hey Guelph, meet the racks."
 
 ## Photos
 
 Only two owner photos exist in the repo (from the listing, inside the existing export): storefront 1260x980 and interior rack 760x1023. Both went through `tools/photo/photo.mjs` once, the same grade for the set, crop 20 percent around a focus point, webp quality 80. Output files in `looks/rumours-vintage/assets/img/`: rv-front-1100/760/480 (focus 50,42) and rv-rack-620/440 (focus 50,45).
 
-- rv-front: hero on Look 1 only; card on Look 5 (480 file at 468 shown, 760 for wide panes).
-- rv-rack: card on Look 2 (440 at 358 shown, 350 on a phone), band on Look 4 (620 at 560 shown, 440 at 390 on a phone).
+- rv-front: hero on Look 1 (1100 at 1100 on desktop, 480 at 390 on a phone); card on Look 5 (1100 at 418 on desktop, 480 at 326 on a phone, 760 for wide panes).
+- rv-rack: card on Look 2 (620 single file at 370 on desktop and 350 on a phone); right half of the hero on Look 4 (620 at 605 on desktop, 440 at 390 on a phone).
 - Look 3 has no photo. No photo is the hero on two looks.
 
 ## Rules the set follows
@@ -72,6 +74,7 @@ Only two owner photos exist in the repo (from the listing, inside the existing e
 - No date or year on any page, no opening year claimed, no number other than the rating 4.9, the 28 reviews, the phone and the hours. No holiday hours.
 - Every first screen at 390 and 1440 holds the name, the 4.9 rating and 28 reviews, the hours, and a tel Call button to (519) 837-3004. Checked 30 Dec 2026: no sideways scroll, no text under 16px, no tap under 48px, no console errors, no upscaled image, facts on the first screen on all five looks.
 - First-screen check: all five kept, none cut. Fixed after the check: Look 3 phone spacing so the hours fit on the first screen, Look 3 mast and footer row class clash, Look 5 find-us grid class clash, Look 1 rail address line break, Look 2 and Look 5 sub-line measure.
+- Second pass after Colin's live review (1440 and 390), 30 Dec 2026: Look 3 phone mast now stacks with the name on one line and the address on one line, and the goods rows use space and numbers with no rules; Look 4 recoloured to pine and apricot, photo fills the right half of the hero, goods got one-line descriptions; Look 5 blue block changed to #4E93D6, the goods heading moved into the left hero column so no band is left, and the desktop photo uses the 1100 file; Look 2 Call button is white not lavender, the photo card is square and the review card is tightened; Look 2 photo now uses the 620 file. Look 1 was not touched. Checked again at 390 and 1440: no sideways scroll, no console errors, no text under 16px, no tap under 48px, no upscaled image, facts on the first screen on all five.
 
 ## Needs from Colin
 

@@ -12,10 +12,10 @@
 @font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 /* Look 5: Wardrobe board. Source: Finery, https://onepagelove.com/finery
-   Palette: paper #F7F5F0, ink #1D1D1F, grey #6B6B6E, rose #EE9A8B, butter #F2D06B, sky #A9C7E8, white #FFFFFF.
+   Palette: paper #F7F5F0, ink #1D1D1F, grey #626266, rose #EE9A8B, butter #F2D06B, blue #4E93D6, white #FFFFFF.
    Type: Hanken Grotesk 500 display, 400 text, 700 labels. Square corners, 2px outline only. */
 :root{
-  --paper:#F7F5F0; --ink:#1D1D1F; --grey:#626266; --rose:#EE9A8B; --butter:#F2D06B; --sky:#A9C7E8; --white:#FFFFFF;
+  --paper:#F7F5F0; --ink:#1D1D1F; --grey:#626266; --rose:#EE9A8B; --butter:#F2D06B; --sky:#4E93D6; --white:#FFFFFF;
   --sans:"Hanken Grotesk", "Segoe UI", sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -34,8 +34,11 @@ ul,ol{list-style:none}
 .brand{font-weight:700;font-size:20px;letter-spacing:-.01em;text-decoration:none;min-height:48px;display:inline-flex;align-items:center}
 .loc{font-size:16px;color:var(--grey);text-align:right}
 
-.hero{padding:clamp(12px,2.4vw,36px) 0 clamp(40px,6vw,88px)}
-.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero{padding:clamp(12px,2.4vw,32px) 0 clamp(6px,1vw,12px)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"lead board" "ghead board";column-gap:clamp(28px,5vw,72px);row-gap:0;align-items:start}
+.lead{grid-area:lead}
+.ghead{grid-area:ghead;margin-top:clamp(24px,3.4vw,50px)}
+.board{grid-area:board;align-self:center}
 h1{font-weight:500;font-size:clamp(40px,5.4vw,84px);line-height:1.03;letter-spacing:-.025em;max-width:11em;text-wrap:balance}
 .sub{margin-top:18px;font-size:20px;line-height:1.5;color:var(--grey);max-width:40em}
 .proof{margin-top:24px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px}
@@ -52,22 +55,23 @@ h1{font-weight:500;font-size:clamp(40px,5.4vw,84px);line-height:1.03;letter-spac
 .btn.light{background:var(--paper);color:var(--ink)}
 .btn.light:hover{background:var(--white)}
 
-.board{background:var(--rose);padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:500px;margin-left:auto;width:100%}
+.board{background:var(--rose);padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:450px;margin-left:auto;width:100%}
 .bcard{padding:18px 16px}
 .bcard.photo{padding:0;grid-column:1 / -1;background:var(--white)}
 .bcard.photo img{width:100%;height:auto}
-.bcard.butter{background:var(--butter)}
-.bcard.sky{background:var(--sky)}
+.bcard.butter{background:var(--butter);grid-column:1 / -1}
+.bcard.sky{background:var(--sky);grid-column:1 / -1}
 .bcard.white{background:var(--white);grid-column:1 / -1}
 .bcard .lab{font-weight:700;font-size:16px;letter-spacing:.08em;text-transform:uppercase;line-height:1.3}
 .bcard p{font-size:17px;line-height:1.45;margin-top:4px}
-.bcard .who{font-size:16px;color:var(--grey);margin-top:8px}
+.bcard .who{font-size:16px;color:var(--grey);margin-top:6px}
 .bcard blockquote p{font-size:20px;line-height:1.4;margin-top:0}
 
 section{padding:clamp(44px,6vw,88px) 0}
+.goodsband{padding-top:clamp(10px,1.6vw,20px)}
 .kick{font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
 h2{font-weight:500;font-size:clamp(32px,4vw,56px);line-height:1.05;letter-spacing:-.02em;margin-top:10px;text-wrap:balance}
-.goods{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.goods{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .g{background:var(--white);padding:22px 20px 24px}
 .g b{display:block;font-weight:700;font-size:20px;letter-spacing:-.01em}
 .g span{display:block;margin-top:4px;font-size:17px;color:var(--grey)}
@@ -91,8 +95,9 @@ footer.site p{font-size:16px;color:#B9B7B0}
 footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:var(--butter);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 
 @media (max-width:920px){
-  .hero .grid{grid-template-columns:1fr}
-  .board{margin-inline:0;max-width:560px}
+  .hero .grid{grid-template-columns:1fr;grid-template-areas:"lead" "board" "ghead"}
+  .board{margin:28px 0 0;max-width:560px}
+  .ghead{margin-top:clamp(24px,5vw,40px)}
   .goods{grid-template-columns:1fr 1fr}
   .visitgrid{grid-template-columns:1fr}
   .visitgrid .rightcol{margin-top:0}
@@ -104,6 +109,7 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
   h1{font-size:40px}
   .goods{grid-template-columns:1fr}
   .board{gap:10px;padding:12px}
+  .bcard,.bcard.butter,.bcard.white{grid-column:1 / -1}
 }
 </style>
 </head>
@@ -119,9 +125,9 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
 
 <section class="hero" aria-labelledby="h1">
   <div class="wrap grid">
-    <div>
+    <div class="lead">
       <h1 id="h1">Hey Guelph, meet the racks.</h1>
-      <p class="sub">Rumours Vintage is a packed little shop on Quebec Street. Vintage clothing, jewellery, cards and gifts, with consignment too.</p>
+      <p class="sub">A packed little shop on Quebec Street. Vintage clothing, jewellery, cards and gifts, with consignment too.</p>
       <div class="proof">
         <p class="rate"><strong>4.9</strong><span>from 28 Google reviews</span></p>
       </div>
@@ -131,17 +137,24 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
         <a class="btn outline" href="#visit">Find us</a>
       </div>
     </div>
+    <div class="ghead">
+      <p class="kick">What is in the shop</p>
+      <h2 id="shop-title">Six things to look for.</h2>
+    </div>
     <div class="board">
       <figure class="bcard photo">
-        <img src="assets/img/rv-front-480.webp" srcset="assets/img/rv-front-480.webp 480w, assets/img/rv-front-760.webp 760w" sizes="(max-width: 920px) 100vw, 470px" width="480" height="374" alt="The Rumours Vintage shop front on Quebec Street: a white storefront with green lettering, painted mermaids on the window and dresses on display." decoding="async">
+        <picture>
+          <source media="(max-width: 920px)" srcset="assets/img/rv-front-480.webp 480w, assets/img/rv-front-760.webp 760w" sizes="(max-width: 920px) min(100vw, 560px)">
+          <img src="assets/img/rv-front-1100.webp" width="1100" height="856" alt="The Rumours Vintage shop front on Quebec Street: a white storefront with green lettering, painted mermaids on the window and dresses on display." decoding="async">
+        </picture>
       </figure>
       <div class="bcard butter">
         <p class="lab">Hours</p>
-        <p>Tue-Sat 11 a.m. to 6 p.m.<br>Sun 12 to 4 p.m.<br>Closed Mondays</p>
+        <p>Tue-Sat 11 a.m. to 6 p.m.<br>Sun 12 to 4 p.m. Closed Mondays</p>
       </div>
       <div class="bcard sky">
         <p class="lab">Find us</p>
-        <p>5 Quebec St<br>Guelph, ON N1H 2T1</p>
+        <p>5 Quebec St, Guelph, ON N1H 2T1</p>
       </div>
       <div class="bcard white">
         <blockquote>
@@ -155,10 +168,8 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
 
 <main id="main">
 
-<section aria-labelledby="shop-title">
+<section class="goodsband" aria-labelledby="shop-title">
   <div class="wrap">
-    <p class="kick">What is in the shop</p>
-    <h2 id="shop-title">Six things to look for.</h2>
     <div class="goods">
       <div class="g"><b>Vintage clothing</b><span>Party dresses, denim and the odd surprise.</span></div>
       <div class="g"><b>Accessories</b><span>Bags, scarves, hats and more on the shelves.</span></div>

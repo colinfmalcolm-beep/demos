@@ -52,40 +52,41 @@ Not used: Meshugge (purple gradient blobs), 70 Years of Wrangler (purple gradien
 ## Look 2: Counter card (type-led first screen, one photo card)
 
 - Source: Esooko (onepagelove.com/esooko).
-- Shape: teal ground, centred bold sentence-case statement, grey-white sub line, two square buttons (lilac filled Call, 2px outline directions link), rating and hours, then a row of three tall cards: rack photo card, deep-teal consignment card, white review card. White band below for the goods list, deep teal band for find us.
-- Palette: teal #0E7C7B, deep teal #0A4F4E, white #F7F6F2, ink #0A2F2E, lilac #CFC8FF (call button; ink text on lilac).
+- Shape: teal ground, centred bold sentence-case statement, soft-white sub line, two square buttons (white filled Call with ink text, 2px outline directions link), rating and hours, then a row of three square cards: rack photo card, deep-teal consignment card (with a Call to ask link), white review card (quote on top, 4.9 on the bottom). White band below for the goods list, deep teal band for find us.
+- Palette: teal #0E7C7B, deep teal #0A4F4E, deeper teal #0B3B3A, white #F7F6F2 (call button; ink text), ink #0A2F2E, soft #D8F5F3. No lavender: the first lilac button read purple against the teal and was cut.
 - Type: Archivo 800 for display; Archivo 400 for text.
-- Photo: rv-rack (rack, crop 20%, card, shown max 420 wide).
+- Photo: rv-rack (rack, crop 20%, square card 370 wide on desktop, 4:5 on a phone). Single 620 file at every size (it was the 440 file at 358 wide and looked soft).
 - Headline: "Party dresses, denim and the odd surprise."
 - Sections after: cards row (ends the first screen on a phone), goods on white, review band, find us, footer.
 
 ## Look 3: Pattern sheet (type-led, no photo)
 
 - Source: Pursuit Yourself (onepagelove.com/pursuit-yourself).
-- Shape: charcoal ground, a 2px dashed chalk box holding a small caps line, a wide heavy grotesque headline and a short line; square poppy Call button below the box with rating and hours beside it. Goods as 2px ruled rows; review on a poppy band; find us on charcoal.
+- Shape: charcoal ground, a 2px dashed chalk box holding a small caps line, a wide heavy grotesque headline and a short line; square poppy Call button below the box with rating and hours beside it. Goods as spaced numbered rows, no rules; review on a poppy band; find us on charcoal. On a phone the mast stacks: name on one line, address on one line under it.
 - Palette: charcoal #232327, chalk #F3F1EB, poppy #E8452C (call button, numbers, band), muted #A7A39A, ink text on poppy #1A1817.
 - Type: Syne 700/800 for display; Karla 400/700 for text.
 - Photo: none. Type only.
 - Headline: "A packed little vintage shop on Quebec Street."
 - Sections after: what we carry (6 ruled rows), review band (poppy), find us, footer.
 
-## Look 4: Monogram (type-led first screen, one photo band)
+## Look 4: Pine and apricot (serif on deep green, split hero with the photo)
 
 - Source: Antica Fenice Venezia (onepagelove.com/antica-fenice-venezia).
-- Shape: mist ground, centred 2px brass-outlined square monogram with an R, spaced caps "RUMOURS VINTAGE" and "GUELPH, ONTARIO", centred serif headline, centred paragraph, centred rating, hours and a brass Call button. The rack photo comes next as a centred portrait band (max 560 wide). Centred goods list, consignment line, visit and footer.
-- Palette: mist #ECEBE7, ink #2A2A26, muted #6F6C65, brass #8A6416 (call button, monogram, rating figure; darkened from #9A7420 so white text passes 4.5:1), white on brass #FFFFFF.
+- Why it changed: the first pass was mist, serif and brass, which read as the banned cream plus serif plus gold look. The shape stays (outlined square monogram, spaced caps, centred serif headline, centred paragraph); the palette is now deep pine green with apricot, so it no longer reads cream and gold.
+- Shape: split hero. Left half on pine: 2px apricot-outlined square monogram with an R, spaced caps "RUMOURS VINTAGE" and "GUELPH, ONTARIO", centred Prata headline, centred paragraph, rating, hours and an apricot Call button (pine text). Right half: the rack photo fills the full column from top to bottom of the hero (min(42vw, 620px) wide, 605 at 1440, 814 tall). On a phone the text block comes first, then the photo full width (max 620).
+- Palette: pine #0F3B32, deep pine #0B2E27 (band and footer), light #F3F0E6, muted #A7C2B8, apricot #F2AE7E (button, monogram, rating figure, kicker; pine text on apricot #0F3B32).
 - Type: Prata 400 for display; Public Sans 400/600 for text.
-- Photo: rv-rack (rack, crop 20%, centred band, shown max 560 wide).
+- Photo: rv-rack (rack, crop 20%, hero right column, 605 wide at 1440 on the 620 file, 390 wide on a phone on the 440 file). Never wider than 620.
 - Headline: "Party dresses, denim and the odd surprise."
-- Sections after: rack photo band, in the shop (6 goods), consignment, review, find us, footer.
+- Sections after: in the shop (6 goods in 2 columns, each with a one-line description), review on a deep pine band, find us, footer.
 
 ## Look 5: Wardrobe board (type-led first screen with collage, one photo card)
 
 - Source: Finery (onepagelove.com/finery).
-- Shape: paper ground, mast, left headline "Hey Guelph, meet the racks." with a grey paragraph, rating and hours, an ink filled Call button and a 2px outlined "Find us" button. Right: a rose colour panel holding a photo card (storefront) and colour cards (butter hours card, sky address card, white review card). Below: goods cards on white, a butter consignment band, visit, ink footer.
-- Palette: paper #F7F5F0, ink #1D1D1F, grey #626266, rose #EE9A8B (collage ground), butter #F2D06B, sky #A9C7E8, white #FFFFFF.
+- Shape: paper ground, mast, left column: ink headline "Hey Guelph, meet the racks." with a grey paragraph, rating and hours, an ink filled Call button and a 2px outlined "Find us" button, then the goods kicker and "Six things to look for." (the heading sits in the hero column so no dead band is left under the hero text). Right: a rose panel (max 450 wide) holding the storefront photo card, a full-width butter hours card, a full-width blue address card and a full-width white review card. Below: the six goods cards on white (no heading), a butter consignment band, visit, ink footer. On a phone the order is text, panel, heading, cards.
+- Palette: paper #F7F5F0, ink #1D1D1F, grey #626266, rose #EE9A8B (collage ground), butter #F2D06B, blue #4E93D6 (was #A9C7E8, which read periwinkle next to the butter), white #FFFFFF, ink text on blue.
 - Type: Hanken Grotesk 500 for display; Hanken Grotesk 400 for text, with 700 for small labels.
-- Photo: rv-front (storefront, crop 20%, card, shown max 420 wide).
+- Photo: rv-front (storefront, crop 20%, card in the rose panel, 418 wide on desktop on the 1100 file, 326 wide on a phone on the 480 file via picture source).
 - Headline: "Hey Guelph, meet the racks."
 - Sections after: goods cards, consignment band (butter), visit, footer.
 
@@ -94,3 +95,4 @@ Not used: Meshugge (purple gradient blobs), 70 Years of Wrangler (purple gradien
 - Only two shop photos exist in the repo. More daylight photos from Colin (racks, jewellery case, cards, the sign straight on) would let a later pass give each look its own hero.
 - The listing hours are as recorded in the existing export. No holiday hours are shown.
 - First-screen check: done on 30 Dec 2026 at 390 and 1440, all five kept (see report).
+- Fix pass after Colin's live review, 30 Dec 2026: Look 3 phone mast stacks with each line on one line and the goods rules are gone; Look 4 recoloured to pine and apricot with a split hero photo and goods descriptions; Look 5 blue block changed to clearly blue and the hero heading fills the band; Look 2 white Call button and tighter square cards; Look 2 and Look 5 photos serve the largest real file (620 and 1100). Look 1 not touched.

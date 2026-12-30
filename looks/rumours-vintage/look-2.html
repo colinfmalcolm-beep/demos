@@ -11,10 +11,10 @@
 @font-face{font-family:"Archivo";src:url("assets/fonts/archivo-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Archivo";src:url("assets/fonts/archivo-800-normal.woff2") format("woff2");font-weight:800;font-style:normal;font-display:swap}
 /* Look 2: Counter card. Source: Esooko, https://onepagelove.com/esooko
-   Palette: teal #0E7C7B, deep teal #0A4F4E, white #F7F6F2, ink #0A2F2E, lilac #CFC8FF.
+   Palette: teal #0E7C7B, deep teal #0A4F4E, deeper teal #0B3B3A, white #F7F6F2, ink #0A2F2E, soft #D8F5F3.
    Type: Archivo 800 display, Archivo 400 text. Square corners, 2px outline only. */
 :root{
-  --teal:#0E7C7B; --deep:#0A4F4E; --deeper:#0B3B3A; --white:#F7F6F2; --ink:#0A2F2E; --lilac:#CFC8FF; --soft:#D8F5F3; --body:#3C5B59;
+  --teal:#0E7C7B; --deep:#0A4F4E; --deeper:#0B3B3A; --white:#F7F6F2; --ink:#0A2F2E; --soft:#D8F5F3; --body:#3C5B59;
   --sans:"Archivo", "Segoe UI", sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -24,8 +24,8 @@ img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3,p,ul,ol,dl,dd,dt,blockquote,figure{margin:0;padding:0}
 ul,ol{list-style:none}
-:focus-visible{outline:3px solid var(--lilac);outline-offset:3px}
-.skip{position:absolute;left:-9999px;top:0;background:var(--lilac);color:var(--ink);padding:12px 18px;z-index:99}
+:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--white);color:var(--ink);padding:12px 18px;z-index:99}
 .skip:focus{left:12px}
 .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
 
@@ -35,38 +35,42 @@ ul,ol{list-style:none}
 
 .hero{padding:clamp(18px,3vw,44px) 0 clamp(30px,5vw,64px);text-align:center}
 h1{font-weight:800;font-size:clamp(42px,6.4vw,92px);line-height:1.0;letter-spacing:-.025em;max-width:13em;margin-inline:auto;text-wrap:balance}
-.sub{margin:18px auto 0;font-size:20px;line-height:1.45;color:var(--soft);max-width:44em}
+.sub{margin:18px auto 0;font-size:20px;line-height:1.45;color:var(--soft);max-width:44em;text-wrap:balance}
 .proof{margin-top:24px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:8px 28px}
 .rate{display:flex;align-items:baseline;gap:10px}
 .rate strong{font-weight:800;font-size:42px;line-height:1;letter-spacing:-.02em;color:var(--white)}
 .rate span{font-size:16px;color:var(--soft)}
 .hours{font-size:16px;color:var(--soft);line-height:1.45}
 .acts{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:var(--lilac);color:var(--ink);font-weight:800;font-size:17px;text-decoration:none;border-radius:0;white-space:nowrap;text-align:center}
-.btn:hover{background:#E2DDFF}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:var(--white);color:var(--ink);font-weight:800;font-size:17px;text-decoration:none;border-radius:0;white-space:nowrap;text-align:center}
+.btn:hover{background:#FFFFFF}
 .btn.ghost{background:transparent;color:var(--white);box-shadow:inset 0 0 0 2px var(--white)}
 .btn.ghost:hover{background:rgba(255,255,255,.12)}
 .btn.dark{background:var(--ink);color:var(--white)}
 
-.cards{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:16px;margin-top:clamp(28px,4vw,52px);text-align:left}
+.cards{display:grid;grid-template-columns:1fr 1.05fr 1fr;gap:16px;margin-top:clamp(28px,4vw,52px);text-align:left;align-items:stretch}
 .card{background:var(--deep);padding:26px 24px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
 .card.photo{padding:0;background:var(--ink)}
-.card.photo img{width:100%;height:100%;min-height:360px;aspect-ratio:3 / 4;object-fit:cover;object-position:50% 40%}
+.card.photo img{width:100%;height:100%;aspect-ratio:1 / 1;object-fit:cover;object-position:50% 40%}
 .card.white{background:var(--white);color:var(--ink)}
-.card .kick{font-size:16px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--lilac)}
+.card .kick{font-size:16px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
 .card.white .kick{color:var(--teal)}
 .card h2{font-weight:800;font-size:clamp(26px,2.6vw,34px);line-height:1.05;letter-spacing:-.015em}
 .card p{font-size:17px;line-height:1.5;color:var(--soft)}
 .card.white p{color:var(--body)}
 .card .big{font-weight:800;font-size:56px;line-height:1;letter-spacing:-.03em;color:var(--teal)}
+.card .tlink{color:var(--white);margin-top:4px}
 .card .who{font-size:16px;font-weight:400;color:var(--body)}
+.card.white blockquote{margin-top:14px}
 .card.white blockquote p{font-size:20px;line-height:1.4;color:var(--ink)}
+.card.white .who{margin-top:8px}
+.card.white .rateblk .who{margin-top:0}
 
 .whiteband{background:var(--white);color:var(--ink)}
 section{padding:clamp(48px,7vw,96px) 0}
 .kick{font-size:16px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .whiteband .kick{color:var(--teal)}
-.deepband .kick{color:var(--lilac)}
+.deepband .kick{color:var(--soft)}
 h2{font-weight:800;font-size:clamp(34px,4.6vw,64px);line-height:1.0;letter-spacing:-.025em;margin-top:10px;text-wrap:balance}
 .goods{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 32px;margin-top:32px}
 .goods b{display:block;font-weight:800;font-size:22px;letter-spacing:-.01em;color:var(--deep)}
@@ -84,11 +88,11 @@ footer.site{background:var(--deeper);color:var(--white);padding:38px 0 44px}
 footer.site .row{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between}
 footer.site .name{font-weight:800;font-size:24px;letter-spacing:-.01em}
 footer.site p{font-size:16px;color:var(--soft)}
-footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:var(--lilac);font-weight:800;text-decoration:underline;text-underline-offset:4px}
+footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:var(--soft);font-weight:800;text-decoration:underline;text-underline-offset:4px}
 
 @media (max-width:880px){
   .cards,.goods,.visit{grid-template-columns:1fr}
-  .card.photo img{aspect-ratio:4 / 5;min-height:0}
+  .card.photo img{aspect-ratio:4 / 5}
   .acts .btn{width:100%}
   footer.site .btn{width:100%}
   .deepband .act .btn{width:100%}
@@ -119,7 +123,7 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
     </div>
     <div class="cards">
       <div class="card photo">
-        <img src="assets/img/rv-rack-620.webp" srcset="assets/img/rv-rack-440.webp 440w, assets/img/rv-rack-620.webp 620w" sizes="(max-width: 880px) 100vw, 380px" width="620" height="834" alt="Inside Rumours Vintage: a red dress on a mannequin beside a houndstooth dress, a black jacket and a rail of trousers on a parquet floor." decoding="async">
+        <img src="assets/img/rv-rack-620.webp" width="620" height="834" alt="Inside Rumours Vintage: a red dress on a mannequin beside a houndstooth dress, a black jacket and a rail of trousers on a parquet floor." decoding="async">
       </div>
       <div class="card">
         <div>
@@ -127,17 +131,20 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
           <h2>Sell through the shop.</h2>
         </div>
         <p>Consignment is part of the shop. Call to ask what is taken and how it works.</p>
+        <a class="tlink" href="tel:+15198373004">Call to ask</a>
       </div>
       <div class="card white">
         <div>
           <p class="kick">Google reviews</p>
+          <blockquote>
+            <p>"Such a colourful, warm inviting atmosphere."</p>
+            <p class="who">Sarah Joy, Google review</p>
+          </blockquote>
+        </div>
+        <div class="rateblk">
           <p class="big">4.9</p>
           <p class="who">from 28 Google reviews</p>
         </div>
-        <blockquote>
-          <p>"Such a colourful, warm inviting atmosphere."</p>
-          <p class="who" style="margin-top:10px">Sarah Joy, Google review</p>
-        </blockquote>
       </div>
     </div>
   </div>
