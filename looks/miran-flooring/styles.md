@@ -43,7 +43,7 @@ None. The earlier set 3 pages record "no usable listing photos could be retrieve
 | Look | Name | Ground | Accent | Display face | Body face | Shape |
 | --- | --- | --- | --- | --- | --- | --- |
 | L1 | Chip Field | chalk #F5F5F2 | 8 chip colours (pine, slate, mustard, clay, plum, blue, olive, tan) | Bungee 400 caps | Rubik | Left hero; eight solid colour chips in a 4 x 2 grid naming the eight floors; then a short "Where we work"; ink call block |
-| L2 | Block Sign | warm light grey #E9E7E2 | teal #0B7A75, navy #14324A, lime #C6E03C | Squada One 400 caps | Barlow | Boxed caps headline left; solid bar index right (three section bars and a teal Call bar); ruled two-column floor list; navy call block |
+| L2 | Block Sign | warm light grey #E9E7E2 | teal #0B7A75, navy #14324A, lime #C6E03C | Squada One 400 caps | Barlow | Boxed caps headline left (one white slab per line); navy call card right (no numbered nav); ruled two-column floor list; where we work |
 | L3 | Inset Panel | dark slate #23262B | powder blue #A9C6E8 | Paytone One 400 | Albert Sans | One large inset powder-blue panel centred on the dark frame, headline and Call centred inside it; dark sections after; dark call block |
 | L4 | Grid Sheet | stone grey #E3E1DC with 4px grout lines | brick #B23A2A | Geologica 800 | Mulish | Grout-grid ground; one narrow centred near-white sheet holding every section, hero and headings centred in the sheet |
 | L5 | Split Slab | forest #123B31 | lime #D7F26B, raspberry #A8264A | Dela Gothic One 400 caps | Red Hat Text | Two flat slabs side by side: lime slab with the giant "SINCE 1965" word, raspberry panel with centred kick, headline, line, Call and hours; forest sections after |
@@ -84,3 +84,9 @@ Footer on every look: brand, Google listing link, back to top. No place, phone, 
 - No cream ground, no serif display, no hairlines or 1px rules (4px rules only), no pill buttons, nothing above the shop name. Name is the first text on the page.
 - Side gutters at every width. No dead column at 1440. No photo (none exist). No fact or line twice on one page. No monospaced face.
 - Body 16px or more. Taps 44px or more. `prefers-reduced-motion` respected. No external requests.
+
+## Fix pass (30 Dec 2026, after Colin's live review; Looks 1, 3 and 5 accepted and untouched)
+
+- Look 2: the white highlight is one block per line, so each of the three lines has its own full slab. The numbered bar index is gone; in its place a navy call card (lead line "Talk to the shop", heading "Call the shop.", phone, quote line), and the separate bottom contact band is removed so the phone line is not said twice.
+- Look 2: no numbered nav items on any look. (The floor list items keep their 01 to 08 item numbers, as on Look 1.)
+- Look 4: the header row now takes the same inner padding as the rest of the sheet at every width (the `.hd` padding shorthand no longer wipes the sheet padding).

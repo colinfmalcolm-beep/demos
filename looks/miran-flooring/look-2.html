@@ -25,17 +25,17 @@ a{color:inherit}
 .hg{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end}
 .kick{font-size:16px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
 h1{font-size:clamp(46px,6.6vw,96px);margin-top:12px}
-.bx{display:inline;background:#fff;color:var(--teal);padding:.04em .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bx{display:block;width:-moz-fit-content;width:fit-content;max-width:100%;background:#fff;color:var(--teal);padding:.02em .12em .05em}
 .lead{font-size:19px;color:var(--bd);max-width:31em;margin-top:20px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 30px;background:var(--teal);color:#fff;font-size:18px;font-weight:600;text-decoration:none;border-radius:0;margin-top:22px}
 .btn:hover{background:#095E5A}
 .hours{margin-top:14px;font-size:16px;color:var(--mut)}
-.idx{display:grid;gap:4px}
-.idx a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:0 20px;background:var(--navy);color:#fff;font-size:19px;font-weight:600;text-decoration:none}
-.idx a span{color:var(--lime);font-size:17px}
-.idx a:hover{background:#0D2233}
-.idx a.callbar{background:var(--teal)}
-.idx a.callbar:hover{background:#095E5A}
+.callcard{background:var(--navy);color:#fff;padding:26px 26px 28px;display:flex;flex-direction:column;align-items:flex-start}
+.cc-k{font-size:16px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.callcard h2{font-size:clamp(30px,3.2vw,44px);margin-top:8px}
+.cc-ph{display:inline-flex;align-items:center;min-height:56px;margin-top:6px;font-family:'Squada One',Impact,sans-serif;font-size:clamp(32px,3.6vw,50px);line-height:1.1;color:#fff;text-decoration:underline;text-decoration-thickness:4px;text-decoration-color:var(--lime);text-underline-offset:7px}
+.cc-ph:hover{color:var(--lime)}
+.callcard p{font-size:18px;color:#C9D6DF;margin-top:10px}
 section{padding:38px 0}
 h2{font-size:clamp(34px,4.4vw,62px)}
 .floors{display:grid;grid-template-columns:1fr 1fr;column-gap:44px;margin-top:20px;border-bottom:4px solid var(--ink)}
@@ -47,12 +47,6 @@ h2{font-size:clamp(34px,4.4vw,62px)}
 .addr{font-size:21px;font-weight:600;line-height:1.45}
 .dbtn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;background:var(--navy);color:#fff;font-size:17px;font-weight:600;text-decoration:none;margin-top:10px}
 .dbtn:hover{background:#0D2233}
-.contact{background:var(--navy);color:#fff;margin-top:6px}
-.contact .in{padding:42px 0 46px}
-.contact h2{font-size:clamp(34px,4.4vw,58px)}
-.ph{display:inline-flex;align-items:center;min-height:64px;margin-top:8px;font-family:'Squada One',Impact,sans-serif;font-size:clamp(40px,6.4vw,92px);line-height:1;color:#fff;text-decoration:underline;text-decoration-thickness:4px;text-decoration-color:var(--lime);text-underline-offset:8px}
-.ph:hover{color:var(--lime)}
-.contact p{font-size:18px;color:#C9D6DF;margin-top:12px}
 footer{border-top:4px solid var(--ink);padding:12px 0 26px}
 .ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px}
 .ft .brand{font-size:22px}
@@ -81,17 +75,17 @@ h1{font-size:clamp(42px,12.4vw,64px)}
     <div class="hg">
       <div>
         <p class="kick">Flooring store</p>
-        <h1 class="s" id="t"><span class="bx">Floors,</span><br><span class="bx">supplied</span><br><span class="bx">and installed.</span></h1>
+        <h1 class="s" id="t"><span class="bx">Floors,</span><span class="bx">supplied</span><span class="bx">and installed.</span></h1>
         <p class="lead">Sold and installed flooring since 1965, for homes and businesses across Stoney Creek and Hamilton.</p>
         <a class="btn" href="tel:+19056622333">Call (905) 662-2333</a>
         <p class="hours">Monday to Friday, 9 am to 4 pm. Closed weekends.</p>
       </div>
-      <nav class="idx" aria-label="Sections">
-        <a href="#floors"><b>What we do</b><span aria-hidden="true">01</span></a>
-        <a href="#where"><b>Where we work</b><span aria-hidden="true">02</span></a>
-        <a href="#contact"><b>Get in touch</b><span aria-hidden="true">03</span></a>
-        <a class="callbar" href="tel:+19056622333"><b>Call (905) 662-2333</b><span aria-hidden="true">04</span></a>
-      </nav>
+      <aside class="callcard" aria-labelledby="cc">
+        <p class="cc-k">Talk to the shop</p>
+        <h2 class="s" id="cc">Call the shop.</h2>
+        <a class="cc-ph" href="tel:+19056622333">(905) 662-2333</a>
+        <p>Ask for a quote on supply and install.</p>
+      </aside>
     </div>
   </section>
 
@@ -122,14 +116,6 @@ h1{font-size:clamp(42px,12.4vw,64px)}
     </div>
   </section>
 </main>
-
-<section class="contact" id="contact" aria-labelledby="s3">
-  <div class="w in">
-    <h2 class="s" id="s3">Call the shop.</h2><br>
-    <a class="ph" href="tel:+19056622333">(905) 662-2333</a>
-    <p>Ask for a quote on supply and install.</p>
-  </div>
-</section>
 
 <footer>
   <div class="w ft">
