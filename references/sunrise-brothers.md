@@ -17,7 +17,7 @@ Rebuilt from zero in `looks/sunrise-brothers/`, 30 Dec 2026; fix pass after Coli
 
 - Reference URL: https://onepagelove.com/stoneleigh-wines. Screenshot: `docs/references/sb-stoneleigh-wines-onepagelove.jpg`.
 - What made it good: a deep slate ground with the title centred in tall caps and one small tracked line above it. The ground carries the page and the type does the talking.
-- How it is used: navy #14284B ground, League Gothic 400 caps and Archivo. Centred caps headline "Bathrooms, kitchens, basements & tile." with "& tile." in amber, lead, amber Call button, hours; the room photo as a band at wrap width; services in two columns; three steps; three reviews; amber call band; navy footer.
+- How it is used: navy #14284B ground, League Gothic 400 caps and Archivo. Centred caps headline "Bathrooms, kitchens, basements & tile." with "& tile." in amber, lead, amber Call button, hours; services in two columns; three steps; three reviews; amber call band; navy footer. Type led, no photo (the white basement photo with the huge black TV was dropped on Colin's live review, 30 Dec 2026: the TV was the subject, not the floor).
 
 ## Look 2: Tile Rows
 
@@ -41,4 +41,4 @@ Rebuilt from zero in `looks/sunrise-brothers/`, 30 Dec 2026; fix pass after Coli
 
 - Reference URL: https://onepagelove.com/rosebud-american-kitchen-bar. Screenshot: `docs/references/sb-rosebud-american-kitchen-bar-onepagelove.jpg`.
 - What made it good: a near-black ground, warm cream text and one warm amber accent kept for the action.
-- How it is used: charcoal #17191C ground, Sora 800 and Archivo. Left-aligned sentence-case hero (headline "Straight from the jobs.", the export mosaic line) with the contact block right (amber Call button, hours, email); then the marble-look walk-in shower photo beside the three reviews; services in a 3 x 2 grid ruled at the foot; steps as numbered rows; contact section (address, links, hours); charcoal footer. No centred caps, no amber band. (First pass was a centred caps poster with an amber call band, which repeated Look 1; rebuilt on Colin's live review, 30 Dec 2026.)
+- How it is used: charcoal #17191C ground, Sora 800 and Archivo. Left-aligned sentence-case hero (headline "Straight from the jobs.", the lead "These are our own photos, taken on the jobs. Finished bathrooms, floors and tile work.") with the contact block right (amber Call button, hours, email); then the marble-look walk-in shower photo beside the three reviews; services in a 3 x 2 grid ruled at the foot; steps as numbered rows; contact section (address, links, hours); charcoal footer. No centred caps, no amber band. (First pass was a centred caps poster with an amber call band, which repeated Look 1; rebuilt on Colin's live review, 30 Dec 2026.)

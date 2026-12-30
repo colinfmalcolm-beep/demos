@@ -21,10 +21,11 @@ The export's own look (paper `#F1EFE7`, Bricolage Grotesque + Public Sans, sunri
 
 | Photo | Source | Crop | Files | Look |
 | --- | --- | --- | --- | --- |
-| L1 room | `work-room.webp` (1200x825) | 25% | `sb-room-1038/760/480/360.webp` | Look 1 |
 | L2 detail | `work-detail.webp` (1000x1000) | 25% | `sb-detail-760/480.webp` | Look 2 |
 | L4 bath | `hero-bath.webp` (1000x1250) | 25% | `sb-bath-760/480.webp` | Look 4 |
 | L5 shower | `work-shower.webp` (1200x1440) | 25% | `sb-shower-760/480.webp` | Look 5 |
+
+Not used at all: `work-room.webp`. It went on Look 1 in the first pass and was dropped on Colin's live review (30 Dec 2026): the frame is a white basement room with a huge black TV filling a third of it, so the TV is the subject, not the floor or the walls. Look 1 is type led; the crop files `sb-room-*.webp` are deleted. A tighter crop cannot fill the band: the TV takes the right 40 percent of the frame.
 
 Not used at all: `process-bath.webp`. It went on Look 3 in the first pass and was dropped on Colin's live review (30 Dec 2026): the frame is a bathroom mid-renovation with half-taped drywall, a bare bulb and an orange bucket on the floor. Look 3 is type led.
 
@@ -32,7 +33,7 @@ Not used at all: `process-bath.webp`. It went on Look 3 in the first pass and wa
 
 | Look | Reference | onepagelove | What is taken |
 | --- | --- | --- | --- |
-| L1 | Stoneleigh Wines | stoneleigh-wines | Deep slate ground, centred uppercase caps in a tall face, one small tracked line above, quiet small caps below |
+| L1 | Stoneleigh Wines | stoneleigh-wines | Deep slate ground, centred uppercase caps in a tall face, one small tracked line above, quiet small caps below (type led, no photo) |
 | L2 | Tileables | tileables | Pale cool ground, rows that read as tiles: thick rules between rows, a square tile image |
 | L3 | Kitchen Sink Studios | kitchen-sink-studios | Strong colour surround, one centred paper panel with a heavy border, ruled rows inside (type led, no photo) |
 | L4 | Sawdust Art Festival | sawdust-art-festival | Muted grey ground, a tall vertical photo panel beside the copy, small tracked labels |
@@ -42,7 +43,7 @@ Not used at all: `process-bath.webp`. It went on Look 3 in the first pass and wa
 
 | Look | Ground | Text / accent | Display face | Body face | Layout |
 | --- | --- | --- | --- | --- | --- |
-| L1 Slate Poster | `#14284B` navy | `#F2EFE8` / `#F2B441` amber | League Gothic 400 caps | Archivo | Centred caps hero; photo band at wrap width; 2-col services; 3-col steps; 3 reviews |
+| L1 Slate Poster | `#14284B` navy | `#F2EFE8` / `#F2B441` amber | League Gothic 400 caps | Archivo | Centred caps hero; 2-col services; 3-col steps; 3 reviews; amber call band. Type led, no photo |
 | L2 Tile Rows | `#D9E5EC` pale sky | `#16222B` ink / `#1F4FA8` cobalt | Gabarito 700 caps | Onest | Split hero (copy left, square tile photo right); services as 6 ruled rows; 3-col steps; 3 reviews |
 | L3 Red Ticket | `#A82C1E` brick | `#FFF1E6` cream / `#1A1210` ink | Epilogue 800 | IBM Plex Sans | Centred cream ticket panel on red; 2-col services on red; 3-col steps; reviews cols; ink call band. Type led, no photo |
 | L4 Grey Split | `#D8D6D0` concrete | `#1B1B1A` ink / `#0F5C5C` teal | Wix Madefor Display 800 | Outfit | Split hero (portrait photo left, copy right); 3-col steps; 6 ruled service rows; 3 reviews; contact + hours |
@@ -59,6 +60,11 @@ Display faces used in earlier sets (not reused here): Hanken Grotesk, Prata, Man
 - L5: "Straight from the jobs."
 
 Kick line on every look: "Guelph, Ontario" or "Renovation and tile work". The header holds the name (first text) and the rating; the hero holds the headline, one Call button and the hours. No fact is shown twice on the same screen.
+
+## Second fix pass (30 Dec 2026)
+
+- Look 1: the white basement photo (huge black TV in frame) is removed; Look 1 is type led, no photo. The crop files `sb-room-*.webp` are deleted.
+- Look 5: the lead now reads "These are our own photos, taken on the jobs. Finished bathrooms, floors and tile work." The clause about a shot from the middle of a job is gone, because that photo is not on the page.
 
 ## Fix pass (30 Dec 2026, after Colin's live review; Looks 2 and 4 accepted, untouched)
 
