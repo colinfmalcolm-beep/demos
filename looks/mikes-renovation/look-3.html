@@ -3,21 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23101413'/%3E%3C/svg%3E">
 <title>Mike's Renovation | Decks, fences and the rooms inside | Cambridge, ON</title>
 <meta name="description" content="Decks, fences, pergolas and basement finishing in Cambridge, Ontario. You deal with Mike, start to finish. 5.0 from 7 Google reviews. Call (226) 606-8019.">
 <style>
 @font-face{font-family:"Public Sans";src:url("assets/fonts/public-sans-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Public Sans";src:url("assets/fonts/public-sans-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Public Sans";src:url("assets/fonts/public-sans-800-normal.woff2") format("woff2");font-weight:800;font-display:swap}
-:root{--ink:#101413;--chalk:#F5F4EF;--blue:#2C5BE0;--mut:#B9BDB6;--rule:#3A403C;--deep:#0A0D0C}
+:root{--ink:#101413;--chalk:#F5F4EF;--olive:#56633A;--olive-lit:#A3B06E;--mut:#B9BDB6;--rule:#3A403C;--deep:#0A0D0C}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--ink);color:var(--chalk);font-family:"Public Sans",sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%;height:auto}
 .wrap{width:min(1280px,100% - 40px);margin-inline:auto}
 .wrap--text{width:min(1040px,100% - 40px);margin-inline:auto}
-.kick{font:700 16px/1.2 "Public Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;background:var(--blue);color:var(--chalk);font:700 17px/1 "Public Sans",sans-serif;border:2px solid var(--blue);border-radius:0}
+.kick{font:700 16px/1.2 "Public Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--olive-lit);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;background:var(--olive);color:var(--chalk);font:700 17px/1 "Public Sans",sans-serif;border:2px solid var(--olive);border-radius:0}
 .btn--chalk{background:var(--chalk);color:var(--ink);border-color:var(--chalk)}
 
 .bar{display:flex;justify-content:space-between;align-items:flex-start;gap:6px 18px;flex-wrap:wrap;padding:18px 0 14px}
@@ -40,13 +41,12 @@ img{display:block;max-width:100%;height:auto}
 .intro h2{font:700 clamp(30px,3.6vw,56px)/1.06 "Public Sans",sans-serif;max-width:16em;margin-bottom:clamp(18px,2.4vw,30px)}
 .intro .lead{font-size:clamp(19px,1.7vw,23px);line-height:1.5;max-width:34em}
 .intro p + p{margin-top:14px}
-.sign{display:flex;gap:12px;align-items:flex-start;max-width:36em;color:var(--mut)}
-.sign::before{content:"";flex:0 0 auto;width:12px;height:12px;background:var(--blue);margin-top:7px}
+.sign{max-width:36em;color:var(--mut)}
 .sign b{color:var(--chalk);font-weight:700}
 
 /* Services on chalk band */
 .svc{background:var(--chalk);color:var(--ink);padding:clamp(44px,6vw,84px) 0}
-.svc .kick{color:var(--blue)}
+.svc .kick{color:var(--olive)}
 .svc h2{font:700 clamp(28px,3.4vw,52px)/1.08 "Public Sans",sans-serif;max-width:17em;margin-bottom:clamp(20px,2.8vw,38px)}
 .rows{list-style:none}
 .rows li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:6px 36px;padding:19px 0;border-top:2px solid var(--ink);align-items:baseline}
@@ -66,7 +66,7 @@ img{display:block;max-width:100%;height:auto}
 .linkline{display:inline-flex;align-items:center;min-height:48px;margin-top:22px;font:700 17px/1 "Public Sans",sans-serif;color:var(--chalk);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
 
 /* Call band */
-.call{background:var(--blue);color:var(--chalk);padding:clamp(44px,6vw,84px) 0}
+.call{background:var(--olive);color:var(--chalk);padding:clamp(44px,6vw,84px) 0}
 .call__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px 56px;align-items:end}
 .call h2{font:700 clamp(28px,3.5vw,56px)/1.05 "Public Sans",sans-serif}
 .call__hint{font:400 17px/1.6 "Public Sans",sans-serif;margin-top:14px}
@@ -74,7 +74,7 @@ img{display:block;max-width:100%;height:auto}
 /* Footer */
 .foot{background:var(--deep);padding:clamp(30px,4vw,52px) 0 24px}
 .foot__cols{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:24px 40px}
-.foot__k{font:700 16px/1.2 "Public Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.foot__k{font:700 16px/1.2 "Public Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--olive-lit);margin-bottom:6px}
 .fl{display:inline-flex;align-items:center;min-height:48px;font:700 17px/1.2 "Public Sans",sans-serif;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
 .foot__base{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;border-top:2px solid var(--rule);margin-top:clamp(22px,3vw,36px);padding-top:18px;font:400 16px/1.4 "Public Sans",sans-serif;color:var(--mut)}
 

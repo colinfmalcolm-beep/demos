@@ -62,9 +62,9 @@ Processed with `tools/photo/photo.mjs`, crop 20 percent, webp q80, grade strengt
 
 ## Look 3: Chalk on Photo (ref Focal Point Homes)
 
-- Palette: ink #101413 ground, chalk #F5F4EF, blue #2C5BE0 (action colour), muted #B9BDB6, rule #3A403C.
+- Palette: ink #101413 ground, chalk #F5F4EF, muted olive #56633A (action colour) with a lit olive #A3B06E for small labels on ink, muted #B9BDB6, rule #3A403C.
 - Type: Public Sans 800 caps display, Public Sans 700 labels, Public Sans 400 text.
-- Shape: centred pergola photo (max 860) on ink, with the chalk headline, sub, hours and blue Call button on a dark foot over the photo at desktop; on phone the text sits above the photo on ink. Then the intro on ink, services on a chalk band, reviews on ink, a blue call band, ink footer. Square corners, 2px rules.
+- Shape: centred pergola photo (max 860) on ink, with the chalk headline, sub, hours and olive Call button on a dark foot over the photo at desktop; on phone the text sits above the photo on ink. Then the intro on ink with the veteran line as plain text (no glyph), services on a chalk band, reviews on ink, an olive call band, ink footer. Square corners, 2px rules.
 - Headline: "Decks, fences, and the rooms inside." (caps).
 
 ## Look 4: Navy Slab (ref Right of Way Contracting)
@@ -78,7 +78,7 @@ Processed with `tools/photo/photo.mjs`, crop 20 percent, webp q80, grade strengt
 
 - Palette: orange #E8541C ground, ink #16110E, paper #FFFDF6, brown ink text #2A1B12 for text on orange.
 - Type: Bevan 400 display (caps), Manrope 700 labels and names, Manrope 400 text.
-- Shape: orange ground, Bevan headline, a paper note card with a 2px ink border and a solid ink offset block holding the cedar landing photo and a caption; service rows with 2px ink rules; reviews on paper cards; ink call band; ink footer. Square corners.
+- Shape: orange ground, Bevan headline, a paper note card with a 2px ink border and a solid ink offset block holding the cedar landing photo and a caption; service rows with 2px ink rules; reviews on paper cards; ink call band; ink footer. Square corners. On a phone the header Call button is hidden, so the first screen has one Call button under the hero.
 - Headline: "Call Mike." Sub: "Tell him what you want built."
 
 ## Rules checked on every page
@@ -86,6 +86,13 @@ Processed with `tools/photo/photo.mjs`, crop 20 percent, webp q80, grade strengt
 - Body text 17px (minimum 16px anywhere), taps 48px or more, square buttons, no 1px rules, no script (so no control that does nothing), no decoration over type, ASCII only, no em dashes, no dates.
 - Phone first screen (390x664): name, rating and review count, hours and the tel Call button.
 - Fonts in `assets/fonts/`: bodoni-moda-700, jost-400, jost-500, courier-prime-400, courier-prime-700, work-sans-400, work-sans-600, public-sans-400, public-sans-700, public-sans-800, alfa-slab-one-400, karla-400, karla-700, bevan-400, manrope-400, manrope-700.
+
+## Fix pass after Colin's live review, 30 Dec 2026
+
+- Look 5, phone only: the header Call button is hidden at 860px and below. The first screen reads name, rating, headline, hours and one Call button. Desktop is unchanged.
+- Look 3: the blue accent (#2C5BE0) read as dark plus neon, which is on the banned list. The accent is now muted olive #56633A (button and call band) with lit olive #A3B06E for small labels on ink. The small blue square before the veteran line is gone; the line is plain text. Palette and headline are otherwise unchanged.
+- All five pages and the index: inline SVG favicon link added, so no page asks for /favicon.ico and no page logs a 404.
+- Looks 1, 2 and 4 were otherwise not touched. Checked live at 1440 and 390.
 
 ## Open items
 
