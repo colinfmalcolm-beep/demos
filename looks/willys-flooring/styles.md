@@ -19,7 +19,7 @@ Facts come from `facts.md`. Nothing is invented: no prices, promises, metrics or
 
 ## What each look takes from its reference
 
-**Look 1, type-led, Muuto.** One giant lowercase word in a second colour owns the top of a deep ground; small name and phone in the top bar; one tall finished-room photo pinned to the right edge of the hero with the facts beside it, and the call button hung at the photo's bottom edge. Lower down: the work list with square powder bullets, the stair story with Luba Vasiluk's review, a darker review band, then hours and phone.
+**Look 1, type-led, Muuto.** One giant lowercase word in a second colour owns the top of a deep ground; small name and phone in the top bar; one tall finished-room photo fills the right column of the hero, sharing the row with the headline and the facts, and the call button sits close under the hours. Lower down: the work list with square powder bullets, the stair story with Luba Vasiluk's review, a darker review band, then hours and phone.
 
 **Look 2, photo-led, Dinesen.** Pale mist ground, one sturdy low-contrast serif line (Young Serif) with the facts in a narrow column beside it, then two tall photographs run edge to edge as a pair, the same height, with no gap. Service titles in the same serif at 22px, then a single review band carrying R C's review in full, then hours and phone.
 
