@@ -64,8 +64,8 @@ def grade(im, look):
 JOBS = {
     # look 1, Orvante shape: tall photo standing on the grey paper
     "l1-kitchen": ("s00.jpg", 3024, 4032, 0, 0, (720, 960), "g1", 82),
-    # look 2, Wild Pill shape: wide 2:1 window inside the giant headline
-    "l2-kitchen": ("s01.jpg", 3024, 1512, 0, 1080, (720, 360), "g2", 82),
+    # look 2, Wild Pill shape: wide 2:1 window inside the giant headline, cut large for sharp screens
+    "l2-kitchen": ("s01.jpg", 3024, 1512, 0, 1260, (1200, 600), "g2", 80),
     # look 3, Agent Wave shape: full-bleed hero behind the bottom copy
     "l3-bath": ("s02.jpg", 3024, 3024, 0, 300, (1440, 1440), "g3", 78),
     # look 4, Smoothie Slider shape: the two slider photos, centred and tall
