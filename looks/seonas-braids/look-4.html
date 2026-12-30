@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Seona's African Braids | Box braids, boho braids and beads in Guelph</title>
+<!--
+  SEONA'S AFRICAN BRAIDS, LOOK 4: WHITE AND JADE (light)
+  Reference: Herman Miller, https://www.hermanmiller.com/
+  What is taken: a clean white ground, a considered serif display line with plenty of air, a small sans top bar,
+  a headline with the facts under it and one tall photograph filling the right column, then an orderly two-column list below.
+  Ground #FFFFFF. Wash #F3F1ED. Ink #16181A. Muted #5C5F5B.
+  Accent jade #0F6B5C, used on the call buttons, the rating figure, the phone and the small labels only.
+  Type: Newsreader 500/600 for display and quotes, Work Sans for text. Square corners, no rules.
+  Photos: s03 black curly boho braids held up against a white wall (l4-braids), tall frame in the hero. No other look uses this photo. One grade g4.
+  Facts: Google listing for SEONA'S AFRICAN BRAIDS, (519) 760-4835, read 2026-12-30. See facts.md.
+-->
+<style>
+@font-face{font-family:"Newsreader";src:url("assets/fonts/newsreader.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Work Sans";src:url("assets/fonts/work-sans.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+:root{
+  --ground:#FFFFFF; --wash:#F3F1ED; --ink:#16181A; --muted:#5C5F5B;
+  --accent:#0F6B5C; --on-accent:#F3FAF7;
+  --shell:1280px; --pad:clamp(20px,4.5vw,64px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Work Sans",sans-serif;font-size:18px;line-height:1.62}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3,p,figure,blockquote,ul,dl,dt,dd{margin:0;padding:0}
+ul{list-style:none}
+.wrap{width:min(100% - 2 * var(--pad),var(--shell));margin-inline:auto}
+.eyebrow{font-family:"Work Sans",sans-serif;font-weight:600;font-size:16px;letter-spacing:.12em;text-transform:uppercase;line-height:1.35;color:var(--accent)}
+.soft{font-family:"Newsreader",serif;font-weight:500;letter-spacing:-.015em;line-height:1;text-wrap:balance}
+/* top bar */
+.top{padding:12px 0;background:var(--ground)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 24px}
+.brand{display:inline-flex;align-items:center;min-height:48px;font-family:"Newsreader",serif;font-weight:600;font-size:clamp(20px,2.1vw,26px);letter-spacing:-.015em;line-height:1}
+.top .mid{display:none;color:var(--muted);font-size:16px}
+.tel{display:inline-flex;align-items:center;min-height:48px;padding:0 2px;font-weight:600;font-size:17px;white-space:nowrap;color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:5px}
+.tel:hover{color:var(--accent)}
+/* hero: copy and facts left, tall photo right */
+.hero{padding-top:clamp(14px,2.4vw,34px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px clamp(28px,5vw,88px);align-items:start}
+.hero-h{font-size:clamp(40px,5.2vw,84px);margin-top:10px}
+.facts{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:clamp(18px,2.4vw,34px)}
+.rate{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
+.rate b{font-family:"Newsreader",serif;font-weight:600;font-size:clamp(46px,4.4vw,64px);line-height:.9;letter-spacing:-.02em;color:var(--accent)}
+.rate span{font-size:17px;line-height:1.3;color:var(--muted)}
+.addr-line{font-size:17px;line-height:1.5;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 32px;border-radius:0;background:var(--accent);color:var(--on-accent);font-family:"Work Sans",sans-serif;font-weight:600;font-size:18px;letter-spacing:.01em;white-space:nowrap}
+.btn:hover{background:var(--ink)}
+.facts .btn{margin-top:8px}
+.hero-pic img{width:100%;max-width:500px}
+/* sections */
+section{scroll-margin-top:12px}
+.sec{padding-top:clamp(44px,5.6vw,84px)}
+.sec-h{font-size:clamp(34px,4.4vw,64px);margin-top:8px}
+.lead{margin-top:16px;color:var(--muted);font-size:19px;max-width:38em}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,56px);margin-top:26px}
+.svc li{padding:13px 0 15px}
+.svc li b{display:block;font-family:"Newsreader",serif;font-weight:600;font-size:26px;letter-spacing:-.012em;line-height:1.2}
+.svc li span{display:block;margin-top:3px;color:var(--muted);font-size:17px;line-height:1.5}
+/* review band */
+.band{background:var(--wash);padding:clamp(34px,4.6vw,70px) 0;margin-top:clamp(44px,5.6vw,84px)}
+.band .in{max-width:1000px}
+.band .sec-h{font-size:clamp(30px,3.6vw,52px)}
+.quote{font-family:"Newsreader",serif;font-weight:500;font-size:clamp(22px,2.2vw,30px);line-height:1.34;letter-spacing:-.01em;margin-top:14px;text-wrap:pretty}
+.quote::before{content:"\201C"}
+.quote::after{content:"\201D"}
+.by{margin-top:14px;font-size:16px;color:var(--muted)}
+.by b{color:var(--ink);font-weight:600}
+/* visit */
+.visit{padding-top:clamp(44px,5.6vw,84px);padding-bottom:clamp(44px,6vw,84px)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(32px,6vw,96px);align-items:start}
+.addr{margin-top:18px;font-family:"Newsreader",serif;font-weight:600;font-size:clamp(23px,2.3vw,30px);letter-spacing:-.015em;line-height:1.2}
+.addr span{display:block;color:var(--muted);font-weight:400;font-family:"Work Sans",sans-serif;font-size:17px;letter-spacing:0;margin-top:8px;line-height:1.5}
+.htable{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:8px 28px;font-size:18px;max-width:26em}
+.htable dt{color:var(--muted)}
+.htable dd{font-weight:600}
+.hnote{margin-top:12px;color:var(--muted);font-size:16px;max-width:30em}
+.bigphone{display:inline-flex;align-items:center;min-height:72px;margin-top:8px;font-family:"Newsreader",serif;font-weight:600;font-size:clamp(38px,4.6vw,64px);letter-spacing:-.02em;line-height:1;color:var(--accent);white-space:nowrap}
+.bigphone:hover{color:var(--ink)}
+.visit .side p{color:var(--muted);font-size:17px;max-width:24em;margin-top:6px}
+.visit .side .btn{margin-top:22px}
+footer{padding:24px 0 38px;background:var(--wash)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;color:var(--muted);font-size:16px}
+footer b{color:var(--ink);font-weight:600}
+@media (min-width:960px){.top .mid{display:block}}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:18px}
+  .facts{margin-top:16px;width:100%}
+  .hero-pic img{max-width:560px}
+  .visit .wrap{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+  body{font-size:17px}
+  .hero-h{font-size:clamp(38px,10.4vw,52px)}
+  .rate b{font-size:46px}
+  .facts .btn{width:100%}
+  .svc{grid-template-columns:1fr}
+  .svc li{padding:11px 0 13px}
+  .svc li b{font-size:23px}
+  .brand{font-size:19px}
+  .tel{font-size:16px}
+  .top .wrap{gap:8px 12px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Seona's African Braids</a>
+    <span class="mid">Hairdresser, 17 Laurine Ave, Guelph</span>
+    <a class="tel" href="tel:+15197604835">(519) 760-4835</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero" aria-labelledby="h">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Hairdresser, Guelph, Ontario</p>
+        <h1 class="hero-h soft" id="h">Braids, neat and gentle on the scalp.</h1>
+        <div class="facts">
+          <p class="rate"><b>4.7</b><span>from 34 Google reviews</span></p>
+          <p class="addr-line">17 Laurine Ave, Guelph, Ontario</p>
+          <a class="btn" href="tel:+15197604835">Call (519) 760-4835</a>
+        </div>
+      </div>
+      <figure class="hero-pic"><img src="assets/img/l4-braids.jpg" width="720" height="960" alt="Black boho braids with loose curls, lifted in one hand against a white wall to show the length." fetchpriority="high"></figure>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="what">
+    <p class="eyebrow">What we do</p>
+    <h2 class="sec-h soft" id="what">The work we take on.</h2>
+    <p class="lead">Seona's African Braids is a hairdresser at 17 Laurine Ave in Guelph, Ontario. The work is braiding: box braids, boho braids, knotless braids, braids with beads, and braids for children.</p>
+    <ul class="svc">
+      <li><b>Box braids</b><span>Box braids in long lengths, with or without curls at the ends.</span></li>
+      <li><b>Boho braids</b><span>Boho braids with loose curls left out through the length.</span></li>
+      <li><b>Knotless braids</b><span>Knotless braids, parted clean and started flat at the root.</span></li>
+      <li><b>Braids with beads</b><span>Small braids finished with colour beads at the ends.</span></li>
+      <li><b>Braids for children</b><span>Braids for children, done with patience.</span></li>
+      <li><b>Home visits</b><span>A home visit for a client who cannot travel to the chair.</span></li>
+    </ul>
+  </section>
+
+  <section class="band" aria-labelledby="rev">
+    <div class="wrap">
+      <div class="in">
+        <p class="eyebrow">From the reviews</p>
+        <h2 class="sec-h soft" id="rev">I could not be happier with my hair.</h2>
+        <blockquote class="quote">I have been searching for someone to braid my hair for months and was never sure where to go. I came across Seona's African Braids, read the reviews, liked what I read and saw, so decided to give it a try, praying that I would not be disappointed. Long story short......I could not be happier... I LOVE my hair!!!!!!!</blockquote>
+        <p class="by"><b>Alecia</b>, Google review</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Hours and address</p>
+        <h2 class="sec-h soft" id="visit-h">Call, and book a chair.</h2>
+        <p class="addr">17 Laurine Ave, Guelph<span>Guelph, Ontario N1E 4N1. Hairdresser.</span></p>
+        <dl class="htable">
+          <dt>Monday to Sunday</dt><dd>Open 24 hours</dd>
+        </dl>
+        <p class="hnote">Hours might differ on New Year's Eve and New Year's Day.</p>
+      </div>
+      <div class="side">
+        <p class="eyebrow">Call us</p>
+        <a class="bigphone" href="tel:+15197604835">(519) 760-4835</a>
+        <p>4.7 from 34 Google reviews. Seona's African Braids, 17 Laurine Ave, Guelph.</p>
+        <a class="btn" href="tel:+15197604835">Call (519) 760-4835</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><span><b>Seona's African Braids</b> &middot; 17 Laurine Ave, Guelph, Ontario</span><span>4.7 from 34 Google reviews</span></div>
+</footer>
+</body>
+</html>
