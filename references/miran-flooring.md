@@ -1,39 +1,37 @@
 # Miran Flooring
 
-Business slug: `miran-flooring`. Backfilled 30 Dec 2026 from the HTML comment at the top of each `looks/miran-flooring/look-N.html`.
+Business slug: `miran-flooring` (`looks/miran-flooring/`). No export folder: `exports/miran-flooring/` does not exist in this repo. The facts for this file come from the earlier set 3 pages and the research notes recorded there.
 
-## Look 1: FREITAG
+## Set 17: five looks from zero (`looks/miran-flooring/`)
 
-- Business: Miran Flooring
-- Reference URL: FREITAG, https://freitag.ch
-- What made it good: FREITAG treats everyday goods as raw material. The pages look like a well-run workshop: flat concrete-grey ground, black ink, one signal yellow, heavy boxed rules that read like shipping labels, and monospaced facts next to chunky type. Nothing is soft or decorative, so the facts feel honest and easy to scan
-- Style sheet: concrete grey #E4E1D9, with one signal yellow #F5C400; Archivo Black (display), Archivo (text), IBM Plex Mono (labels and facts)
+Rebuilt from zero 30 Dec 2026, replacing the earlier set 3 looks (FREITAG, Aesop, Kinfolk, Locomotive, Koto), which are no longer on any page. Style sheet locked before code: `looks/miran-flooring/styles.md`. Facts: Miran Carpets & Flooring, 325 Barton St, Unit 2, Stoney Creek, ON L8E 2K8, (905) 662-2333, Monday to Friday 9 am to 4 pm and closed weekends, 4.9 from 35 Google reviews, sold and installed flooring since 1965, the eight floors, supply and install, homes and businesses across Stoney Creek and Hamilton. No email, no prices, no warranty, no free-estimate claim. No photos: there are none in the record, so all five looks are type led.
 
-## Look 2: Aesop
+## Look 1: Chip Field
 
-- Business: Miran Flooring
-- Reference URL: Aesop, https://www.aesop.com
-- What made it good: Aesop sells craft without shouting. Warm dark brown and bone, a measured single column, serif headings with italics for character, plain sans for facts, and long vertical pauses. Product detail and store detail carry the story instead of badges or banners. The calm makes the shop feel sure of itself
-- Style sheet: deep walnut #2A211C, bone text #F2E6D6, brass accent #D9A85F; Newsreader (display serif, roman and italic) with Karla (body sans)
+- Reference URL: https://onepagelove.com/werners-nomenclature-of-colours. Screenshot: `docs/references/mf-werners-nomenclature-of-colours-onepagelove.jpg`.
+- What made it good: a field of solid colour chips, each carrying a label, on a clean light ground.
+- How it is used: chalk #F5F5F2 ground, Bungee 400 caps and Rubik. Header row (name first, rating right); left hero with kick, headline "Floors for homes and businesses.", lead and ink Call button with hours; then "Eight kinds of floor." as eight solid colour chips in a 4 x 2 grid, each with its number and floor name; "Where we work." with the address and directions link; ink call block with the big phone.
 
-## Look 3: Kinfolk
+## Look 2: Block Sign
 
-- Business: Miran Flooring
-- Reference URL: Kinfolk, https://www.kinfolk.com
-- What made it good: Kinfolk is a quiet magazine. Wide margins, one idea per screen, a small measured label set far from the content it names, and large light serif type with plenty of air around it. Nothing competes, so the eye rests and then reads
-- Style sheet: pale sage #CBD3C3, deep forest ink #16241D, one deep green band #1C3A2; Bodoni Moda (display serif, roman and italic) with Work Sans (body sans)
+- Reference URL: https://onepagelove.com/wallspace. Screenshot: `docs/references/mf-wallspace-onepagelove.jpg`.
+- What made it good: condensed caps with a white box behind every line, and a bar index of nav items.
+- How it is used: warm light grey #E9E7E2 ground, Squada One 400 caps and Barlow. Header row; split hero with the boxed teal caps headline "Floors, supplied and installed." left and a bar index right (three navy section bars and a teal Call bar, lime numbers); ruled two-column floor list; "Where we work." with address and directions button; navy call block with the big phone and lime underline.
 
-## Look 4: Locomotive
+## Look 3: Inset Panel
 
-- Business: Miran Flooring
-- Reference URL: Locomotive, https://locomotive.ca
-- What made it good: Locomotive turns a dark page into a stage. Near-black ground, oversized type set tight and cropped by the screen edge, a single warm sand accent, asymmetric placement, and motion used once with impact instead of everywhere. The work feels like a poster you scroll through
-- Style sheet: ink #0D0C0B, bone text #F4EFE6, sand accent #E9A04B; Big Shoulders Display (condensed poster caps) with Hanken Grotesk (body)
+- Reference URL: https://onepagelove.com/quartz-studio. Screenshot: `docs/references/mf-quartz-studio-onepagelove.jpg`.
+- What made it good: a dark frame around one large inset colour panel with a centred sentence-case headline.
+- How it is used: dark slate #23262B ground, Paytone One and Albert Sans. Header row; one powder-blue #A9C6E8 panel inset in the wrap with the centred headline "Carpets and floors, since 1965.", sub, ink Call button and hours; dark sections after (services list with 4px rules, "Find the shop." with address and blue directions link); dark call block headed "Tell us the room." with the phone in powder blue.
 
-## Look 5: Koto
+## Look 4: Grid Sheet
 
-- Business: Miran Flooring
-- Reference URL: Koto, https://koto.studio
-- What made it good: Koto builds brands out of flat, confident colour blocks and chunky, friendly grotesque type. Big rounded slabs stack and overlap like physical samples, every block holds one clear idea, and the contrast is bright and simple with no clutter
-- Style sheet: cobalt #1F3BC6, with paper #F7F3EA, lemon #F6E15C and navy ink #14235E; Bricolage Grotesque (display) with Space Grotesk (body)
+- Reference URL: https://onepagelove.com/blair-miller. Screenshot: `docs/references/mf-blair-miller-onepagelove.jpg`.
+- What made it good: a gridded ground with one narrow centred sheet column carrying all the content.
+- How it is used: stone grey ground #E3E1DC with 4px grout lines every 96px, one narrow near-white sheet with a 4px ink border centred on the grid, Geologica 800 and Mulish. Everything sits inside the sheet: header row, hero "One team from quote to finished floor." with brick Call button and hours, floor list in two columns, note, "Where we work.", and the closing "Talk to the shop before you buy a floor." with the brick phone.
 
+## Look 5: Split Slab
+
+- Reference URL: https://onepagelove.com/studio-meta. Screenshot: `docs/references/mf-studio-meta-onepagelove.jpg`.
+- What made it good: a split of two flat colour slabs, a giant display word on one side and centred copy with one button on the other.
+- How it is used: forest #123B31 ground, Dela Gothic One and Red Hat Text. Header row; split hero inside the wrap: lime #D7F26B slab with "Sold and installed flooring in Stoney Creek" and the giant "SINCE 1965" word, raspberry #A8264A panel with centred kick, headline "Carpets and floors, supplied and installed.", the one-team line, lime Call button and hours; forest sections after (floor list, "Find the shop.", closing "Call the shop." with the phone in lime). On a phone the raspberry panel comes first and the lime slab sits under it.

@@ -1,213 +1,131 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miran Carpets &amp; Flooring | Chip Field</title>
 <meta name="robots" content="noindex">
-<title>Miran Carpets &amp; Flooring, Stoney Creek | Carpet, hardwood, vinyl and tile</title>
-<meta name="description" content="Miran Carpets &amp; Flooring, 325 Barton St Unit 2, Stoney Creek. In business since 1965. Carpet, hardwood, vinyl, laminate and tile, supplied and installed. Call (905) 662-2333.">
-<!--
-  LOOK 1 NOTES
-  Reference: FREITAG, https://freitag.ch
-  Why it works: FREITAG treats everyday goods as raw material. The pages look like a
-  well-run workshop: flat concrete-grey ground, black ink, one signal yellow, heavy boxed
-  rules that read like shipping labels, and monospaced facts next to chunky type. Nothing
-  is soft or decorative, so the facts feel honest and easy to scan.
-  Ground colour: concrete grey #E4E1D9, with one signal yellow #F5C400.
-  Type pairing: Archivo Black (display), Archivo (text), IBM Plex Mono (labels and facts).
-  Reason: the heavy grotesque gives the shop a firm voice and the mono sets phone, hours
-  and labels like a printed job ticket.
-  Layout idea: warehouse noticeboard. The hero is a two-panel rectangle: stacked headline
-  on the left, a bordered yellow "job ticket" card with the phone and hours on the right.
-  Sections are full-width bands divided by thick ink rules. The service list is an
-  inventory sheet of ruled rows.
-  Photos: none. No usable listing photos could be retrieved (see facts.md), so this page
-  is type-led.
--->
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400..700&family=IBM+Plex+Mono:wght@500&display=swap');
-:root{--bg:#E4E1D9;--ink:#141414;--yellow:#F5C400;--paper:#F5F2EA}
-*{box-sizing:border-box}
+@font-face{font-family:'Bungee';src:url('assets/fonts/bungee-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Rubik';src:url('assets/fonts/rubik-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Rubik';src:url('assets/fonts/rubik-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
+:root{--bg:#F5F5F2;--ink:#16181A;--bd:#33363A;--mut:#5B5F64}
+*{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;font-size:18px;line-height:1.5;font-weight:400}
-h1,h2,p,ul,address{margin:0;padding:0}
-ul{list-style:none}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 'Rubik',Arial,sans-serif}
 a{color:inherit}
-.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
-.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;font-size:16px;letter-spacing:.02em}
-.kicker{text-transform:uppercase;letter-spacing:.08em}
-:focus-visible{outline:4px solid var(--yellow);outline-offset:3px}
-.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:14px 20px;font-size:16px}
-.skip:focus{left:12px;top:12px;z-index:9}
-
-/* header */
-.top{border-bottom:5px solid var(--ink)}
-.top-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:14px 0}
-.brand{font-family:"Archivo Black",system-ui,sans-serif;font-size:20px;letter-spacing:-.01em;line-height:1.2}
-.top-call{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;background:var(--ink);color:var(--bg);text-decoration:none}
-.top-call:hover{background:var(--yellow);color:var(--ink)}
-
-/* hero */
-.hero{padding:48px 0 64px;border-bottom:5px solid var(--ink)}
-.hero-grid{display:grid;grid-template-columns:1fr;gap:0}
-.hero-type .kicker{margin-bottom:18px}
-.hero h1{font-family:"Archivo Black",system-ui,sans-serif;font-weight:400;font-size:clamp(50px,9vw,132px);line-height:.88;letter-spacing:-.035em;text-transform:uppercase}
-.hero-lower{display:grid;grid-template-columns:1fr;gap:32px;align-items:end;margin-top:36px}
-.lede{max-width:30ch;font-size:clamp(19px,2vw,24px);line-height:1.35;font-weight:600}
-.ticket{background:var(--paper);border:5px solid var(--ink);box-shadow:12px 12px 0 var(--ink);max-width:520px;width:100%;min-width:0}
-.ticket-top{background:var(--yellow);padding:12px 20px;text-transform:uppercase;letter-spacing:.1em;border-bottom:5px solid var(--ink)}
-.ticket-phone{display:block;padding:20px 20px 8px;font-family:"Archivo Black",system-ui,sans-serif;font-size:clamp(38px,4.6vw,56px);line-height:1;letter-spacing:-.03em;text-decoration:none;white-space:nowrap}
-.ticket-phone:hover{color:#8a6d00}
-.ticket-body{padding:12px 20px 22px;display:grid;grid-template-columns:1fr;gap:14px}
-.ticket-body .label{text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
-.ticket-body p{font-size:18px;line-height:1.35}
-.ticket-body strong{font-weight:700}
-.ticket-body .rating{padding-top:14px;border-top:4px solid var(--ink)}
-
-/* bands */
-.band{padding:64px 0;border-bottom:5px solid var(--ink)}
-.band-ink{background:var(--ink);color:var(--bg)}
-.band-grid{display:grid;grid-template-columns:1fr;gap:24px}
-.band-grid h2{font-family:"Archivo Black",system-ui,sans-serif;font-weight:400;font-size:clamp(34px,5.4vw,72px);line-height:.98;letter-spacing:-.025em;text-transform:uppercase;max-width:16ch}
-.band-grid p{font-size:clamp(19px,2vw,24px);line-height:1.4;max-width:44ch}
-.band-grid .mono{margin-top:16px;color:var(--yellow)}
-.h-big{font-family:"Archivo Black",system-ui,sans-serif;font-weight:400;font-size:clamp(34px,5.4vw,72px);line-height:1;letter-spacing:-.025em;text-transform:uppercase}
-.band .kicker{margin-bottom:16px;text-transform:uppercase;letter-spacing:.08em}
-
-.stock{display:grid;grid-template-columns:1fr;margin-top:36px}
-.stock li{border-top:4px solid var(--ink);padding:16px 0;font-family:"Archivo Black",system-ui,sans-serif;font-size:clamp(21px,2.6vw,32px);line-height:1.15;letter-spacing:-.01em;text-transform:uppercase;display:flex;align-items:baseline;gap:14px}
-.stock li::before{content:"";flex:0 0 auto;width:14px;height:14px;background:var(--yellow);border:3px solid var(--ink);transform:translateY(-2px)}
-.stock-note{margin-top:28px;font-size:20px;font-weight:600;max-width:40ch}
-
-.area-grid{display:grid;grid-template-columns:1fr;gap:32px;align-items:end}
-.area-grid address{font-style:normal;font-size:clamp(20px,2.2vw,26px);line-height:1.4;font-weight:600}
-.area-grid .map-link{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;padding:8px 16px;background:var(--ink);color:var(--bg);text-decoration:none}
-.area-grid .map-link:hover{background:var(--yellow);color:var(--ink)}
-
-/* call to action */
-.cta{background:var(--yellow);padding:64px 0 72px;border-bottom:5px solid var(--ink)}
-.cta .kicker{text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
-.cta h2{font-family:"Archivo Black",system-ui,sans-serif;font-weight:400;font-size:clamp(38px,6vw,84px);line-height:.95;letter-spacing:-.03em;text-transform:uppercase}
-.cta-phone{display:inline-block;margin:26px 0 18px;padding:10px 0 6px;font-family:"Archivo Black",system-ui,sans-serif;font-size:clamp(36px,8.6vw,116px);line-height:1;letter-spacing:-.035em;text-decoration:none;border-bottom:6px solid var(--ink);min-height:64px}
-.cta-phone:hover{color:#3d3000;border-color:#3d3000}
-.cta p{font-size:clamp(18px,2vw,22px);line-height:1.4;font-weight:600;max-width:38ch}
-
-.foot{padding:26px 0 34px}
-.foot-row{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center}
-.foot .mono{line-height:1.5}
-
-@media (min-width:760px){
-  .ticket-body{grid-template-columns:1fr 1fr;gap:10px 24px}
-  .ticket-body .rating{grid-column:1 / -1}
-  .stock{grid-template-columns:1fr 1fr;column-gap:40px}
-  .band-grid{grid-template-columns:1.1fr .9fr;gap:48px;align-items:end}
-  .area-grid{grid-template-columns:1.15fr .85fr;gap:48px}
+:focus-visible{outline:4px solid #2F4F8C;outline-offset:3px}
+.w{width:min(1160px,100% - 48px);margin-inline:auto}
+.b{font-family:'Bungee',Impact,'Arial Black',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.96}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px;padding:20px 0 14px;border-bottom:4px solid var(--ink)}
+.brand{display:inline-flex;align-items:center;min-height:48px;font-size:22px;text-decoration:none}
+.rate{font-size:16px;color:var(--mut)}
+.rate b{color:var(--ink);font-weight:600}
+.hero{padding:40px 0 42px}
+.kick{font-size:16px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+h1{font-size:clamp(32px,5.4vw,82px);max-width:14em;margin-top:12px}
+.lead{font-size:19px;color:var(--bd);max-width:34em;margin-top:18px}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 30px;background:var(--ink);color:#fff;font-size:18px;font-weight:600;text-decoration:none;border-radius:0}
+.btn:hover{background:#2F4F8C}
+.hours{font-size:16px;color:var(--mut)}
+section{padding:36px 0}
+h2{font-size:clamp(28px,3.6vw,50px)}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.chip{min-height:200px;padding:16px 16px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.chip .n{font:600 16px/1 'Rubik',Arial,sans-serif}
+.chip h3{font:400 22px/1.1 'Bungee',Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.wt{color:#fff}.ik{color:#16181A}
+.c1{background:#2F5D50}.c2{background:#566E82}.c3{background:#E3B23C}.c4{background:#A8432C}
+.c5{background:#7A3E56}.c6{background:#2F4F8C}.c7{background:#5B6C41}.c8{background:#A8763E}
+.where{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:end}
+.where p{font-size:19px;color:var(--bd);margin-top:10px}
+.addr{font-size:20px;font-weight:600;line-height:1.45}
+.lnk{display:inline-flex;align-items:center;min-height:48px;margin-top:6px;font-size:17px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.lnk:hover{color:#2F4F8C}
+.call{background:var(--ink);color:#fff;margin-top:8px}
+.call .in{padding:44px 0 48px}
+.call h2{font-size:clamp(28px,3.6vw,48px)}
+.ph{display:inline-flex;align-items:center;min-height:64px;margin-top:10px;font:400 clamp(34px,5.2vw,68px)/1 'Bungee',Impact,sans-serif;letter-spacing:.01em;color:#fff;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+.ph:hover{color:#E3B23C}
+.call p{font-size:18px;color:#C9CBCE;margin-top:12px}
+footer{border-top:4px solid var(--ink);padding:14px 0 28px}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px}
+.ft .brand{font-size:18px}
+.fl{display:flex;flex-wrap:wrap;column-gap:24px}
+.fl a{display:inline-flex;align-items:center;min-height:48px;font-size:17px;font-weight:600;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+@media (max-width:900px){
+.chips{grid-template-columns:repeat(2,1fr)}
+.where{grid-template-columns:1fr;gap:22px}
 }
-@media (min-width:1020px){
-  .hero{padding:64px 0 84px}
-  .hero-lower{grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:48px}
-  .band{padding:84px 0}
-  .cta{padding:88px 0 96px}
-}
-@media (prefers-reduced-motion:no-preference){
-  .hero-type,.ticket{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
-  .ticket{animation-delay:.12s}
-  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (max-width:520px){
+.w{width:calc(100% - 32px)}
+.btn{width:100%;max-width:360px}
+.chip{min-height:168px;padding:14px 12px 16px;gap:20px}
+.chip h3{font-size:17px}
+.lead{font-size:18px}
 }
 </style>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <div class="wrap top-row">
-    <span class="brand">Miran Carpets &amp; Flooring</span>
-    <a class="top-call mono" href="tel:+19056622333">Call (905) 662-2333</a>
-  </div>
+<body id="top">
+<header class="w hd">
+  <a class="brand b" href="#top">Miran Carpets &amp; Flooring</a>
+  <p class="rate"><b>4.9</b> from 35 Google reviews</p>
 </header>
-<main id="main">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-type">
-        <p class="mono kicker">Flooring store · Stoney Creek</p>
-        <h1>Carpet.<br>Hardwood.<br>Vinyl.<br>Tile.</h1>
-      </div>
-      <div class="hero-lower">
-      <p class="lede">Supplied and installed for homes and businesses in Stoney Creek and Hamilton.</p>
-      <aside class="ticket" aria-label="Phone and hours">
-        <div class="ticket-top mono">Call the shop</div>
-        <a class="ticket-phone" href="tel:+19056622333">(905) 662-2333</a>
-        <div class="ticket-body">
-          <div>
-            <p class="mono label">Hours</p>
-            <p>Monday to Friday<br><strong>9 am to 4 pm</strong></p>
-          </div>
-          <div>
-            <p class="mono label">Weekend</p>
-            <p>Saturday and Sunday<br><strong>Closed</strong></p>
-          </div>
-          <p class="mono rating">4.9 on Google, 35 reviews</p>
-        </div>
-      </aside>
-      </div>
+<main>
+  <section class="hero w" aria-labelledby="t">
+    <p class="kick">Stoney Creek, Ontario</p>
+    <h1 class="b" id="t">Floors for homes and businesses.</h1>
+    <p class="lead">Sold and installed flooring since 1965.</p>
+    <div class="acts">
+      <a class="btn" href="tel:+19056622333">Call (905) 662-2333</a>
+      <p class="hours">Monday to Friday, 9 am to 4 pm. Closed weekends.</p>
     </div>
   </section>
 
-  <section class="band band-ink">
-    <div class="wrap band-grid">
-      <h2>One team from quote to finished floor.</h2>
+  <section class="w" aria-labelledby="s1">
+    <h2 class="b" id="s1">Eight kinds of floor.</h2>
+    <div class="chips">
+      <article class="chip c1 wt"><span class="n" aria-hidden="true">01</span><h3>Solid and engineered hardwood</h3></article>
+      <article class="chip c2 wt"><span class="n" aria-hidden="true">02</span><h3>Vinyl plank and vinyl sheet</h3></article>
+      <article class="chip c3 ik"><span class="n" aria-hidden="true">03</span><h3>Laminate</h3></article>
+      <article class="chip c4 wt"><span class="n" aria-hidden="true">04</span><h3>Broadloom carpet</h3></article>
+      <article class="chip c5 wt"><span class="n" aria-hidden="true">05</span><h3>Area rugs</h3></article>
+      <article class="chip c6 wt"><span class="n" aria-hidden="true">06</span><h3>Tile</h3></article>
+      <article class="chip c7 wt"><span class="n" aria-hidden="true">07</span><h3>Cork and bamboo</h3></article>
+      <article class="chip c8 ik"><span class="n" aria-hidden="true">08</span><h3>Carpet binding and repair</h3></article>
+    </div>
+  </section>
+
+  <section class="w" aria-labelledby="s2">
+    <div class="where">
       <div>
-        <p>We have sold and installed flooring in Stoney Creek since 1965. Call with your room. We quote the job, supply the flooring and install it.</p>
-        <p class="mono">Homes and businesses. One address. One phone.</p>
+        <h2 class="b" id="s2">Where we work.</h2>
+        <p>Stoney Creek and Hamilton.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <p class="mono kicker">What we do</p>
-      <h2 class="h-big">Floors we supply and install.</h2>
-      <ul class="stock">
-        <li>Solid and engineered hardwood</li>
-        <li>Vinyl plank and vinyl sheet</li>
-        <li>Laminate</li>
-        <li>Broadloom carpet</li>
-        <li>Area rugs</li>
-        <li>Tile</li>
-        <li>Cork and bamboo</li>
-        <li>Carpet binding and repair</li>
-      </ul>
-      <p class="stock-note">Residential and commercial. We supply the flooring and we install it.</p>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap area-grid">
       <div>
-        <p class="mono kicker">Where we work</p>
-        <h2 class="h-big">Stoney Creek and Hamilton.</h2>
+        <address class="addr">325 Barton St, Unit 2<br>Stoney Creek, ON L8E 2K8</address>
+        <a class="lnk" href="https://www.google.com/maps/search/?api=1&amp;query=325%20Barton%20St%2C%20Unit%202%2C%20Stoney%20Creek%2C%20ON%20L8E%202K8" target="_blank" rel="noopener noreferrer">Directions on Google Maps</a>
       </div>
-      <address>
-        325 Barton St, Unit 2<br>
-        Stoney Creek, ON L8E 2K8<br>
-        <a class="map-link mono" href="https://www.google.com/maps/place/?q=place_id:ChIJozj24_ubLIgRhmHH7WZ01gg" rel="noopener">Directions on Google Maps</a>
-      </address>
-    </div>
-  </section>
-
-  <section class="cta">
-    <div class="wrap">
-      <p class="mono kicker">Get in touch</p>
-      <h2>Call the shop.</h2>
-      <a class="cta-phone" href="tel:+19056622333">(905) 662-2333</a>
-      <p>Monday to Friday, 9 am to 4 pm. Ask for a quote on supply and install.</p>
     </div>
   </section>
 </main>
-<footer class="foot">
-  <div class="wrap foot-row">
-    <span class="brand">Miran Carpets &amp; Flooring</span>
-    <span class="mono">325 Barton St, Unit 2, Stoney Creek, ON L8E 2K8</span>
-    <span class="mono">Mon to Fri, 9 am to 4 pm</span>
+
+<section class="call" aria-labelledby="s3">
+  <div class="w in">
+    <h2 class="b" id="s3">Call the shop.</h2><br>
+    <a class="ph" href="tel:+19056622333">(905) 662-2333</a>
+    <p>Ask for a quote on supply and install.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="w ft">
+    <span class="brand b">Miran Carpets &amp; Flooring</span>
+    <div class="fl">
+      <a href="https://www.google.com/maps/place/?q=place_id:ChIJozj24_ubLIgRhmHH7WZ01gg" target="_blank" rel="noopener noreferrer">Google listing</a>
+      <a href="#top">Back to top</a>
+    </div>
   </div>
 </footer>
 </body>
