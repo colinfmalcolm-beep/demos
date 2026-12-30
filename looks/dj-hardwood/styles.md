@@ -47,8 +47,8 @@ Looks 3 and 5 are type-led with no photo.
 ## Look 2: Floor Frame (ref Kirk House)
 
 - Palette: walnut #1E1610, chalk #F7F2E9, copper #C98A4B (action colour), muted #C9BBA8.
-- Type: Prata 400 display; Manrope 600 labels, Manrope 400 text.
-- Shape: full-bleed oak floor photo (1440 file at 1440 wide) darkened with a walnut gradient. Top bar: name left, rating right. Centred chalk serif headline, 2px copper rule, tracked caps line, copper Call button. On a phone: text block first on walnut (name, rating, headline, one Call button), then the photo full width. Below: owner block on walnut, services on chalk, reviews on walnut, copper call band, walnut footer. Square corners.
+- Type: Raleway 700 display, Raleway 600 list names, Raleway 500 review quotes (changed 30 Dec 2026 from Prata 400, a serif on a warm dark ground; Raleway was not used anywhere else in the repo); Manrope 600 labels, Manrope 400 text.
+- Shape: full-bleed oak floor photo (1440 file at 1440 wide) darkened with a walnut gradient. Top bar: name left, rating right. Centred chalk sans headline, 2px copper rule, tracked caps line, copper Call button. On a phone: text block first on walnut (name, rating, headline, one Call button), then the photo full width. Below: owner block on walnut, services on chalk, reviews on walnut, copper call band, walnut footer. Square corners.
 - Headline: "Hardwood, vinyl and stairs for Brampton homes."
 
 ## Look 3: Red Line (ref Interiors in Time)
@@ -61,8 +61,8 @@ Looks 3 and 5 are type-led with no photo.
 ## Look 4: Dark Plank (ref Builders Table)
 
 - Palette: espresso #1D1915, cream #F2EDE3, warm grey #A89D8C, sage #B7C2A2 (action colour), line #3A332B, ink text on sage #16130F.
-- Type: Figtree 800 caps line 1, Libre Caslon Text 400 line 2; Figtree 600 labels, Figtree 400 text.
-- Shape: two-column hero on espresso. Left: mast, rating, caps line 1 "FLOORS AND STAIRS," over serif line 2 "fitted by Jim.", paragraph, sage Call button, "More than 20 years on the tools." Right: the staircase photo in a 2px line frame. No caption on the photo. On a phone: text first, one Call button, then the framed photo. Below: services in two lists with 2px line rules, a sage samples band, reviews with 2px line rules, a cream call band with an espresso button, espresso footer. Square corners.
+- Type: Figtree 800 caps line 1, Figtree 600 line 2 (changed 30 Dec 2026 from Libre Caslon Text 400, a serif on a warm dark ground; the serif file was deleted); Figtree 600 labels, Figtree 400 text.
+- Shape: two-column hero on espresso. Left: mast, rating, caps line 1 "FLOORS AND STAIRS," over Figtree 600 line 2 "fitted by Jim.", paragraph, sage Call button, "More than 20 years on the tools." Right: the staircase photo in a 2px line frame. No caption on the photo. On a phone: text first, one Call button, then the framed photo. Below: services in two lists with 2px line rules, a sage samples band, reviews with 2px line rules, a cream call band with an espresso button, espresso footer. Square corners.
 - Headline: "Floors and stairs, fitted by Jim."
 
 ## Look 5: Wide Track (ref Hastings Architecture)

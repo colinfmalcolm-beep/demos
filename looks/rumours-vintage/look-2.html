@@ -44,14 +44,12 @@ h1{font-weight:800;font-size:clamp(42px,6.4vw,92px);line-height:1.0;letter-spaci
 .acts{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:var(--white);color:var(--ink);font-weight:800;font-size:17px;text-decoration:none;border-radius:0;white-space:nowrap;text-align:center}
 .btn:hover{background:#FFFFFF}
-.btn.ghost{background:transparent;color:var(--white);box-shadow:inset 0 0 0 2px var(--white)}
-.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.btn.ghost{background:var(--ink);color:var(--white)}
+.btn.ghost:hover{background:#061F1E}
 .btn.dark{background:var(--ink);color:var(--white)}
 
-.cards{display:grid;grid-template-columns:1fr 1.05fr 1fr;gap:16px;margin-top:clamp(28px,4vw,52px);text-align:left;align-items:stretch}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(28px,4vw,52px);text-align:left;align-items:stretch}
 .card{background:var(--deep);padding:26px 24px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
-.card.photo{padding:0;background:var(--ink)}
-.card.photo img{width:100%;height:100%;aspect-ratio:1 / 1;object-fit:cover;object-position:50% 40%}
 .card.white{background:var(--white);color:var(--ink)}
 .card .kick{font-size:16px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
 .card.white .kick{color:var(--teal)}
@@ -92,7 +90,6 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
 
 @media (max-width:880px){
   .cards,.goods,.visit{grid-template-columns:1fr}
-  .card.photo img{aspect-ratio:4 / 5}
   .acts .btn{width:100%}
   footer.site .btn{width:100%}
   .deepband .act .btn{width:100%}
@@ -122,9 +119,6 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
       <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rumours%20Vintage%2C%205%20Quebec%20St%2C%20Guelph%2C%20ON%20N1H%202T1">Get directions</a>
     </div>
     <div class="cards">
-      <div class="card photo">
-        <img src="assets/img/rv-rack-620.webp" width="620" height="834" alt="Inside Rumours Vintage: a red dress on a mannequin beside a houndstooth dress, a black jacket and a rail of trousers on a parquet floor." decoding="async">
-      </div>
       <div class="card">
         <div>
           <p class="kick">Consignment</p>

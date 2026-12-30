@@ -32,18 +32,16 @@ ul,ol{list-style:none}
 .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
 
 .hero{background:var(--ground)}
-.stage{position:relative;max-width:1280px;margin-inline:auto}
-.stage img{width:100%;height:auto}
-.shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,9,10,.9) 0%,rgba(8,9,10,.55) 9%,rgba(8,9,10,0) 21%,rgba(8,9,10,0) 45%,rgba(8,9,10,.55) 58%,rgba(8,9,10,.9) 72%,rgba(8,9,10,.96) 100%)}
-.over{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 24px 30px}
+.stage{width:min(1160px,100% - 40px);margin-inline:auto;padding:clamp(26px,4vw,52px) 0 clamp(38px,5.4vw,72px)}
+.over{display:flex;flex-direction:column;align-items:center;text-align:center}
 .mark{font-family:var(--disp);font-weight:600;font-size:clamp(19px,2vw,25px);letter-spacing:.2em;text-transform:uppercase;line-height:1.1;padding-left:.2em}
 .place{margin-top:4px;font-family:var(--sans);font-weight:600;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:#D8D6CF}
-.mid{margin-top:auto}
+.mid{margin:18px 0 0}
 h1{font-family:var(--disp);font-weight:600;font-size:clamp(38px,5.6vw,84px);line-height:1;letter-spacing:-.005em;text-transform:uppercase;text-wrap:balance;max-width:13em;margin-inline:auto;text-shadow:0 2px 18px rgba(0,0,0,.55)}
 .facts{margin-top:14px;font-family:var(--sans);font-weight:600;font-size:18px;color:var(--text);text-shadow:0 1px 10px rgba(0,0,0,.7)}
 .hours{font-size:17px;color:#E4E2DB;text-shadow:0 1px 10px rgba(0,0,0,.7)}
-.ghost{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:10px 30px;margin-top:16px;background:rgba(8,9,10,.55);color:var(--text);font-family:var(--sans);font-weight:600;font-size:18px;letter-spacing:.04em;text-decoration:none;border-radius:0;box-shadow:inset 0 0 0 2px var(--text);white-space:nowrap;text-align:center}
-.ghost:hover{background:var(--text);color:var(--ink)}
+.ghost{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:10px 30px;margin-top:16px;background:var(--yellow);color:var(--ink);font-family:var(--sans);font-weight:600;font-size:18px;letter-spacing:.04em;text-decoration:none;border-radius:0;white-space:nowrap;text-align:center}
+.ghost:hover{background:#FFE14A}
 
 
 section{padding:clamp(48px,7vw,96px) 0}
@@ -81,10 +79,7 @@ footer.site a{display:inline-flex;align-items:center;min-height:48px;font-weight
 footer.site a:hover{color:var(--yellow)}
 
 @media (max-width:899px){
-  .stage{display:flex;flex-direction:column}
-  .over{position:static;order:1;padding:18px 20px 22px;align-items:flex-start;text-align:left}
-  .stage img{order:2}
-  .shade{display:none}
+  .over{align-items:flex-start;text-align:left}
   .mid{margin:14px 0 0}
   .facts{margin-top:12px}
   h1{font-size:clamp(38px,10.5vw,58px);text-shadow:none;margin-inline:0}
@@ -115,8 +110,6 @@ footer.site a:hover{color:var(--yellow)}
         <p><a class="ghost" href="tel:+12265818785">Call (226) 581-8785</a></p>
       </div>
     </div>
-    <div class="shade" aria-hidden="true"></div>
-    <img src="assets/img/wgf-garage-1280.webp" srcset="assets/img/wgf-garage-480.webp 480w, assets/img/wgf-garage-760.webp 760w, assets/img/wgf-garage-1000.webp 1000w, assets/img/wgf-garage-1280.webp 1280w" sizes="(max-width: 1280px) 100vw, 1280px" width="1280" height="853" alt="A finished grey flake garage floor in a bright home garage, with daylight from the open door, bikes on the ceiling and tools on the wall." decoding="async">
   </div>
 </header>
 

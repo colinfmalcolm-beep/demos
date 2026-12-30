@@ -38,8 +38,7 @@ ul,ol{list-style:none}
 /* Hero */
 .hero{padding:clamp(10px,2vw,26px) 0 clamp(40px,6vw,80px)}
 .hero .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end}
-.hero .copy{grid-column:1 / span 7;padding-bottom:8px}
-.hero .shot{grid-column:9 / span 4}
+.hero .copy{grid-column:1 / span 9;padding-bottom:8px}
 .kick{font-family:var(--mono);font-weight:500;font-size:16px;letter-spacing:.04em;text-transform:uppercase;color:var(--lime)}
 h1{font-weight:500;font-size:clamp(42px,5.1vw,80px);line-height:1.0;letter-spacing:-.03em;margin-top:16px;max-width:11em;text-wrap:balance}
 .hero .lede{margin-top:20px;font-size:19px;line-height:1.55;color:var(--muted);max-width:34em}
@@ -52,7 +51,6 @@ h1{font-weight:500;font-size:clamp(42px,5.1vw,80px);line-height:1.0;letter-spaci
 .hero .act{margin-top:26px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;background:var(--lime);color:var(--inkdark);font-family:var(--grotesk);font-weight:700;font-size:18px;text-decoration:none;border-radius:0;white-space:nowrap;text-align:center}
 .btn:hover{background:#D8FF4E}
-.shot img{width:100%;aspect-ratio:3 / 4;object-fit:cover;object-position:50% 35%;border-radius:0;background:var(--panel)}
 
 /* Bands */
 section{padding:clamp(52px,7vw,104px) 0}
@@ -100,9 +98,6 @@ footer.site p{font-size:16px;color:var(--muted)}
 footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:var(--lime);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 
 @media (max-width:980px){
-  .hero .grid{grid-template-columns:1fr}
-  .hero .copy,.hero .shot{grid-column:1 / -1}
-  .hero .shot{max-width:520px}
   .sellgrid{grid-template-columns:1fr}
   .sellgrid .txt,.sellgrid .offers{grid-column:1 / -1}
   .rows .row{grid-template-columns:52px 1fr;gap:6px 16px}
@@ -118,7 +113,6 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
   .hero .lede{margin-top:14px;font-size:18px;line-height:1.5}
   .facts{margin-top:18px;gap:10px 24px}
   .hero .act{margin-top:18px}
-  .hero .shot img{aspect-ratio:4 / 5}
   .rows .row h3{font-size:24px}
   .offers{gap:12px}
 }
@@ -145,9 +139,6 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
         <p class="hours"><b>Open 7 days at 31 Wyndham St N.</b><br>Mon-Wed 10 a.m. to 6 p.m., Thu-Sat 10 a.m. to 7 p.m., Sun 11 a.m. to 6 p.m.</p>
       </div>
       <p class="act"><a class="btn" href="tel:+12267801488">Call (226) 780-1488</a></p>
-    </div>
-    <div class="shot">
-      <img src="assets/img/l4-mannequins-1100.webp" srcset="assets/img/l4-mannequins-480.webp 480w, assets/img/l4-mannequins-760.webp 760w, assets/img/l4-mannequins-1100.webp 1100w" sizes="(max-width: 980px) 100vw, 520px" width="1100" height="1467" alt="Three mannequins at The Patch in a leopard coat, a plaid shirt and a black paisley blouse with a black skirt." fetchpriority="high" decoding="async">
     </div>
   </div>
 </header>

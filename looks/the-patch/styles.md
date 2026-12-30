@@ -78,3 +78,12 @@ No MotionSites design is used. All 16 shapes were used on last night's six shops
 
 - specs/good-ai-web-process.md is named in the brief but is not in the repo. The set follows docs/look-brief.md, the repo hard rules, craft.md and review.md. Add the spec file and the build can be checked against it.
 - Critics not run. Export not run. Colin picks first.
+
+## Changes, 30 Dec 2026 (review fixes)
+
+- Look 1: photo dropped (rattan chair with lightbox cut by the frame, paper roll), type led; display face Libre Caslon Display replaced with Fjalla One 400 (not a serif).
+- Look 2: photo dropped (black shoulder bag on the mannequin), type led.
+- Look 3: display face Bodoni Moda replaced with Saira Condensed 600/700 (not a serif); the band split rebalanced (photo is a 1:1 cover crop at 480 wide, text vertically centred) so no blank column under the text.
+- Look 4: photo dropped (tan handbag on the mannequin), type led; hero copy spans 9 of 12 columns.
+- Look 5: hero lede shortened and the strip's third item changed, so the offer and the two addresses are on the first screen once. Mast line is now "Guelph, Ontario".
+- Deleted: l1-interior-*, l2-tee-*, l4-mannequins-* images; libre-caslon-display-*, bodoni-moda-* fonts. Added: fjalla-one-400, saira-condensed-600/700.

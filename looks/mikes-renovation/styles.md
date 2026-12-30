@@ -48,7 +48,7 @@ Processed with `tools/photo/photo.mjs`, crop 20 percent, webp q80, grade strengt
 ## Look 1: Split Didone (ref Crafters)
 
 - Palette: paper #EFEDE6, ink #131313, pine #17402F (action colour), chalk #F7F6F1, muted #4E4C45.
-- Type: Bodoni Moda 700 display; Jost 400 text, Jost 500 labels and buttons.
+- Type: Red Hat Display 700 display (changed 30 Dec 2026 from Bodoni Moda 700, a serif on a warm ground; Red Hat Display was not used anywhere else in the repo); Jost 400 text, Jost 500 labels and buttons.
 - Shape: split top. Left 42 percent column on ink holds the tall privacy-deck photo; right paper column holds the mast, display type and Call. Square corners, 4px pine rule, 2px ink rules on the service rows, pine block shadows none. On phone the paper column comes first and the photo sits under it at full width.
 - Headline: "Built by Mike." (two lines). Sub: "Decks, fences, pergolas and basement finishing in Cambridge, Ontario."
 - Body: rating in the mast, hours and address under the sub, Call button, then service rows, a pine review band with Tonya Haevens, two more reviews, a call band on ink, footer on paper.
@@ -57,7 +57,7 @@ Processed with `tools/photo/photo.mjs`, crop 20 percent, webp q80, grade strengt
 
 - Palette: yellow #F2CE00 ground, ink #141414, paper #FFFCEF, muted #3B372A.
 - Type: Courier Prime 700 display and labels, Courier Prime 400 sub lines; Work Sans 400 text, Work Sans 600 list names.
-- Shape: centred typewriter headline on the yellow ground, boxed wordmark top left, black Call button top right, one framed winter-deck photo on an ink band with a paper caption strip. Service rows with 2px ink rules, reviews on paper cards with 2px ink borders, ink call band, ink footer. Square corners.
+- Shape: centred typewriter headline on the yellow ground, solid ink wordmark block top left (2px outline box removed 30 Dec 2026), black Call button top right, one framed winter-deck photo on an ink band with a paper caption strip. Service rows with 2px ink rules, reviews on paper cards with 2px ink borders, ink call band, ink footer. Square corners.
 - Headline: "More than 25 years on the tools." Sub: "Decks, fences, pergolas and basement finishing in Cambridge, Ontario."
 
 ## Look 3: Chalk on Photo (ref Focal Point Homes)
@@ -77,7 +77,7 @@ Processed with `tools/photo/photo.mjs`, crop 20 percent, webp q80, grade strengt
 ## Look 5: Orange Note (ref Your Cabinet)
 
 - Palette: orange #E8541C ground, ink #16110E, paper #FFFDF6, brown ink text #2A1B12 for text on orange.
-- Type: Bevan 400 display (caps), Manrope 700 labels and names, Manrope 400 text.
+- Type: Changa One 400 display (caps) (changed 30 Dec 2026 from Bevan 400, a slab serif on a warm ground; Changa One was not used anywhere else in the repo), Manrope 700 labels and names, Manrope 400 text.
 - Shape: orange ground, Bevan headline, a paper note card with a 2px ink border and a solid ink offset block holding the cedar landing photo and a caption; service rows with 2px ink rules; reviews on paper cards; ink call band; ink footer. Square corners. On a phone the header Call button is hidden, so the first screen has one Call button under the hero.
 - Headline: "Call Mike." Sub: "Tell him what you want built."
 

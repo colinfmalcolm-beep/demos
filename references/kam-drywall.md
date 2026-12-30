@@ -53,3 +53,7 @@ Fix pass, 30 Dec 2026, after Colin's live review (Looks 1, 3 and 4 untouched):
 - Look 5: at 1440 the right column was bottom-aligned, so the copy floated level with the middle of the headline and left a dead hole above the Call button. Now the hero grid is 1.35fr .65fr, top-aligned, with the copy level with the top of the headline, a tighter headline clamp and less hero padding. Phone stacking unchanged.
 
 Style sheets and locked palettes: `looks/kam-drywall/styles.md`. Source comment at the top of each look file. Checked at 1440 and 390: zero console errors, no sideways scroll, no text under 16px, no tap under 44px, no upscaled photo, phone first screen has the name, 5.0 from 23 Google reviews, the headline, one Call button with the number and the hours line.
+
+## Review changes, 30 Dec 2026
+
+- Look 5: contact heading changed to "Call Kevyn, or send a text.", 30 Dec 2026 (it was the same sentence as the hero headline).

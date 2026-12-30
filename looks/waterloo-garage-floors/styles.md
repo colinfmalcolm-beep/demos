@@ -99,3 +99,10 @@ Not used: Right Of Way Contracting Corp (dated beige), Johnny Walker Plumbing (c
 - Only four owner photos exist (one daylight floor photo and three before/after pairs). The porch pair is not used. More daylight photos from Colin (walls, porch finish, stairs close-up, Tariq on site) would let a later pass give every look a different hero.
 - No price and no warranty are written in the export, so none appear on the pages.
 - First-screen check to run at 390 and 1440 before finishing; results and fixes go in `references/waterloo-garage-floors.md`.
+
+## Review fixes, 30 Dec 2026
+
+- Look 2: garage photo wgf-garage removed (towel, hose, bicycles, bins, boxes); type-led centred hero. Call button now solid yellow, no outline box.
+- Look 4: headline changed from "Before, then after." to "Garage floors, done in flake."
+- Look 5: headline changed from "Still going strong four years on." to "Garage floors that still look new."; "See the work" button now solid dark fill, no outline box.
+- Image files wgf-garage-* deleted; no look uses them.

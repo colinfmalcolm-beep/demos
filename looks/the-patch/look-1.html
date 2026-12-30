@@ -8,16 +8,16 @@
 <meta name="description" content="The Patch is a vintage buy, sell and trade boutique in downtown Guelph since 1991. Bring your clothes in for 30% cash or 40% store credit, or shop the racks at 31 and 135 Wyndham St N.">
 <link rel="icon" href="data:,">
 <style>
-@font-face{font-family:"Libre Caslon Display";src:url("assets/fonts/libre-caslon-display-normal-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Fjalla One";src:url("assets/fonts/fjalla-one-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Work Sans";src:url("assets/fonts/work-sans-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Work Sans";src:url("assets/fonts/work-sans-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
 /* Look 1: Full frame. Source: Capricci Boutique, https://onepagelove.com/capricci-boutique
    Palette: ground #0E0F0F, panel #181A1B, bone #F6F1E6, muted #BDB5A5, butter #F2C230.
-   Type: Libre Caslon Display 400 caps, Work Sans 400/600. Square corners, no rules. */
+   Type: Fjalla One 400 caps, Work Sans 400/600. Square corners, no rules. */
 :root{
   --ink:#0E0F0F; --panel:#181A1B; --bone:#F6F1E6; --muted:#BDB5A5; --butter:#F2C230;
   --inktext:#141512; --mutdark:#5B564B; --white:#FFFFFF;
-  --serif:"Libre Caslon Display", Georgia, serif; --sans:"Work Sans", "Segoe UI", sans-serif;
+  --serif:"Fjalla One", Impact, sans-serif; --sans:"Work Sans", "Segoe UI", sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{background:#0E0F0F;-webkit-text-size-adjust:100%}
@@ -33,15 +33,12 @@ ul,ol{list-style:none}
 
 /* Hero */
 .hero{display:block;padding:0;background:var(--ink)}
-.hero-media{position:relative;height:calc(100svh - 104px);min-height:420px;max-height:860px;overflow:hidden;background:#23201C}
-.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 42%}
-.scrim{position:absolute;inset:0;background:linear-gradient(to bottom, rgba(10,10,10,.82) 0%, rgba(10,10,10,.5) 15%, rgba(10,10,10,0) 42%), linear-gradient(to top, rgba(10,10,10,.9) 0%, rgba(10,10,10,.58) 32%, rgba(10,10,10,0) 66%)}
-.top{position:absolute;top:0;left:0;right:0;padding:20px 20px 0;text-align:center;z-index:2}
+.top{padding:20px 20px 0;text-align:center}
 .brand{display:inline-block;font-family:var(--serif);font-size:clamp(20px,2vw,26px);letter-spacing:.3em;text-transform:uppercase;text-decoration:none;color:var(--bone);padding:6px 4px 6px 10px;min-height:48px;line-height:36px}
 .top .kick{margin-top:2px;font-size:16px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone);opacity:.86}
-.hero-copy{position:absolute;left:0;right:0;bottom:0;padding:0 20px 26px;text-align:center;z-index:2}
+.hero-copy{padding:clamp(40px,7vw,96px) 20px clamp(40px,6vw,80px);text-align:center}
 .hero-copy .kick{font-size:16px;letter-spacing:.18em;text-transform:uppercase;color:var(--butter);margin-bottom:10px}
-.hero-copy h1{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(31px,5vw,70px);line-height:1.02;letter-spacing:.02em;color:var(--bone);text-shadow:0 2px 22px rgba(0,0,0,.45)}
+.hero-copy h1{font-family:var(--serif);font-weight:400;text-transform:uppercase;font-size:clamp(31px,5vw,70px);line-height:1.02;letter-spacing:.02em;color:var(--bone)}
 .bar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;padding:24px 48px;background:var(--ink)}
 .rate{display:flex;align-items:baseline;gap:10px}
 .rate strong{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1;color:var(--butter)}
@@ -59,6 +56,7 @@ section{padding:clamp(56px,8vw,112px) 0}
 .kick{font-size:16px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
 .bone .kick{color:var(--mutdark)}
 .panel .kick,.hero .kick{color:var(--butter)}
+.hero-copy .kick{color:var(--butter)}
 h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,52px);line-height:1.06;letter-spacing:.005em;margin-top:12px;text-wrap:balance}
 .lede{margin-top:18px;font-size:19px;line-height:1.55;max-width:36em}
 .bone .lede{color:#3A372F}
@@ -100,28 +98,19 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
   .offers{grid-template-columns:1fr}
   footer.site .btn{width:100%}
 }
-@media (max-width:720px){
-  .hero-media{height:44svh;min-height:280px;max-height:380px}
-  .hero-copy{padding-bottom:20px}
-  .top{padding-top:14px}
-}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<section class="hero" aria-labelledby="h1">
-  <div class="hero-media">
-    <img src="assets/img/l1-interior-1600.webp" srcset="assets/img/l1-interior-480.webp 480w, assets/img/l1-interior-760.webp 760w, assets/img/l1-interior-1100.webp 1100w, assets/img/l1-interior-1600.webp 1600w" sizes="100vw" width="1600" height="1001" alt="Shop floor at The Patch with three dressed mannequins under white paper triangles, a rattan chair and racks of clothes." fetchpriority="high" decoding="async">
-    <div class="scrim" aria-hidden="true"></div>
-    <header class="top">
-      <a class="brand" href="#top">The Patch</a>
-      <p class="kick">Guelph, Ontario, since 1991</p>
-    </header>
-    <div class="hero-copy">
-      <p class="kick">Vintage buy, sell and trade</p>
-      <h1 id="h1">Sell your clothes.<br>Shop the racks.</h1>
-    </div>
+<section class="hero" id="top" aria-labelledby="h1">
+  <header class="top">
+    <a class="brand" href="#top">The Patch</a>
+    <p class="kick">Guelph, Ontario, since 1991</p>
+  </header>
+  <div class="hero-copy">
+    <p class="kick">Vintage buy, sell and trade</p>
+    <h1 id="h1">Sell your clothes.<br>Shop the racks.</h1>
   </div>
   <div class="bar">
     <p class="rate"><strong>4.5</strong><span>from 173 Google reviews</span></p>

@@ -91,3 +91,7 @@ The third export photo (work-basement.jpg) is cropped and left out: at page size
 
 - Every page at 1440 and 390: zero console errors, no sideways scroll, no text under 16px, no tap under 44px, no upscaled photo, phone first screen has the name, 5.0 from 23 Google reviews, the headline, one Call button with the number readable, and the hours line.
 - No emoji, no em dashes, no purple, no pill buttons, no fake numbers, no placeholder or system labels, no numbered nav, no 1px rules, no photo or rule slicing a headline, square buttons.
+
+## Review changes, 30 Dec 2026
+
+- Look 5: contact heading changed to "Call Kevyn, or send a text." so it is not the same sentence as the hero headline, 30 Dec 2026.

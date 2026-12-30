@@ -78,3 +78,10 @@ Kick line on every look: "Guelph, Ontario" or "Renovation and tile work". The he
 - No cream ground, no serif display, no hairlines or 1px rules (4px rules only), no pill buttons, no decorative band above the shop name. Name is the first text on the page.
 - Side gutters on every width. No dead column at 1440. Photos from the export only, never upscaled, each used once. No fact twice on one screen. No floating full stop in a monospaced face (no monospaced face is used).
 - Body 16px or more. Taps 44px or more. `prefers-reduced-motion` respected. No external requests.
+
+## Review fixes, 30 Dec 2026
+
+- Look 4: hero photo sb-bath removed (towel on the tub rim); type-led hero, headline larger. Contact heading changed to "Call Prince and Simmer." so it is not the same sentence as step 01.
+- Look 5: photo sb-shower removed (towels on the door bar, bottle on the vanity); reviews now run three across at 1440.
+- Look 2: contact heading changed to "Call Prince and Simmer." (step 01 keeps "Tell us what you want to change.").
+- Image files sb-bath-* and sb-shower-* deleted; no look uses them.

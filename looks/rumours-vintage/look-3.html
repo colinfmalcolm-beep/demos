@@ -14,7 +14,7 @@
 @font-face{font-family:"Karla";src:url("assets/fonts/karla-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 /* Look 3: Pattern sheet. Source: Pursuit Yourself, https://onepagelove.com/pursuit-yourself
    Palette: charcoal #232327, chalk #F3F1EB, poppy #E8452C, muted #A7A39A.
-   Type: Syne 700/800 display, Karla 400/700 text. Square corners, one 2px dashed box, no rules. */
+   Type: Syne 700/800 display, Karla 400/700 text. Square corners, one solid sheet block, no rules. */
 :root{
   --coal:#232327; --chalk:#F3F1EB; --poppy:#E8452C; --muted:#A7A39A; --ink:#1A1817; --dash:rgba(243,241,235,.5); --rule:rgba(243,241,235,.22);
   --display:"Syne", "Segoe UI", sans-serif; --sans:"Karla", "Segoe UI", sans-serif;
@@ -37,7 +37,7 @@ ul,ol{list-style:none}
 .loc{font-family:var(--sans);font-weight:700;font-size:16px;color:var(--muted);text-align:right}
 
 .hero{padding:clamp(6px,1.6vw,20px) 0 clamp(34px,5vw,64px)}
-.sheet{border:2px dashed var(--dash);padding:clamp(24px,5vw,64px) clamp(20px,4vw,56px);text-align:center}
+.sheet{background:var(--ink);padding:clamp(24px,5vw,64px) clamp(20px,4vw,56px);text-align:center}
 .kick{font-family:var(--sans);font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--poppy)}
 .sheet .kick{color:var(--chalk);opacity:.8}
 h1{font-family:var(--display);font-weight:800;font-size:clamp(38px,6vw,88px);line-height:1.02;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}

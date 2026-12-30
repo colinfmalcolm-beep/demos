@@ -86,3 +86,8 @@ Looks 1, 3 and 5 are type-led with no photo. The third export photo (work-island
 ## Checks
 
 - Every page at 1440 and 390: zero console errors, no sideways scroll, no text under 16px, no tap under 48px, no upscaled photo, phone first screen has the name, 5.0 from 24 Google reviews, the headline and exactly one Call button, hours line visible on the first screen at both widths.
+
+## Review changes, 30 Dec 2026
+
+- Look 1: display face changed from Newsreader to Red Hat Display 300 (non-serif on a near-white ground), 30 Dec 2026. Newsreader font file removed.
+- Look 2: kitchen photo dropped (paper-towel roll, bread, toaster, utensil crock on the counter); look is type led, hero centred on blue; jdr-kitchen files removed, 30 Dec 2026.

@@ -59,3 +59,9 @@ Fix pass, 30 Dec 2026, after Colin's live review (Look 1 untouched): Look 2 hero
 Second fix pass, 30 Dec 2026: Rubik Mono One full stops on Look 2 are pulled tight to the last word (span with negative left margin) in the h1, the reviews heading and the call-band heading.
 
 Style sheets and locked palettes: `looks/complete-elite/styles.md`. Checked at 1440 and 390: zero console errors, no sideways scroll, no text under 16px, no tap under 48px, no upscaled photo, phone first screen has the name, 4.9 from 76 Google reviews, the headline, one Call button with the number and the hours line.
+
+## Review changes, 30 Dec 2026
+
+- Look 2: headline changed to "Hardwood, tile and vinyl, laid by Jesse.", 30 Dec 2026 (the old headline was vague).
+- Look 3: hero copy centred, 30 Dec 2026 (empty right half at 1440).
+- Look 4: contact heading changed to "Call Jesse and get the room started.", 30 Dec 2026.

@@ -69,3 +69,9 @@ Second fix pass, 30 Dec 2026: in Rubik Mono One the full stop sits in its own fu
 - No high-contrast serif display anywhere. No serif display at all.
 - No terracotta + cream + serif trio, no purple/gradient, no dark + neon, no yellow/amber ground, no pill buttons, no bento, no 1px rules, no rounded corners, no icon rows, no star glyphs, no fake browser chrome, no logos, no headline sliced by a rule or photo.
 - Display faces not used on sets 11 to 13 or in the exports. Reference sites not used before.
+
+## Review changes, 30 Dec 2026
+
+- Look 2: headline changed to "Hardwood, tile and vinyl, laid by Jesse." (was "Old houses welcome."), 30 Dec 2026.
+- Look 3: hero copy centred under the photo, 30 Dec 2026 (the right half was empty at 1440).
+- Look 4: contact heading changed to "Call Jesse and get the room started.", 30 Dec 2026.

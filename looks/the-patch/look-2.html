@@ -74,8 +74,7 @@ h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size
 .offer b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(76px,10vw,132px);line-height:.85;color:var(--sun)}
 .offer span{display:block;font-family:var(--display);font-size:34px;letter-spacing:.04em;text-transform:uppercase;line-height:1}
 .offer small{display:block;font-family:var(--sans);font-size:16px;margin-top:8px;color:var(--ink)}
-.sellgrid{display:grid;grid-template-columns:minmax(0,520px) 1fr;gap:clamp(24px,4vw,56px);align-items:center;margin-top:40px}
-.sellgrid img{width:100%;max-width:520px;border-radius:0}
+.sellgrid{max-width:46em;margin-top:40px}
 .sellgrid h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(36px,4vw,54px);line-height:.95;color:var(--cobalt)}
 .sellgrid p{margin-top:14px;font-size:18px;line-height:1.55;color:var(--cobalt)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:32px}
@@ -106,8 +105,6 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
 
 @media (max-width:860px){
   .offers,.steps,.shops,.quotes{grid-template-columns:1fr}
-  .sellgrid{grid-template-columns:1fr}
-  .sellgrid img{max-width:100%}
   .btn{width:100%}
   .callband .btn{width:100%}
   .sh.sq1,.sh.tri1,.sh.dot1,.sh.dot2,.sh.tri2{display:none}
@@ -160,7 +157,6 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:va
       <div class="offer"><b>40%</b><span>store credit</span><small>Paid on the spot, based on our pricing.</small></div>
     </div>
     <div class="sellgrid">
-      <img src="assets/img/l2-tee-1100.webp" srcset="assets/img/l2-tee-480.webp 480w, assets/img/l2-tee-760.webp 760w, assets/img/l2-tee-1100.webp 1100w" sizes="(max-width: 860px) 100vw, 520px" width="1100" height="1100" decoding="async" alt="White graphic tee and green shorts styled on a mannequin beside a macrame wall hanging and house plants.">
       <div>
         <h3>What we take</h3>
         <p>Contemporary and vintage clothing, chosen for quality, style and longevity. Check @thepatchguelph before you come in for what we are taking now.</p>

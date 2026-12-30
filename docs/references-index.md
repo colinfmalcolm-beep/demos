@@ -9,6 +9,22 @@ Related docs:
 - `docs/look-brief.md`: the brief every look follows, including the source rule and the required reading.
 - `docs/references/*.jpg`: gallery screenshots for sets 4 to 15.
 
+## Fix round, 30 Dec 2026 (sets 6, 8, 9, 10, 11, 12, 13, 14, 15, 16)
+
+After a store-wide browser audit at 1440 and 390, these looks were changed (details in each `looks/<slug>/styles.md` and `references/<slug>.md`):
+
+- sunrise-brothers: L4 photo dropped (towel on the tub rim), type led; L5 photo dropped (towels on the door bar, bottle on the vanity); L2 contact heading now "Call Prince and Simmer.".
+- wallfx: L3 kitchen photo dropped (kettle, paper-towel roll, phone, bananas), steps in one column; L5 contact heading now "Book a visit with Jeff.".
+- waterloo-garage-floors: L2 garage photo dropped (towel, hose, bicycles, bins), hero centred and Call button solid; L4 headline now "Garage floors, done in flake."; L5 headline now "Garage floors that still look new." and "See the work" solid.
+- jdr-home-finishes: L1 display face Newsreader replaced by Red Hat Display 300; L2 kitchen photo dropped (paper-towel roll, bread, toaster, utensil crock), centred type-led hero.
+- kam-drywall: L5 contact heading now "Call Kevyn, or send a text.".
+- complete-elite: L2 headline now "Hardwood, tile and vinyl, laid by Jesse."; L3 hero copy centred under the photo (no empty right half); L4 contact heading now "Call Jesse and get the room started.".
+- the-patch: L1 photo dropped (rattan chair with lightbox cut by the edge), display face Libre Caslon Display replaced by Fjalla One; L2 photo dropped (black shoulder bag); L3 display face Bodoni Moda replaced by Saira Condensed and the photo split rebalanced (no blank column); L4 photo dropped (tan handbag); L5 the offer and addresses now appear once on the first screen.
+- rumours-vintage: L1 shopfront photo dropped, Newsreader replaced by Raleway, sticky rail removed (rating, hours and address sit in the body once); L2 and L4 rack photo dropped (side table, cut jacket), L2 "Get directions" solid; L3 hero sheet is a solid ink block; L4 "R" monogram is a solid block; L5 "Find us" solid and its shopfront photo dropped.
+- mikes-renovation: L1 display face Bodoni Moda replaced by Red Hat Display 700; L5 Bevan replaced by Changa One; L2 wordmark is a solid block.
+- dj-hardwood: L2 Prata replaced by Raleway; L4 second headline line moved from Libre Caslon Text to Figtree 600.
+- New display faces now in use in the store: Fjalla One, Saira Condensed, Raleway, Red Hat Display, Changa One.
+
 ## Businesses
 
 Each file holds one block per look. MotionSites looks name the design file; gallery looks name the live reference and URL; shipped sites name the site the export docs record.

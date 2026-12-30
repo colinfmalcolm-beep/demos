@@ -31,10 +31,10 @@ ul,ol{list-style:none}
 .narrow{width:min(700px,100% - 40px);margin-inline:auto;text-align:center}
 .mid{width:min(860px,100% - 40px);margin-inline:auto;text-align:center}
 
-.hero{background:var(--pine);display:grid;grid-template-columns:minmax(0,1fr) min(42vw,620px)}
-.lead{display:flex;align-items:center;justify-content:center;padding:clamp(24px,4vw,56px) clamp(20px,4vw,56px) clamp(28px,5vw,64px) max(20px,calc((100vw - 1180px)/2));background:var(--pine)}
+.hero{background:var(--pine);display:block}
+.lead{display:flex;align-items:center;justify-content:center;padding:clamp(24px,4vw,56px) clamp(20px,4vw,56px) clamp(28px,5vw,64px);background:var(--pine)}
 .in{max-width:560px;text-align:center}
-.mono{width:58px;height:58px;margin:0 auto;border:2px solid var(--apricot);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:28px;line-height:1;color:var(--apricot);background:transparent}
+.mono{width:58px;height:58px;margin:0 auto;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:28px;line-height:1;color:var(--pine);background:var(--apricot)}
 .word{margin-top:16px;font-weight:600;font-size:16px;letter-spacing:.34em;text-transform:uppercase;padding-left:.34em}
 .place{margin-top:4px;font-weight:600;font-size:16px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);padding-left:.24em}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.4vw,62px);line-height:1.1;margin-top:clamp(18px,2.6vw,34px);text-wrap:balance}
@@ -45,13 +45,9 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.4vw,62px);lin
 .hours{margin-top:8px;font-size:17px;color:var(--muted)}
 .hours b{font-weight:600;color:var(--light)}
 .act{margin-top:20px}
-.ph{align-self:start;background:var(--pine2)}
-.ph img{width:100%;height:auto}
 
 @media (max-width:899px){
-  .hero{grid-template-columns:1fr}
   .lead{padding:20px 20px 24px}
-  .ph{width:100%;max-width:620px;margin-inline:auto}
 }
 
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;background:var(--apricot);color:var(--pine);font-family:var(--sans);font-weight:600;font-size:17px;text-decoration:none;border-radius:0;white-space:nowrap;text-align:center}
@@ -102,9 +98,6 @@ footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;font-wei
       <p class="hours"><b>Tue-Sat 11 a.m. to 6 p.m.</b>, Sun 12 to 4 p.m. Closed Mondays.</p>
       <p class="act"><a class="btn" href="tel:+15198373004">Call (519) 837-3004</a></p>
     </div>
-  </div>
-  <div class="ph">
-    <img src="assets/img/rv-rack-620.webp" srcset="assets/img/rv-rack-440.webp 440w, assets/img/rv-rack-620.webp 620w" sizes="(max-width: 899px) min(100vw, 620px), min(42vw, 620px)" width="620" height="834" alt="Inside Rumours Vintage: a red dress on a mannequin beside a houndstooth dress, a black jacket and a rail of trousers on a parquet floor." decoding="async">
   </div>
 </header>
 

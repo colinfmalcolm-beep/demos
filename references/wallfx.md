@@ -50,3 +50,8 @@ Screenshots: `docs/references/wf-screenstudio-onepagelove.jpg`, `wf-everline-stu
 Headlines: 1 "Same cabinets. New kitchen." 2 "We spray the cabinets you already have." 3 "The layout stays. The colour changes." 4 "From your kitchen, to the workshop, and back." 5 "Doors off. Sprayed. Back on."
 
 Style sheets and locked palettes: `looks/wallfx/styles.md`. Checked live at 1440 and 390: zero console errors, no sideways scroll, no text under 16px, no tap under 48px, no upscaled photo, phone first screen has the name, 4.8 from 36 Google reviews, the headline, one Call button with the number and the hours line.
+
+## Review fixes, 30 Dec 2026
+
+- Look 3: kitchen photo removed (kettle, paper-towel roll, phone, box on the counter); type-led steps in one column. Contact heading now "Book a visit with Jeff."
+- Look 5: contact heading now "Book a visit with Jeff." (step 01 keeps "Call Jeff").

@@ -80,3 +80,11 @@ Only two owner photos exist in the repo (from the listing, inside the existing e
 
 - More daylight photos of the shop: rack close-ups, the jewellery case, the card stand, the sign straight on. With only two photos, Look 2 and Look 4 share the rack photo and Look 1 and Look 5 share the storefront.
 - Confirm the hours and phone are still right, and whether consignment details (what is taken, split) should be added. None are invented here.
+
+## Changes, 30 Dec 2026 (review fixes)
+
+- Look 1: display face now Raleway (italic 500, 700); sticky rail removed, one-column layout, facts (rating, hours, address, Call) in the top block once; photo rv-front removed (seat and table in the window, cut at the edge), type led.
+- Look 2: photo rv-rack removed (side table, cut jacket), type led, two columns; "Get directions" solid ink button.
+- Look 3: hero sheet solid ink block, no dashed outline.
+- Look 4: "R" monogram solid apricot block; photo rv-rack removed, one centred column.
+- Look 5: "Find us" solid butter button; photo rv-front removed from the board (same fault as look 1).

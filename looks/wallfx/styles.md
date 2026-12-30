@@ -59,3 +59,9 @@ Not used: kitchen-green.jpg. The first pass used it as a band on Look 2, but the
 - Photos are never upscaled: srcset widths and sizes match the rendered width.
 - Body 17px. No text under 16px. Taps 48px or more.
 - Display faces new to the repo: Bebas Neue, Passion One, Familjen Grotesk, Space Mono, Titan One. Export faces (Montserrat, Host Grotesk) are not used. Body faces Public Sans, Archivo, Onest, IBM Plex Sans are reused from earlier in-repo sets, not from the export.
+
+## Review fixes, 30 Dec 2026
+
+- Look 3: kitchen photo wf-hero removed (kettle, paper-towel roll, phone, box on the counter); steps now one column (max-width 820px). Contact heading changed to "Book a visit with Jeff." so it is not step 01's "Call Jeff".
+- Look 5: contact heading changed to "Book a visit with Jeff." (step 01 keeps "Call Jeff").
+- Image files wf-hero-* deleted; no look uses them.

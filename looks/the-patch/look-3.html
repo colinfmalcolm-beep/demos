@@ -8,15 +8,16 @@
 <meta name="description" content="The Patch is a vintage buy, sell and trade boutique in downtown Guelph since 1991. Sell your clothes for 30% cash or 40% store credit, or shop the racks at 31 and 135 Wyndham St N.">
 <link rel="icon" href="data:,">
 <style>
-@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-normal-400900.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Saira Condensed";src:url("assets/fonts/saira-condensed-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Saira Condensed";src:url("assets/fonts/saira-condensed-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:"Figtree";src:url("assets/fonts/figtree-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Figtree";src:url("assets/fonts/figtree-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
 /* Look 3: Shop sign. Source: The Curious Fox, https://onepagelove.com/the-curious-fox
    Palette: chalk #F1F2ED, bottle green #10382B, muted #4A6357, signal red #D8331F, paper #FFF9F0.
-   Type: Bodoni Moda 500/700, Figtree 400/600. Square corners, no rules. */
+   Type: Saira Condensed 600/700, Figtree 400/600. Square corners, no rules. */
 :root{
   --chalk:#F1F2ED; --green:#10382B; --muted:#4A6357; --red:#D8331F; --paper:#FFF9F0;
-  --serif:"Bodoni Moda", Georgia, serif; --sans:"Figtree", "Segoe UI", sans-serif;
+  --serif:"Saira Condensed", Impact, sans-serif; --sans:"Figtree", "Segoe UI", sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{background:#F1F2ED;-webkit-text-size-adjust:100%}
@@ -59,7 +60,7 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,4.6vw,60px);lin
 .offer span{display:block;margin-top:6px;font-size:16px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
 .band{background:var(--paper)}
 .bandgrid{display:grid;grid-template-columns:minmax(0,480px) 1fr;gap:clamp(26px,5vw,72px);align-items:center}
-.bandgrid img{width:100%;max-width:480px;border-radius:0;margin-inline:auto}
+.bandgrid img{width:100%;max-width:480px;aspect-ratio:1/1;height:auto;object-fit:cover;object-position:50% 42%;border-radius:0;margin-inline:auto}
 .bandgrid h2{font-size:clamp(32px,4vw,52px)}
 .bandgrid p{margin-top:14px;font-size:18px;line-height:1.6;color:#2F463C}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:36px}
@@ -89,7 +90,7 @@ footer.site .btn{background:var(--chalk);color:var(--green)}
 
 @media (max-width:860px){
   .bandgrid,.steps,.quotes,.shops{grid-template-columns:1fr}
-  .bandgrid img{max-width:100%}
+  .bandgrid img{max-width:100%;aspect-ratio:4/5}
   .hero .btn{width:100%;max-width:360px}
   footer.site .btn{width:100%;max-width:360px}
   .quote p{font-size:22px}

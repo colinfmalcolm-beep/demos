@@ -56,3 +56,11 @@ Files: `looks/the-patch/look-1.html` to `look-5.html`. Style sheets: `looks/the-
 - Body 16px or more, taps 48px or more, square buttons, no pills, no hairlines, no bento, no purple, no banned fonts, no em dash, no emoji, ASCII only, no analytics.
 - First screen at 390 and 1440 holds the name, rating (4.5 from 173 Google reviews), hours and the Call (226) 780-1488 tel button.
 - Facts from the Google listing, checked 29 Dec 2026. Reviews quoted: Prathana and Yaren.
+
+## Changes, 30 Dec 2026 (review fixes)
+
+- Look 1: display face now Fjalla One 400 caps; hero photo l1-interior removed (chair and lightbox cut by the edge), type led.
+- Look 2: photo l2-tee removed (shoulder bag in frame), type led.
+- Look 3: display face now Saira Condensed 600/700; band photo is a 1:1 cover crop at 480 wide with the text centred beside it (no blank column).
+- Look 4: photo l4-mannequins removed (handbag in frame), type led; hero copy spans 9 columns.
+- Look 5: hero lede shortened to "Bring your clothes to The Patch, then shop the racks."; the strip carries the two addresses and the offer once; mast line "Guelph, Ontario".

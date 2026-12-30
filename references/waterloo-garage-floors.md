@@ -80,3 +80,9 @@ Photos, from the owner's four Google photos in the export: wgf-garage (hero-gara
 
 - Only four owner photos exist (one daylight floor photo and three before/after pairs); the porch pair is not used. More daylight photos (walls, porch finish, stairs close-up, Tariq on site) would let each look have its own hero.
 - Confirm the phone, hours and address are still right. No price or warranty is written in the export, so none is shown; send the wording if it should appear.
+
+## Review fixes, 30 Dec 2026
+
+- Look 2: garage photo removed (towel, hose, bicycles, bins, boxes); type-led centred hero; Call button solid yellow.
+- Look 4: headline now "Garage floors, done in flake." (was "Before, then after.").
+- Look 5: headline now "Garage floors that still look new." (was "Still going strong four years on."); "See the work" button solid.

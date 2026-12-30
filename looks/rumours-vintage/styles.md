@@ -96,3 +96,12 @@ Not used: Meshugge (purple gradient blobs), 70 Years of Wrangler (purple gradien
 - The listing hours are as recorded in the existing export. No holiday hours are shown.
 - First-screen check: done on 30 Dec 2026 at 390 and 1440, all five kept (see report).
 - Fix pass after Colin's live review, 30 Dec 2026: Look 3 phone mast stacks with each line on one line and the goods rules are gone; Look 4 recoloured to pine and apricot with a split hero photo and goods descriptions; Look 5 blue block changed to clearly blue and the hero heading fills the band; Look 2 white Call button and tighter square cards; Look 2 and Look 5 photos serve the largest real file (620 and 1100). Look 1 not touched.
+
+## Changes, 30 Dec 2026 (review fixes)
+
+- Look 1: display face Newsreader replaced with Raleway (italic 500, 700; not a serif); the sticky left rail is removed and the layout is one column; rating, hours, address and Call sit in the top block once; the review score line, the visit-section hours list and the footer hours were removed; shopfront photo rv-front removed, type led.
+- Look 2: photo rv-rack removed, type led; the two cards sit in two columns; "Get directions" is now a solid ink button.
+- Look 3: the hero sheet is a solid ink block (no 2px dashed outline box).
+- Look 4: the "R" monogram is a solid apricot block (no 2px outline); photo rv-rack removed, hero is one centred column, type led.
+- Look 5: "Find us" is a solid butter button (no 2px outline); the shopfront photo rv-front in the board was removed (same photo and fault as look 1), so the board holds the three text cards.
+- Deleted: rv-front-*, rv-rack-* images; newsreader-* fonts. Added: raleway-500 normal and italic, raleway-700.

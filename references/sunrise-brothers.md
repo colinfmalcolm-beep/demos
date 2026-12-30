@@ -42,3 +42,9 @@ Rebuilt from zero in `looks/sunrise-brothers/`, 30 Dec 2026; fix pass after Coli
 - Reference URL: https://onepagelove.com/rosebud-american-kitchen-bar. Screenshot: `docs/references/sb-rosebud-american-kitchen-bar-onepagelove.jpg`.
 - What made it good: a near-black ground, warm cream text and one warm amber accent kept for the action.
 - How it is used: charcoal #17191C ground, Sora 800 and Archivo. Left-aligned sentence-case hero (headline "Straight from the jobs.", the lead "These are our own photos, taken on the jobs. Finished bathrooms, floors and tile work.") with the contact block right (amber Call button, hours, email); then the marble-look walk-in shower photo beside the three reviews; services in a 3 x 2 grid ruled at the foot; steps as numbered rows; contact section (address, links, hours); charcoal footer. No centred caps, no amber band. (First pass was a centred caps poster with an amber call band, which repeated Look 1; rebuilt on Colin's live review, 30 Dec 2026.)
+
+## Review fixes, 30 Dec 2026
+
+- Look 4: hero photo removed (towel on the tub rim); type-led. Contact heading now "Call Prince and Simmer."
+- Look 5: photo removed (towels on the door bar, bottle on the vanity); type-led, reviews three across. 
+- Look 2: contact heading now "Call Prince and Simmer." (step 01 keeps "Tell us what you want to change.").

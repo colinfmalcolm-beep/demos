@@ -47,3 +47,8 @@ Looks 1, 3 and 5 are type-led with no photo. The third export photo (work-island
 Headlines: 1 "Cabinets, sprayed a new colour." 2 "Kitchens first." 3 "Pick the colour. Josh paints it." 4 "Josh comes to your home." 5 "New cabinets, without new cabinets."
 
 Style sheets and locked palettes: `looks/jdr-home-finishes/styles.md`. Source comment at the top of each look file. Checked at 1440 and 390: zero console errors, no sideways scroll, no text under 16px, no tap under 48px, no upscaled photo, phone first screen has the name, 5.0 from 24 Google reviews, the headline and one Call button, and the hours line is visible on the first screen.
+
+## Review changes, 30 Dec 2026
+
+- Look 1: display face changed from Newsreader to Red Hat Display 300, 30 Dec 2026 (non-serif on a near-white ground).
+- Look 2: kitchen photo dropped on review, 30 Dec 2026 (objects on the counter); hero is type led and centred on the blue ground.
