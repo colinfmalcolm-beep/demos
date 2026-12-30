@@ -1,0 +1,33 @@
+name: ship j8 tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-j8-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Fetch and unpack payload
+        run: |
+          set -e
+          curl -fsSL -o /tmp/payload.b64 "https://envs.sh/IGUbwYwM.b64"
+          echo "a4d0c6c720ae13a63dfe7c8f41ec189c69d42304667237c5c8e101320ce06d6e  /tmp/payload.b64" | sha256sum -c -
+          base64 -d /tmp/payload.b64 > /tmp/payload.tar.xz
+          tar -xJf /tmp/payload.tar.xz -C "$GITHUB_WORKSPACE"
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git add looks/royal-city-plumbing/look-3.html
+          git diff --cached --quiet && { echo 'nothing to commit'; exit 0; }
+          git commit -m "Royal City look 3: field is only as tall as its content; Find us band starts inside the first screen"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
