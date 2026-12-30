@@ -1,8 +1,21 @@
 # Overnight call list, 2026-12-30
 
+## Morning index
+
+| Lead | Five looks | My pick |
+|---|---|---|
+| AM Building Solutions (set 1) | [look 1](https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-1.html) [look 2](https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-2.html) [look 3](https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-3.html) [look 4](https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-4.html) [look 5](https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-5.html) | [look 2](https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-2.html) |
+| J&J Painting (set 2) | [look 1](https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-1.html) [look 2](https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-2.html) [look 3](https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-3.html) [look 4](https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-4.html) [look 5](https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-5.html) | [look 2](https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-2.html) |
+| Royal City Plumbing and Gas Works (set 3) | [look 1](https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-1.html) [look 2](https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-2.html) [look 3](https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-3.html) [look 4](https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-4.html) [look 5](https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-5.html) | [look 2](https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-2.html) |
+| White Wall Renovation Group (set 5) | [look 1](https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-1.html) [look 2](https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-2.html) [look 3](https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-3.html) [look 4](https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-4.html) [look 5](https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-5.html) | [look 3](https://colinfmalcolm-beep.github.io/demos/looks/white-wall-renovation/look-3.html) |
+| Tortuga Landscaping (set 4) | [look 1](https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-1.html) [look 2](https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-2.html) [look 3](https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-3.html) [look 4](https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-4.html) [look 5](https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-5.html) | [look 4](https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-4.html) |
+| York Custom Renovators (set 6) | [look 1](https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-1.html) [look 2](https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-2.html) [look 3](https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-3.html) [look 4](https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-4.html) [look 5](https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-5.html) | [look 4](https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-4.html) |
+
+Note: White Wall is lead 4 on the prospect list and set 5 in the build order; Tortuga is lead 5 and set 4. Rows above are in set order.
+
 Six new prospects for Colin: trades in Guelph, Kitchener, Waterloo or Cambridge, 4.5 stars or more and 15 or more Google reviews, no website or a site that is clearly dead or outdated, and no business already in the repo. Every phone number was found on the Google Maps listing by searching the exact number (signed out, desktop Chrome, 30 Dec 2026). Hours, rating, review count and photo count were read from the same listing on that date. No business here was contacted.
 
-**Status: sets 1 (AM Building Solutions), 2 (J&J Painting), 3 (Royal City Plumbing and Gas Works), 4 (Tortuga Landscaping) and 5 (White Wall Renovation Group) are built, live and verified. Set 6 is not built yet. Nothing here was exported and no critics were run.**
+**Status: all six sets are built, live and verified (sets 1 to 6). Nothing here was exported and no critics were run.**
 
 Notes on the rules used: the map was searched for the trade words in each city (general contractor, drywall, painting, plumbing, roofing, landscaping, renovation, tile). Businesses with a live modern site were dropped. Of the businesses with no site, two passed every filter: AM Building Solutions and Jcc Plumbing (4.9, 38 reviews, Guelph), which has no listing photos at all, so it is held as a spare. The rest below have a site that is dead or clearly outdated, checked in a browser on 30 Dec 2026.
 
@@ -167,8 +180,25 @@ Live check (signed out, at 1440x900 and 390x664): name, phone, rating and a tap-
 - **Address:** 78 Lancaster St W, Kitchener, ON N2H 4T6
 - **Rating:** 5.0 from 19 Google reviews
 - **Hours:** Monday to Friday 7 a.m. to 6 p.m.; Saturday and Sunday closed. Holiday note on the listing for New Year's Eve and New Year's Day.
-- **Photos on the listing:** 18
+- **Photos on the listing:** 18 (the listing header says 23 photos in the lead pull)
 - **Website status:** Dead. The domain yorkcustom.ca does not resolve (the listing still links to it).
 - **Why he fits:** 5.0 from 19 reviews, 18 photos of finished kitchens, bathrooms and fireplaces, and a listing whose website link goes nowhere.
 - **Slug:** `york-custom`
-- **Set status:** not built yet.
+- **Photos used:** of the 23 photos pulled, 10 are small (640px wide or narrower) or soft, and several are near-duplicates (the grey bathroom and the fireplace room recur). Five sharp, different photos are used, one per look: p03 (kitchen with white cabinets and a stainless hood) in look 1; p17 (bathroom with tub, shower curtain and window) in look 2; p12 (kitchen mid-renovation, tools on the counter) in look 3; p05 (bathroom with glass shower and white vanity) in look 4; p01 (unfinished basement with open joists) in look 5. Each used once, none upscaled. p12 and p03 show the same kitchen, one mid-job and one finished, so both are kept as two different photos (the review says the crew finished a whole house in 8 weeks).
+- **Review quoted on every look:** Greg Adriaanse, Google review (first part, cut with three dots).
+- **Services on the looks (from the review topics and photos):** kitchen renovations, bathroom renovations, basement finishing, fireplaces and built-ins, clear estimates.
+- **Set built:** 2 Jan 2027, last set. Every look copies a new gallery reference from onepagelove.com; no MotionSites shape and no shape from sets 1 to 5 is reused (see `docs/references-index.md`): look 1 = Equal Parts, look 2 = WT Cabinet Fittings, look 3 = Wood Shed Production, look 4 = Home Societe, look 5 = Mood Furniture. Fonts: Bodoni Moda + Figtree + IBM Plex Mono (1), Archivo + IBM Plex Mono (2), Bodoni Moda + Figtree + IBM Plex Mono (3), Bricolage Grotesque + Archivo + IBM Plex Mono (4), Archivo + IBM Plex Mono (5). Square buttons, no pills, no banned font, no purple.
+
+| Look | Gallery reference it copies | Link | Live check at 1440 and 390 |
+|---|---|---|---|
+| look 1 | Equal Parts (onepagelove.com/equal-parts): black page, centred mark, serif headline with two amber words, two square buttons, kitchen photo fading into the dark | https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-1.html | pass |
+| look 2 | WT Cabinet Fittings (onepagelove.com/wt-cabinet-fittings): beige page, thin brown rules drawn as boxes, boxed headline top-left, bathroom photo boxed on the right | https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-2.html | pass |
+| look 3 | Wood Shed Production (onepagelove.com/wood-shed-production): full-bleed photo of a kitchen mid-renovation, darkened, a centred dark plate with an ornament and spaced serif caps | https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-3.html | pass |
+| look 4 | Home Societe (onepagelove.com/home-societe): tall bathroom photo on the left, white panel on the right with a tiny label and a giant YORK word | https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-4.html | pass |
+| look 5 | Mood Furniture (onepagelove.com/mood-furniture): dark page, one wide photo band of an unfinished basement, the word "renovations." in amber over it | https://colinfmalcolm-beep.github.io/demos/looks/york-custom/look-5.html | pass |
+
+Early check (first screens only, 390 and 1440, screenshots viewed, judged as art director and as shop owner): all five passed. Fixes made before the full build: in look 2 the photo caption first said "Stone fireplace" over a bathroom photo, so it now says "Bathroom" (and the photo alt texts were corrected after checking the real photos); in look 3 the thin white headline washed out over the bright kitchen photo, so the photo was darkened and then a dark plate was put behind the text. No look was cut.
+
+Live check (signed out, at 1440x900 and 390x664): name, phone, rating and a tap-to-call button sit in the first screen on all five; no text under 16px; every link and button at least 48px; no sideways scroll; no console errors; every image and font loads; no image shown wider than its file; ASCII only; no em dash or emoji. The live pages match the local files exactly.
+
+**My pick for York Custom Renovators: look 4.** The giant YORK word beside his glass shower photo is clean, bold and unlike anything in the other sets. Scott would send that link to a friend.
