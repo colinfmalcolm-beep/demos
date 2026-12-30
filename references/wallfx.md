@@ -57,3 +57,5 @@ Style sheets and locked palettes: `looks/wallfx/styles.md`. Checked live at 1440
 - Look 5: contact heading now "Book a visit with Jeff." (step 01 keeps "Call Jeff").
 
 - Change 30 Dec 2026 (second pass): Look 3 kitchen photo crop retried at 30 percent from the counter edge (wf-try): the kettle, paper-towel roll and phone remain in frame, so the look stays type led.
+
+- Change 30 Dec 2026 (one-edge crop pass): no unused export photo left. Look 3 photo is back as a band cut off the bottom of hero-kitchen (full width 1655 x 658, keeps the top 36.5 percent: white spray-painted cabinets, gold handles, stainless hood; the counter clutter is out). Shown as a wrap-width band under the hero (wf-band-{1100,760,480}.webp).

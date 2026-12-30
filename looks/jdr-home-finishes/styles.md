@@ -93,3 +93,5 @@ Looks 1, 3 and 5 are type-led with no photo. The third export photo (work-island
 - Look 2: kitchen photo dropped (paper-towel roll, bread, toaster, utensil crock on the counter); look is type led, hero centred on blue; jdr-kitchen files removed, 30 Dec 2026.
 
 - Change 30 Dec 2026 (second pass): Look 2 kitchen photo crop retried at 30 percent from the counter edge (jdr-try): the toaster, bread, utensil crock and paper-towel roll remain in frame, so the look stays type led.
+
+- Change 30 Dec 2026 (one-edge crop pass): Look 2 photo is back from the unused export photo work-island.jpg, cut as a band off the top (top 150px removed: counter edge and appliance sliver out; 1000 x 1033 kept: blue island, black handles, tile floor). Shown as a 760-wide band under the hero (jdr-island-{760,480}.webp).

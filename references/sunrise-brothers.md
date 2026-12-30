@@ -50,3 +50,5 @@ Rebuilt from zero in `looks/sunrise-brothers/`, 30 Dec 2026; fix pass after Coli
 - Look 2: contact heading now "Call Prince and Simmer." (step 01 keeps "Tell us what you want to change.").
 
 - Changes 30 Dec 2026 (second pass): Look 5 lead no longer claims photos on the page (now "Prince and Simmer take on bathrooms, floors and tile work."). Look 4 photo crop retried at 30 percent from the towel edge (sb-try): the towel is still on the tub rim, so the look stays type led.
+
+- Attempt 30 Dec 2026 (one-edge crop pass): no clean unused export photo (work-room has a TV, process-bath is a half-finished room). A one-edge band crop of hero-bath cannot remove both the towel on the tub rim and the soap shelf without losing the tub, so Look 4 stays type led.

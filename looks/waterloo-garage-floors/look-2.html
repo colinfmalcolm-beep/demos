@@ -45,6 +45,8 @@ h1{font-family:var(--disp);font-weight:600;font-size:clamp(38px,5.6vw,84px);line
 
 
 section{padding:clamp(48px,7vw,96px) 0}
+.floor{padding:clamp(24px,3vw,36px) 0 0!important}
+.floor img{width:100%;max-width:1100px}
 .kick{font-family:var(--sans);font-weight:600;font-size:16px;letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);padding-left:.16em}
 h2{font-family:var(--disp);font-weight:600;font-size:clamp(34px,4.6vw,66px);line-height:1;text-transform:uppercase;margin-top:10px;text-wrap:balance}
 .lede{margin-top:16px;font-size:19px;line-height:1.55;color:var(--muted);max-width:36em}
@@ -114,7 +116,11 @@ footer.site a:hover{color:var(--yellow)}
 </header>
 
 <main id="main">
-
+<section class="floor" aria-label="Finished grey flake garage floor">
+  <div class="wrap">
+    <img src="assets/img/wgf-floor-1100.webp" srcset="assets/img/wgf-floor-480.webp 480w, assets/img/wgf-floor-760.webp 760w, assets/img/wgf-floor-1100.webp 1100w" sizes="(max-width: 520px) calc(100vw - 32px), 1100px" width="1100" height="293" alt="A finished grey flake garage floor." decoding="async">
+  </div>
+</section>
 <section aria-labelledby="finish-title">
   <div class="wrap">
     <p class="kick">The finish</p>
