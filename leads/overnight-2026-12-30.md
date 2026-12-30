@@ -2,9 +2,11 @@
 
 Six new prospects for Colin: trades in Guelph, Kitchener, Waterloo or Cambridge, 4.5 stars or more and 15 or more Google reviews, no website or a site that is clearly dead or outdated, and no business already in the repo. Every phone number below was found on the Google Maps listing by searching the exact number (signed out, desktop Chrome, 30 Dec 2026). Hours, rating, review count and photo count were read from the same listing on that date. No business here was contacted.
 
-**Status: set 1 (AM Building Solutions) is built, live and verified. Sets 2 to 6 are not built yet; the overnight turn ran out of time after set 1. Nothing here was exported and no critics were run.**
+**Status: sets 1 (AM Building Solutions), 2 (J&J Painting) and 3 (Royal City Plumbing and Gas Works) are built, live and verified. Set 4 to 6 are not built yet. Nothing here was exported and no critics were run.**
 
-Notes on the rules used: the map was searched for the trade words in each city (general contractor, drywall, painting, plumbing, roofing, landscaping, renovation, tile). Businesses with a live modern site were dropped. Of the businesses with no site, two passed every filter: AM Building Solutions (this set) and Jcc Plumbing (4.9, 38 reviews, Guelph), which has no listing photos at all, so it is held as a spare. The rest below have a site that is dead or clearly outdated, checked in a browser on 30 Dec 2026.
+Notes on the rules used: the map was searched for the trade words in each city (general contractor, drywall, painting, plumbing, roofing, landscaping, renovation, tile). Businesses with a live modern site were dropped. Of the businesses with no site, two passed every filter: AM Building Solutions and Jcc Plumbing (4.9, 38 reviews, Guelph), which has no listing photos at all, so it is held as a spare. The rest below have a site that is dead or clearly outdated, checked in a browser on 30 Dec 2026.
+
+How each set was built: the builder read skills/motionsites references/craft.md and references/review.md and ran the review blocking list (no console errors, no failed requests, no horizontal overflow at 390, text readable, fonts loaded, layout not broken, no filler copy) before finishing each look.
 
 ---
 
@@ -20,23 +22,18 @@ Notes on the rules used: the map was searched for the trade words in each city (
 - **Website status:** None. The listing shows "Add website".
 - **Why he fits:** A 4.9-rated builder with finished black-and-white kitchens, marble bathrooms and a wall of oak wardrobes already on his listing, and no website at all. The work sells itself; he has nowhere to send a caller.
 - **Slug:** `am-building`
-- **Photos used (listing photo number, used once each, none upscaled):** p12 (white kitchen with marble backsplash) in look 1; p10 (black kitchen with marble waterfall island) in look 2; p08 (black kitchen) and p14 (white bathroom, freestanding tub and glass shower) in look 3; p06 (oak wardrobes), p17 (fireplace wall) and p05 (dining room, herringbone floor) in look 4; p11 (shop front) in look 5.
+- **Photos used (listing photo number, used once each, none upscaled):** p12 (white kitchen) in look 1; p10 (black kitchen with marble waterfall island) in look 2; p08 and p14 (white bathroom) in look 3; p06 (oak wardrobes), p17 (fireplace wall) and p05 (dining room) in look 4; p11 (shop front) in look 5.
 - **Review quoted on every look:** Scott Hogewoning, Google review (first part of the review, cut with three dots).
-- **Set built:** 30 Dec 2026. Fonts: Hanken Grotesk and IBM Plex Mono (look 1), Bricolage Grotesque and Work Sans (look 2), Archivo Black, Karla and IBM Plex Mono (look 3), Big Shoulders Display and Work Sans (look 4), Anton and Hanken Grotesk (look 5). No banned font, no purple, no cream with serif and terracotta, square buttons only.
 
 | Look | MotionSites design it copies | Link | Live check at 1440 and 390 |
 |---|---|---|---|
-| look 1 | Runway Lookbook (`vell-lookbook.md`): airy editorial, light display type, one calm wide photo, quiet rows | https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-1.html | pass |
-| look 2 | Solar Fog (`lumen-roof-hero.md`): one big photo, dark scrim, big soft headline at the foot of the image | https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-2.html | pass |
-| look 3 | Reelmark (`reelmark-v2.md`): heavy uppercase display, two arched photo cards, mint pull-quote block | https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-3.html | pass |
-| look 4 | Shelf Hero (`vasari-vhs-hero.md`): condensed display caps, three framed photos on a shelf line, paper ground | https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-4.html | pass |
-| look 5 | Freight Scroll Hero (`freight-scroll-hero.md`): dark ground, huge condensed caps, yellow facts strip, photo band | https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-5.html | pass |
+| look 1 | Runway Lookbook (`vell-lookbook.md`) | https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-1.html | pass |
+| look 2 | Solar Fog (`lumen-roof-hero.md`) | https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-2.html | pass |
+| look 3 | Reelmark (`reelmark-v2.md`) | https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-3.html | pass |
+| look 4 | Shelf Hero (`vasari-vhs-hero.md`) | https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-4.html | pass |
+| look 5 | Freight Scroll Hero (`freight-scroll-hero.md`) | https://colinfmalcolm-beep.github.io/demos/looks/am-building/look-5.html | pass |
 
-None of the five designs was used on mr-pro-plus (orvante-agency, wild-pill-hero, agent-wave, smoothie-slider, 3d-jack-portfolio-hero).
-
-Live check (30 Dec 2026, signed out, at 1440x900 and 390x664): name, phone, rating and a tap-to-call button sit in the first screen on all five; no text under 16px; every link and button at least 48px; no sideways scroll; no console errors; every image and font loads; no image shown wider than its file; no em dash or emoji in the source.
-
-**My pick for AM Building Solutions: look 2.** The black kitchen with the marble waterfall island is his strongest photo and it carries the whole screen, with the name, rating and call button laid over it. It shows a 4.9-rated builder at a glance and asks for one action.
+**My pick for AM Building Solutions: look 2.** The black kitchen with the marble waterfall island is his strongest photo and it carries the whole screen, with the name, rating and call button laid over it.
 
 ## 2. J&J Painting
 
@@ -50,9 +47,57 @@ Live check (30 Dec 2026, signed out, at 1440x900 and 390x664): name, phone, rati
 - **Website status:** Dead. jandjpainting.net is an expired domain that now resolves to a domain resale page (expireddomains.com).
 - **Why he fits:** A perfect 5.0 across 45 reviews and a deep photo gallery (before/after cabinet work, interior walls, accent walls) behind a domain that no longer belongs to him.
 - **Slug:** `jj-painting`
-- **Set status:** not built yet.
+- **Photos used:** only 6 of the 89 were large enough to use (the rest are 828px-wide review thumbnails, before/after collages with text over them, or dated oak kitchens). Listing photo p02 (blue accent wall and stair rail) and p22 (kitchen pass-through with bar stools) in look 1; p08 (teal bedroom wall) in look 2; p21 (painted mountain mural) in look 3; p05 (white kitchen cabinets) in look 4; p13 (grey hallway) in look 5. Each used once, none upscaled.
+- **Review quoted on every look:** Sandi Davis, Google review (full text).
+- **Services on the looks (from the listing's review topics and photos):** interior painting, kitchen cabinet painting, ceiling painting, exterior painting, accent walls, garage door painting.
+- **Set built:** 2 Jan 2027. Designs: AXON, Facet Glass, Bookshop (Folio), Honey Bee, Laptop Dive. Fonts: Archivo and IBM Plex Mono (look 1), Figtree, Archivo and IBM Plex Mono (look 2), Bodoni Moda and Libre Franklin (look 3), Bricolage Grotesque and Work Sans (look 4), Unbounded, Libre Franklin and IBM Plex Mono (look 5). Square buttons or 6 to 8px corners, no pills, no banned font, no purple.
 
-## 3. White Wall Renovation Group
+| Look | MotionSites design it copies | Link | Live check at 1440 and 390 |
+|---|---|---|---|
+| look 1 | AXON (`axon.md`): dark index, brand top-left, rating counter top-right, card list left, labelled text blocks right | https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-1.html | pass |
+| look 2 | Facet Glass (`facet-glass-hero.md`): dark page, inset block made of a nav slab above a big panel, content printed on the panel, labels in the corners | https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-2.html | pass |
+| look 3 | Bookshop / Folio (`folio-books-hero.md`): black page, giant serif wordmark, a rising row of three tiles, nav on top, a row of serif links | https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-3.html | pass |
+| look 4 | Honey Bee (`honey-bee.md`): soft green ground, round logo mark in the nav, big friendly headline, numbered sections 01 to 06, one big rounded photo, a card for the quote | https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-4.html | pass |
+| look 5 | Laptop Dive (`laptop-portfolio.md`): off-white page, centred giant wordmark, a framed dark scene, a slim bar pinned under it, then the case sections | https://colinfmalcolm-beep.github.io/demos/looks/jj-painting/look-5.html | pass |
+
+None of these five designs was used on mr-pro-plus or AM Building.
+
+Live check (signed out, at 1440x900 and 390x664): name, phone, rating and a tap-to-call button sit in the first screen on all five; no text under 16px; every link and button at least 48px; no sideways scroll; no console errors; every image and font loads; no image shown wider than its file; ASCII only; no em dash or emoji.
+
+**My pick for J&J Painting: look 2.** The teal bedroom wall fills the screen behind "Rooms in a new colour." with the rating and call button on the photo. It shows the paint work first and asks for one action.
+
+## 3. Royal City Plumbing and Gas Works
+
+- **Name:** Royal City Plumbing and Gas Works
+- **Trade:** Plumber (plumbing and gas work)
+- **Phone:** (519) 835-4721
+- **Address:** 4 Raspberry Ln, Guelph, ON N1E 7H6
+- **Rating:** 5.0 from 37 Google reviews
+- **Hours:** Monday to Friday 8 a.m. to 4 p.m.; Saturday and Sunday closed. Holiday note on the listing for New Year's Eve and New Year's Day.
+- **Photos on the listing:** 4
+- **Website status:** Outdated. royalcityplumbing.ca still loads but is an old WordPress theme: a 2015 copyright line, three images, a plain text menu and no mobile viewport tag in the page source.
+- **Why he fits:** A 5.0 from 37 reviews in plumbing and gas, and a site that has not been touched in about a decade.
+- **Slug:** `royal-city-plumbing`
+- **Photos used:** 3 of the 4 listing photos belong to the business: p01 (plumber at work inside a vanity) and p03 (the Royal City van) in look 1; p00 (the Royal City van, other angle) in look 2. Photo p02 shows another company's van and team (Local Own Comfort) so it was left out. Looks 3, 4 and 5 are text only because there are no more owner photos to use and stock is not allowed. Each photo used once, none upscaled.
+- **Review quoted on every look:** Dawn N, Google review (full text).
+- **Services on the looks (from the reviews):** plumbing, gas work, sinks, toilets and vanities, powder rooms and fixture moves, stubborn problems, clean-up.
+- **Set built:** 2 Jan 2027. Designs: AXON, Facet Glass, Bookshop (Folio), Honey Bee, Laptop Dive (the same five shapes as set 2, which is allowed across leads, with different colours, copy and photos). Fonts as set 2. Square buttons or 6 to 8px corners, no pills, no banned font, no purple.
+
+| Look | MotionSites design it copies | Link | Live check at 1440 and 390 |
+|---|---|---|---|
+| look 1 | AXON (`axon.md`) | https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-1.html | pass |
+| look 2 | Facet Glass (`facet-glass-hero.md`) | https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-2.html | pass |
+| look 3 | Bookshop / Folio (`folio-books-hero.md`), no photo: serif wordmark and three type tiles | https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-3.html | pass |
+| look 4 | Honey Bee (`honey-bee.md`), no photo: numbered service rows only | https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-4.html | pass |
+| look 5 | Laptop Dive (`laptop-portfolio.md`), no photo: the framed scene is a green plate with 5.0 and the trade | https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/look-5.html | pass |
+
+None of these five designs was used on mr-pro-plus or AM Building.
+
+Live check (signed out, at 1440x900 and 390x664): name, phone, rating and a tap-to-call button sit in the first screen on all five; no text under 16px; every link and button at least 48px; no sideways scroll; no console errors; every image and font loads; no image shown wider than its file; ASCII only; no em dash or emoji.
+
+**My pick for Royal City Plumbing: look 2.** His own branded van fills the panel behind "Plumbing and gas, one plumber." A caller sees the van they are looking for in the driveway and the phone number is on the screen.
+
+## 4. White Wall Renovation Group
 
 - **Name:** White Wall Renovation Group
 - **Trade:** General contractor (renovation: flooring, decks, fences, bathrooms, trim)
@@ -64,9 +109,9 @@ Live check (30 Dec 2026, signed out, at 1440x900 and 390x664): name, phone, rati
 - **Website status:** Dead. whitewallrenovation.ca returns a 404 "DEPLOYMENT_NOT_FOUND" page.
 - **Why he fits:** 5.0 from 19 reviews and 340 photos of floors, decks, fences and living rooms, with a site that no longer loads.
 - **Slug:** `white-wall-renovation`
-- **Set status:** not built yet.
+- **Set status:** not built yet. Designs left to use: Moss Island (`moss-island.md`) plus reuses of the AXON, Facet Glass, Bookshop, Honey Bee and Laptop Dive shapes, or new ones from the MotionSites examples.
 
-## 4. Tortuga Landscaping
+## 5. Tortuga Landscaping
 
 - **Name:** Tortuga Landscaping
 - **Trade:** Landscaper (lawn care and mowing, snow removal)
@@ -78,20 +123,6 @@ Live check (30 Dec 2026, signed out, at 1440x900 and 390x664): name, phone, rati
 - **Website status:** Dead. tortugalandscaping.ca returns "404 The website at this address is currently unavailable".
 - **Why he fits:** 5.0 from 23 reviews for lawn work and snow removal, with only six photos and a dead site, so there is a clear "before" to improve on.
 - **Slug:** `tortuga-landscaping`
-- **Set status:** not built yet.
-
-## 5. Royal City Plumbing and Gas Works
-
-- **Name:** Royal City Plumbing and Gas Works
-- **Trade:** Plumber (plumbing and gas works)
-- **Phone:** (519) 835-4721
-- **Address:** 4 Raspberry Ln, Guelph, ON N1E 7H6
-- **Rating:** 5.0 from 37 Google reviews
-- **Hours:** Monday to Friday 8 a.m. to 4 p.m.; Saturday and Sunday closed. Holiday note on the listing for New Year's Eve and New Year's Day.
-- **Photos on the listing:** 4 (listed under "By owner")
-- **Website status:** Outdated. royalcityplumbing.ca still loads but is an old WordPress theme: a 2015 copyright line, three images, a plain text menu and no mobile viewport tag in the page source.
-- **Why he fits:** A 5.0 from 37 reviews in plumbing and gas, and a site that has not been touched in about a decade.
-- **Slug:** `royal-city-plumbing`
 - **Set status:** not built yet.
 
 ## 6. York Custom Renovators Inc.
