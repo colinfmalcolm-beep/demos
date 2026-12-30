@@ -9,7 +9,10 @@
 //      unreachable.
 //   2. Console errors: browser console errors and uncaught page errors.
 //   3. Sideways scroll at 390 (and 1440): page width must not exceed the viewport.
-//   4. Broken images: every <img> must load.
+//   4. Broken images: the page is scrolled top to bottom first, so lazy images
+//      start loading. Then every <img> must have finished loading with real
+//      pixels (complete and naturalWidth above 0). An image that fails, or that
+//      never finishes loading, fails the export.
 //   5. Axe accessibility: WCAG 2.0/2.1 A and AA rules. Serious and critical
 //      violations fail the export. Moderate and minor are listed.
 //   6. Lighthouse: performance and best practices, mobile. Fails below 50
@@ -187,11 +190,29 @@ async function browserAndAxe(browser, slug, baseUrl) {
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(150);
     const r = await page.evaluate(() => {
-      const imgs = [...document.images].filter((i) => !(i.complete && i.naturalWidth > 0)).map((i) => i.getAttribute("src"));
-      return { sw: document.documentElement.scrollWidth, iw: innerWidth, imgs };
+      return { sw: document.documentElement.scrollWidth, iw: innerWidth };
     });
     out.sideways[w] = r.sw > r.iw + 1 ? r.sw - r.iw : 0;
-    for (const s of r.imgs) out.brokenImages.push(`${w}px: ${s}`);
+    // Scroll the whole page so images with loading="lazy" start loading.
+    await page.evaluate(async () => {
+      const step = Math.max(300, Math.floor(innerHeight * 0.8));
+      for (let y = 0; y < document.documentElement.scrollHeight + step; y += step) {
+        window.scrollTo(0, y);
+        await new Promise((res) => setTimeout(res, 80));
+      }
+      window.scrollTo(0, 0);
+    });
+    // Wait until every image has finished loading (loaded, or failed).
+    await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 15000 }).catch(() => {});
+    await page.waitForTimeout(150);
+    const im = await page.evaluate(() => {
+      const all = [...document.images];
+      const broken = all.filter((i) => i.complete && i.naturalWidth === 0).map((i) => i.getAttribute("src"));
+      const pending = all.filter((i) => !i.complete).map((i) => i.getAttribute("src"));
+      return { broken, pending };
+    });
+    for (const s of im.broken) out.brokenImages.push(`${w}px: ${s} (loaded with no pixels)`);
+    for (const s of im.pending) out.brokenImages.push(`${w}px: ${s} (did not finish loading)`);
     if (w === 390) {
       await page.addScriptTag({ content: axe.source });
       const res = await page.evaluate(async () => {
