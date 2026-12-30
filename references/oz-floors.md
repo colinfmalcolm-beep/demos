@@ -12,7 +12,7 @@ Facts from `exports/oz-floors/index.html` only: OZ FLOORS, flooring store and in
 
 - Reference URL: https://onepagelove.com/made-by-pixelcraft. Screenshot: `docs/references/oz-made-by-pixelcraft-onepagelove.jpg`.
 - What made it good: a white page, a short colour bar beside the brand, a large sentence-case statement, grey paragraphs and coloured inline links.
-- How it is used: white ground #FFFFFF, Bakbak One 400 and Instrument Sans, ultramarine #2B5CE6. Header row (name first, rating right); kick, headline "Floors sold and laid by Ozi.", lead, blue Call button and hours; "What we sell." with three floor types in three columns; "They noticed the stairs." with three reviews and a blue Google link; "Ozi." split; "Visit or call" split with address, unit note, phone link, directions button and holiday note.
+- How it is used: white ground #FFFFFF, Bakbak One 400 and Instrument Sans, ultramarine #2B5CE6. Header row (name first, rating right); kick, headline "Floors sold and laid by Ozi.", lead, blue Call button and hours; "What we sell." with three floor types in three columns; "They noticed the stairs." with three reviews and a blue Google link; "Ozi." as one column (fixed 30 Dec 2026: the two-column split left a dead column at 1440); "Visit or call" split with address, unit note, phone link, directions button and holiday note.
 
 ## Look 2: Yellow Field
 

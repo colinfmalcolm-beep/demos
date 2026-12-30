@@ -20,11 +20,7 @@ Fact source: `exports/renocontracting/index.html` and its `README.md` only. The 
 
 | Stem | Source | Crop | Web widths | Look | Shows |
 | --- | --- | --- | --- | --- | --- |
-| rc-shower | shower-niche.jpg (1600x1200), focus 50,45 | 1386x1039 | 1160, 760, 480 | 3 | Walk-in shower wall in marble-look tile with a black recessed shelf. No people, no clutter |
-| rc-deck | deck.jpg (1080x1080), focus 58,48 | 935x935 | 760, 480, 360 | 4 | Finished cedar deck with steps and railing. No table, no chair, no TV. The dark garden corner at top left stays out of frame |
-| rc-kitchen | kitchen.jpg (1200x1600), focus 50,58 | 1039x1386 | 760, 480, 360 | 5 | Finished kitchen with white cabinets, blue-grey island and wide-plank floor. No table or chair in frame |
-
-Not used: bath-vanity.jpg (toilet and a bin in frame) and dining-room.jpg (dining table and chairs in frame). Looks 1 and 2 are type led.
+None. All five looks are type led (fix pass, 30 Dec 2026). The three photos tried in the first pass are dropped: shower-niche.jpg is a black shelf on a tile wall; deck.jpg is dim and shows bare aggregate and the open skirt under the deck; kitchen.jpg shows a towel on the oven rail, a kettle, a coffee maker and a magnet on the fridge. The 20 to 30 percent crop rule cannot remove those. bath-vanity.jpg (toilet and a bin in frame) and dining-room.jpg (table and chairs in frame) were never used.
 
 ## References (five, all onepagelove.com, all new to the repo; previews in `docs/references/rc-*`)
 
@@ -41,12 +37,12 @@ Not used: bath-vanity.jpg (toilet and a bin in frame) and dining-room.jpg (dinin
 | Look | Name | Ground | Accent | Display face | Body face | Shape |
 | --- | --- | --- | --- | --- | --- | --- |
 | L1 | Lime Marker | white #FFFFFF | lime #C9F03C | Rammetto One 400 | Asap | Centred hero with marker highlight, Call and hours; seven kinds of work in two columns with 4px rules; Allan split; reviews in three columns; contact split. Type led |
-| L2 | Sunset Band | terracotta red #C2401F | deep maroon #4A1410, paper text #FFF6EF | Caprasimo 400 | Spline Sans | Red field: kick, headline, lead, light Call button and hours; maroon band with the two big numerals 4.9 and 28; work list on red in two columns; reviews on red; maroon contact band. Type led |
-| L3 | Black Box | near-black #101010 | neon lime #C8F135 | Russo One 400 caps | Overpass | Black: copy left, the shower photo in a lime-edged box right; seven work rows with 4px rules; reviews in three columns; contact in a raised box |
-| L4 | Mint Block | pale mint #D9EFE4 and deep green #0E3B2E | deep green #0E3B2E | Lilita One 400 | Nunito Sans | Mint hero: copy left, the deck photo right; green block with seven kinds of work; reviews on mint; green contact block |
-| L5 | Blush Centre | blush #FBEAE3 | red #D2352B | Fugaz One 400 | Heebo | Centred blush page: kick, headline, lead, red Call button, hours, the kitchen photo centred below; work list; reviews in three columns; contact centred |
+| L2 | Sunset Band | terracotta red #C2401F | deep maroon #4A1410, paper text #FFF6EF | Chango 400 | Spline Sans | Red field: kick, headline, lead, light Call button and hours; maroon band with the two big numerals 4.9 and 28; work list on red in two columns; reviews on red; maroon contact band. Type led |
+| L3 | Black Box | near-black #101010 | neon lime #C8F135 | Russo One 400 caps | Overpass | Black, type led: one hero column; seven work rows with 4px rules; reviews in three columns; contact in a solid dark box with no border |
+| L4 | Mint Block | pale mint #D9EFE4 and deep green #0E3B2E | deep green #0E3B2E | Lilita One 400 | Nunito Sans | Mint hero, type led; green block with seven kinds of work; reviews on mint; green contact block |
+| L5 | Blush Centre | blush #FBEAE3 | red #D2352B | Fugaz One 400 | Heebo | Centred blush page, type led: kick, headline, lead, red Call button, hours; work list; reviews in three columns; contact split |
 
-Display faces used in earlier sets (not reused): Hanken Grotesk, Prata, Manrope, Anton, Source Sans 3, Figtree, Libre Caslon Text, Tenor Sans, Newsreader, Jost, Bricolage Grotesque, Caveat, Archivo Black, Unbounded, Big Shoulders Display, Plus Jakarta Sans, Space Grotesk, Syne, Poiret One, Rubik Mono One, Oswald, Josefin Sans, Anybody, Bebas Neue, Passion One, Familjen Grotesk, Space Mono, Titan One, League Gothic, Gabarito, Epilogue, Wix Madefor Display, Sora, Bungee, Squada One, Paytone One, Geologica, Dela Gothic One, Bungee, Bakbak One, Krona One, Gasoek One, Righteous, Bowlby One.
+Display faces used in earlier sets (not reused): Hanken Grotesk, Prata, Manrope, Anton, Source Sans 3, Figtree, Libre Caslon Text, Tenor Sans, Newsreader, Jost, Bricolage Grotesque, Caveat, Archivo Black, Unbounded, Big Shoulders Display, Plus Jakarta Sans, Space Grotesk, Syne, Poiret One, Rubik Mono One, Oswald, Josefin Sans, Anybody, Bebas Neue, Passion One, Familjen Grotesk, Space Mono, Titan One, League Gothic, Gabarito, Epilogue, Wix Madefor Display, Sora, Bungee, Squada One, Paytone One, Geologica, Dela Gothic One, Bungee, Bakbak One, Krona One, Gasoek One, Righteous, Bowlby One, Caprasimo (dropped: serif family).
 Body faces used in earlier sets (not reused): Archivo, Rubik, Barlow, Albert Sans, Mulish, Red Hat Text, Onest, Outfit, IBM Plex Sans, Public Sans, Instrument Sans, Geist, Commissioner, Lexend, Be Vietnam Pro, Karla, DM Sans, Work Sans.
 
 ## Headlines (one per look; no fact or line twice in the body of one page)

@@ -42,7 +42,7 @@ Looks 1, 3 and 5 are type led.
 
 | Look | Name | Ground | Accent | Display face | Body face | Shape |
 | --- | --- | --- | --- | --- | --- | --- |
-| L1 | White Note | white #FFFFFF | ultramarine #2B5CE6 | Bakbak One 400 | Instrument Sans | Left hero statement; three floor types in three columns; reviews in three columns; owner split; visit split. Type led |
+| L1 | White Note | white #FFFFFF | ultramarine #2B5CE6 | Bakbak One 400 | Instrument Sans | Left hero statement; three floor types in three columns; reviews in three columns; owner one column; visit split. Type led |
 | L2 | Yellow Field | yellow #F4C430 | black #16150F | Krona One 400 caps | Geist | Flat yellow field; hero copy left, the rack-wall photo filling the right column; black range block with three floor types; owner; reviews; black visit block |
 | L3 | Giant Letters | ink-navy #0E1630 | ruby #F04E6E | Gasoek One 400 caps | Commissioner | Giant "OZ" letters cropped by the wrap; headline, lead, Call and hours under them; range list with 4px rules; reviews; visit. Type led |
 | L4 | Black Sheet | black #0F0F0E | orange #FF6A2B | Righteous 400 | Lexend | Headline, then a row of three small text columns (place, lead, Call and hours); the stair photo as a wide band; range as ruled rows; reviews; visit |
