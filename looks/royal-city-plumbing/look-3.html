@@ -7,9 +7,9 @@
 <link rel="icon" href="data:,">
 <title>Royal City Plumbing | Guelph, Ontario</title>
 <!-- ROYAL CITY PLUMBING, LOOK 3, rebuilt from zero. Reference: Monarch Custom Homes (monarch.us). One idea copied: one big job photo carries the first screen, small caps nav, one display line, one square button, nothing else. Display: Saira Condensed 700. Body: Raleway. Labels: IBM Plex Mono. Three text colours only: field #0C1013, ink #F2F0EB, accent #FF5A2B.
-Composition (30 Dec 2026, round 4): type-led, no photo. The hero is the black field, only as tall as its content: top line, one gap shorter than a headline line, then the headline (display line, two colours: ink and accent), the rating, the Call button and the scope line. The Find us band starts right under the scope line, inside the first screen. Then the address band and the footer in the same 1200 box (.w = min(100%,1200px), text inset by --hpad). No image on the page: the fridge-centred kitchen crop and the bathroom work snapshot are both out; the shop has no photo that carries a hero.
+Composition (30 Dec 2026, round 6): type-led, no photo. The hero is the black field, only as tall as its content: top line (the brand name alone), one gap shorter than a headline line, then the headline (display line, two colours: ink and accent), the rating, the Call button and the scope line. The Find us band starts right under the scope line, inside the first screen, and carries the address at 44px (a band title, not a second display headline) with the review beside it; the band phone is gone, so the hero Call button is the one tel link on the first screen. Footer is the brand name only. No image on the page: the fridge-centred kitchen crop and the bathroom work snapshot are both out; the shop has no photo that carries a hero.
 Scope line, checked on the owner's website royalcityplumbing.ca, 30 Dec 2026: home page lists Drain work, Fixtures, Water heater, Rough-in work; Gas Services page lists gas lines ("Installation of gas lines for major appliances, fireplaces and outdoor barbecues and fire pits"). The line "Drain work, fixtures, water heaters, rough-in work and gas lines." uses only those words; no invented services.
-Where band: address, phone, and one real Google review, quiet, from the listing (Dawn N: "I would give Shaun six stars, if I could..."). Palette, 30 Dec 2026 round 2: field #0C1013, band #1E2932 (lifted one clear step from #151B21), ink #F2F0EB, dim #C4C2BC (cream one step down, used for the review text only), accent #FF5A2B. Footer: "Royal City Plumbing" only (address and phone already in the band).
+Where band: address, phone, and one real Google review, quiet, from the listing (Dawn N: "I would give Shaun six stars, if I could..."). Palette, 30 Dec 2026 round 6: field #0C1013, band #1E2932 (lifted one clear step from #151B21), ink #F2F0EB, accent #FF5A2B. Three colours only: the review text is ink, the old fourth colour is gone. Footer: "Royal City Plumbing" only (address and phone already in the band).
 Facts from Colin's brief, 30 Dec 2026: name, 4 Raspberry Lane, Guelph, (519) 835-4721, 5.0 from 37 Google reviews, and the review text from the business's Google Maps listing (place id 0x882b9b0779786813:0x6153236b7f1774b7). -->
 <style>
 @font-face{font-family:"Saira Condensed";src:url("assets/fonts/saira-condensed-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
@@ -17,7 +17,7 @@ Facts from Colin's brief, 30 Dec 2026: name, 4 Raspberry Lane, Guelph, (519) 835
 @font-face{font-family:"Raleway";src:url("assets/fonts/raleway-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url("assets/fonts/ibm-plex-mono-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 :root{--f:"Raleway",sans-serif;--mono:"IBM Plex Mono",monospace;--d:"Saira Condensed",sans-serif;
---field:#0C1013;--up:#1E2932;--ink:#F2F0EB;--dim:#C4C2BC;--acc:#FF5A2B;--line:rgba(242,240,235,.16);
+--field:#0C1013;--up:#1E2932;--ink:#F2F0EB;--acc:#FF5A2B;--line:rgba(242,240,235,.16);
 --pad:clamp(20px,4vw,56px);--hpad:clamp(20px,3.4vw,48px)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--field)}
@@ -39,34 +39,27 @@ h1,h2,p,figure{margin:0;padding:0}
 .tb{padding-top:clamp(48px,7vw,110px)}
 .nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px}
 .brand{display:inline-flex;align-items:center;min-height:48px;font-family:var(--mono);font-size:16px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
-.nav .short{display:none}
 h1{font-family:var(--d);font-weight:700;font-size:clamp(56px,9.2vw,132px);line-height:.86;letter-spacing:.01em;text-transform:uppercase;white-space:nowrap}
 .hrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:clamp(14px,1.8vw,24px)}
 .rate{font-size:17px;font-weight:600;line-height:1.3}
 .rate b{font-weight:600}
 .scope{margin-top:clamp(12px,1.4vw,18px);max-width:62ch;font-size:20px;line-height:1.5;font-weight:500;color:var(--ink)}
 
-/* where band: the address at display size, the phone in the accent, one quiet review line; same box as the hero */
-.where{background:var(--up);padding-block:clamp(52px,6.6vw,100px)}
-.where .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(18px,3vw,40px) clamp(24px,4vw,64px);align-items:end}
-.addr{margin-top:12px;font-family:var(--d);font-weight:700;font-size:clamp(52px,6.4vw,98px);line-height:.88;letter-spacing:.01em;text-transform:uppercase}
+/* where band (round 6): the address is a band title, not a second display headline (44px against the 132px hero line); the review sits beside it, in ink. No phone link here: the one tel link on the first screen is the hero Call button */
+.where{background:var(--up);padding-block:clamp(44px,5.6vw,84px)}
+.where .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,3vw,40px) clamp(24px,4vw,64px);align-items:end}
+.addr{margin-top:12px;font-family:var(--d);font-weight:700;font-size:clamp(30px,3.1vw,44px);line-height:.95;letter-spacing:.01em;text-transform:uppercase}
 .addr span{display:block}
-.cbox{display:grid;gap:6px;justify-items:end;text-align:right}
-.ctel{display:inline-flex;align-items:center;min-height:48px;font-family:var(--d);font-weight:700;font-size:clamp(28px,3.2vw,46px);line-height:1;letter-spacing:.01em;color:var(--acc)}
-.ctel:hover{filter:brightness(1.15)}
-.rev{grid-column:1/-1;max-width:68ch;margin-top:clamp(8px,1.2vw,18px);font-size:17px;line-height:1.6;color:var(--dim)}
+.rev{max-width:52ch;font-size:17px;line-height:1.6;color:var(--ink)}
 .rev .who{display:block;margin-top:10px;font-family:var(--mono);font-size:16px;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
 
 footer .w{padding-block:18px;border-top:1px solid var(--line);font-size:16px}
 
 @media (max-width:800px){
-.nav .long{display:none}
-.nav .short{display:inline}
 h1{font-size:clamp(56px,18vw,72px);white-space:normal}
 h1 span{display:block}
 .where .w{grid-template-columns:minmax(0,1fr)}
-.addr{font-size:clamp(38px,11.4vw,56px)}
-.cbox{justify-items:start;text-align:left}
+.addr{font-size:clamp(26px,7.4vw,36px)}
 }
 </style>
 </head>
@@ -76,7 +69,6 @@ h1 span{display:block}
 <div class="w">
 <div class="nav">
 <a class="brand" href="#top">Royal City Plumbing</a>
-<span class="lbl"><span class="long">Guelph, Ontario</span><span class="short">Guelph</span></span>
 </div>
 <div class="tb">
 <h1><span>Plumbing</span> <span class="a">in Guelph.</span></h1>
@@ -95,10 +87,6 @@ h1 span{display:block}
 <div>
 <p class="lbl">Find us</p>
 <h2 class="addr" id="addr-h"><span>4 Raspberry Lane,</span><span class="a">Guelph</span></h2>
-</div>
-<div class="cbox">
-<p class="lbl">Call</p>
-<a class="ctel tel" href="tel:+15198354721">(519) 835-4721</a>
 </div>
 <p class="rev">&ldquo;I would give Shaun six stars, if I could. He was knowledgeable, and did a thorough job, including cleaning up where he was working. He also resolved a problem I&rsquo;ve had other plumbers try to fix.&rdquo;<span class="who">Dawn N, Google review</span></p>
 </div>
