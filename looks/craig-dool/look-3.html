@@ -9,12 +9,12 @@
 <!--
   CRAIG DOOL PROPERTY MAINTENANCE, LOOK 3: BLUE-BLACK AND ICE (dark)
   Reference: Active Theory, https://activetheory.net/ (Awwwards Site of the Day level).
-  What is taken: a deep blue-black ground, a tall condensed uppercase display line, a bright photo held
-  against the dark, ice-blue small labels and marks, and flat panels of a lighter dark tone.
+  What is taken: a deep blue-black ground, a tall condensed uppercase display line, a bright photo filling
+  its column against the dark, ice-blue small labels and marks, and flat panels of a lighter dark tone.
   Ground #080D14. Panel #101A26. Ink #EDF3FA. Muted #93A4B8.
   Accent ice blue #5AB0FF, used on the labels, the rating, the phone and the call buttons only.
   Type: Anton 400 uppercase for display, Barlow for text. Square corners, no rules.
-  Photos: c04 new concrete walkway (l3-walk), tall frame in the hero. No other look uses this photo. One grade g3.
+  Photos: c03 deck build with laser level (l3-yard), tall frame filling the right column of the hero. No other look uses this photo. One grade g3.
   Facts: Google listing for Craig Dool Property Maintenance, (519) 362-0609, read 2026-12-30. See facts.md.
 -->
 <style>
@@ -48,7 +48,7 @@ ul{list-style:none}
 .tel:hover{color:var(--ink)}
 /* hero */
 .hero{padding-top:clamp(18px,2.8vw,42px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:26px clamp(24px,4.4vw,68px);align-items:start}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:26px clamp(24px,4.4vw,68px);align-items:start}
 .hero-h{font-size:clamp(40px,5.6vw,88px);margin-top:14px}
 .lead{margin-top:16px;color:var(--muted);font-size:18px;max-width:34em}
 .facts{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:22px}
@@ -59,8 +59,8 @@ ul{list-style:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;border-radius:0;background:var(--accent);color:var(--on-accent);font-family:"Barlow",sans-serif;font-weight:700;font-size:18px;letter-spacing:.02em;white-space:nowrap}
 .btn:hover{background:var(--ink)}
 .facts .btn{margin-top:6px}
-.hero-pic{width:clamp(250px,23vw,340px)}
-.hero-pic img{width:100%}
+.hero-pic{width:100%}
+.hero-pic img{width:100%;max-width:560px}
 /* sections */
 section{scroll-margin-top:12px}
 .sec{padding-top:clamp(44px,5.6vw,84px)}
@@ -103,6 +103,7 @@ footer b{color:var(--ink);font-weight:600}
 @media (max-width:900px){
   .hero .wrap{grid-template-columns:1fr;gap:22px}
   .hero-pic{width:100%;max-width:420px}
+  .hero-pic img{max-width:100%}
   .visit .wrap{grid-template-columns:1fr}
 }
 @media (max-width:700px){
@@ -139,7 +140,7 @@ footer b{color:var(--ink);font-weight:600}
           <a class="btn" href="tel:+15193620609">Call (519) 362-0609</a>
         </div>
       </div>
-      <figure class="hero-pic"><img src="assets/img/l3-walk.jpg" width="720" height="960" alt="A new concrete walkway poured beside a brick house and garage door." fetchpriority="high"></figure>
+      <figure class="hero-pic"><img src="assets/img/l3-yard.jpg" width="720" height="960" alt="A deck under construction on a brick house, with a worker setting the beam and a laser level on a tripod in the yard." fetchpriority="high"></figure>
     </div>
   </section>
 
