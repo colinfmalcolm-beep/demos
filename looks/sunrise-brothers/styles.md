@@ -85,3 +85,5 @@ Kick line on every look: "Guelph, Ontario" or "Renovation and tile work". The he
 - Look 5: photo sb-shower removed (towels on the door bar, bottle on the vanity); reviews now run three across at 1440.
 - Look 2: contact heading changed to "Call Prince and Simmer." (step 01 keeps "Tell us what you want to change.").
 - Image files sb-bath-* and sb-shower-* deleted; no look uses them.
+
+- Changes 30 Dec 2026 (second pass): Look 5 lead no longer claims photos on the page (now "Prince and Simmer take on bathrooms, floors and tile work."). Look 4 photo crop retried at 30 percent from the towel edge (sb-try): the towel is still on the tub rim, so the look stays type led.

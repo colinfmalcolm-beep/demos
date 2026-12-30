@@ -106,3 +106,5 @@ Not used: Right Of Way Contracting Corp (dated beige), Johnny Walker Plumbing (c
 - Look 4: headline changed from "Before, then after." to "Garage floors, done in flake."
 - Look 5: headline changed from "Still going strong four years on." to "Garage floors that still look new."; "See the work" button now solid dark fill, no outline box.
 - Image files wgf-garage-* deleted; no look uses them.
+
+- Change 30 Dec 2026 (second pass): Look 2 garage photo crop retried at 30 percent from the top edge (wgf-try): the hose, tools, shelving and towel remain in frame, so the look stays type led.

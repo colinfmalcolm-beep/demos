@@ -55,3 +55,5 @@ Style sheets and locked palettes: `looks/wallfx/styles.md`. Checked live at 1440
 
 - Look 3: kitchen photo removed (kettle, paper-towel roll, phone, box on the counter); type-led steps in one column. Contact heading now "Book a visit with Jeff."
 - Look 5: contact heading now "Book a visit with Jeff." (step 01 keeps "Call Jeff").
+
+- Change 30 Dec 2026 (second pass): Look 3 kitchen photo crop retried at 30 percent from the counter edge (wf-try): the kettle, paper-towel roll and phone remain in frame, so the look stays type led.

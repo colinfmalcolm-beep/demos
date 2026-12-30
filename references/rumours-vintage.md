@@ -88,3 +88,5 @@ Only two owner photos exist in the repo (from the listing, inside the existing e
 - Look 3: hero sheet solid ink block, no dashed outline.
 - Look 4: "R" monogram solid apricot block; photo rv-rack removed, one centred column.
 - Look 5: "Find us" solid butter button; photo rv-front removed from the board (same fault as look 1).
+
+- Changes 30 Dec 2026 (second pass): Look 2 white card no longer repeats the 4.9 rating (the hero line keeps it, so the rating is on the first screen once). Look 2 and 4 rack photo crop retried at 30 percent from the edge: the side table and cut jacket remain, so both looks stay type led.

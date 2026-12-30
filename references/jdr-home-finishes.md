@@ -52,3 +52,5 @@ Style sheets and locked palettes: `looks/jdr-home-finishes/styles.md`. Source co
 
 - Look 1: display face changed from Newsreader to Red Hat Display 300, 30 Dec 2026 (non-serif on a near-white ground).
 - Look 2: kitchen photo dropped on review, 30 Dec 2026 (objects on the counter); hero is type led and centred on the blue ground.
+
+- Change 30 Dec 2026 (second pass): Look 2 kitchen photo crop retried at 30 percent from the counter edge (jdr-try): the toaster, bread, utensil crock and paper-towel roll remain in frame, so the look stays type led.

@@ -105,3 +105,5 @@ Not used: Meshugge (purple gradient blobs), 70 Years of Wrangler (purple gradien
 - Look 4: the "R" monogram is a solid apricot block (no 2px outline); photo rv-rack removed, hero is one centred column, type led.
 - Look 5: "Find us" is a solid butter button (no 2px outline); the shopfront photo rv-front in the board was removed (same photo and fault as look 1), so the board holds the three text cards.
 - Deleted: rv-front-*, rv-rack-* images; newsreader-* fonts. Added: raleway-500 normal and italic, raleway-700.
+
+- Changes 30 Dec 2026 (second pass): Look 2 white card no longer repeats the 4.9 rating (the hero line keeps it, so the rating is on the first screen once). Look 2 and 4 rack photo crop retried at 30 percent from the edge: the side table and cut jacket remain, so both looks stay type led.

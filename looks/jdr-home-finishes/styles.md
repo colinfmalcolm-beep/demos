@@ -91,3 +91,5 @@ Looks 1, 3 and 5 are type-led with no photo. The third export photo (work-island
 
 - Look 1: display face changed from Newsreader to Red Hat Display 300 (non-serif on a near-white ground), 30 Dec 2026. Newsreader font file removed.
 - Look 2: kitchen photo dropped (paper-towel roll, bread, toaster, utensil crock on the counter); look is type led, hero centred on blue; jdr-kitchen files removed, 30 Dec 2026.
+
+- Change 30 Dec 2026 (second pass): Look 2 kitchen photo crop retried at 30 percent from the counter edge (jdr-try): the toaster, bread, utensil crock and paper-towel roll remain in frame, so the look stays type led.

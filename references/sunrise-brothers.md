@@ -48,3 +48,5 @@ Rebuilt from zero in `looks/sunrise-brothers/`, 30 Dec 2026; fix pass after Coli
 - Look 4: hero photo removed (towel on the tub rim); type-led. Contact heading now "Call Prince and Simmer."
 - Look 5: photo removed (towels on the door bar, bottle on the vanity); type-led, reviews three across. 
 - Look 2: contact heading now "Call Prince and Simmer." (step 01 keeps "Tell us what you want to change.").
+
+- Changes 30 Dec 2026 (second pass): Look 5 lead no longer claims photos on the page (now "Prince and Simmer take on bathrooms, floors and tile work."). Look 4 photo crop retried at 30 percent from the towel edge (sb-try): the towel is still on the tub rim, so the look stays type led.

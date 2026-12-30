@@ -86,3 +86,5 @@ Photos, from the owner's four Google photos in the export: wgf-garage (hero-gara
 - Look 2: garage photo removed (towel, hose, bicycles, bins, boxes); type-led centred hero; Call button solid yellow.
 - Look 4: headline now "Garage floors, done in flake." (was "Before, then after.").
 - Look 5: headline now "Garage floors that still look new." (was "Still going strong four years on."); "See the work" button solid.
+
+- Change 30 Dec 2026 (second pass): Look 2 garage photo crop retried at 30 percent from the top edge (wgf-try): the hose, tools, shelving and towel remain in frame, so the look stays type led.
