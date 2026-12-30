@@ -40,7 +40,7 @@ No photo repeats across looks. No page uses a photo the export did not ship.
 | 2 | Letter Rail | Off The Wall | huge stacked letters down a left rail, thin rule between rail and copy, editorial copy column on a pale ground; no photo |
 | 3 | Laid by Jesse | Oak by Absolut | matted floor photo as the lead image, big white condensed caps headline under it, dark ground, one soft accent button |
 | 4 | Quiet Split | Luxhome | white page, wordmark top left, rules top right; split hero with a paper-grey copy panel left and a portrait photo right |
-| 5 | Swatch Grid | Werner's Nomenclature of Colours | grid of small colour tiles as the ground, a solid dark panel sitting over it with the copy |
+| 5 | Highlight Block | 8px.studio | a giant sans headline in which two words are reversed out in solid colour blocks |
 
 ## Locked per look
 
@@ -50,9 +50,16 @@ No photo repeats across looks. No page uses a photo the export did not ship.
 | 2 Letter Rail | #F4D5C6 | #17110D | ink only | Rubik Mono One 400 | Onest 400/600 | rail of C E F stacked huge | main column: kick, title, 1880s story, Call, hours; no photo | OLD HOUSES WELCOME. |
 | 3 Laid by Jesse | #2B2119 | #F4EADB | sage #B9C9A6 | Oswald 700, caps | Archivo 400/600 | top row, matted herringbone photo (max 920), kick, giant caps title, sub, Call, hours | LAID BY JESSE. |
 | 4 Quiet Split | #FFFFFF | #14171A | sage #5E7A57 | Josefin Sans 600 | Public Sans 400/600 | white header, split: paper-grey panel (kick, title, sub, Call, hours) left, oak portrait right | If it goes on a floor, a wall or a shower, ask Jesse. |
-| 5 Swatch Grid | #0F1E2A | #F1ECE2 | sage #8FA089 | Anybody 800, caps | IBM Plex Sans 400/600 | two rows of tone tiles, dark panel overlapping the tiles holds brand, rating, title, sub, Call, hours | TELL JESSE WHAT ROOM YOU WANT TO CHANGE. |
+| 5 Highlight Block | #0F1E2A | #F1ECE2 | sage #8FA089 | Anybody 800, caps | IBM Plex Sans 400/600 | header with the name first; kick, caps title with "Tell Jesse" reversed out in a sage block, sub, Call, hours; no photo | TELL JESSE WHAT ROOM YOU WANT TO CHANGE. |
 
 All five: square buttons (radius 0), rules 2px, body 17px, no text under 16px, taps 48px or more, one Call button in the phone first screen, no forms, no dead controls.
+
+## Fix pass, 30 Dec 2026, after Colin's live review (Look 1 untouched)
+
+- Look 2: hero gutters at 390 now match the header (rail and copy padded 20px); rail letters resized so the hero panel ends with the copy at 1440.
+- Look 3: herringbone photo inside the wrap and aligned to the copy's left edge (max 1000 wide); headline clamp and spacing tightened so the hours stay on the 1440 first screen.
+- Look 4: facts strip rules and dividers at 4px.
+- Look 5: the decorative tone-tile band is dropped, the name is the first text on the page, the panel border and the rule under the name are gone; headline words reversed out in a sage block. Reference changed from Werner's Nomenclature of Colours to 8px.studio.
 
 ## Banned list check
 

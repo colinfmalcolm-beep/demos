@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23141518'/%3E%3Crect x='3' y='6' width='10' height='4' fill='%23F2C14E'/%3E%3C/svg%3E">
+<title>WALLFX | Doors off. Sprayed. Back on. | Kitchener and Waterloo</title>
+<meta name="description" content="WALLFX, kitchen cabinet refinishing and interior painting in Kitchener and Waterloo. 4.8 from 36 Google reviews. Call Jeff: (519) 501-2630.">
+<style>
+@font-face{font-family:"Titan One";src:url("assets/fonts/titan-one-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Public Sans";src:url("assets/fonts/public-sans-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Public Sans";src:url("assets/fonts/public-sans-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--ground:#141518;--text:#F5F3EE;--soft:#B9B8B3;--rule:#4C4D52;--butter:#F2C14E;--ink:#141518}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ground);color:var(--text);font-family:"Public Sans",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.top{padding:20px 0 0}
+.top .row{display:flex;justify-content:space-between;align-items:baseline;gap:4px 20px;flex-wrap:wrap}
+.brand{font:400 24px/1.1 "Titan One",sans-serif;letter-spacing:.04em}
+.area{font:400 16px/1.3 "Public Sans",sans-serif;color:var(--soft)}
+.rate{font:400 16px/1.3 "Public Sans",sans-serif;color:var(--soft);white-space:nowrap}
+.rate b{font-weight:600;color:var(--text)}
+.kick{font:600 16px/1.3 "Public Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--butter)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;background:var(--butter);color:var(--ink);font:600 18px/1 "Public Sans",sans-serif;border:0;border-radius:0;text-align:center}
+h2{font:400 clamp(30px,4vw,58px)/1.06 "Titan One",sans-serif;text-transform:uppercase;letter-spacing:.005em;max-width:17em}
+
+/* Flat bold hero */
+.hero{text-align:center;padding:clamp(30px,4.4vw,68px) 0 clamp(44px,5.6vw,88px)}
+.hero h1{font:400 clamp(40px,7.6vw,116px)/1.02 "Titan One",sans-serif;text-transform:uppercase;letter-spacing:.005em;margin-top:14px}
+.hero h1 em{font-style:normal;color:var(--butter)}
+.sub{font-size:clamp(18px,1.5vw,21px);line-height:1.55;color:var(--soft);max-width:33em;margin:18px auto 0}
+.act{margin-top:clamp(22px,2.6vw,32px)}
+.hrs{margin-top:14px;font:600 16px/1.45 "Public Sans",sans-serif}
+.hrs span{font-weight:400;color:var(--soft)}
+
+/* Steps */
+.steps-sec{padding:clamp(38px,5vw,72px) 0;border-top:4px solid var(--rule)}
+.steps{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:clamp(22px,3vw,36px)}
+.steps li{border-top:4px solid var(--rule);padding:16px 0 24px}
+.steps .n{display:block;font:400 36px/1.1 "Titan One",sans-serif;color:var(--butter)}
+.steps h3{font:400 24px/1.15 "Titan One",sans-serif;text-transform:uppercase;margin-top:8px}
+.steps p{color:var(--soft);margin-top:6px}
+
+/* Services */
+.svc{padding:clamp(38px,5vw,72px) 0;border-top:4px solid var(--rule)}
+.svc-list{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:clamp(22px,3vw,36px)}
+.svc-list li{border-top:4px solid var(--rule);padding:16px 0 20px}
+.svc-list h3{font:400 24px/1.15 "Titan One",sans-serif;text-transform:uppercase}
+.svc-list p{color:var(--soft);margin-top:8px}
+
+/* Reviews */
+.revs{padding:clamp(38px,5vw,72px) 0;border-top:4px solid var(--rule)}
+.revs-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px 32px;flex-wrap:wrap}
+.glink{display:inline-flex;align-items:center;min-height:48px;min-width:48px;font:600 17px/1.3 "Public Sans",sans-serif;border-bottom:4px solid var(--butter);padding:0 2px}
+.revs-list{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:clamp(22px,3vw,36px)}
+.rev{border-top:4px solid var(--rule);padding-top:16px}
+.rev blockquote{font-size:clamp(18px,1.45vw,20px);line-height:1.5}
+.rev .who{font:600 16px/1.35 "Public Sans",sans-serif;margin-top:12px;display:block}
+.rev .job{font:400 16px/1.35 "Public Sans",sans-serif;color:var(--soft)}
+
+/* Call band */
+.call{background:var(--butter);color:var(--ink);padding:clamp(42px,5.4vw,76px) 0}
+.call h2{color:var(--ink);max-width:14em}
+.call p{max-width:36em;margin-top:14px;font-size:18px}
+.call .btn{margin-top:22px;background:var(--ink);color:var(--butter)}
+
+/* Footer */
+.foot{padding:32px 0 44px}
+.foot-in{display:flex;justify-content:space-between;align-items:flex-start;gap:18px 32px;flex-wrap:wrap}
+.fname{font:600 18px/1.3 "Public Sans",sans-serif}
+.fname span{display:block;font:400 16px/1.5 "Public Sans",sans-serif;color:var(--soft);margin-top:6px;max-width:26em}
+.fhrs{font:400 16px/1.5 "Public Sans",sans-serif;color:var(--soft);max-width:22em}
+.fphone{display:inline-flex;align-items:center;min-height:48px;min-width:48px;font:600 18px/1 "Public Sans",sans-serif}
+.flinks{list-style:none;display:flex;flex-wrap:wrap;gap:0 18px}
+.flinks a{display:inline-flex;align-items:center;min-height:48px;min-width:48px;font:600 16px/1 "Public Sans",sans-serif;padding:0 2px;border-bottom:4px solid var(--butter)}
+
+@media (max-width:900px){
+  .steps{grid-template-columns:1fr;gap:0}
+  .svc-list{grid-template-columns:1fr;gap:0}
+  .revs-list{grid-template-columns:1fr;gap:22px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap row">
+    <span class="brand">WALLFX</span>
+    <span class="area">Kitchener and Waterloo</span>
+    <span class="rate"><b>4.8</b> from 36 Google reviews</span>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kick">Kitchen cabinet refinishing and interior painting</p>
+      <h1>Doors off.<br>Sprayed.<br><em>Back on.</em></h1>
+      <p class="sub">Jeff Donkers sprays your cabinet doors and drawer fronts in his workshop, then refits them with new hinges and handles.</p>
+      <div class="act"><a class="btn" href="tel:+15195012630">Call Jeff: (519) 501-2630</a></div>
+      <p class="hrs">Mon to Fri 8 am to 7 pm. <span>Sat and Sun closed.</span></p>
+    </div>
+  </section>
+
+  <section class="steps-sec">
+    <div class="wrap">
+      <p class="kick">How it goes</p>
+      <h2>From your kitchen, to the workshop, and back.</h2>
+      <ol class="steps">
+        <li><span class="n">01</span><h3>Call Jeff</h3><p>Tell him about your kitchen and the colour you have in mind. He books a time to come and see it.</p></li>
+        <li><span class="n">02</span><h3>In-home quote</h3><p>Jeff comes to the house with a quote and advice on colours, handles and replacement soft-close hinges.</p></li>
+        <li><span class="n">03</span><h3>Sprayed and masked</h3><p>Doors and drawer fronts go to the workshop. At home, Jeff masks everything and builds a tent before he sprays the boxes.</p></li>
+        <li><span class="n">04</span><h3>Back together</h3><p>The cabinets are reassembled with new handles and hinges. One colour for the main cabinets and a different colour for the island is no problem.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="svc">
+    <div class="wrap">
+      <p class="kick">What we do</p>
+      <h2>Sprayed in the workshop. Fitted in your kitchen.</h2>
+      <ul class="svc-list">
+        <li><h3>Cabinet refinishing</h3><p>Doors and drawer fronts go to the workshop to be sprayed. The boxes stay in your kitchen, masked off behind a tent.</p></li>
+        <li><h3>Doors and hardware</h3><p>New cabinet doors built and fitted, plus soft-close hinges and new handles. Jeff advises on colours and hardware at the quote.</p></li>
+        <li><h3>Interior painting</h3><p>Interior painting for kitchens and the rooms around them, including ceilings, trim and feature walls.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="revs">
+    <div class="wrap">
+      <div class="revs-head">
+        <div>
+          <p class="kick">Reviews</p>
+          <h2>What customers say after the doors go back on.</h2>
+        </div>
+        <a class="glink" href="https://www.google.com/maps/place?q=place_id:ChIJpzXcSL_0K4gRi9x2zthUFT4" target="_blank" rel="noopener">Read all 36 reviews on Google</a>
+      </div>
+      <div class="revs-list">
+        <figure class="rev">
+          <blockquote>Jeff was careful to mask everything and build a mask tent around the kitchen. He took away the doors and drawer fronts and painted these in his workshop.</blockquote>
+          <figcaption><span class="who">James Christy</span><span class="job">Google review</span></figcaption>
+        </figure>
+        <figure class="rev">
+          <blockquote>We had new cabinet doors installed, which Jeff did, and they looked fantastic. It was way cheaper than getting all new cupboards installed.</blockquote>
+          <figcaption><span class="who">Jim Loepp Thiessen</span><span class="job">Google review</span></figcaption>
+        </figure>
+        <figure class="rev">
+          <blockquote>Jeff recently painted our kitchen cabinets &amp; we love the result.</blockquote>
+          <figcaption><span class="who">Jessica Lauren</span><span class="job">Google review</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="call">
+    <div class="wrap">
+      <h2>Call Jeff.</h2>
+      <p>Call to book a visit. Jeff will look at your cabinets, talk through colours, doors and hardware, and leave you with a price.</p>
+      <a class="btn" href="tel:+15195012630">Call Jeff: (519) 501-2630</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="fname">WALLFX<span>Cabinet refinishing and interior painting. Kitchener and Waterloo.</span></p>
+      <p class="fhrs">Mon to Fri 8 am to 7 pm. Sat and Sun closed. Kitchener, Ontario.</p>
+    </div>
+    <a class="fphone" href="tel:+15195012630">(519) 501-2630</a>
+    <ul class="flinks">
+      <li><a href="https://www.google.com/maps/place?q=place_id:ChIJpzXcSL_0K4gRi9x2zthUFT4" target="_blank" rel="noopener">Google reviews</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

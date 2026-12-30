@@ -38,9 +38,9 @@ The fourth export photo (tile-entry.webp) is not used: the round rug covers the 
 2. Off The Wall, https://onepagelove.com/off-the-wall
 3. Oak by Absolut, https://onepagelove.com/oak-by-absolut
 4. Luxhome, https://onepagelove.com/luxhome
-5. Werner's Nomenclature of Colours, https://onepagelove.com/werners-nomenclature-of-colours
+5. 8px.studio, https://onepagelove.com/8px-studio
 
-Screenshots: `docs/references/ce-iconic-furniture-onepagelove.jpg`, `ce-off-the-wall-onepagelove.jpg`, `ce-oak-by-absolut-onepagelove.jpg`, `ce-luxhome-onepagelove.jpg`, `ce-werners-nomenclature-of-colours-onepagelove.jpg`.
+Screenshots: `docs/references/ce-iconic-furniture-onepagelove.jpg`, `ce-off-the-wall-onepagelove.jpg`, `ce-oak-by-absolut-onepagelove.jpg`, `ce-luxhome-onepagelove.jpg`, `ce-8px-studio-onepagelove.jpg`.
 
 ## The five looks
 
@@ -50,8 +50,10 @@ Screenshots: `docs/references/ce-iconic-furniture-onepagelove.jpg`, `ce-off-the-
 | 2 | Letter Rail | Off The Wall | peach #F4D5C6 | Rubik Mono One 400 | C E F stacked huge on a left rail, 2px rule, editorial copy column, ruled lists, no photo |
 | 3 | Laid by Jesse | Oak by Absolut | walnut #2B2119 | Oswald 700 caps | herringbone photo matted at max 920 wide at the top, giant caps headline under it, sage button |
 | 4 | Quiet Split | Luxhome | white #FFFFFF | Josefin Sans 600 | split hero: paper-grey copy panel left, oak portrait filling the right column |
-| 5 | Swatch Grid | Werner's Nomenclature of Colours | deep ink #0F1E2A | Anybody 800 caps | two rows of tone tiles with a bordered ink panel over them, no photo |
+| 5 | Highlight Block | 8px.studio | deep ink #0F1E2A | Anybody 800 caps | name first in the header, caps title with "Tell Jesse" reversed out in a sage block, no photo |
 
 Headlines: 1 "Hardwood, tile and vinyl." 2 "Old houses welcome." 3 "Laid by Jesse." 4 "If it goes on a floor, a wall or a shower, ask Jesse." 5 "Tell Jesse what room you want to change."
+
+Fix pass, 30 Dec 2026, after Colin's live review (Look 1 untouched): Look 2 hero gutters at 390 and hero fitted to its content at 1440; Look 3 photo moved into the copy wrap and aligned left; Look 4 facts strip rules at 4px; Look 5 decorative tone-tile band dropped, name first, reference replaced with 8px.studio (reversed-out headline blocks).
 
 Style sheets and locked palettes: `looks/complete-elite/styles.md`. Checked at 1440 and 390: zero console errors, no sideways scroll, no text under 16px, no tap under 48px, no upscaled photo, phone first screen has the name, 4.9 from 76 Google reviews, the headline, one Call button with the number and the hours line.

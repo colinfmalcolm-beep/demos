@@ -1,0 +1,56 @@
+# WALLFX: five looks (from zero), set 15
+
+Locked before any page was written. Facts come from `exports/wallfx/` only. Photos come from `exports/wallfx/assets/img/` only.
+
+## Facts (export only)
+
+- Name: WALLFX. Tag: "Cabinet refinishing and interior painting". Owner: Jeff Donkers.
+- Phone: (519) 501-2630 (tel:+15195012630). Call text: "Call Jeff: (519) 501-2630".
+- Rating: 4.8 from 36 Google reviews. Listing: https://www.google.com/maps/place?q=place_id:ChIJpzXcSL_0K4gRi9x2zthUFT4
+- Hours: Mon to Fri 8 am to 7 pm. Sat and Sun closed.
+- Area: Kitchener and Waterloo. Kitchener, Ontario. No street address.
+- Services: cabinet refinishing (doors and drawer fronts go to the workshop to be sprayed; the boxes stay in your kitchen, masked off behind a tent); doors and hardware (new cabinet doors built and fitted, soft-close hinges and new handles, colour and hardware advice at the quote); interior painting (kitchens and the rooms around them, ceilings, trim and feature walls).
+- Process: 01 Call Jeff; 02 In-home quote; 03 Sprayed and masked; 04 Back together. One colour for the main cabinets and a different colour for the island is no problem.
+- Lines from the export: "Same cabinets. New kitchen." / "We spray the cabinets you already have. The layout stays. The colour changes." / "From your kitchen, to the workshop, and back." / "What customers say after the doors go back on." / "Call Jeff." / "Call to book a visit. Jeff will look at your cabinets, talk through colours, doors and hardware, and leave you with a price."
+- Reviews (verbatim): James Christy: "Jeff was careful to mask everything and build a mask tent around the kitchen. He took away the doors and drawer fronts and painted these in his workshop." Jim Loepp Thiessen: "We had new cabinet doors installed, which Jeff did, and they looked fantastic. It was way cheaper than getting all new cupboards installed." Jessica Lauren: "Jeff recently painted our kitchen cabinets & we love the result."
+- NOT in the repo: no email, no prices, no years in business, no warranty, no insurance claim, no free-quote claim, no street address, no Guelph. Nothing of that is shown or invented.
+- Not published to exports/; no critic panel run.
+
+## Photos (export assets only, crop 25 percent of area, one grade strength 1, webp q80, never upscaled, each used once)
+
+| Stem | Source | Crop px | Web widths | Used in | Shows |
+| --- | --- | --- | --- | --- | --- |
+| wf-green | kitchen-green.jpg (1600x1085) | 1386x940, focus 50,50 | 1160, 760, 480, 360 | Look 2 | Kitchen cabinets sprayed in a deep green with white uppers and a white marble-look counter |
+| wf-hero | hero-kitchen.jpg (1655x1800) | 1433x1559, focus 50,42 | 1000, 760, 480 | Look 3 | A Kitchener kitchen with white sprayed cabinets, a grey island and new handles |
+| wf-white | kitchen-white.jpg (1300x746) | 1126x646, focus 50,50 | 760, 480 | Look 4 | A white corner cabinet sprayed by WALLFX with new black handles |
+
+No photo repeats across looks. Looks 1 and 5 are type-led.
+
+## References (all onepagelove.com, all new to the repo)
+
+1. Screen Studio, https://onepagelove.com/screenstudio
+2. Everline Studio, https://onepagelove.com/everline-studio
+3. P. Studio, https://onepagelove.com/p-studio
+4. Archiechie, https://onepagelove.com/architechie
+5. Arc for Windows, https://onepagelove.com/arc-for-windows
+
+## Locked per look
+
+| Look | Name | Ground | Ink / text | Accent | Display face | Body face | Shape | Headline (h1) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Teal Poster | #0E4A50 deep teal | #F4EFE4 | coral #E2542C | Bebas Neue 400, caps | Public Sans 400/600 | centred poster: kick, centred caps headline, sub, coral Call, hours; 2x2 steps, 3 service blocks, 3 reviews, coral call band | Same cabinets. New kitchen. |
+| 2 | Wide Blush | #F2CCC3 blush | #1A1310 | forest #1F4038 | Passion One 900, caps | Archivo 400/600 | giant caps headline left, small-caps paragraph block under it, green kitchen photo band at wrap width, facts strip, services, steps, reviews | We spray the cabinets you already have. |
+| 3 | Cobalt Slab | #1B4A9B cobalt | #F5F1E8 | pale pink #F3B5AE | Familjen Grotesk 700 | Onest 400/600 | headline set on a tilted pink slab, Call, hours; then 4 steps left with the portrait kitchen photo filling the right column | The layout stays. The colour changes. |
+| 4 | Mint Typewriter | #DCE8DF pale mint | #14201B | brick #B23A22 | Space Mono 700 | IBM Plex Sans 400/600 | mono editorial: outline-style spaced wordmark, copy left, white cabinet photo filling the right column, ruled steps, ruled services, ink call band | From your kitchen, to the workshop, and back. |
+| 5 | Flat Charcoal | #141518 charcoal | #F5F3EE | butter #F2C14E | Titan One 400, caps | Public Sans 400/600 | flat field, chunky centred caps headline, butter Call, hours; 2x2 steps, 3 services, 3 reviews, butter call band | Doors off. Sprayed. Back on. |
+
+## Rules for this set
+
+- Side gutters on every width: all copy and photos sit inside a wrap of min(1160px, 100% - 40px). No full-bleed text.
+- No hairlines: every rule is a 4px solid line or a solid colour block. No 1px or 2px borders anywhere. No rounded corners, no pill buttons, square buttons only.
+- No cream, ivory, beige or sand ground (the export's sand #E5D6C3 is not used). No serif display. No purple, no dark plus neon, no yellow ground, no bento, no icon rows, no star glyphs, no fake chrome, no logos, no headline sliced by a rule or photo.
+- No decorative band above the shop name: the name is the first text in the header row on every look, and no hero photo or colour block sits above the header.
+- No dead column at 1440: every two-column block is top-aligned and both columns carry real content to the same depth; any photo beside copy fills the column height (object-fit cover) and never leaves empty space.
+- Photos are never upscaled: srcset widths and sizes match the rendered width.
+- Body 17px. No text under 16px. Taps 48px or more.
+- Display faces new to the repo: Bebas Neue, Passion One, Familjen Grotesk, Space Mono, Titan One. Export faces (Montserrat, Host Grotesk) are not used. Body faces Public Sans, Archivo, Onest, IBM Plex Sans are reused from earlier in-repo sets, not from the export.

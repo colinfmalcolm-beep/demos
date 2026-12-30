@@ -19,22 +19,19 @@ a{color:inherit;text-decoration:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:var(--sage);color:var(--sage-ink);font:600 18px/1 "IBM Plex Sans",sans-serif;border:2px solid var(--sage);border-radius:0;text-align:center}
 h2{font:800 clamp(30px,4vw,58px)/1.0 "Anybody",sans-serif;text-transform:uppercase;letter-spacing:-.005em;max-width:16em}
 
-/* Swatch grid + panel hero */
-.tiles{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;padding:0 8px}
-.tiles i{display:block;height:clamp(96px,12vw,168px)}
-.t1{background:#C9A26B}.t2{background:#E3C58C}.t3{background:#7A5233}.t4{background:#9AA3A3}.t5{background:#EDE8DE}.t6{background:#8FA089}.t7{background:#3B4348}.t8{background:#B98B4A}
-.tiles i:nth-child(n+9){visibility:hidden}
-.hero{padding-bottom:clamp(34px,4.6vw,64px)}
-.panel{position:relative;background:var(--ground);border:2px solid var(--text);width:min(960px,100% - 32px);margin:-150px auto 0;padding:clamp(24px,3.4vw,52px) clamp(20px,3.8vw,56px) clamp(26px,3.6vw,50px)}
-.panel .prow{display:flex;justify-content:space-between;align-items:baseline;gap:4px 20px;flex-wrap:wrap;padding-bottom:14px;border-bottom:2px solid var(--rule)}
-.ptop{display:flex;justify-content:space-between;align-items:baseline;gap:4px 20px;flex-wrap:wrap;padding-bottom:14px;border-bottom:2px solid var(--rule)}
-.brand{font:600 16px/1.2 "IBM Plex Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+/* Header */
+.top{padding:18px 0 0}
+.top .row{display:flex;justify-content:space-between;align-items:baseline;gap:4px 20px;flex-wrap:wrap}
+.brand{font:800 20px/1.2 "Anybody",sans-serif;letter-spacing:.04em;text-transform:uppercase}
 .area{font:400 16px/1.3 "IBM Plex Sans",sans-serif;color:var(--soft)}
 .rate{font:400 16px/1.3 "IBM Plex Sans",sans-serif;color:var(--soft);white-space:nowrap}
 .rate b{font-weight:600;color:var(--text)}
-.panel .kick{margin-top:clamp(18px,2.4vw,28px)}
-.panel h1{font:800 clamp(31px,4.4vw,66px)/1.02 "Anybody",sans-serif;text-transform:uppercase;letter-spacing:-.005em;margin-top:10px}
-.sub{color:var(--soft);font-size:clamp(18px,1.4vw,20px);line-height:1.55;max-width:34em;margin-top:clamp(14px,1.8vw,20px)}
+
+/* Highlight-block hero */
+.hero{padding:clamp(26px,3.6vw,54px) 0 clamp(36px,4.8vw,68px)}
+.hero h1{font:800 clamp(31px,4.6vw,68px)/1.08 "Anybody",sans-serif;text-transform:uppercase;letter-spacing:-.005em;margin-top:12px;max-width:15em}
+.hero h1 em{font-style:normal;background:var(--sage);color:var(--sage-ink);padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sub{color:var(--soft);font-size:clamp(18px,1.4vw,20px);line-height:1.55;max-width:34em;margin-top:clamp(16px,2vw,24px)}
 .act{margin-top:clamp(20px,2.4vw,28px)}
 .hrs{margin-top:14px;font:600 16px/1.45 "IBM Plex Sans",sans-serif}
 .hrs span{font-weight:400;color:var(--soft)}
@@ -85,34 +82,29 @@ h2{font:800 clamp(30px,4vw,58px)/1.0 "Anybody",sans-serif;text-transform:upperca
 .flinks a{display:inline-flex;align-items:center;min-height:48px;min-width:48px;font:600 16px/1 "IBM Plex Sans",sans-serif;padding:0 2px;border-bottom:2px solid var(--sage)}
 
 @media (max-width:900px){
-  .tiles{grid-template-columns:repeat(4,1fr);gap:6px;padding:0 6px}
-  .tiles i{height:88px}
-  .tiles i:nth-child(n+5){display:none}
-  .panel{margin-top:-44px}
   .facts ul{grid-template-columns:1fr 1fr}
   .facts li{border-left:0;border-top:2px solid var(--rule);padding:12px 0 13px}
   .facts li:nth-child(2),.facts li:nth-child(4){border-left:2px solid var(--rule);padding-left:16px}
   .svc-list{grid-template-columns:1fr;gap:28px}
   .revs-list{grid-template-columns:1fr;gap:20px}
 }
-@media (max-width:560px){
-  .panel{width:calc(100% - 20px);padding:20px 18px 24px}
-}
 </style>
 </head>
 <body>
 
 <main>
+  <header class="top">
+    <div class="wrap row">
+      <span class="brand">Complete Elite Flooring</span>
+      <span class="area">Guelph, Ontario</span>
+      <span class="rate"><b>4.9</b> from 76 Google reviews</span>
+    </div>
+  </header>
+
   <section class="hero">
-    <div class="tiles" aria-hidden="true"><i class="t1"></i><i class="t2"></i><i class="t3"></i><i class="t4"></i><i class="t5"></i><i class="t6"></i><i class="t7"></i><i class="t8"></i><i class="t2"></i><i class="t5"></i><i class="t8"></i><i class="t3"></i><i class="t6"></i><i class="t1"></i><i class="t4"></i><i class="t7"></i></div>
-    <div class="panel">
-      <div class="ptop">
-        <span class="brand">Complete Elite Flooring</span>
-        <span class="area">Guelph, Ontario</span>
-        <span class="rate"><b>4.9</b> from 76 Google reviews</span>
-      </div>
+    <div class="wrap">
       <p class="kick">Guelph and the townships</p>
-      <h1>Tell Jesse what room you want to change.</h1>
+      <h1><em>Tell Jesse</em> what room you want to change.</h1>
       <p class="sub">Entry, kitchen, bath. Hardwood, tile and vinyl, laid by Jesse. More than 15 years installing floors. Licensed and WSIB insured.</p>
       <div class="act"><a class="btn" href="tel:+15195732997">Call Jesse: (519) 573-2997</a></div>
       <p class="hrs">Mon to Fri 8 am to 6 pm. Sat 10 am to 2 pm. <span>Sun closed.</span></p>

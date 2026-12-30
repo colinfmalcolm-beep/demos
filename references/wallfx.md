@@ -1,10 +1,53 @@
-# Wall FX
+# WALLFX: from-zero five-look set (set 15)
 
-Business slug: `wallfx` (shipped export: `exports/wallfx/`). Backfilled 30 Dec 2026 from `exports/wallfx/README.md`.
+Rebuild from zero in `looks/wallfx/`, 30 Dec 2026. The export in `exports/wallfx/` stays as it is; its facts were read, its look (sand #E5D6C3, forest and pine grounds, Montserrat and Host Grotesk, signal red) was not carried over.
 
-## Look 1: The shipped page (Action Interior reference)
+## Facts locked before code
 
-- Business: Wall FX (cabinet refinishing and interior finishes)
-- Reference URL: https://actioninterior.com (Action Interior, cabinet refinishing studio, North Vancouver)
-- What made it good: a warm, calm cabinet-finishing studio page: the finish is shown on real kitchens, the palette is sand and forest green, and one signal colour carries the call action only.
-- Style sheet: Montserrat for display and Host Grotesk for body, both SIL OFL, stored locally. Colours: Sand `#E5D6C3`, Forest `#384744`, Pine `#1B2624`, Bone `#F6F0E6`, Sage `#4B5851`, Signal `#C8401A` (Call button and rating stars only). Three owner photos, each used once, one grade, shown below their real pixel width.
+Source: `exports/wallfx/index.html` only.
+
+- Name: WALLFX. Tag: "Cabinet refinishing and interior painting". Owner: Jeff Donkers.
+- Phone: (519) 501-2630, tel:+15195012630. Call text: "Call Jeff: (519) 501-2630".
+- Rating: 4.8 from 36 Google reviews. Listing: https://www.google.com/maps/place?q=place_id:ChIJpzXcSL_0K4gRi9x2zthUFT4
+- Hours: Mon to Fri 8 am to 7 pm. Sat and Sun closed.
+- Area: Kitchener and Waterloo. Kitchener, Ontario. No street address.
+- Services: cabinet refinishing (doors and drawer fronts go to the workshop to be sprayed; the boxes stay in your kitchen, masked off behind a tent); doors and hardware (new cabinet doors built and fitted, soft-close hinges and new handles, colour and hardware advice at the quote); interior painting (kitchens and the rooms around them, ceilings, trim and feature walls).
+- Process: 01 Call Jeff; 02 In-home quote; 03 Sprayed and masked; 04 Back together. One colour for the main cabinets and a different colour for the island is no problem.
+- Lines from the export: "Same cabinets. New kitchen." "We spray the cabinets you already have." "The layout stays. The colour changes." "From your kitchen, to the workshop, and back." "What customers say after the doors go back on." "Call Jeff." "Call to book a visit. Jeff will look at your cabinets, talk through colours, doors and hardware, and leave you with a price."
+- Reviews (verbatim): James Christy, Jim Loepp Thiessen, Jessica Lauren (full quotes on every look).
+- NOT in the repo: no email, no prices, no years in business, no warranty, no insurance claim, no free-quote claim, no street address, no Guelph. Nothing of that is shown or invented.
+- Not published to exports/; no critic panel run.
+
+## Photos (export assets only, crop 25 percent of area, grade strength 1, webp q80, never upscaled, each used once)
+
+| Stem | Source | Crop px | Web widths | Look | Shows |
+|---|---|---|---|---|---|
+| wf-green | kitchen-green.jpg (1600x1085) | 1386x940, focus 50,50 | 1160, 760, 480, 360 | 2 | Kitchen cabinets sprayed in a deep green with white uppers and a white marble-look counter |
+| wf-hero | hero-kitchen.jpg (1655x1800) | 1433x1559, focus 50,42 | 1000, 760, 480 | 3 | A Kitchener kitchen with white sprayed cabinets, a grey island and new handles |
+| wf-white | kitchen-white.jpg (1300x746) | 1126x646, focus 50,50 | 760, 480 | 4 | A white corner cabinet sprayed by WALLFX with new black handles |
+
+Looks 1 and 5 are type-led with no photo.
+
+## References (all onepagelove.com, all new to the repo)
+
+1. Screen Studio, https://onepagelove.com/screenstudio
+2. Everline Studio, https://onepagelove.com/everline-studio
+3. P. Studio, https://onepagelove.com/p-studio
+4. Archiechie, https://onepagelove.com/architechie
+5. Arc for Windows, https://onepagelove.com/arc-for-windows
+
+Screenshots: `docs/references/wf-screenstudio-onepagelove.jpg`, `wf-everline-studio-onepagelove.jpg`, `wf-p-studio-onepagelove.jpg`, `wf-architechie-onepagelove.jpg`, `wf-arc-for-windows-onepagelove.jpg`.
+
+## The five looks
+
+| Look | Name | Ref | Ground | Display face | Shape |
+|---|---|---|---|---|---|
+| 1 | Teal Poster | Screen Studio | deep teal #0E4A50 | Bebas Neue 400 caps | centred poster, coral Call, 2x2 steps, three service blocks, no photo |
+| 2 | Wide Blush | Everline Studio | blush #F2CCC3 | Passion One 900 caps | giant caps headline left, small copy block under it, green kitchen photo band at wrap width |
+| 3 | Cobalt Slab | P. Studio | cobalt #1B4A9B | Familjen Grotesk 700 | headline on a tilted pink slab left, copy and Call right, four steps beside the portrait kitchen photo |
+| 4 | Mint Typewriter | Archiechie | pale mint #DCE8DF | Space Mono 700 | mono editorial, copy left, white corner cabinet photo filling the right column, ruled steps |
+| 5 | Flat Charcoal | Arc for Windows | charcoal #141518 | Titan One 400 caps | flat field, chunky centred caps headline, butter Call, no photo |
+
+Headlines: 1 "Same cabinets. New kitchen." 2 "We spray the cabinets you already have." 3 "The layout stays. The colour changes." 4 "From your kitchen, to the workshop, and back." 5 "Doors off. Sprayed. Back on."
+
+Style sheets and locked palettes: `looks/wallfx/styles.md`. Checked live at 1440 and 390: zero console errors, no sideways scroll, no text under 16px, no tap under 48px, no upscaled photo, phone first screen has the name, 4.8 from 36 Google reviews, the headline, one Call button with the number and the hours line.
