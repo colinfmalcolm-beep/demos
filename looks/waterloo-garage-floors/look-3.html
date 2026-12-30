@@ -39,12 +39,13 @@ ul,ol{list-style:none}
 .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:99}
 .skip:focus{left:12px}
 .wrap{width:min(940px,100% - 40px);margin-inline:auto}
+.field{background:var(--ground)}
 
 .mast .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 10px}
 .brand{font-weight:600;font-size:20px;letter-spacing:-.01em;text-decoration:none;min-height:48px;display:inline-flex;align-items:center}
 .loc{font-size:16px;font-weight:600;color:var(--muted);text-align:right}
 
-.hero{padding:clamp(6px,1.6vw,18px) 0 clamp(22px,3.4vw,40px)}
+.hero{padding:clamp(6px,1.6vw,18px) 0 clamp(20px,3vw,36px)}
 h1{font-weight:600;font-size:clamp(36px,5.4vw,72px);line-height:1.02;letter-spacing:-.03em;text-wrap:balance;max-width:15em}
 .sub{margin-top:14px;font-size:19px;line-height:1.5;color:var(--muted);max-width:36em}
 .facts{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline}
@@ -62,10 +63,9 @@ h1{font-weight:600;font-size:clamp(36px,5.4vw,72px);line-height:1.02;letter-spac
 .btn.yellow:hover{background:#FFCC5C}
 
 .card{background:var(--card);padding:clamp(20px,3vw,36px);margin-top:8px}
-.tabs{display:flex;flex-wrap:wrap;gap:10px}
-.tabs li{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;font-weight:600;font-size:17px;box-shadow:inset 0 0 0 2px var(--ink)}
-.tabs li.on{background:var(--orange);color:#fff;box-shadow:none}
-.rows{margin-top:10px}
+.labels{font-size:17px;line-height:1.5;color:var(--muted);max-width:44em;padding-bottom:6px}
+.labels b{font-weight:600;color:var(--ink)}
+.rows{margin-top:6px}
 .frow{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 24px;padding:16px 0}
 .frow dt{font-weight:600;font-size:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.6}
 .frow dd{font-size:18px;line-height:1.5}
@@ -107,7 +107,6 @@ footer.site a:hover{color:var(--yellow)}
   .cardfoot{flex-direction:column;align-items:stretch}
 }
 @media (max-width:560px){
-  .tabs li{flex:1 1 calc(50% - 10px);justify-content:center;padding:0 10px}
   .mast .row{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0;padding-bottom:6px}
   .brand{font-size:19px;white-space:nowrap;min-height:48px}
   .loc{text-align:left;font-weight:400;white-space:nowrap}
@@ -117,6 +116,7 @@ footer.site a:hover{color:var(--yellow)}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<div class="field">
 <header class="mast" id="top">
   <div class="wrap row">
     <a class="brand" href="#top">Waterloo Garage Floors</a>
@@ -135,6 +135,7 @@ footer.site a:hover{color:var(--yellow)}
     <p class="act"><a class="btn" href="tel:+12265818785">Call (226) 581-8785</a></p>
   </div>
 </section>
+</div>
 
 <main id="main">
 
@@ -142,12 +143,7 @@ footer.site a:hover{color:var(--yellow)}
   <div class="wrap">
     <h2 id="card-title" class="visually-hidden" style="position:absolute;left:-9999px">The flake finish</h2>
     <div class="card">
-      <ul class="tabs" aria-label="What we coat">
-        <li class="on">Garage floors</li>
-        <li>Garage walls</li>
-        <li>Stairs and landings</li>
-        <li>Front porches</li>
-      </ul>
+      <p class="labels"><b>What we coat:</b> garage floors, garage walls, inside stairs and landings, front porches.</p>
       <dl class="rows">
         <div class="frow"><dt>Finish</dt><dd>Flake, a speckled finish that hides dust and adds grip.</dd></div>
         <div class="frow"><dt>Garage floors</dt><dd>Grey flake over the whole floor. Easy to sweep, easy to clean, easy to walk and drive on.</dd></div>

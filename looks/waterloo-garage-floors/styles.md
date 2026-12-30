@@ -63,7 +63,7 @@ Not used: Right Of Way Contracting Corp (dated beige), Johnny Walker Plumbing (c
 ## Look 3: Flake card (type-led, speckle ground, no photo)
 
 - Source: Concrete Calculator (onepagelove.com/concrete-calculator).
-- Shape: speckled ground drawn in CSS (light grey with small ink, orange, yellow and teal flecks). Mast row (name, Kitchener), Rubik headline, sub line, a facts row (5.0 from 21 Google reviews | Open 9 to 5, every day. Holiday hours may differ.), an orange square Call button. Then one white card on the speckle: a row of four tab labels (Garage floors active in orange, then Garage walls, Stairs and landings, Front porches), then labelled rows (Finish, Where it goes) and a call row at the foot of the card. Below: reviews in a second card, a call band on ink, footer.
+- Shape: speckled ground drawn in CSS (light grey with small ink, orange, yellow and teal flecks). Mast row (name, Kitchener), Rubik headline, sub line, a facts row (5.0 from 21 Google reviews | Open 9 to 5, every day. Holiday hours may differ.), an orange square Call button. A cleared field of plain ground colour sits behind the mast and the hero type, so no dot touches a letter; the speckle shows around the cards below. Then one white card on the speckle: a plain text line ("What we coat: garage floors, garage walls, inside stairs and landings, front porches.", no boxes), then labelled rows (Finish, the four places, Owner) and a call row at the foot of the card. Below: reviews in a second card, a call band on ink, footer.
 - Palette: speckle ground #E9E7E2 with flecks #1B1B1B, #C63F12, #F4B942, #2E8B8B; card #FFFFFF; ink #1B1B1B; muted #565450; orange #C63F12 (white text); yellow #F4B942 (ink text); teal #2E8B8B.
 - Type: Rubik 600 for the headline and labels; Rubik 400 for text. Square corners, 2px outlines only.
 - Photo: none. Type only.
@@ -89,6 +89,10 @@ Not used: Right Of Way Contracting Corp (dated beige), Johnny Walker Plumbing (c
 - Photo: wgf-pair (garage pair, crop 22%, band, 1100 file at 1100 wide on desktop, 480 at 390 on a phone). Before at 0, After tag at 50%.
 - Headline: "Still going strong four years on." (set in caps, last words on the white strip).
 - Sections after: the pair photo band, what we coat, the finish, reviews, call band, footer.
+
+## Fix pass after Colin's live review, 30 Dec 2026
+
+- Look 3: the four boxes above the card read as a tab bar but did nothing. They are now a plain text label line with no button styling (no script added). The speckle ran through the headline and body text; a cleared field of plain ground colour now sits behind the mast and the hero type, with the speckle kept around the cards. Look 1, 2, 4 and 5 were not touched.
 
 ## Open items
 

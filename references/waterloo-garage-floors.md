@@ -43,6 +43,8 @@ Photos, from the owner's four Google photos in the export: wgf-garage (hero-gara
 - Screenshot: `docs/references/wgf-concrete-calculator-onepagelove.jpg`
 - What made it good: a speckled terrazzo ground with one white card on top, a tab row, labelled rows and a bright orange action.
 - Palette: speckle ground #E9E7E2 with flecks #1B1B1B, #C63F12, #F4B942, #2E8B8B (drawn in CSS), card #FFFFFF, ink #1B1B1B, muted #565450, orange #C63F12, yellow #F4B942, teal #2E8B8B.
+- Fix pass after Colin's live review, 30 Dec 2026: the four tab-like boxes above the card did nothing, so they are now one plain text label line with no button styling. The speckle ran through the headline and the body text, so a cleared field of plain ground colour (#E9E7E2) now sits behind the mast and the hero type; the speckle is kept around the cards below. Checked at 1440 and 390.
+- Look 1, 2, 4 and 5 were not touched in this pass.
 - Type: Rubik 600 display and labels, Rubik 400 text. Square corners, 2px outlines only.
 - Photo: none. Type only.
 - Headline: "Floors, walls, stairs and porches, coated in flake."
