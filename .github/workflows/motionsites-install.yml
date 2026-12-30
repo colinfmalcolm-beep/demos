@@ -1,0 +1,51 @@
+# One-off: download the MotionSites claude-skill repo into skills/motionsites and commit it.
+# Run from the repo root by GitHub Actions; the local copy was installed with the same commands.
+name: motionsites-install
+on:
+  push:
+    paths:
+      - '.github/workflows/motionsites-install.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and unpack the skill
+        run: |
+          set -euo pipefail
+          curl -sL https://codeload.github.com/Motionsites-AI/claude-skill/zip/refs/heads/main -o ms.zip
+          test -s ms.zip
+          unzip -q ms.zip
+          mkdir -p skills
+          rm -rf skills/motionsites
+          mv claude-skill-main/skills skills/motionsites 2>/dev/null || mv claude-skill-main/plugins/motionsites-web-builder/skills skills/motionsites
+          cp claude-skill-main/LICENSE skills/motionsites/LICENSE
+          cp claude-skill-main/README.md skills/motionsites/UPSTREAM-README.md
+          rm -rf claude-skill-main ms.zip
+          test -s skills/motionsites/motionsites-web-builder/examples/INDEX.md
+          find skills/motionsites -type f | wc -l
+      - name: Commit the skill
+        run: |
+          set -euo pipefail
+          git config user.name 'motionsites-bot'
+          git config user.email 'motionsites-bot@users.noreply.github.com'
+          git add -A -f skills/motionsites
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m "Install the MotionSites web-builder skill under skills/motionsites (MIT, from Motionsites-AI/claude-skill)"
+            git pull --rebase --autostash origin main
+            git push
+          fi
+      - name: Check it is live on the branch
+        run: |
+          for i in $(seq 1 20); do
+            code=$(curl -sS -m 20 -o /tmp/idx.md -w '%{http_code}' "https://raw.githubusercontent.com/colinfmalcolm-beep/demos/main/skills/motionsites/motionsites-web-builder/examples/INDEX.md")
+            if [ "$code" = "200" ] && grep -q 'Shelf Hero' /tmp/idx.md; then echo "INDEX.md live"; exit 0; fi
+            sleep 6
+          done
+          echo "INDEX.md not live yet"; exit 1
