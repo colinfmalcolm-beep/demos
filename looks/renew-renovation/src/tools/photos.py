@@ -26,9 +26,9 @@ CHROME_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML
 
 # Renew Renovation's own photos on the Google listing, at original size (=s0).
 PHOTOS = {
-    "r00.jpg": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4qFWaDYOSuDY-5RpKMjz9k43AjrV3hqUPVC-0lzSqLPloW0bICwhaPuVHkpFOhh0IFp42K9V1-dIBNJkl8ZEoj9UiXknZeldQV2J0b0K160GHh1W4m9Gpbm4XK_5KxYCxpwBVD1XESxziJ=s0",
+    "r00.jpg": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgmqxSAlOg2fYsZCK2et3vRXYznhd5AwkNyOhj9m4VkZ3Hxu8l9UoE24-3U7KOy7JXS0QZxmQXmMzHWFuw1461S9wz70euNOWRqLcG4zhob3848qiFVhzjp8pWW9NKtjg1lwIofcQ=s0",
     "r01.jpg": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7yWBuGQ2x9tvhnQQCIjB0hEatOrFzMcjj6j4taGsGhx9F6DnxMxAXjqqB89ZQanN6jjUjOEVbgKsbDh77NEP9st9GMOp_ogGZus4EmVnZ-cyjj6RuX4EbaUmpghZdcYPw5Lt7p=s0",
-    "r02.jpg": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4BJls1lwDo_Mhwo_BJc9B5pNCVf3Hu-oPqVDjMiKmpAFeUxd8FMLZLYtP1nv5Ul5gkzAVrLGihCfEVZW8QIsk-2lKUBouX61hhnDcraYpJR0ybA8b5PUm-UHXM9wWmflFTwey-XA=s0",
+    "r02.jpg": "https://lh3.googleusercontent.com/grass-cs/AL4_8WggV0oKSu4xuqJ6qqnoYt0JIewvrB_QWwCjL56WlYyp5C_zH7A0Eg4wUFWOFdKKL_0YHdAmB6Qs4lS1rD1C5_BNGJQ-TuBUpZwCXMl4Pd4yS1dQutJ1VQaNXI0QxFVOAj6ZTtnlpn_2q4f-=s0",
     "r03.jpg": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4ezwaKzm2BDhvo04RYoCcQ95xDxKmCzTT7sAcUmmeM9Yq2V-Zlx541CSy0gaaA34DN4DF2XYNZCeSGMImx5XULKEIYFIJTcw7Elu59OpNm3Rutmmg3TyqJGVJf82_X46UMY_gQ=s0",
     "r04.jpg": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4OtABwc44leRvnDyrHTLVePBlzHu0CppL8J8UBWDz8GjFAVhrWRSLaA0EzXlyt5BjpMe3vYGuY-ZamBKsQb3fts8BInUY9ZolPLngJQX5uivEeS0KVNufW5aPfpTOtYGAeBaIeAA=s0",
     "r05.jpg": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6Cf8g9EMy6fbO2VwcE-aRoad7bmZpmf7tkk5WoZ7GyCCOyQS8wbG3gFRkXxt5LWHwdbKpStO2YRd5zp0zPwuhD9h6m-iCdoRx3xxTj6NwcClkr6pe6DSSCoXjirmW0dcIfq51rqw=s0",
