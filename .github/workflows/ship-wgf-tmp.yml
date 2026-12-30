@@ -1,0 +1,33 @@
+name: ship-wgf-tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-wgf-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch and unpack payload
+        run: |
+          set -e
+          curl -fsSL -o /tmp/p1.b64 "https://envs.sh/8nvyZQt1.b64"
+          curl -fsSL -o /tmp/p2.b64 "https://envs.sh/QjOaaZsU.b64"
+          cat /tmp/p1.b64 /tmp/p2.b64 > /tmp/payload.b64
+          echo "ed06d1acc9eb308ede012e02ed710e6ffc24d09198778dd2a5f1338c5db6c14c  /tmp/payload.b64" | sha256sum -c -
+          base64 -d /tmp/payload.b64 > /tmp/payload.tar.xz
+          tar -xJf /tmp/payload.tar.xz -C "$GITHUB_WORKSPACE"
+          git status --short
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git add looks/waterloo-garage-floors/look-1.html looks/waterloo-garage-floors/look-2.html looks/waterloo-garage-floors/look-3.html looks/waterloo-garage-floors/look-4.html looks/waterloo-garage-floors/look-5.html looks/waterloo-garage-floors/index.html looks/waterloo-garage-floors/styles.md looks/waterloo-garage-floors/assets docs/references-index.md references/waterloo-garage-floors.md docs/references/wgf-no-limit-onepagelove.jpg docs/references/wgf-northlandscapes-onepagelove.jpg docs/references/wgf-concrete-calculator-onepagelove.jpg docs/references/wgf-the-workshop-onepagelove.jpg docs/references/wgf-xfit-workshop-onepagelove.jpg
+          git commit -m "Add Waterloo Garage Floors looks set (from zero), references and index entries"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
