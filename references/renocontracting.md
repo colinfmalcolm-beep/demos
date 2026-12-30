@@ -8,3 +8,39 @@ Business slug: `renocontracting` (shipped export: `exports/renocontracting/`). B
 - Reference URL: https://dlfcontracting.ca/ (DLF Contracting). Layout references also studied: Telha Clarke and Studio Dado (Awwwards Site of the Day).
 - What made it good: a near-black ground and a champagne accent; a serif display face with an italic second line; a spaced uppercase service line; the phone in the desktop header and a fixed Call bar on a phone. Quiet, premium, and the call is never more than one tap away.
 - Style sheet: near-black ground, champagne accent, serif display with an italic second line, spaced caps lines, phone action in the header on desktop and a fixed Call bar on a phone. No words, photos or projects copied from DLF.
+
+## Set 19: five looks from zero (`looks/renocontracting/`)
+
+Rebuilt from zero 30 Dec 2026, replacing the earlier screenshots-only looks (`look-N-*.png`, removed). The export in `exports/renocontracting/` is left alone; its look (near-black ground, champagne accent, Newsreader serif, Hanken Grotesk) is not carried over. Style sheet locked before code: `looks/renocontracting/styles.md`.
+
+Facts from `exports/renocontracting/index.html` and its `README.md` only: Renocontracting, general contracting company, Guelph, Ontario; owner Allan, owner and contractor; (289) 700-4014; Renocontracting@live.com; 199 Westwood Rd, Guelph, ON N1H 7S1; 4.9 from 28 Google reviews; Mon-Thu 8:30 am to 5 pm, Fri 8:30 am to 6 pm, Sat 9 am to 3 pm, Sun closed, Dec 31 and Jan 1 hours may differ, call to confirm; service area Guelph, Kitchener, Waterloo, Cambridge and surrounding areas; seven kinds of work (basements; kitchens; bathrooms; decks; drywall and paint; flooring, trim and stairs; fixes after a new build); the three Google reviews (Samantha D'Angelo, Gloria Toro, LA Barre Fitness); Facebook page; Google listing. No prices, years, licence, insurance or free-estimate claim. Photos from the export only, each used once, never upscaled: the walk-in shower tile (crop 25 percent, focus 50,45) on Look 3, the cedar deck (crop 25 percent, focus 58,48) on Look 4, the kitchen (crop 25 percent, focus 50,58) on Look 5. Not used: bath-vanity.jpg (toilet and a bin in frame) and dining-room.jpg (table and chairs in frame). Looks 1 and 2 are type led. Nothing was published to exports/, no critic panel was run.
+
+## Look 1: Lime Marker
+
+- Reference URL: https://onepagelove.com/shelf. Screenshot: `docs/references/rc-shelf-onepagelove.jpg`.
+- What made it good: a white centred page, a bold centred headline with the key words on a lime marker slab, one button.
+- How it is used: white ground #FFFFFF, Rammetto One 400 and Asap, lime #C9F03C. Header row; centred hero (kick, headline "One call covers the whole job." with "the whole job." on the lime slab, lead, lime Call button and hours); "What Allan does." as seven items in two columns with 4px rules; "Allan." split; "What people say." with three reviews and a lime-underlined Google link; "Tell him what room you want to change." contact split with address, service area, holiday note, Call button, email, Facebook and directions links.
+
+## Look 2: Sunset Band
+
+- Reference URL: https://onepagelove.com/rosetta. Screenshot: `docs/references/rc-rosetta-onepagelove.jpg`.
+- What made it good: a warm red ground with light type, and a deep band carrying large numerals in a row.
+- How it is used: terracotta red #C2401F ground, paper text #FFF6EF, deep maroon #4A1410 band, Caprasimo 400 and Spline Sans. Header row (brand, "Guelph, Ontario"); hero (kick "General contractor", headline "Allan does the work.", paper Call button, hours); maroon band with the two large numerals 4.9 (Google rating) and 28 (Google reviews); "Allan." split on red; "What Allan does." in two columns; "What people say." with three reviews; maroon contact band. Type led.
+
+## Look 3: Black Box
+
+- Reference URL: https://onepagelove.com/congrue. Screenshot: `docs/references/rc-congrue-onepagelove.jpg`.
+- What made it good: a black ground, a left headline beside one framed image box, and neon lime as the one accent.
+- How it is used: near-black #101010 ground, Russo One 400 caps and Overpass, lime #C8F135. Header row; split hero with kick, headline "Basements, kitchens, and decks, built by Allan.", lead, lime Call button and hours left, and the shower tile photo in a 4px lime-edged box right (under the copy on a phone); "What Allan does" kick over "One call covers the whole job." and seven ruled rows; "What people say." with three reviews and a lime Google link; "Tell him what room you want to change." in a raised dark box with address, Call button, email, Facebook and directions links.
+
+## Look 4: Mint Block
+
+- Reference URL: https://onepagelove.com/tallysoft. Screenshot: `docs/references/rc-tallysoft-onepagelove.jpg`.
+- What made it good: a pale mint hero beside a photo, then a deep green block carrying the list.
+- How it is used: pale mint #D9EFE4 ground, deep green #0E3B2E blocks, Lilita One 400 and Nunito Sans. Header row; split hero with kick, headline "They call Allan.", lead, green Call button and hours left, and the cedar deck photo right (under the copy on a phone); deep green "What Allan does." block with seven items in two columns; "What people say." on mint with three reviews; deep green "Tell him what room you want to change." contact block.
+
+## Look 5: Blush Centre
+
+- Reference URL: https://onepagelove.com/pairio. Screenshot: `docs/references/rc-pairio-onepagelove.jpg`.
+- What made it good: a pale centred page: small kick, centred headline, red button, one centred photo below.
+- How it is used: blush #FBEAE3 ground, red #D2352B, Fugaz One 400 and Heebo. Header row; centred hero (kick, headline "You call Allan. Allan does the work.", lead, red Call button and hours) with the kitchen photo centred below in a 460px column; "What Allan does." in two columns; "What people say." with three reviews; "Tell him what room you want to change." contact split.
