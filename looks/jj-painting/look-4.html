@@ -2,99 +2,76 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Reference: Warren &amp; Mahoney Architects, https://wam.studio/. Copied: flat deep colour field first with the wordmark in huge type, then light chapters with every large black statement at up to 92px and one photo band. -->
 <title>J&amp;J Painting | Painter in Waterloo, Ontario</title>
-<!-- J&J PAINTING, LOOK 4. MotionSites shape: Honey Bee (honey-bee.md): soft crafted ground, round logo mark in the nav, big friendly headline, numbered sections 01 to 06, one big rounded photo, a card for the quote. Facts: Google Maps listing, 30 Dec 2026. -->
 <style>
-@font-face{font-family:"Bricolage Grotesque";src:url("assets/fonts/bricolage-grotesque-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:"Bricolage Grotesque";src:url("assets/fonts/bricolage-grotesque-800.woff2") format("woff2");font-weight:800;font-style:normal;font-display:swap}
-@font-face{font-family:"Work Sans";src:url("assets/fonts/work-sans-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Work Sans";src:url("assets/fonts/work-sans-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;font-family:var(--f);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-h1,h2,h3,p,figure,blockquote,ul,dl,dt,dd{margin:0;padding:0}
-ul{list-style:none}
-.w{width:min(100% - 2*var(--pad),1240px);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border-radius:0;background:var(--btn);color:var(--btnink);font-family:var(--f);font-weight:700;font-size:17px;white-space:nowrap;flex:none}
-.btn:hover{filter:brightness(1.15)}
-.brand,.p,.big{display:inline-flex;align-items:center;min-height:48px}
-.lbl{font-family:var(--mono,var(--f));font-size:16px;letter-spacing:.08em;text-transform:uppercase}
-.tel{white-space:nowrap}
-.rate b{font-weight:700}
-footer{border-top:1px solid var(--line)}
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:22px 0 30px;font-size:16px;color:var(--soft)}
-:root{--f:"Work Sans",sans-serif;--bg:#E7EEE3;--ink:#11241A;--soft:#3C5144;--line:#BDCDB9;--btn:#11241A;--btnink:#F4F8F1;--pad:clamp(20px,4vw,56px);--head:"Bricolage Grotesque",sans-serif;--acc:#2E6B49;--card:#F5F9F2}
-.hb{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:76px}
-.hb .brand{gap:12px;font-family:var(--head);font-weight:700;font-size:20px;letter-spacing:-.01em}
-.logo{width:44px;height:44px;border-radius:50%;background:var(--acc);color:#F4F8F1;display:grid;place-items:center;font-family:var(--head);font-weight:800;font-size:16px;flex:none}
-.hb .r{display:flex;align-items:center;gap:16px}
-.hb .r .p{font-weight:600;font-size:17px}
-.hb .r .btn{min-height:48px;border-radius:6px;padding:0 18px}
-.hero{padding:clamp(18px,3vw,44px) 0 clamp(26px,3.6vw,52px);display:grid;gap:16px;justify-items:start}
-.eyebrow{font-family:var(--head);font-weight:700;font-size:16px;letter-spacing:.02em;color:var(--acc);text-transform:uppercase}
-h1{font-family:var(--head);font-weight:800;font-size:clamp(40px,7.2vw,108px);line-height:.95;letter-spacing:-.035em;text-wrap:balance;max-width:12em}
-.sub{font-size:19px;color:var(--soft);max-width:30em}
-.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
-.row .rate{font-size:18px}
-.row .rate b{font-family:var(--head);font-weight:800;font-size:26px;line-height:1;margin-right:2px;vertical-align:-2px}
-.row .btn{border-radius:6px;min-height:54px;padding:0 26px}
-.rows li{display:grid;grid-template-columns:clamp(56px,7vw,96px) 1fr;gap:6px 18px;padding:18px 0 20px;border-top:2px solid var(--ink);align-items:start}
-.rows .n{font-family:var(--head);font-weight:700;font-size:clamp(20px,2vw,26px);color:var(--acc);line-height:1.3}
-.rows b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(22px,2.4vw,32px);letter-spacing:-.02em;line-height:1.1;margin-bottom:4px}
-.rows span.tx{color:var(--soft);font-size:17px;display:block;max-width:34em}
-.band{padding:clamp(26px,3.6vw,52px) 0 0}
-.band figure{display:grid;gap:10px}
-.band img{width:100%;border-radius:22px}
-.band figcaption{display:flex;justify-content:space-between;gap:12px;font-size:16px;color:var(--soft)}
-.q{padding:clamp(30px,4vw,60px) 0}
-.q .card{background:var(--card);border-radius:24px;padding:clamp(24px,3.4vw,52px);display:grid;gap:14px;justify-items:start}
-.q blockquote{font-family:var(--head);font-weight:700;font-size:clamp(24px,2.8vw,42px);line-height:1.14;letter-spacing:-.02em;max-width:22em;text-wrap:pretty}
-.q blockquote::before{content:"\201C"}.q blockquote::after{content:"\201D"}
-.q .by{font-size:16px;color:var(--soft)}
-.visit{padding:clamp(10px,2vw,24px) 0 clamp(44px,5vw,88px)}
-.visit .w{display:grid;grid-template-columns:1.1fr 1fr;gap:26px clamp(24px,6vw,80px);align-items:start}
-.visit h2{font-family:var(--head);font-weight:800;font-size:clamp(30px,3.6vw,56px);line-height:.98;letter-spacing:-.03em;margin-bottom:12px}
-.ad2{font-weight:600;font-size:20px;line-height:1.3;margin-bottom:14px}
-.hours{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;max-width:26em}
-.hours dt{color:var(--soft)}.hours dd{font-weight:600}
-.hnote{margin-top:10px;font-size:16px;color:var(--soft);max-width:28em}
-.side{display:grid;gap:12px;justify-items:start;align-content:start;background:var(--card);border-radius:22px;padding:clamp(20px,2.8vw,36px)}
-.side .big{font-family:var(--head);font-weight:800;font-size:clamp(26px,3vw,42px);letter-spacing:-.02em;line-height:1.05}
-.side p{font-size:16px;color:var(--soft)}
-.side .btn{border-radius:6px}
-@media (max-width:820px){
-.hb .r .p{display:none}
-.hb .brand{font-size:17px}
-.visit .w{grid-template-columns:1fr}
-h1{font-size:clamp(38px,10.4vw,56px)}
-}</style>
+:root{--bg:#FAF7EF;--ink:#131313;--soft:#57534B;--line:#DCD6CB;--field:#103B30;--cream:#F5F0E4;--acc:#F2DF55;--btn:#F2DF55;--btnink:#131313;--f:"Manrope",Arial,sans-serif;--d:"Anton",Impact,sans-serif;--pad:clamp(20px,4vw,56px)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;background:var(--bg)}body{margin:0;font-family:var(--f);color:var(--ink);background:var(--bg);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:none}:focus-visible{outline:3px solid var(--acc,var(--ink));outline-offset:3px}h1,h2,h3,p,figure,blockquote{margin:0;padding:0}ul{margin:0;padding:0;list-style:none}.w{width:min(100% - 2 * var(--pad),1200px);margin-inline:auto}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;background:var(--btn);color:var(--btnink);font-family:var(--f);font-weight:700;font-size:18px;line-height:1.1;white-space:nowrap;flex:none}.btn:hover{filter:brightness(1.1)}footer{border-top:1px solid var(--line)}footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding:20px 0 28px;font-size:16px;color:var(--soft)}
+.hero{background:var(--field);color:var(--cream);min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,3.4vw,44px) var(--pad) clamp(26px,4vh,52px)}
+.hero .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:16px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.hero .rating{letter-spacing:.02em;text-transform:none;font-weight:600;font-size:16px;color:#E8E3D4}
+h1{font-family:var(--d);font-weight:400;font-size:clamp(58px,19.5vw,240px);line-height:.84;letter-spacing:.005em;margin:clamp(20px,4vh,44px) 0}
+h1 span{display:block}
+.hero .foot{display:grid;gap:20px}
+.lede{font-size:clamp(18px,1.5vw,21px);line-height:1.5;max-width:32em;color:#EDE8DA}
+.hero .btn{align-self:start}
+.chap{padding:clamp(56px,8vw,120px) 0}
+.chap h2{font-family:var(--f);font-weight:800;font-size:clamp(40px,6.4vw,92px);line-height:.98;letter-spacing:-.03em;max-width:13em}
+.chap p{margin-top:18px;font-size:19px;line-height:1.6;color:var(--soft);max-width:37em}
+.bandimg{padding:0 0 clamp(40px,6vw,80px)}
+.bandimg img{width:100%}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px);align-items:start;margin-top:40px}
+.pair img{width:100%}
+.quotes{display:grid;gap:clamp(26px,3.6vw,44px);margin-top:36px}
+.quotes blockquote{font-size:clamp(21px,2vw,28px);line-height:1.4;font-weight:700;letter-spacing:-.01em;max-width:24em}
+.quotes cite{display:block;margin-top:10px;font-style:normal;font-size:16px;font-weight:600;color:var(--soft);letter-spacing:0}
+.plain{background:var(--field);color:var(--cream);padding:clamp(28px,3.6vw,44px) 0}
+.plain .w{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 32px}
+.plain .tel{font-size:clamp(30px,3.4vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.1;border-bottom:3px solid var(--acc);min-height:48px;display:inline-flex;align-items:center}
+.plain p{font-size:17px;color:#E4DFD0}
+footer{background:var(--bg)}
+@media (max-width:760px){
+.pair{grid-template-columns:1fr}
+}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;700;800&display=swap">
 </head>
-<body id="top">
-<div class="w"><header class="hb">
-<a class="brand" href="#top"><span class="logo">J&amp;J</span>J&amp;J Painting</a>
-<div class="r"><a class="btn tel" href="tel:+12266006462">Call now</a></div>
-</header></div>
-<main>
-<section class="hero w">
-<p class="eyebrow">Painter, Waterloo, Ontario</p>
-<h1>Walls, cabinets and ceilings.</h1>
-<p class="sub">Interior and exterior painting for homes in Waterloo and the towns around it.</p>
-<div class="row"><p class="rate"><b>5.0</b> from 45 Google reviews</p><a class="btn tel" href="tel:+12266006462">Call (226) 600-6462</a></div>
+<body>
+<section class="hero">
+<div class="top"><span>Waterloo, Ontario</span><span class="rating">5.0 from 45 Google reviews</span></div>
+<h1><span>J&amp;J</span> <span>Painting</span></h1>
+<div class="foot">
+<p class="lede">Interior and exterior painting, kitchen cabinet refinishing and accent walls in Waterloo.</p>
+<a class="btn" href="tel:+12266006462">Call (226) 600-6462</a>
+</div>
 </section>
-<section class="w"><ul class="rows"><li><span class="n">01</span><div><b>Interior painting</b><span class="tx">Walls, ceilings and trim, in one colour or a full scheme.</span></div></li><li><span class="n">02</span><div><b>Kitchen cabinet painting</b><span class="tx">Cabinet doors and drawers repainted in the colour you choose.</span></div></li><li><span class="n">03</span><div><b>Ceiling painting</b><span class="tx">Flat ceilings painted, right up to the edges around each light.</span></div></li><li><span class="n">04</span><div><b>Exterior painting</b><span class="tx">Porch railings, siding and doors.</span></div></li><li><span class="n">05</span><div><b>Accent walls</b><span class="tx">One wall in a stronger colour to set off a room.</span></div></li><li><span class="n">06</span><div><b>Garage door painting</b><span class="tx">Garage doors repainted to match the house.</span></div></li></ul></section>
-<div class="band w"><figure><img src="assets/img/j4-kitchen.jpg" width="1400" height="1050" alt="A kitchen with white painted cabinets, dark granite counters and a tiled floor." loading="lazy"></figure></div>
-<section class="q"><div class="w"><div class="card"><blockquote>What a phenomenal job J&amp;J painting did. The attention to detail was above and beyond. I will let the photos speak for themselves. Thank you so much Janice, John, Nathan and Glen. It was a pleasure doing business with you.</blockquote><p class="by">Sandi Davis, Google review</p></div></div></section>
-<section class="visit"><div class="w">
-<div><h2>Let us look at your rooms</h2><p class="ad2">52 Margaret Ave S, Waterloo, ON N2J 2C9</p><dl class="hours"><dt>Monday to Saturday</dt><dd>9 a.m. to 5 p.m.</dd><dt>Sunday</dt><dd>Closed</dd></dl><p class="hnote">Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p></div>
-<div class="side"><p>5.0 from 45 Google reviews<br>Waterloo, Ontario</p><p>Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p><a class="btn tel" href="tel:+12266006462">Call (226) 600-6462</a></div>
+<section class="chap"><div class="w">
+<h2>Kitchen cabinets, repainted.</h2>
+<p>Cupboard doors and drawer fronts taken away, refinished and fitted back, in the colour you pick.</p>
 </div></section>
-</main>
-<footer><div class="w"><span>J&amp;J Painting &middot; 52 Margaret Ave S, Waterloo, ON N2J 2C9</span><span>5.0 from 45 Google reviews</span></div></footer>
+<section class="chap" style="padding-top:0"><div class="w">
+<h2>One wall, a whole mural.</h2>
+<p>An accent wall in a stronger colour, or a painted scene across the whole wall, like the mountain wall below.</p>
+</div></section>
+<div class="bandimg"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6WhAy2Z3BTm4niU6jUc9-7yiSh8_wgt220lvXDy6ezfWSjDRUYPJJ4ahpPBCg7ErHNJCdu_yx0Y9e7oLwsKkrPbakfV_HAlKDxHyQtXQWp-jdg6gHn5lJWbsOfOjVRlUSLsk_-S6rbGr54=w1000" srcset="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6WhAy2Z3BTm4niU6jUc9-7yiSh8_wgt220lvXDy6ezfWSjDRUYPJJ4ahpPBCg7ErHNJCdu_yx0Y9e7oLwsKkrPbakfV_HAlKDxHyQtXQWp-jdg6gHn5lJWbsOfOjVRlUSLsk_-S6rbGr54=w520 520w,https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6WhAy2Z3BTm4niU6jUc9-7yiSh8_wgt220lvXDy6ezfWSjDRUYPJJ4ahpPBCg7ErHNJCdu_yx0Y9e7oLwsKkrPbakfV_HAlKDxHyQtXQWp-jdg6gHn5lJWbsOfOjVRlUSLsk_-S6rbGr54=w900 900w,https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6WhAy2Z3BTm4niU6jUc9-7yiSh8_wgt220lvXDy6ezfWSjDRUYPJJ4ahpPBCg7ErHNJCdu_yx0Y9e7oLwsKkrPbakfV_HAlKDxHyQtXQWp-jdg6gHn5lJWbsOfOjVRlUSLsk_-S6rbGr54=w1400 1400w,https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6WhAy2Z3BTm4niU6jUc9-7yiSh8_wgt220lvXDy6ezfWSjDRUYPJJ4ahpPBCg7ErHNJCdu_yx0Y9e7oLwsKkrPbakfV_HAlKDxHyQtXQWp-jdg6gHn5lJWbsOfOjVRlUSLsk_-S6rbGr54=w1500 1500w" sizes="100vw" width="1800" height="1350" alt="A painted mountain mural across a bedroom wall in pink, rose and violet, with a step ladder beside it." loading="lazy"></div>
+<section class="chap" style="padding-top:0"><div class="w">
+<h2>Then the rest of the house.</h2>
+<p>Interior walls, ceilings and trim. Porch railings, siding and doors. A garage door sanded, primed and painted. A shed pressure washed and stained.</p>
+<div class="pair">
+<img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6CfLvVNkwmlUzs2vAQxsn-54gacK09GRIgIucwvFj-qM6dfbumTC9OpymePwnSRlywmA1tFqKyM_Tq_TtA1S6My5eEVfDP31BARRx5PGhxin5qUcfwsCrMZA5R2EtlUk5NgT0RA=w700" srcset="https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6CfLvVNkwmlUzs2vAQxsn-54gacK09GRIgIucwvFj-qM6dfbumTC9OpymePwnSRlywmA1tFqKyM_Tq_TtA1S6My5eEVfDP31BARRx5PGhxin5qUcfwsCrMZA5R2EtlUk5NgT0RA=w420 420w,https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6CfLvVNkwmlUzs2vAQxsn-54gacK09GRIgIucwvFj-qM6dfbumTC9OpymePwnSRlywmA1tFqKyM_Tq_TtA1S6My5eEVfDP31BARRx5PGhxin5qUcfwsCrMZA5R2EtlUk5NgT0RA=w700 700w,https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6CfLvVNkwmlUzs2vAQxsn-54gacK09GRIgIucwvFj-qM6dfbumTC9OpymePwnSRlywmA1tFqKyM_Tq_TtA1S6My5eEVfDP31BARRx5PGhxin5qUcfwsCrMZA5R2EtlUk5NgT0RA=w900 900w" sizes="(max-width:760px) 92vw, 590px" width="700" height="933" alt="A kitchen with white painted cabinets, a stainless range and hood, and dark granite counters." loading="lazy">
+<img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-HxW2W9lk56s9wqtKQjoJCz8e0P_Trvx7-zpA9J3rwVMqP7gyokdq4ZrqDmsYP6BpK0FD2jByNMn7WraRJ7FXC821jpEMV4d98fE-1ra2hzCGtfPV8wXezQGdR4QOiWSxBsRn=w620" srcset="https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-HxW2W9lk56s9wqtKQjoJCz8e0P_Trvx7-zpA9J3rwVMqP7gyokdq4ZrqDmsYP6BpK0FD2jByNMn7WraRJ7FXC821jpEMV4d98fE-1ra2hzCGtfPV8wXezQGdR4QOiWSxBsRn=w620 620w,https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-HxW2W9lk56s9wqtKQjoJCz8e0P_Trvx7-zpA9J3rwVMqP7gyokdq4ZrqDmsYP6BpK0FD2jByNMn7WraRJ7FXC821jpEMV4d98fE-1ra2hzCGtfPV8wXezQGdR4QOiWSxBsRn=w1000 1000w" sizes="(max-width:760px) 92vw, 590px" width="1000" height="750" alt="A bedroom with one wall painted deep teal, white ceiling and wooden floor." loading="lazy">
+</div>
+</div></section>
+<section class="chap" style="padding-top:0"><div class="w">
+<h2>In their own words</h2>
+<div class="quotes">
+<blockquote>&ldquo;What a phenomenal job J&amp;J painting did. The attention to detail was above and beyond. I will let the photos speak for themselves. Thank you so much Janice, John, Nathan and Glen. It was a pleasure doing business with you.&rdquo;<cite>Sandi Davis, Google review</cite></blockquote>
+<blockquote>&ldquo;We just had J&amp;J paint our whole house including the kitchen cabinets. We could not be any happier with the quality of service and work they provided, with Janice and her help in booking and scheduling and John, Glen and Nathan in their...&rdquo;<cite>Clifford Correia, Google review</cite></blockquote>
+<blockquote>&ldquo;My garage door was rusty and spoiled the overall appearance of my home and property for the last 35 years. J &amp; J painters came to my house and sanded, primed and applied two coats of paint and brought it back to life. Im very happy with the results and the price i paid. Highly recommend J &amp; J.&rdquo;<cite>Terri Mcdonald, Google review</cite></blockquote>
+</div>
+</div></section>
+<section class="plain"><div class="w"><a class="tel" href="tel:+12266006462">(226) 600-6462</a><p>Monday to Saturday, 9 a.m. to 5 p.m. Sunday closed.</p></div></section>
+<footer><div class="w"><span>J&amp;J Painting, 52 Margaret Ave S, Waterloo, ON N2J 2C9</span><span>Painter in Waterloo, Ontario</span></div></footer>
 </body>
 </html>
