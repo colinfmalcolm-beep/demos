@@ -1,0 +1,28 @@
+name: overnight2 looks
+on:
+  push:
+    paths:
+      - '.github/workflows/overnight2-looks.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Build looks
+        run: |
+          mkdir -p looks/jj-painting/src
+          cat .github/o2/p1.b64 .github/o2/p2.b64 | base64 -d > /tmp/o2.tgz
+          tar xzf /tmp/o2.tgz -C looks/jj-painting/src
+          python3 looks/jj-painting/src/build.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/jj-painting looks/royal-city-plumbing
+          git diff --cached --quiet || (git commit -m "J&J Painting and Royal City Plumbing: five looks each (photos, fonts, pages)" && git push)
