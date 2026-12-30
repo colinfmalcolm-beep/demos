@@ -7,8 +7,7 @@
 <link rel="icon" href="data:,">
 <title>Royal City Plumbing | Guelph, Ontario</title>
 <!-- ROYAL CITY PLUMBING, LOOK 3, rebuilt from zero. Reference: Monarch Custom Homes (monarch.us). One idea copied: one big job photo carries the first screen, small caps nav, one display line, one square button, nothing else. Display: Saira Condensed 700. Body: Raleway. Labels: IBM Plex Mono. Three text colours only: field #0C1013, ink #F2F0EB, accent #FF5A2B.
-Composition: the page is a 1200px frame in the black field. The type lives in the black at the top of the frame (display line at 121px on 1440, rating and button under it), the photo sits directly below in the same 1200 box, and the address band and footer use the same box (.w = min(100%,1200px), text inset by --hpad). No scrim on the photo: nothing sits on it. On the phone the photo is edge to edge and the type is in the black above it.
-Photo: the kitchen, back as the hero 30 Dec 2026 (round 3; the bathroom work snapshot is dropped: half-finished room, soft at 1200 wide). One file rc-hero-800.webp, 800x780, cropped from the 1200x1600 listing source at x 300-1100, y 0-780: upper cabinets, the range, the fridge, the wall oven and the island corner; the floor, the chicken, the cutting boards and the front-left counter are out of frame. The back-counter small appliances (kettle, coffee maker, toaster) and the fridge magnets sit between the upper cabinets and the range inside the same columns, so a rectangle that keeps the range and the cabinets cannot remove them without cloning; nothing cloned or retouched. One grade baked in (cool white balance, lift, 12% less colour, contrast 1.06, highlight roll-off, nothing above 237). Shown at 800 wide on desktop (1:1, centred in the 1200 frame) and 350 on the phone, edge to edge. The 1200px source cannot give a 1200-wide crop without the clutter, so the photo box is 800 wide.
+Composition (30 Dec 2026, round 4): type-led, no photo. The hero is the black field filling the first screen (min-height 100svh): top line at the top, then the headline (display line, two colours: ink and accent) at the bottom with the rating, the Call button and the scope line under it. Then the address band and the footer in the same 1200 box (.w = min(100%,1200px), text inset by --hpad). No image on the page: the fridge-centred kitchen crop and the bathroom work snapshot are both out; the shop has no photo that carries a hero.
 Scope line, checked on the owner's website royalcityplumbing.ca, 30 Dec 2026: home page lists Drain work, Fixtures, Water heater, Rough-in work; Gas Services page lists gas lines ("Installation of gas lines for major appliances, fireplaces and outdoor barbecues and fire pits"). The line "Drain work, fixtures, water heaters, rough-in work and gas lines." uses only those words; no invented services.
 Where band: address, phone, and one real Google review, quiet, from the listing (Dawn N: "I would give Shaun six stars, if I could..."). Palette, 30 Dec 2026 round 2: field #0C1013, band #1E2932 (lifted one clear step from #151B21), ink #F2F0EB, dim #C4C2BC (cream one step down, used for the review text only), accent #FF5A2B. Footer: "Royal City Plumbing" only (address and phone already in the band).
 Facts from Colin's brief, 30 Dec 2026: name, 4 Raspberry Lane, Guelph, (519) 835-4721, 5.0 from 37 Google reviews, and the review text from the business's Google Maps listing (place id 0x882b9b0779786813:0x6153236b7f1774b7). -->
@@ -34,20 +33,19 @@ h1,h2,p,figure{margin:0;padding:0}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:0;background:var(--acc);color:var(--field);font-family:var(--f);font-weight:600;font-size:17px;white-space:nowrap;flex:none}
 .btn:hover{filter:brightness(1.1)}
 
-/* hero: the type in the black field, the photo below it in the same 1200 box */
-.hero{background:var(--field)}
-.top{padding-top:clamp(8px,1.4vw,18px);padding-bottom:clamp(20px,2.4vw,34px)}
+/* hero: type-led, no photo. The field fills the first screen: top line at the top, the headline, rating, Call button and scope line at the bottom */
+.hero{background:var(--field);display:flex}
+.top{flex:1;display:flex;flex-direction:column;min-height:100svh;padding-top:clamp(8px,1.4vw,18px);padding-bottom:clamp(36px,4.4vw,64px)}
+.top .w{flex:1;display:flex;flex-direction:column}
+.tb{margin-top:auto;padding-top:clamp(48px,7vw,110px)}
 .nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px}
 .brand{display:inline-flex;align-items:center;min-height:48px;font-family:var(--mono);font-size:16px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
 .nav .short{display:none}
-.top h1{margin-top:clamp(16px,2vw,28px)}
-h1{font-family:var(--d);font-weight:700;font-size:clamp(56px,8.4vw,121px);line-height:.86;letter-spacing:.01em;text-transform:uppercase;white-space:nowrap}
+h1{font-family:var(--d);font-weight:700;font-size:clamp(56px,9.2vw,132px);line-height:.86;letter-spacing:.01em;text-transform:uppercase;white-space:nowrap}
 .hrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:clamp(14px,1.8vw,24px)}
 .rate{font-size:17px;font-weight:600;line-height:1.3}
 .rate b{font-weight:600}
 .scope{margin-top:clamp(12px,1.4vw,18px);max-width:62ch;font-size:20px;line-height:1.5;font-weight:500;color:var(--ink)}
-.frame{width:min(100%,1200px);margin-inline:auto}
-.frame img{width:min(100%,800px);height:auto;margin-inline:auto}
 
 /* where band: the address at display size, the phone in the accent, one quiet review line; same box as the hero */
 .where{background:var(--up);padding-block:clamp(52px,6.6vw,100px)}
@@ -81,16 +79,15 @@ h1 span{display:block}
 <a class="brand" href="#top">Royal City Plumbing</a>
 <span class="lbl"><span class="long">Guelph, Ontario</span><span class="short">Guelph</span></span>
 </div>
+<div class="tb">
 <h1><span>Plumbing</span> <span class="a">in Guelph.</span></h1>
 <div class="hrow">
 <p class="rate"><b>5.0</b> from 37 Google reviews</p>
 <a class="btn tel" href="tel:+15198354721">Call (519) 835-4721</a>
 </div>
 <p class="scope">Drain work, fixtures, water heaters, rough-in work and gas lines.</p>
+</div><!-- /tb -->
 </div>
-</div>
-<div class="frame">
-<img src="assets/img/rc-hero-800.webp" width="800" height="780" alt="A kitchen with white upper cabinets, a stainless steel fridge and range, a built-in oven and a blue-grey island with a marble-look counter." fetchpriority="high">
 </div>
 </section>
 <main>
