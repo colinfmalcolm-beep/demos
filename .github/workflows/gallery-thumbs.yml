@@ -26,7 +26,7 @@ jobs:
       - name: Check thumbnails are present
         run: |
           ls -la thumbs
-          for s in colin-malcolm-web-design complete-elite dj-hardwood guelph-cellphones heritage-tile jdr-home-finishes kam-drywall mikes-renovation oz-floors renocontracting rumours-vintage sonas-beauty sunrise-brothers wallfx waterloo-garage-floors; do
+          for s in colin-malcolm-web-design complete-elite dj-hardwood guelph-cellphones heritage-tile jdr-home-finishes kam-drywall mikes-renovation mr-pro-plus oz-floors renocontracting rumours-vintage sonas-beauty sunrise-brothers wallfx waterloo-garage-floors; do
             test -s "thumbs/$s.jpg"
           done
       - name: Commit thumbnails

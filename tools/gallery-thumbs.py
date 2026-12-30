@@ -21,6 +21,7 @@ SLUGS = [
     "jdr-home-finishes",
     "kam-drywall",
     "mikes-renovation",
+    "mr-pro-plus",
     "oz-floors",
     "renocontracting",
     "rumours-vintage",
