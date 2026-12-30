@@ -8,8 +8,9 @@
 <title>Royal City Plumbing | Guelph, Ontario</title>
 <!-- ROYAL CITY PLUMBING, LOOK 3, rebuilt from zero. Reference: Monarch Custom Homes (monarch.us). One idea copied: one big job photo carries the first screen, small caps nav, one display line, one square button, nothing else. Display: Saira Condensed 700. Body: Raleway. Labels: IBM Plex Mono. Three text colours only: field #0C1013, ink #F2F0EB, accent #FF5A2B.
 Composition: the page is a 1200px frame in the black field. The type lives in the black at the top of the frame (display line at 121px on 1440, rating and button under it), the photo sits directly below in the same 1200 box, and the address band and footer use the same box (.w = min(100%,1200px), text inset by --hpad). No scrim on the photo: nothing sits on it. On the phone the photo is edge to edge and the type is in the black above it.
-Photo: kitchen only (deck section removed 30 Dec 2026; no other own-work photo passed). Source 1200x1600, nothing cloned or retouched. Desktop crop 1200x1120 (x 0-1200, y 200-1320): upper cabinets, range, fridge, blue-grey island, floor. Phone crop 800x996 (x 300-1100, y 120-1116). One grade baked into both webp files (cool white balance, lift, 12% less colour, contrast 1.06, highlight roll-off so the white cabinets and the stainless fridge hold detail, nothing above 237).
-Where band: address, phone, and one real Google review, quiet, from the listing (Dawn N: "I would give Shaun six stars, if I could..."). Services: the Google listing About tab has no services list (only "Offerings: Repair services" and "Payments: Credit cards" as of 30 Dec 2026), so no services line is written.
+Photo: the bathroom work photo from the business's Google listing (photo 2 of 4, 3024x4032: a plumber soldering a new valve beside a bathtub). The kitchen is retired 30 Dec 2026. Nothing cloned or retouched. Desktop crop 1200x1120 (source x 100-2550, y 700-2987). Phone crop 800x996 (source x 150-2250, y 850-3465). One grade baked into both webp files (cool white balance, lift, 12% less colour, contrast 1.06, highlight roll-off, nothing above 237).
+Scope line, checked on the owner's website royalcityplumbing.ca, 30 Dec 2026: home page lists Drain work, Fixtures, Water heater, Rough-in work; Gas Services page lists gas lines ("Installation of gas lines for major appliances, fireplaces and outdoor barbecues and fire pits"). The line "Drain work, fixtures, water heaters, rough-in work and gas lines." uses only those words; no invented services.
+Where band: address, phone, and one real Google review, quiet, from the listing (Dawn N: "I would give Shaun six stars, if I could..."). Palette, 30 Dec 2026 round 2: field #0C1013, band #1E2932 (lifted one clear step from #151B21), ink #F2F0EB, dim #C4C2BC (cream one step down, used for the review text only), accent #FF5A2B. Footer: "Royal City Plumbing" only (address and phone already in the band).
 Facts from Colin's brief, 30 Dec 2026: name, 4 Raspberry Lane, Guelph, (519) 835-4721, 5.0 from 37 Google reviews, and the review text from the business's Google Maps listing (place id 0x882b9b0779786813:0x6153236b7f1774b7). -->
 <style>
 @font-face{font-family:"Saira Condensed";src:url("assets/fonts/saira-condensed-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
@@ -17,7 +18,7 @@ Facts from Colin's brief, 30 Dec 2026: name, 4 Raspberry Lane, Guelph, (519) 835
 @font-face{font-family:"Raleway";src:url("assets/fonts/raleway-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url("assets/fonts/ibm-plex-mono-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 :root{--f:"Raleway",sans-serif;--mono:"IBM Plex Mono",monospace;--d:"Saira Condensed",sans-serif;
---field:#0C1013;--up:#151B21;--ink:#F2F0EB;--acc:#FF5A2B;--line:rgba(242,240,235,.16);
+--field:#0C1013;--up:#1E2932;--ink:#F2F0EB;--dim:#C4C2BC;--acc:#FF5A2B;--line:rgba(242,240,235,.16);
 --pad:clamp(20px,4vw,56px);--hpad:clamp(20px,3.4vw,48px)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--field)}
@@ -36,7 +37,7 @@ h1,h2,p,figure{margin:0;padding:0}
 /* hero: the type in the black field, the photo below it in the same 1200 box */
 .hero{background:var(--field)}
 .top{padding-top:clamp(8px,1.4vw,18px);padding-bottom:clamp(20px,2.4vw,34px)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px}
 .brand{display:inline-flex;align-items:center;min-height:48px;font-family:var(--mono);font-size:16px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
 .nav .short{display:none}
 .top h1{margin-top:clamp(16px,2vw,28px)}
@@ -44,6 +45,7 @@ h1{font-family:var(--d);font-weight:700;font-size:clamp(56px,8.4vw,121px);line-h
 .hrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:clamp(14px,1.8vw,24px)}
 .rate{font-size:17px;font-weight:600;line-height:1.3}
 .rate b{font-weight:600}
+.scope{margin-top:clamp(12px,1.4vw,18px);max-width:62ch;font-size:20px;line-height:1.5;font-weight:500;color:var(--ink)}
 .frame{width:min(100%,1200px);margin-inline:auto}
 .frame img{width:100%;aspect-ratio:1200/1120;height:auto}
 
@@ -55,11 +57,10 @@ h1{font-family:var(--d);font-weight:700;font-size:clamp(56px,8.4vw,121px);line-h
 .cbox{display:grid;gap:6px;justify-items:end;text-align:right}
 .ctel{display:inline-flex;align-items:center;min-height:48px;font-family:var(--d);font-weight:700;font-size:clamp(28px,3.2vw,46px);line-height:1;letter-spacing:.01em;color:var(--acc)}
 .ctel:hover{filter:brightness(1.15)}
-.rev{grid-column:1/-1;max-width:68ch;margin-top:clamp(8px,1.2vw,18px);font-size:17px;line-height:1.6;color:rgba(242,240,235,.72)}
+.rev{grid-column:1/-1;max-width:68ch;margin-top:clamp(8px,1.2vw,18px);font-size:17px;line-height:1.6;color:var(--dim)}
 .rev .who{display:block;margin-top:10px;font-family:var(--mono);font-size:16px;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
 
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding-block:10px 18px;border-top:1px solid var(--line);font-size:16px}
-footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+footer .w{padding-block:18px;border-top:1px solid var(--line);font-size:16px}
 
 @media (max-width:800px){
 .nav .long{display:none}
@@ -86,12 +87,13 @@ h1 span{display:block}
 <p class="rate"><b>5.0</b> from 37 Google reviews</p>
 <a class="btn tel" href="tel:+15198354721">Call (519) 835-4721</a>
 </div>
+<p class="scope">Drain work, fixtures, water heaters, rough-in work and gas lines.</p>
 </div>
 </div>
 <div class="frame">
 <picture>
-<source media="(max-width:800px)" srcset="assets/img/rc-kitchen-800.webp">
-<img src="assets/img/rc-kitchen-1200.webp" alt="A kitchen with white cabinets, a stainless steel range, a stainless steel fridge and a blue-grey island on pale wood flooring." fetchpriority="high">
+<source media="(max-width:800px)" srcset="assets/img/rc-work-800.webp">
+<img src="assets/img/rc-work-1200.webp" width="1200" height="1120" alt="A plumber soldering a new valve in the wall beside a bathtub during a bathroom plumbing job." fetchpriority="high">
 </picture>
 </div>
 </section>
@@ -111,10 +113,7 @@ h1 span{display:block}
 </section>
 </main>
 <footer>
-<div class="w">
-<span>Royal City Plumbing &middot; 4 Raspberry Lane, Guelph</span>
-<a class="tel" href="tel:+15198354721">Call (519) 835-4721</a>
-</div>
+<div class="w"><span>Royal City Plumbing</span></div>
 </footer>
 </body>
 </html>
