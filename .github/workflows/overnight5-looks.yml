@@ -1,0 +1,39 @@
+name: overnight5-looks
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/overnight5-looks.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: |
+          set -e
+          curl -fsSL -o /tmp/g5.b64 "https://dpaste.com/7XBWNGPZM.txt"
+          base64 -d /tmp/g5.b64 > /tmp/g5.tgz
+          echo "29e50e06afec5aa458539ff0b13369c325b810ef33f8969c5b3908e29fc2e4de  /tmp/g5.tgz" | sha256sum -c -
+          rm -rf looks/york-custom
+          mkdir -p looks/york-custom/src
+          tar xzf /tmp/g5.tgz -C looks/york-custom/src
+          python3 looks/york-custom/src/build.py
+          rm -rf looks/york-custom/src
+          mkdir -p docs/references
+          base="https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=628,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads"
+          curl -fsSL -o docs/references/equal-parts-onepagelove.jpg "$base/2019/08/opl-master-6.jpg"
+          curl -fsSL -o docs/references/wt-cabinet-fittings-onepagelove.jpg "$base/gravity/wt-opl-large.jpg"
+          curl -fsSL -o docs/references/wood-shed-production-onepagelove.jpg "$base/2015/01/opl-big15.jpg"
+          curl -fsSL -o docs/references/home-societe-onepagelove.jpg "$base/2019/06/opl-master-14.jpg"
+          curl -fsSL -o docs/references/mood-furniture-onepagelove.jpg "$base/2014/04/opl-big44.jpg"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/york-custom docs/references
+          git diff --cached --quiet || git commit -m "Add York Custom Renovators looks: set 6 (5 looks, photos, fonts) and set 6 reference screenshots"
+          git push
