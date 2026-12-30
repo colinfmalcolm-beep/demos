@@ -353,7 +353,7 @@ def look4():
 h1{font-family:var(--head);font-weight:800;font-size:clamp(54px,8.6vw,132px);line-height:.88;letter-spacing:-.01em;text-transform:uppercase;max-width:12em}
 h1 span{color:var(--red)}
 .shelf{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(10px,2vw,24px);border-bottom:2px solid var(--ink);padding-bottom:clamp(14px,2vw,24px)}
-.shelf figure{display:grid;gap:8px}
+.shelf figure{display:grid;gap:8px;align-content:start}
 .shelf .fr{border:6px solid var(--ink);border-bottom-width:10px;background:#D9D0C1;overflow:hidden}
 .shelf img{width:100%;aspect-ratio:3/4;object-fit:cover}
 .shelf .sq img{aspect-ratio:1/1}
