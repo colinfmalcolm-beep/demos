@@ -1,0 +1,32 @@
+name: ship-ww3tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-ww3tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch and unpack payload
+        run: |
+          set -e
+          curl -fsSL -o /tmp/payload.b64 "https://envs.sh/bKK0L7Eq.b64"
+          echo "52f987b656ba044d630349cbf475f1aa341413e5994eb53f91c0b829fba2c18c  /tmp/payload.b64" | sha256sum -c -
+          base64 -d /tmp/payload.b64 > /tmp/payload.tar.xz
+          tar -xJf /tmp/payload.tar.xz -C "$GITHUB_WORKSPACE"
+          git status --short
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git add looks/white-wall-renovation/look-2.html
+          git rm .github/workflows/ship-ww3tmp.yml
+          git commit -m "White Wall look 2: display line is the business name, unnumbered service list, two rules only"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
