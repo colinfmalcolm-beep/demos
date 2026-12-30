@@ -10,10 +10,10 @@
   CRAIG DOOL PROPERTY MAINTENANCE, LOOK 2: PALE SKY AND COBALT (photo-led)
   Reference: Vestre, https://vestre.com/ (Awwwards Site of the Week level).
   What is taken: bright daylight, a small tracked sans top bar over a pale ground, a plain headline with the facts
-  beside it, then two big photographs run edge to edge as a pair, the same height, with no gap.
+  beside it, then one big photograph of finished work run edge to edge under the headline.
   Ground #EFF3F6 (pale sky). Ink #101C28. Muted #3E5265. Band #DFE8F0. Accent cobalt #1B4FC0.
   Type: Bricolage Grotesque 700 for display, Figtree for text. Square corners, no rules.
-  Photos: c03 backyard grading and forms (l2-yard), c06 company truck (l2-truck). No other look uses these photos. One grade g2.
+  Photos: c04 new concrete walkway (l2-walk), full-width photo under the hero. No other look uses this photo. One grade g2.
   Facts: Google listing for Craig Dool Property Maintenance, (519) 362-0609, read 2026-12-30. See facts.md.
 -->
 <style>
@@ -54,9 +54,9 @@ ul{list-style:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 32px;border-radius:0;background:var(--accent);color:var(--on-accent);font-family:"Figtree",sans-serif;font-weight:700;font-size:18px;letter-spacing:.01em;white-space:nowrap}
 .btn:hover{background:var(--ink)}
 .facts .btn{margin-top:8px}
-/* photo pair, edge to edge */
-.duo{display:grid;grid-template-columns:1fr 1fr;align-items:start;margin-top:clamp(18px,2.4vw,32px)}
-.duo figure{display:flex;justify-content:center}
+/* big photo, edge to edge */
+.duo{display:flex;justify-content:center;margin-top:clamp(18px,2.4vw,32px)}
+.duo figure{display:flex;justify-content:center;width:100%}
 .duo img{width:100%;max-width:1000px}
 /* sections */
 section{scroll-margin-top:12px}
@@ -97,7 +97,7 @@ footer b{color:var(--ink);font-weight:700}
 @media (max-width:900px){
   .hero .wrap{grid-template-columns:1fr;gap:16px}
   .facts{padding-top:0;width:100%}
-  .duo{grid-template-columns:1fr;margin-top:20px}
+  .duo{margin-top:20px}
   .visit .wrap{grid-template-columns:1fr}
 }
 @media (max-width:700px){
@@ -138,8 +138,7 @@ footer b{color:var(--ink);font-weight:700}
   </section>
 
   <section class="duo" aria-label="Recent work">
-    <figure><img src="assets/img/l2-yard.jpg" width="1000" height="750" alt="A backyard with a laser level on a tripod, concrete forms and a wheelbarrow on the grass." fetchpriority="high"></figure>
-    <figure><img src="assets/img/l2-truck.jpg" width="1000" height="750" alt="A black pickup truck with the company name and phone number on the door." loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/img/l2-walk.jpg" width="1000" height="750" alt="A new concrete walkway beside a house step, with a curved edge and fresh soil along the lawn." fetchpriority="high"></figure>
   </section>
 
   <section class="sec wrap" aria-labelledby="what">
