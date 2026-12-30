@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rumours Vintage, Guelph | Hey Guelph, meet the racks.</title>
+<meta name="description" content="Rumours Vintage is a packed little vintage shop on Quebec Street in Guelph. Vintage clothing, accessories, jewelry, cards and gifts at 5 Quebec St.">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+/* Look 5: Wardrobe board. Source: Finery, https://onepagelove.com/finery
+   Palette: paper #F7F5F0, ink #1D1D1F, grey #6B6B6E, rose #EE9A8B, butter #F2D06B, sky #A9C7E8, white #FFFFFF.
+   Type: Hanken Grotesk 500 display, 400 text, 700 labels. Square corners, 2px outline only. */
+:root{
+  --paper:#F7F5F0; --ink:#1D1D1F; --grey:#626266; --rose:#EE9A8B; --butter:#F2D06B; --sky:#A9C7E8; --white:#FFFFFF;
+  --sans:"Hanken Grotesk", "Segoe UI", sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:#F7F5F0;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,dl,dd,dt,blockquote,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:12px 18px;z-index:99}
+.skip:focus{left:12px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+.mast .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 8px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.01em;text-decoration:none;min-height:48px;display:inline-flex;align-items:center}
+.loc{font-size:16px;color:var(--grey);text-align:right}
+
+.hero{padding:clamp(12px,2.4vw,36px) 0 clamp(40px,6vw,88px)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+h1{font-weight:500;font-size:clamp(40px,5.4vw,84px);line-height:1.03;letter-spacing:-.025em;max-width:11em;text-wrap:balance}
+.sub{margin-top:18px;font-size:20px;line-height:1.5;color:var(--grey);max-width:40em}
+.proof{margin-top:24px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px}
+.rate{display:flex;align-items:baseline;gap:10px}
+.rate strong{font-weight:700;font-size:42px;line-height:1;letter-spacing:-.02em}
+.rate span{font-size:16px;color:var(--grey)}
+.hours{margin-top:8px;font-size:17px;line-height:1.5;color:var(--grey)}
+.hours b{font-weight:700;color:var(--ink)}
+.acts{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:var(--ink);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:17px;text-decoration:none;border-radius:0;white-space:nowrap;text-align:center}
+.btn:hover{background:#000}
+.btn.outline{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.outline:hover{background:rgba(29,29,31,.06)}
+.btn.light{background:var(--paper);color:var(--ink)}
+.btn.light:hover{background:var(--white)}
+
+.board{background:var(--rose);padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:500px;margin-left:auto;width:100%}
+.bcard{padding:18px 16px}
+.bcard.photo{padding:0;grid-column:1 / -1;background:var(--white)}
+.bcard.photo img{width:100%;height:auto}
+.bcard.butter{background:var(--butter)}
+.bcard.sky{background:var(--sky)}
+.bcard.white{background:var(--white);grid-column:1 / -1}
+.bcard .lab{font-weight:700;font-size:16px;letter-spacing:.08em;text-transform:uppercase;line-height:1.3}
+.bcard p{font-size:17px;line-height:1.45;margin-top:4px}
+.bcard .who{font-size:16px;color:var(--grey);margin-top:8px}
+.bcard blockquote p{font-size:20px;line-height:1.4;margin-top:0}
+
+section{padding:clamp(44px,6vw,88px) 0}
+.kick{font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
+h2{font-weight:500;font-size:clamp(32px,4vw,56px);line-height:1.05;letter-spacing:-.02em;margin-top:10px;text-wrap:balance}
+.goods{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.g{background:var(--white);padding:22px 20px 24px}
+.g b{display:block;font-weight:700;font-size:20px;letter-spacing:-.01em}
+.g span{display:block;margin-top:4px;font-size:17px;color:var(--grey)}
+.butterband{background:var(--butter)}
+.butterband .kick{color:#5A4A12}
+.butterband .lede{margin-top:14px;font-size:19px;line-height:1.55;max-width:34em}
+.butterband .act{margin-top:24px}
+.visitgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px 48px;align-items:start}
+.visitgrid h2{margin-top:10px}
+.visitgrid .rightcol{margin-top:46px}
+.hlist{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;font-size:17px}
+.hlist dt{font-weight:700}
+.hlist dd{color:var(--grey)}
+.addr{font-size:19px;line-height:1.5}
+.act2{margin-top:20px;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.tlink{display:inline-flex;align-items:center;min-height:48px;font-weight:700;font-size:17px;text-decoration:underline;text-underline-offset:4px}
+footer.site{background:var(--ink);color:var(--paper);padding:38px 0 44px}
+footer.site .row{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between}
+footer.site .name{font-weight:700;font-size:22px}
+footer.site p{font-size:16px;color:#B9B7B0}
+footer.site a.ig{display:inline-flex;align-items:center;min-height:48px;color:var(--butter);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+
+@media (max-width:920px){
+  .hero .grid{grid-template-columns:1fr}
+  .board{margin-inline:0;max-width:560px}
+  .goods{grid-template-columns:1fr 1fr}
+  .visitgrid{grid-template-columns:1fr}
+  .visitgrid .rightcol{margin-top:0}
+  .acts .btn{flex:1 1 100%}
+  footer.site .btn{width:100%}
+  .act2 .btn{width:100%}
+}
+@media (max-width:560px){
+  h1{font-size:40px}
+  .goods{grid-template-columns:1fr}
+  .board{gap:10px;padding:12px}
+}
+</style>
+</head>
+<body class="r5">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="mast" id="top">
+  <div class="wrap row">
+    <a class="brand" href="#top">Rumours Vintage</a>
+    <p class="loc">5 Quebec St, Guelph</p>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap grid">
+    <div>
+      <h1 id="h1">Hey Guelph, meet the racks.</h1>
+      <p class="sub">Rumours Vintage is a packed little shop on Quebec Street. Vintage clothing, jewellery, cards and gifts, with consignment too.</p>
+      <div class="proof">
+        <p class="rate"><strong>4.9</strong><span>from 28 Google reviews</span></p>
+      </div>
+      <p class="hours"><b>Tue-Sat 11 a.m. to 6 p.m.</b> Sun 12 to 4 p.m. Closed Mondays.</p>
+      <div class="acts">
+        <a class="btn" href="tel:+15198373004">Call (519) 837-3004</a>
+        <a class="btn outline" href="#visit">Find us</a>
+      </div>
+    </div>
+    <div class="board">
+      <figure class="bcard photo">
+        <img src="assets/img/rv-front-480.webp" srcset="assets/img/rv-front-480.webp 480w, assets/img/rv-front-760.webp 760w" sizes="(max-width: 920px) 100vw, 470px" width="480" height="374" alt="The Rumours Vintage shop front on Quebec Street: a white storefront with green lettering, painted mermaids on the window and dresses on display." decoding="async">
+      </figure>
+      <div class="bcard butter">
+        <p class="lab">Hours</p>
+        <p>Tue-Sat 11 a.m. to 6 p.m.<br>Sun 12 to 4 p.m.<br>Closed Mondays</p>
+      </div>
+      <div class="bcard sky">
+        <p class="lab">Find us</p>
+        <p>5 Quebec St<br>Guelph, ON N1H 2T1</p>
+      </div>
+      <div class="bcard white">
+        <blockquote>
+          <p>"Such a colourful, warm inviting atmosphere."</p>
+          <p class="who">Sarah Joy, Google review</p>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main id="main">
+
+<section aria-labelledby="shop-title">
+  <div class="wrap">
+    <p class="kick">What is in the shop</p>
+    <h2 id="shop-title">Six things to look for.</h2>
+    <div class="goods">
+      <div class="g"><b>Vintage clothing</b><span>Party dresses, denim and the odd surprise.</span></div>
+      <div class="g"><b>Accessories</b><span>Bags, scarves, hats and more on the shelves.</span></div>
+      <div class="g"><b>Jewelry</b><span>Brooches, beads and bright things to look through.</span></div>
+      <div class="g"><b>Cards</b><span>Cards for birthdays, thank yous and no reason at all.</span></div>
+      <div class="g"><b>Gifts</b><span>Small finds for people who like old things.</span></div>
+      <div class="g"><b>Consignment</b><span>Consignment is part of the shop. Call to ask how it works.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="butterband" aria-labelledby="consign-title">
+  <div class="wrap">
+    <p class="kick">Consignment</p>
+    <h2 id="consign-title">Sell through the shop.</h2>
+    <p class="lede">Consignment is part of the shop. Call Rumours Vintage to ask what is taken and how it works.</p>
+    <p class="act"><a class="btn" href="tel:+15198373004">Call (519) 837-3004</a></p>
+  </div>
+</section>
+
+<section id="visit" aria-labelledby="visit-title">
+  <div class="wrap visitgrid">
+    <div>
+      <p class="kick">Find us</p>
+      <h2 id="visit-title">5 Quebec Street.</h2>
+      <dl class="hlist" style="margin-top:22px;max-width:300px">
+        <dt>Mon</dt><dd>Closed</dd>
+        <dt>Tue-Sat</dt><dd>11 a.m. to 6 p.m.</dd>
+        <dt>Sun</dt><dd>12 to 4 p.m.</dd>
+      </dl>
+    </div>
+    <div class="rightcol">
+      <p class="addr">Rumours Vintage<br>5 Quebec St, Guelph, ON N1H 2T1<br>4.9 from 28 Google reviews</p>
+      <p class="act2"><a class="btn" href="tel:+15198373004">Call (519) 837-3004</a><a class="tlink" href="https://www.instagram.com/rumoursguelph/">Instagram @rumoursguelph</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap row">
+    <div>
+      <p class="name">Rumours Vintage</p>
+      <p>5 Quebec St, Guelph, ON N1H 2T1. Tue-Sat 11 a.m. to 6 p.m., Sun 12 to 4 p.m.</p>
+    </div>
+    <a class="ig" href="https://www.instagram.com/rumoursguelph/">Instagram @rumoursguelph</a>
+    <a class="btn light" href="tel:+15198373004">Call (519) 837-3004</a>
+  </div>
+</footer>
+</body>
+</html>

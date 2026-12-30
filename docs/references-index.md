@@ -7,7 +7,7 @@ Related docs:
 - `docs/design-sources.md`: the allowed design sources (galleries, trade sources, open templates) and the rules.
 - `docs/critics-protocol.md`: how critics judge a set.
 - `docs/look-brief.md`: the brief every look follows, including the source rule and the required reading.
-- `docs/references/*.jpg`: gallery screenshots for sets 4 to 6.
+- `docs/references/*.jpg`: gallery screenshots for sets 4 to 8.
 
 ## Businesses
 
@@ -34,6 +34,7 @@ Each file holds one block per look. MotionSites looks name the design file; gall
 | Willy's Flooring | `willys-flooring` | five-look set | [Muuto](https://www.muuto.com); [Dinesen](https://dinesen.com); [Order](https://order.design); [Ferm Living](https://www.fermliving.com); [Bakken & Baeck](https://bakkenbaeck.com) | [`references/willys-flooring.md`](references/willys-flooring.md) |
 | Wolfs Flooring and Renovations | `wolfs-flooring` | five-look set | [Build in Amsterdam](https://www.buildinamsterdam.com); [Tekla](https://www.teklafabrics.com); [basement.studio](https://basement.studio); [Freitag](https://www.freitag.ch); [DixonBaxi](https://www.dixonbaxi.com) | [`references/wolfs-flooring.md`](references/wolfs-flooring.md) |
 | York Custom Renovators | `york-custom` | five-look set | [Equal Parts](https://onepagelove.com/equal-parts); [WT Cabinet Fittings](https://onepagelove.com/wt-cabinet-fittings); [Wood Shed Production](https://onepagelove.com/wood-shed-production); [Home Societe](https://onepagelove.com/home-societe); [Mood Furniture](https://onepagelove.com/mood-furniture) | [`references/york-custom.md`](references/york-custom.md) |
+| Rumours Vintage | `rumours-vintage` | five-look set (from-zero rebuild, set 8) | [The Black Truffle](https://onepagelove.com/the-black-truffle); [Esooko](https://onepagelove.com/esooko); [Pursuit Yourself](https://onepagelove.com/pursuit-yourself); [Antica Fenice Venezia](https://onepagelove.com/antica-fenice-venezia); [Finery](https://onepagelove.com/finery) | [`references/rumours-vintage.md`](references/rumours-vintage.md) |
 | The Patch | `the-patch` | five-look set (redo, set 7) | [Capricci Boutique](https://onepagelove.com/capricci-boutique); [80s Fever by Vogue](https://onepagelove.com/80s-fever-by-vogue); [The Curious Fox](https://onepagelove.com/the-curious-fox); [Ryodgie Barnatia](https://onepagelove.com/ryodgie-barnatia); [Rysa](https://onepagelove.com/rysa) | [`references/the-patch.md`](references/the-patch.md) |
 | Guelph Cellphones | `guelph-cellphones` | shipped site | https://urbak.ch/ (URBAK, Geneva phone repair, refurbished phone and buyback shop, Awwwards nominee) | [`references/guelph-cellphones.md`](references/guelph-cellphones.md) |
 | Mike's Renovation | `mikes-renovation` | shipped site | https://constructionsbylucas.com.au/ (Constructions by Lucas, a Melbourne carpenter doing decking, fencing, pergolas and renovations) | [`references/mikes-renovation.md`](references/mikes-renovation.md) |
@@ -45,7 +46,7 @@ Each file holds one block per look. MotionSites looks name the design file; gall
 ## Notes
 
 - `looks/dj-hardwood`, `looks/oz-floors`, `looks/renocontracting`, `looks/waterloo-garage-floors` and `looks/wipe-test` hold screenshots or pages with no reference comment. Only the shipped docs of `renocontracting` and `waterloo-garage-floors` name a reference; DJ Hardwood, OZ Floors and Wipe Test record none. The Patch looks were replaced on 30 Dec 2026 (set 7 below) and now name five references.
-- Exports with no recorded reference: `colin-malcolm-web-design`, `complete-elite` (named as a reference by Waterloo Garage Floors, no site URL), `dj-hardwood`, `kam-drywall`, `oz-floors`, `rumours-vintage`, `sonas-beauty`.
+- Exports with no recorded reference: `colin-malcolm-web-design`, `complete-elite` (named as a reference by Waterloo Garage Floors, no site URL), `dj-hardwood`, `kam-drywall`, `oz-floors`, `sonas-beauty`. The `rumours-vintage` export still records none; the new looks in `looks/rumours-vintage/` name five references (set 8 below).
 - Some sets share a reference across businesses (Studio Dumbar, Vestre, Active Theory, Herman Miller, Reform on Craig Dool, Renew Renovation and Seona's African Braids; AXON, Facet Glass, Bookshop, Honey Bee and Laptop Dive on JJ Painting and Royal City Plumbing). Each block is still written per business.
 
 ## Gallery references, sets 4 to 6
@@ -73,6 +74,11 @@ Rule from set 5 on: no shape already used on am-building, mr-pro-plus, jj-painti
 | 7 The Patch (redo) | look 3 | The Curious Fox (apparel store) | https://onepagelove.com/the-curious-fox | `docs/references/the-curious-fox-onepagelove.jpg` | A quiet label page: the name centred like a shop sign on a chalk page, tracked caps lines under it, then facts as small centred lines. It trusts the name and the words. |
 | 7 The Patch (redo) | look 4 | Ryodgie Barnatia (fashion label) | https://onepagelove.com/ryodgie-barnatia | `docs/references/ryodgie-barnatia-onepagelove.jpg` | A near-empty black page: tiny wordmark top-left, a structured grid, two low columns of text, one acid lime accent, and a tall image cell in the grid. |
 | 7 The Patch (redo) | look 5 | Rysa (wardrobe app) | https://onepagelove.com/rysa | `docs/references/rysa-onepagelove.jpg` | A light page: tall condensed logo top-left, a one-line promise top-right, a big friendly sans headline left, a treated image right, one dark square button and a quiet strip at the foot. |
+| 8 Rumours Vintage (from zero) | look 1 | The Black Truffle (fine dining, Sydney) | https://onepagelove.com/the-black-truffle | `docs/references/rv-black-truffle-onepagelove.jpg` | A black left rail holds the wordmark and a short menu, then the facts; a big warm photo fills the rest and a pale slab overlaps its lower edge with an italic welcome. The rail keeps the shop name and the phone number in view all the way down. |
+| 8 Rumours Vintage (from zero) | look 2 | Esooko (fashion) | https://onepagelove.com/esooko | `docs/references/rv-esooko-onepagelove.jpg` | One confident teal field, a bold sentence-case statement set large and centred, two square buttons, then a row of tall cards in deep teal and white. Loud colour, plain words. |
+| 8 Rumours Vintage (from zero) | look 3 | Pursuit Yourself (fashion) | https://onepagelove.com/pursuit-yourself | `docs/references/rv-pursuit-yourself-onepagelove.jpg` | A charcoal page where a 2px dashed box frames a heavy grotesque headline, a red square button and the facts sit under it, and a red band carries the big quote. Graphic and type-led, no photo needed. |
+| 8 Rumours Vintage (from zero) | look 4 | Antica Fenice Venezia (gondola workshop, Venice) | https://onepagelove.com/antica-fenice-venezia | `docs/references/rv-antica-fenice-venezia-onepagelove.jpg` | A pale grey page that stays quiet: a small outlined square monogram, spaced caps name, a centred serif headline, a centred paragraph and one centred photo band below. Calm and sure of itself. |
+| 8 Rumours Vintage (from zero) | look 5 | Finery (fashion, Brooklyn) | https://onepagelove.com/finery | `docs/references/rv-finery-onepagelove.jpg` | An off-white page with a friendly sans headline and grey paragraph on the left, two square buttons, and on the right one warm rose panel holding a photo card and colour cards. Warm and neighbourly. |
 
 ## How set 4 used them
 
@@ -96,6 +102,18 @@ The other three looks in set 4 use MotionSites shapes: look 1 AXON (`axon.md`), 
 - look 3 (Wood Shed Production): full-bleed photo of a kitchen mid-renovation, darkened, a centred dark plate with a small ornament and spaced serif caps headline, rating and white call button.
 - look 4 (Home Societe): tall bathroom photo on the left, white panel on the right with a tiny label and a giant YORK word, then the usual sections below.
 - look 5 (Mood Furniture): dark page, one wide photo band of an unfinished basement, the word "renovations." in amber laid over it, very little else at the top.
+
+## How set 8 used them (Rumours Vintage, from zero)
+
+All five are gallery references from onepagelove.com, none used on any earlier set, The Patch set, or the six shops from last night. New files in `looks/rumours-vintage/`; the export is left alone. No reference research for Rumours existed before this set. Only two owner photos exist (storefront and interior rack), so the set uses those two and nothing else. No look reuses the hero photo of another.
+
+- look 1 (The Black Truffle): black left rail with the italic Rumours wordmark, address, three anchor links, 4.9 rating, hours and a green Call button; storefront photo at 1100 wide on paper, with a paper slab overlapping its lower edge carrying the italic line "What goes around, comes around." Below: six goods on paper, a black consignment band, the review, find us.
+- look 2 (Esooko): teal field, Archivo 800 headline "Party dresses, denim and the odd surprise." centred, lilac Call and 2px outlined directions buttons, then a row of three tall cards: rack photo, deep teal consignment card, white rating and review card. Below: white goods band, deep teal find us band.
+- look 3 (Pursuit Yourself): charcoal page, 2px dashed box around a Syne 800 headline "A packed little vintage shop on Quebec Street.", poppy Call button and rating under it, numbered goods rows between 2px rules, a poppy quote band. Text led, no photo.
+- look 4 (Antica Fenice Venezia): mist page, brass outlined square monogram, spaced caps name, Prata headline, centred paragraph, rating, hours and brass Call button; centred rack photo band (560 wide), centred goods list, consignment, quote, find us.
+- look 5 (Finery): paper page, "Hey Guelph, meet the racks." and grey paragraph left, ink Call and 2px outlined Find us buttons; rose panel right with the storefront photo card, butter hours card, sky address card and white review card. Below: white goods cards, butter consignment band, visit, ink footer.
+
+Style sheets and locked palettes: `looks/rumours-vintage/styles.md`. Source comment at the top of each look file.
 
 ## How set 7 used them (The Patch redo)
 
