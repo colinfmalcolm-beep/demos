@@ -35,3 +35,5 @@ Rebuilt from zero 30 Dec 2026, replacing the earlier set 3 looks (FREITAG, Aesop
 - Reference URL: https://onepagelove.com/studio-meta. Screenshot: `docs/references/mf-studio-meta-onepagelove.jpg`.
 - What made it good: a split of two flat colour slabs, a giant display word on one side and centred copy with one button on the other.
 - How it is used: forest #123B31 ground, Dela Gothic One and Red Hat Text. Header row; split hero inside the wrap: lime #D7F26B slab with "Sold and installed flooring in Stoney Creek" and the giant "SINCE 1965" word, raspberry #A8264A panel with centred kick, headline "Carpets and floors, supplied and installed.", the one-team line, lime Call button and hours; forest sections after (floor list, "Find the shop.", closing "Call the shop." with the phone in lime). On a phone the raspberry panel comes first and the lime slab sits under it.
+
+- Critique pass 30 Dec 2026: Look 1 tiles are now names only with one plain line each (the export has no photos, so no material texture or work strip was possible); the flat colour chips are gone. The phone number in the ink call block is now the typographic break (clamp 30-124px).

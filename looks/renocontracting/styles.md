@@ -77,3 +77,5 @@ Footer on every look: brand, Google listing link, back to top. No phone, hours o
 - Side gutters at every width. No dead column at 1440. No fact or line twice in the body of one page.
 - Photos from the export only, cropped so no table leg, chair, TV or half-finished room is in frame, never upscaled, each used once. No stock or AI images.
 - Body 16px or more. Taps 48px or more. `prefers-reduced-motion` respected. No external requests.
+
+- Critique pass 30 Dec 2026: Look 2 headline runs full width (clamp 42-112px) so the hero is filled; the maroon 4.9 / 28 band is deeper and the numerals bigger (clamp 80-204px); type scales now vary ("Allan." and "What people say." small, "What Allan does." and the contact heading big); basements line now "Wet basements made dry and finished, with a new floor."; bio opens "Allan owns Renocontracting and is on every job himself.".

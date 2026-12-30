@@ -90,3 +90,5 @@ Footer on every look: brand, Google listing link, back to top. No phone, hours o
 - Side gutters at every width. No dead column at 1440. No fact or line twice in the body of one page.
 - Photos from the export only, cropped so no bag, bottle, towel, kettle or magnet is in frame, never upscaled, each used once. No stock or AI images.
 - Body 16px or more. Taps 48px or more. No external requests.
+
+- Critique pass 30 Dec 2026: Look 1 now has the bridal curls photo (sb-updo) in the hero beside the headline; the six works are a tight ruled list with the first work larger; the lead no longer repeats "beauty salon" or "Guelph"; waxing and hands and feet keep their exact export facts in the new one-line list.

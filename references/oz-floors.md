@@ -37,3 +37,5 @@ Facts from `exports/oz-floors/index.html` only: OZ FLOORS, flooring store and in
 - Reference URL: https://onepagelove.com/pancake-web-studio. Screenshot: `docs/references/oz-pancake-web-studio-onepagelove.jpg`.
 - What made it good: giant stacked caps with key words in colour beside a small note card with copy and the button.
 - How it is used: lilac-grey #E7E3F2 ground, Bowlby One 400 caps and Be Vietnam Pro, magenta #C42A63 and violet #4F3FD0. Header row; kick, headline "Pick your floor in the showroom." with "in the showroom." in magenta, lead left, and a white note card right (quote line, magenta Call button, hours); "Three floor types." in three columns; "They noticed the stairs." with three reviews and a violet Google link; "Visit or call" split with address, unit note, Call and directions buttons and holiday note.
+
+- Critique pass 30 Dec 2026: Look 2 headline max size lowered so it sets as "COME SEE THE" / "BOARDS." at 1440 and 390; reviews heading changed from "They noticed the stairs." to "What customers say.".

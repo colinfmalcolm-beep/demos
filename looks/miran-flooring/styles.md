@@ -91,3 +91,5 @@ Footer on every look: brand, Google listing link, back to top. No place, phone, 
 - Look 2: no numbered nav items on any look. (The floor list items keep their 01 to 08 item numbers, as on Look 1.)
 - Look 4: the header row now takes the same inner padding as the rest of the sheet at every width (the `.hd` padding shorthand no longer wipes the sheet padding).
 - Second fix pass, 30 Dec 2026: Look 4 `.hero` keeps the sheet side padding at every width (padding-top and padding-bottom only, so `.pad` left and right apply). Look 2 "Where we work" columns are top-aligned (`align-items:start`), so the heading top lines up with the address.
+
+- Critique pass 30 Dec 2026: Look 1 tiles are now names only with one plain line each (the export has no photos, so no material texture or work strip was possible); the flat colour chips are gone. The phone number in the ink call block is now the typographic break (clamp 30-124px).

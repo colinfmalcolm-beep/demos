@@ -31,13 +31,11 @@ h1{font-size:clamp(32px,5.4vw,82px);max-width:14em;margin-top:12px}
 .hours{font-size:16px;color:var(--mut)}
 section{padding:36px 0}
 h2{font-size:clamp(28px,3.6vw,50px)}
-.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
-.chip{min-height:200px;padding:16px 16px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
-.chip .n{font:600 16px/1 'Rubik',Arial,sans-serif}
-.chip h3{font:400 22px/1.1 'Bungee',Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
-.wt{color:#fff}.ik{color:#16181A}
-.c1{background:#2F5D50}.c2{background:#566E82}.c3{background:#E3B23C}.c4{background:#A8432C}
-.c5{background:#7A3E56}.c6{background:#2F4F8C}.c7{background:#5B6C41}.c8{background:#A8763E}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 28px;margin-top:20px}
+.chip{border-top:4px solid var(--ink);padding-top:12px}
+.chip .n{display:block;font:600 16px/1 'Rubik',Arial,sans-serif;color:var(--mut)}
+.chip h3{font:400 22px/1.1 'Bungee',Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin-top:8px}
+.chip p{font-size:17px;color:var(--bd);margin-top:6px}
 .where{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:end}
 .where p{font-size:19px;color:var(--bd);margin-top:10px}
 .addr{font-size:20px;font-weight:600;line-height:1.45}
@@ -46,7 +44,7 @@ h2{font-size:clamp(28px,3.6vw,50px)}
 .call{background:var(--ink);color:#fff;margin-top:8px}
 .call .in{padding:44px 0 48px}
 .call h2{font-size:clamp(28px,3.6vw,48px)}
-.ph{display:inline-flex;align-items:center;min-height:64px;margin-top:10px;font:400 clamp(34px,5.2vw,68px)/1 'Bungee',Impact,sans-serif;letter-spacing:.01em;color:#fff;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+.ph{display:inline-flex;align-items:center;min-height:64px;margin-top:14px;font:400 clamp(30px,8.4vw,124px)/1 'Bungee',Impact,sans-serif;letter-spacing:0;color:#fff;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:10px;white-space:nowrap}
 .ph:hover{color:#E3B23C}
 .call p{font-size:18px;color:#C9CBCE;margin-top:12px}
 footer{border-top:4px solid var(--ink);padding:14px 0 28px}
@@ -61,7 +59,6 @@ footer{border-top:4px solid var(--ink);padding:14px 0 28px}
 @media (max-width:520px){
 .w{width:calc(100% - 32px)}
 .btn{width:100%;max-width:360px}
-.chip{min-height:168px;padding:14px 12px 16px;gap:20px}
 .chip h3{font-size:17px}
 .lead{font-size:18px}
 }
@@ -86,14 +83,14 @@ footer{border-top:4px solid var(--ink);padding:14px 0 28px}
   <section class="w" aria-labelledby="s1">
     <h2 class="b" id="s1">Eight kinds of floor.</h2>
     <div class="chips">
-      <article class="chip c1 wt"><span class="n" aria-hidden="true">01</span><h3>Solid and engineered hardwood</h3></article>
-      <article class="chip c2 wt"><span class="n" aria-hidden="true">02</span><h3>Vinyl plank and vinyl sheet</h3></article>
-      <article class="chip c3 ik"><span class="n" aria-hidden="true">03</span><h3>Laminate</h3></article>
-      <article class="chip c4 wt"><span class="n" aria-hidden="true">04</span><h3>Broadloom carpet</h3></article>
-      <article class="chip c5 wt"><span class="n" aria-hidden="true">05</span><h3>Area rugs</h3></article>
-      <article class="chip c6 wt"><span class="n" aria-hidden="true">06</span><h3>Tile</h3></article>
-      <article class="chip c7 wt"><span class="n" aria-hidden="true">07</span><h3>Cork and bamboo</h3></article>
-      <article class="chip c8 ik"><span class="n" aria-hidden="true">08</span><h3>Carpet binding and repair</h3></article>
+      <article class="chip"><span class="n" aria-hidden="true">01</span><h3>Solid and engineered hardwood</h3><p>Timber boards, solid or engineered.</p></article>
+      <article class="chip"><span class="n" aria-hidden="true">02</span><h3>Vinyl plank and vinyl sheet</h3><p>Plank strips, or one sheet floor.</p></article>
+      <article class="chip"><span class="n" aria-hidden="true">03</span><h3>Laminate</h3><p>A printed wood-look plank.</p></article>
+      <article class="chip"><span class="n" aria-hidden="true">04</span><h3>Broadloom carpet</h3><p>Wall-to-wall carpet.</p></article>
+      <article class="chip"><span class="n" aria-hidden="true">05</span><h3>Area rugs</h3><p>A rug for a room.</p></article>
+      <article class="chip"><span class="n" aria-hidden="true">06</span><h3>Tile</h3><p>Hard tile floors.</p></article>
+      <article class="chip"><span class="n" aria-hidden="true">07</span><h3>Cork and bamboo</h3><p>Two natural floors: cork and bamboo.</p></article>
+      <article class="chip"><span class="n" aria-hidden="true">08</span><h3>Carpet binding and repair</h3><p>Carpet edges bound, and carpet repaired.</p></article>
     </div>
   </section>
 

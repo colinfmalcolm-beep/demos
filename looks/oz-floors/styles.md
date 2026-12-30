@@ -83,3 +83,5 @@ Footer on every look: brand, Google listing link, back to top. No phone, hours o
 - Side gutters at every width. No dead column at 1440. No fact or line twice in the body of one page. No monospaced face.
 - Photos from the export only, never upscaled, each used once. No stock or AI images.
 - Body 16px or more. Taps 48px or more. `prefers-reduced-motion` respected. No external requests.
+
+- Critique pass 30 Dec 2026: Look 2 headline max size lowered so it sets as "COME SEE THE" / "BOARDS." at 1440 and 390; reviews heading changed from "They noticed the stairs." to "What customers say.".

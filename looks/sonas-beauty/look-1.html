@@ -23,7 +23,10 @@ a{color:inherit}
 .rate b{color:var(--ink);font-weight:600}
 .hero{padding:34px 0 38px}
 .kick{font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--plum)}
-h1{font-size:clamp(34px,5vw,72px);margin-top:12px;max-width:15em}
+.hg{display:grid;grid-template-columns:1.18fr .82fr;gap:44px;align-items:start}
+.shot{margin:0}
+.shot img{display:block;width:100%;max-width:440px;height:auto}
+h1{font-size:clamp(34px,4.6vw,66px);margin-top:12px;max-width:15em}
 h1 .c{color:var(--plum)}
 .lead{font-size:19px;color:var(--soft);max-width:34em;margin-top:18px}
 .acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px}
@@ -32,10 +35,13 @@ h1 .c{color:var(--plum)}
 .hours{font-size:16px;color:var(--soft)}
 section{padding:34px 0}
 h2{font-size:clamp(28px,3.6vw,46px)}
-.work{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 34px;margin-top:22px}
-.work article{border-top:4px solid var(--ink);padding-top:12px}
-.work h3{font-size:20px;font-weight:600}
-.work p{font-size:17px;color:var(--soft);margin-top:4px}
+.work{list-style:none;margin-top:20px;max-width:840px}
+.work li{border-top:4px solid var(--ink);padding:10px 0 12px;display:grid;grid-template-columns:260px 1fr;gap:4px 24px;align-items:baseline}
+.work h3{font-size:19px;font-weight:600}
+.work p{font-size:17px;color:var(--soft)}
+.work li.first{padding:14px 0 18px}
+.work li.first h3{font-size:28px}
+.work li.first p{font-size:19px}
 .qs{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:22px}
 .qs figure{border-top:4px solid var(--ink);padding-top:14px}
 .qs blockquote{font-size:19px;line-height:1.45}
@@ -54,7 +60,8 @@ footer{border-top:4px solid var(--ink);padding:12px 0 26px}
 .fl a{display:inline-flex;align-items:center;min-height:48px;font-size:17px;font-weight:600;color:var(--plum);text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:5px}
 .fl a:hover{color:var(--ink)}
 @media (max-width:880px){
-.work{grid-template-columns:1fr;gap:20px}
+.work li{grid-template-columns:1fr;gap:2px}
+.work li.first h3{font-size:24px}
 .vg{grid-template-columns:1fr;gap:18px}
 .qs{grid-template-columns:1fr;gap:22px}
 }
@@ -62,6 +69,9 @@ footer{border-top:4px solid var(--ink);padding:12px 0 26px}
 .w{width:calc(100% - 32px)}
 .btn{width:100%;max-width:360px}
 .lead{font-size:18px}
+}
+@media (max-width:880px){
+.hg{grid-template-columns:1fr;gap:24px}
 }
 </style>
 </head>
@@ -72,25 +82,32 @@ footer{border-top:4px solid var(--ink);padding:12px 0 26px}
 </header>
 <main>
   <section class="w hero" aria-labelledby="t">
+    <div class="hg">
+    <div>
     <p class="kick">Beauty salon · Guelph, Ontario · Women-owned</p>
     <h1 class="d" id="t">Threading and brows, <span class="c">done by Sona.</span></h1>
-    <p class="lead">Sona's Beauty Services is a beauty salon on Castlebury Drive in Guelph. Threading, waxing, facials, massage and hair.</p>
+    <p class="lead">Threading, waxing, facials, massage and hair, on Castlebury Drive.</p>
     <div class="acts">
       <a class="btn" href="tel:+15193620655">Call (519) 362-0655</a>
       <p class="hours">Mon, Wed to Sun 9 am to 7 pm. Closed Tuesday.</p>
+    </div>
+    </div>
+    <figure class="shot">
+      <img src="assets/img/sb-updo-440.webp" srcset="assets/img/sb-updo-360.webp 360w, assets/img/sb-updo-440.webp 440w" sizes="(max-width: 880px) calc(100vw - 32px), 440px" width="440" height="550" alt="Bridal half-up curls with red and gold flower pins, styled at Sona's Beauty Services." decoding="async">
+    </figure>
     </div>
   </section>
 
   <section class="w" aria-labelledby="s1">
     <h2 class="d" id="s1">What Sona does.</h2>
-    <div class="work">
-      <article><h3>Threading and brows</h3><p>Eyebrow, upper lip and full-face threading.</p></article>
-      <article><h3>Waxing</h3><p>Body waxing.</p></article>
-      <article><h3>Facials and massage</h3><p>Facials, head massage and body massage.</p></article>
-      <article><h3>Hair and bridal styling</h3><p>Updos, low buns and bridal hair.</p></article>
-      <article><h3>Mehndi and makeup</h3><p>Bridal makeup, makeup application and henna (mehndi).</p></article>
-      <article><h3>Hands and feet</h3><p>Manicure and pedicure.</p></article>
-    </div>
+    <ul class="work">
+      <li class="first"><h3>Threading and brows</h3><p>Eyebrow, upper lip and full-face threading.</p></li>
+      <li><h3>Waxing</h3><p>Body waxing.</p></li>
+      <li><h3>Facials and massage</h3><p>Facials, head massage and body massage.</p></li>
+      <li><h3>Hair and bridal styling</h3><p>Updos, low buns and bridal hair.</p></li>
+      <li><h3>Mehndi and makeup</h3><p>Bridal makeup, makeup application and henna (mehndi).</p></li>
+      <li><h3>Hands and feet</h3><p>Manicure and pedicure.</p></li>
+    </ul>
   </section>
 
   <section class="w" aria-labelledby="s2">

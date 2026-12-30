@@ -44,3 +44,5 @@ Facts from `exports/renocontracting/index.html` and its `README.md` only: Renoco
 - Reference URL: https://onepagelove.com/pairio. Screenshot: `docs/references/rc-pairio-onepagelove.jpg`.
 - What made it good: a pale centred page: small kick, centred headline, red button, one centred photo below.
 - How it is used: blush #FBEAE3 ground, red #D2352B, Fugaz One 400 and Heebo. Header row; centred hero (kick, headline "You call Allan. Allan does the work.", lead, red Call button and hours; no photo: the kitchen snapshot was dropped on Colin's live review, 30 Dec 2026); "What Allan does." in two columns; "What people say." with three reviews; "Tell him what room you want to change." contact split.
+
+- Critique pass 30 Dec 2026: Look 2 headline runs full width (clamp 42-112px) so the hero is filled; the maroon 4.9 / 28 band is deeper and the numerals bigger (clamp 80-204px); type scales now vary ("Allan." and "What people say." small, "What Allan does." and the contact heading big); basements line now "Wet basements made dry and finished, with a new floor."; bio opens "Allan owns Renocontracting and is on every job himself.".
