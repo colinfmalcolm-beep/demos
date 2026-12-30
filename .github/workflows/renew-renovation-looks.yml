@@ -1,3 +1,4 @@
+# Builds the Renew Renovation fonts and photo crops, commits them under looks/renew-renovation/assets, then checks the live pages.
 name: renew-renovation-looks
 on:
   push:
