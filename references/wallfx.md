@@ -42,7 +42,7 @@ Screenshots: `docs/references/wf-screenstudio-onepagelove.jpg`, `wf-everline-stu
 | Look | Name | Ref | Ground | Display face | Shape |
 |---|---|---|---|---|---|
 | 1 | Teal Poster | Screen Studio | deep teal #0E4A50 | Bebas Neue 400 caps | centred poster, coral Call, 2x2 steps, three service blocks, no photo |
-| 2 | Wide Blush | Everline Studio | blush #F2CCC3 | Passion One 900 caps | giant caps headline left, small copy block and forest Call under it, facts strip, services, steps, reviews; no photo |
+| 2 | Wide Blush | Everline Studio | blush #F2CCC3 | Passion One 900 caps | giant caps headline left, small copy block and forest Call under it, facts strip (in-home quote; new doors, hinges and handles; one colour or two; interior painting too), services, steps, reviews; no photo |
 | 3 | Cobalt Slab | P. Studio | cobalt #1B4A9B | Familjen Grotesk 700 | headline on a tilted pink slab left, copy and Call right, four steps beside the portrait kitchen photo |
 | 4 | Mint Typewriter | Archiechie | pale mint #DCE8DF | Space Mono 700 | mono editorial, copy left, white corner cabinet photo filling the right column, ruled steps |
 | 5 | Flat Charcoal | Arc for Windows | charcoal #141518 | Titan One 400 caps | flat field, chunky centred caps headline, butter Call, no photo |

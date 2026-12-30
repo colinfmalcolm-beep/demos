@@ -47,6 +47,7 @@ Not used: kitchen-green.jpg. The first pass used it as a band on Look 2, but the
 
 - Look 2: the green kitchen photo is dropped (sink close-up with clutter), and the look is carried on type alone. Hero padding adjusted so the facts strip follows the copy.
 - Look 4: in Space Mono the full stop sits in its own full-width cell, so it read as a gap ("back ."). Every full stop in a Space Mono heading on Look 4 (h1, the two h2s with stops, and the call-band heading) is wrapped in a span with `margin-left:-.2em`, so the stop sits tight to the last word at both widths.
+- Look 2 facts strip: the first and last cells repeated the 4.8 rating and the Mon to Fri hours already shown in the header and hero, so they now carry different export facts: "In-home quote" (colours, handles and hinge advice at the quote) and "Interior painting too" (kitchens, ceilings, trim and feature walls). The two middle cells stay: new doors, hinges and handles; one colour or two.
 
 ## Rules for this set
 
