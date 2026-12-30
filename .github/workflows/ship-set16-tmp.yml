@@ -1,0 +1,25 @@
+name: ship-set16-tmp
+on: push
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: fetch and extract
+        run: |
+          curl -sSL -o /tmp/set16.b64 https://envs.sh/jpueqLdj.b64
+          echo "4b8a081f235ee239412d64ba4154402a65325d3d1beea10453d831293cd64d1a  /tmp/set16.b64" | sha256sum -c -
+          base64 -d /tmp/set16.b64 > /tmp/set16.tar.xz
+          tar -xJf /tmp/set16.tar.xz -C "$GITHUB_WORKSPACE"
+      - name: commit and push
+        run: |
+          git config user.name gallery-bot
+          git config user.email gallery-bot@users.noreply.github.com
+          git add looks/sunrise-brothers docs/references/sb-kitchen-sink-studios-onepagelove.jpg docs/references/sb-rosebud-american-kitchen-bar-onepagelove.jpg docs/references/sb-rosebud-american-kitchen-bar-onepagelove.jpg docs/references/sb-sawdust-art-festival-onepagelove.jpg docs/references/sb-stoneleigh-wines-onepagelove.jpg docs/references/sb-tileables-onepagelove.jpg references/sunrise-brothers.md docs/references-index.md .github/workflows/ship-set16-tmp.yml
+          git commit -m "Add Sunrise Brothers five-look set (set 16)"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
