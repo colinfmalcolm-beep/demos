@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Tortuga Landscaping | Landscaper in Guelph, Ontario</title>
+<!-- TORTUGA LANDSCAPING, LOOK 3. MotionSites shape: Moss Island (moss-island.md): dark green ground with cut-grass stripes, thin nav, big headline low in the frame, numbered story layers, centred quote. No photo: the listing photos repeat. Facts: Google Maps listing, 30 Dec 2026. -->
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("assets/fonts/bricolage-grotesque-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Figtree";src:url("assets/fonts/figtree-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Figtree";src:url("assets/fonts/figtree-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("assets/fonts/ibm-plex-mono-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;font-family:var(--f);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2,h3,p,figure,blockquote,ul,dl,dt,dd{margin:0;padding:0}
+ul{list-style:none}
+.w{width:min(100% - 2*var(--pad),1240px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border-radius:0;background:var(--btn);color:var(--btnink);font-family:var(--f);font-weight:700;font-size:17px;white-space:nowrap;flex:none}
+.btn:hover{filter:brightness(1.15)}
+.brand,.p,.big{display:inline-flex;align-items:center;min-height:48px}
+.lbl{font-family:var(--mono,var(--f));font-size:16px;letter-spacing:.08em;text-transform:uppercase}
+.tel{white-space:nowrap}
+.rate b{font-weight:700}
+footer{border-top:1px solid var(--line)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:22px 0 30px;font-size:16px;color:var(--soft)}
+:root{--f:"Figtree",sans-serif;--mono:"IBM Plex Mono",monospace;--bg:#07130E;--ink:#F2F5EF;--soft:#9DB3A6;--line:#1E352B;--btn:#9BE564;--btnink:#07130E;--pad:clamp(20px,4vw,56px);--head:"Bricolage Grotesque",sans-serif;--acc:#9BE564}
+.mi-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.mi-nav .brand{font-family:var(--head);font-weight:700;font-size:20px;letter-spacing:-.01em;gap:10px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--acc);flex:none}
+.mi-nav .r{display:flex;align-items:center;gap:16px}
+.mi-nav .r .p{font-weight:600;font-size:17px}
+.mi-nav .r .btn{min-height:48px;padding:0 20px}
+.mi-hero{position:relative;isolation:isolate;min-height:min(86vh,780px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border-radius:0 0 28px 28px;background:#0E2A1D repeating-linear-gradient(100deg,rgba(155,229,100,.10) 0 34px,rgba(155,229,100,0) 34px 68px)}
+.mi-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 90% at 85% 8%,rgba(155,229,100,.22) 0%,rgba(14,42,29,0) 55%),linear-gradient(180deg,rgba(7,19,14,.55) 0%,rgba(7,19,14,0) 30%,rgba(7,19,14,.80) 100%)}
+.mi-hero .w{padding-top:74px}
+.mi-in{display:grid;gap:14px;justify-items:start;padding:0 0 clamp(30px,5vw,64px)}
+.lbl{color:var(--acc);letter-spacing:.16em}
+h1{font-family:var(--head);font-weight:700;font-size:clamp(40px,6.4vw,100px);line-height:.95;letter-spacing:-.035em;text-wrap:balance;max-width:12em}
+.lede{font-size:19px;color:#DCE6DE;max-width:30em}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.row .rate{font-size:18px}
+.row .rate b{color:var(--acc)}
+.row .btn{padding:0 26px}
+.story{padding:clamp(44px,6vw,96px) 0}
+.layers{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(24px,5vw,80px);margin-top:20px}
+.layer{border-top:1px solid var(--line);padding:20px 0 26px;display:grid;grid-template-columns:clamp(48px,5vw,72px) 1fr;gap:4px 14px}
+.layer .n{font-family:var(--mono);font-size:16px;color:var(--acc);padding-top:6px}
+.layer h2{font-family:var(--head);font-weight:700;font-size:clamp(24px,2.6vw,36px);line-height:1.05;letter-spacing:-.025em;margin-bottom:6px}
+.layer p{color:var(--soft);font-size:17px;max-width:24em}
+.quote{padding:clamp(44px,6vw,100px) 0;border-top:1px solid var(--line);text-align:center}
+.quote blockquote{font-family:var(--head);font-weight:700;font-size:clamp(26px,3.2vw,50px);line-height:1.1;letter-spacing:-.03em;max-width:24em;margin-inline:auto;text-wrap:pretty}
+.quote blockquote::before{content:"\201C"}.quote blockquote::after{content:"\201D"}
+.by{margin-top:16px;font-family:var(--mono);font-size:16px;color:var(--soft)}
+.visit{padding:clamp(40px,5vw,88px) 0;border-top:1px solid var(--line)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:26px clamp(24px,6vw,88px)}
+.visit h2{font-family:var(--head);font-weight:700;font-size:clamp(30px,3.6vw,54px);line-height:.98;letter-spacing:-.03em;margin-bottom:12px}
+.ad2{font-weight:600;font-size:20px;line-height:1.3;margin-bottom:14px}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;max-width:26em}
+.hours dt{color:var(--soft)}.hours dd{font-weight:600}
+.hnote{margin-top:10px;font-size:16px;color:var(--soft);max-width:28em}
+.side{display:grid;gap:12px;justify-items:start;align-content:start;background:#0C1E17;border-radius:18px;padding:clamp(20px,2.8vw,36px)}
+.side .big{font-family:var(--head);font-weight:700;font-size:clamp(26px,3vw,44px);letter-spacing:-.03em;line-height:1.05}
+.side p{font-size:16px;color:var(--soft)}
+@media (max-width:820px){
+.mi-nav .r .p{display:none}
+.mi-nav .brand{font-size:17px}
+.mi-hero{min-height:min(92vh,720px)}
+h1{font-size:clamp(38px,10.6vw,56px)}
+.layers{grid-template-columns:1fr}
+.visit .w{grid-template-columns:1fr}
+}</style>
+</head>
+<body id="top">
+<div class="w"><header class="mi-nav"><a class="brand" href="#top"><span class="dot"></span>Tortuga Landscaping</a>
+<div class="r"><a class="p tel" href="tel:+15197314118">(519) 731-4118</a><a class="btn tel" href="tel:+15197314118">Call now</a></div></header></div>
+<main>
+<section class="mi-hero">
+<div class="w mi-in">
+<p class="lbl">Landscaper, Guelph, Ontario</p>
+<h1>A lawn that shows its stripes.</h1>
+<p class="lede">Lawn cutting and snow removal in Guelph, Ontario.</p>
+<div class="row"><p class="rate"><b>5.0</b> from 23 Google reviews</p><a class="btn tel" href="tel:+15197314118">Call (519) 731-4118</a><a class="p tel" href="tel:+15197314118">(519) 731-4118</a></div>
+</div>
+</section>
+<section class="story"><div class="w"><p class="lbl">What we do</p><div class="layers"><div class="layer"><span class="n">01</span><div><h2>Snow removal</h2><p>Driveways cleared after a snowfall, without a call.</p></div></div><div class="layer"><span class="n">02</span><div><h2>Snow plowing</h2><p>A plow truck with a blade for driveways and lots.</p></div></div><div class="layer"><span class="n">03</span><div><h2>Lawn mowing</h2><p>Grass cut with a ride-on mower, kept even around trees.</p></div></div><div class="layer"><span class="n">04</span><div><h2>Striped lawns</h2><p>Alternating light and dark stripes cut into the grass.</p></div></div></div></div></section>
+<section class="quote"><div class="w"><blockquote>Service was reliable, don&#39;t need to even contact them to come and clean after snowfall, they always come to clean. Very professional and highly recommend these guys. 10/10 service</blockquote><p class="by">Luca Pandolfi, Google review</p></div></section>
+<section class="visit"><div class="w">
+<div><h2>Book a cut or a plow</h2><p class="ad2">Woodlawn Rd E, Guelph, ON N1E 0K4</p><dl class="hours"><dt>Every day</dt><dd>Open 24 hours</dd></dl><p class="hnote">Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p></div>
+<div class="side"><p class="lbl">Phone</p><a class="big tel" href="tel:+15197314118">(519) 731-4118</a><p>5.0 from 23 Google reviews<br>Guelph, Ontario</p><p>Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p><a class="btn tel" href="tel:+15197314118">Call (519) 731-4118</a></div>
+</div></section>
+</main>
+<footer><div class="w"><span>Tortuga Landscaping &middot; Woodlawn Rd E, Guelph, ON N1E 0K4</span><span>5.0 from 23 Google reviews</span></div></footer>
+</body>
+</html>
