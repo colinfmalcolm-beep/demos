@@ -6,165 +6,160 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="data:,">
 <title>York Custom Renovators Inc. | Renovation contractor in Kitchener, Ontario</title>
-<!-- YORK CUSTOM RENOVATORS INC., LOOK 3 SET 6. Reference: Wood Shed Production (onepagelove.com/wood-shed-production): dark page, spaced caps wordmark, ornament line, brass accent, quiet luxury. Facts: Google Maps listing, 30 Dec 2026. -->
+<!-- YORK CUSTOM RENOVATORS INC., LOOK 3, rebuilt from zero. Reference: Averna Homes (avernahomes.com.au). One idea copied: one portrait photo in a rounded frame on a dark field, then a light panel with the statement in a large light sans on the left and small body copy in a narrow right column. Three text colours only: ink #F4EFE6, field #14110F, accent #D9B36C. One grade on the one photo, baked into y4-vanity-800.webp: cool white balance, lifted exposure, 18% less colour, no sepia. Facts: Google Maps listing, 30 Dec 2026. -->
 <style>
 @font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
 @font-face{font-family:"Figtree";src:url("assets/fonts/figtree-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Figtree";src:url("assets/fonts/figtree-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url("assets/fonts/ibm-plex-mono-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{--f:"Figtree",sans-serif;--mono:"IBM Plex Mono",monospace;--h:"Bodoni Moda",serif;
+--field:#14110F;--ink:#F4EFE6;--acc:#D9B36C;--pad:clamp(20px,4vw,56px)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;font-family:var(--f);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%;background:var(--field)}
+body{margin:0;font-family:var(--f);color:var(--ink);background:var(--field);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 h1,h2,h3,p,figure,blockquote,ul,dl,dt,dd{margin:0;padding:0}
 ul{list-style:none}
-:root{--f:"Figtree",sans-serif;--mono:"IBM Plex Mono",monospace;--h:"Bodoni Moda",serif;--bg:#14110F;--ink:#F4EFE6;--soft:#B9B0A2;--line:#332D27;--btn:#F4EFE6;--btnink:#14110F;--pad:clamp(20px,4vw,56px);--acc:#D9B36C;--grade:saturate(.9) contrast(1.05) brightness(.97) sepia(.12)}
 .w{width:min(100% - 2*var(--pad),1240px);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:0;background:var(--btn);color:var(--btnink);font-family:var(--f);font-weight:600;font-size:17px;white-space:nowrap;flex:none}
-.btn:hover{filter:brightness(1.12)}
-.lbl{font-family:var(--mono);font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.dark{background:var(--field);color:var(--ink);--rule:rgba(244,239,230,.18)}
+.light{background:var(--ink);color:var(--field);--rule:rgba(20,17,15,.2)}
+.lbl{font-family:var(--mono);font-weight:400;font-size:16px;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.dark .lbl{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:0;background:var(--ink);color:var(--field);font-family:var(--f);font-weight:600;font-size:17px;white-space:nowrap;flex:none;transition:background .2s ease}
+.btn:hover{background:#fff}
 .tel{white-space:nowrap}
-.rate{font-size:17px;color:var(--ink)}
+.rate{display:flex;align-items:baseline;gap:8px;font-size:17px;line-height:1.4}
 .rate b{font-weight:600}
 
-/* top bar */
-.top{border-bottom:1px solid var(--line)}
-.top .w{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:78px}
-.top .brand{display:inline-flex;align-items:center;min-height:48px;font-family:var(--mono);font-size:16px;letter-spacing:.18em;text-transform:uppercase}
-.top .btn{min-height:48px;padding:0 20px}
+/* top bar: tiny caps only */
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px}
+.brand{display:inline-flex;align-items:center;min-height:48px;font-family:var(--mono);font-size:16px;letter-spacing:.18em;text-transform:uppercase}
 
-/* hero: type on the left, the bathroom photo carries the right column */
-.hero{border-bottom:1px solid var(--line)}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.9fr);gap:clamp(24px,4.5vw,80px);align-items:center;padding:clamp(26px,3.4vw,48px) 0}
-.hc{display:grid;gap:clamp(16px,2.2vw,26px);justify-items:start}
-.orn{display:flex;align-items:center;gap:14px;color:var(--acc)}
-.orn::before{content:"";width:56px;height:1px;background:var(--acc);opacity:.8}
-.orn span{display:block;width:9px;height:9px;border:1px solid var(--acc);transform:rotate(45deg)}
-h1{font-family:var(--h);font-weight:600;font-size:clamp(32px,4.1vw,58px);letter-spacing:.09em;text-transform:uppercase;line-height:1.12;text-wrap:balance;max-width:17em}
-.sub{font-size:19px;color:var(--soft);max-width:30em}
-.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:6px}
-.hp{margin:0;line-height:0}
-.hp img{width:100%;height:auto;filter:var(--grade)}
+/* hero: the headline is the layout, four lines, one gold line */
+.hero{padding:clamp(14px,2.4vw,34px) 0 clamp(36px,4.6vw,64px)}
+.orn{display:flex;align-items:center;gap:14px;margin-bottom:clamp(18px,2.4vw,32px);color:var(--acc)}
+.orn::before{content:"";width:56px;height:1px;background:var(--acc)}
+.orn span{display:block;width:9px;height:9px;border:1px solid var(--acc);transform:rotate(45deg);flex:none}
+.orn em{font-style:normal;font-family:var(--mono);font-size:16px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+h1{font-family:var(--h);font-weight:600;font-size:clamp(34px,8.6vw,120px);line-height:.94;letter-spacing:.03em;text-transform:uppercase}
+h1 span{display:block}
+h1 .g{color:var(--acc)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;margin-top:clamp(24px,3vw,40px)}
 
-/* rooms: a rail with the statement, and the work as an index */
-.rooms{padding:clamp(56px,7.5vw,112px) 0}
-.rooms .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(28px,6vw,104px);align-items:start}
-.rooms h2{font-family:var(--h);font-weight:600;font-size:clamp(28px,3.8vw,56px);line-height:1.06;letter-spacing:.005em;text-wrap:balance;max-width:10em}
-.rooms .note{margin-top:clamp(18px,2.4vw,28px);font-size:18px;color:var(--soft);max-width:26em}
-.rooms .note b{color:var(--acc);font-weight:600}
-.rooms ul{border-top:1px solid var(--line)}
-.rooms li{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:6px clamp(18px,3vw,40px);align-items:baseline;padding:clamp(18px,2.2vw,26px) 0;border-bottom:1px solid var(--line)}
-.rooms li b{font-family:var(--h);font-weight:600;font-size:clamp(24px,2.3vw,32px);line-height:1.12;letter-spacing:.005em}
-.rooms li span{font-size:18px;color:var(--soft)}
+/* the one photo: a tall rounded frame on the dark field */
+.frame{padding:0 0 clamp(48px,6vw,88px)}
+.fr{width:min(100% - 2*var(--pad),800px);margin-inline:auto;border-radius:24px;overflow:hidden;background:#1C1916}
+.fr img{width:100%;height:auto}
 
-/* review: byline in the margin, the words at full size */
-.quote{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.quote .w{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(20px,4vw,72px);padding:clamp(56px,7vw,104px) 0;align-items:start}
-.by{display:grid;gap:2px;font-family:var(--mono);font-size:16px;line-height:1.45;color:var(--soft);padding-top:8px}
-.by b{font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
-blockquote{font-family:var(--h);font-weight:600;font-size:clamp(26px,3.1vw,44px);line-height:1.2;max-width:23em;text-wrap:pretty}
+/* light panel: statement left, small copy in a narrow right column (the Averna move) */
+.panel{padding:clamp(56px,8vw,116px) 0}
+.stmt{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.55fr);gap:clamp(24px,5vw,96px);align-items:baseline}
+.stmt h2{font-family:var(--f);font-weight:400;font-size:clamp(34px,4.4vw,62px);line-height:1.06;letter-spacing:-.025em;text-wrap:balance}
+.stmt p{font-size:17px;line-height:1.6;max-width:24em}
+
+/* the four rooms: serif names at display size, two columns, the second column sits lower */
+.rooms{margin-top:clamp(56px,7vw,104px);border-top:1px solid var(--rule);padding-top:clamp(18px,2vw,26px)}
+.rooms .lbl{display:block;margin-bottom:clamp(26px,3.4vw,48px)}
+.rooms ul{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);column-gap:clamp(28px,6vw,104px);row-gap:clamp(26px,3.2vw,44px)}
+.rooms li:nth-child(2),.rooms li:nth-child(4){margin-top:clamp(36px,4.6vw,76px)}
+.rooms li b{display:block;font-family:var(--h);font-weight:600;font-size:clamp(28px,3.4vw,50px);line-height:1.06;letter-spacing:.005em}
+.nw{white-space:nowrap}
+.rooms li>span{display:block;margin-top:10px;font-size:17px;line-height:1.55;max-width:28em}
+
+/* the review: byline in the margin, the words at 60px */
+.quote{padding:clamp(64px,8vw,120px) 0}
+.quote .w{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(20px,4vw,72px);align-items:start}
+.by{display:grid;gap:4px;padding-top:12px}
+.by b{font-family:var(--mono);font-weight:400;font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.by span{font-family:var(--mono);font-size:16px;letter-spacing:.12em;text-transform:uppercase}
+blockquote{font-family:var(--h);font-weight:600;font-size:clamp(28px,4.2vw,60px);line-height:1.12;letter-spacing:.005em;max-width:20em;text-wrap:pretty}
 blockquote::before{content:"\201C"}
 blockquote::after{content:"\201D"}
 
-/* visit: a wide line, then three meta columns on one rule */
-.visit{padding:clamp(56px,7.5vw,112px) 0 clamp(24px,3.4vw,40px)}
-.visit h2{font-family:var(--h);font-weight:600;font-size:clamp(30px,4.4vw,60px);line-height:.98;letter-spacing:.005em;text-wrap:balance}
-.visit .meta{display:grid;grid-template-columns:1.15fr 1fr .9fr;gap:clamp(22px,3vw,48px);margin-top:clamp(28px,3.6vw,48px);padding-top:clamp(22px,2.6vw,32px);border-top:1px solid var(--line);align-items:start}
-.meta .lbl{display:block;margin-bottom:12px}
-.ad2{font-weight:600;font-size:20px;line-height:1.35}
-.hours{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;max-width:26em}
-.hours dt{color:var(--soft)}
+/* visit: the call line at display size, address and hours in the right column */
+.visit{padding:clamp(56px,8vw,116px) 0 clamp(40px,5vw,72px)}
+.visit .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,96px);align-items:start}
+.visit h2{font-family:var(--h);font-weight:600;font-size:clamp(34px,5.6vw,86px);line-height:1;letter-spacing:.005em;text-wrap:balance;max-width:9em}
+.side{display:grid;gap:clamp(22px,2.6vw,34px)}
+.side .lbl{display:block;margin-bottom:10px}
+.ad{font-size:17px;font-weight:600;line-height:1.5}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;font-size:17px;max-width:26em}
 .hours dd{font-weight:600}
-.hnote{margin-top:12px;font-size:16px;color:var(--soft);max-width:28em}
+.hnote{margin-top:10px;font-size:16px;max-width:28em}
 
-footer{border-top:1px solid var(--line)}
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:14px 0 26px;font-size:16px;color:var(--soft)}
-footer a{display:inline-flex;align-items:center;min-height:48px;color:var(--ink)}
+footer{border-top:1px solid var(--rule)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding:8px 0 18px;font-size:16px}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 
+@media (max-width:720px){
+.top .w{flex-direction:column;align-items:flex-start;justify-content:center;gap:0;min-height:0;padding-block:10px 12px}
+.brand{letter-spacing:.12em}
+.top .lbl{white-space:normal}
+}
 @media (max-width:820px){
-.top .brand{letter-spacing:.06em}
-.hero .w{grid-template-columns:1fr;gap:clamp(22px,5vw,32px);padding-bottom:clamp(26px,5vw,36px)}
-h1{letter-spacing:.07em}
-.rooms .w{grid-template-columns:1fr;gap:26px}
-.rooms li{grid-template-columns:1fr;gap:4px}
-.quote .w{grid-template-columns:1fr;gap:18px}
-.visit .meta{grid-template-columns:1fr;gap:24px}
+.orn::before{width:36px}
+.fr{border-radius:18px}
+.stmt{grid-template-columns:1fr;gap:18px}
+.stmt p{max-width:30em}
+.rooms ul{grid-template-columns:1fr;row-gap:28px}
+.rooms li:nth-child(2),.rooms li:nth-child(4){margin-top:0}
+.quote .w{grid-template-columns:1fr;gap:16px}
+.by{padding-top:0}
+.visit .w{grid-template-columns:1fr;gap:32px}
+.visit h2{max-width:10em}
+.meta{align-items:flex-start}
 }
 </style>
 </head>
 <body id="top">
-<header class="top">
-  <div class="w">
-    <a class="brand" href="#top">York Custom Renovators</a>
-    <a class="btn tel" href="tel:+15194040038">Call now</a>
-  </div>
-</header>
-<section class="hero">
-  <div class="w">
-    <div class="hc">
-      <div class="orn" aria-hidden="true"><span></span></div>
-      <h1>Kitchens, bathrooms and basements, built to stay.</h1>
-      <p class="sub">Renovation contractor in Kitchener, Ontario.</p>
-      <div class="hrow">
-        <p class="rate"><b>5.0</b> from 19 Google reviews</p>
-        <a class="btn tel" href="tel:+15194040038">Call (519) 404-0038</a>
-      </div>
-    </div>
-    <figure class="hp">
-      <img src="assets/img/y4-vanity.jpg" width="800" height="1000" alt="A finished bathroom with a marble-look shower behind a glass door and a dark wood vanity." fetchpriority="high">
-    </figure>
-  </div>
-</section>
+<div class="dark">
+<header class="top"><div class="w">
+<a class="brand" href="#top">York Custom Renovators</a>
+<span class="lbl">Kitchener, Ontario</span>
+</div></header>
+<section class="hero"><div class="w">
+<div class="orn" aria-hidden="true"><span></span><em>Renovation contractor</em></div>
+<h1><span>Kitchens,</span><span>Bathrooms and</span><span>Basements,</span><span class="g">Built to stay.</span></h1>
+<div class="meta">
+<p class="rate"><b>5.0</b> from 19 Google reviews</p>
+<a class="btn tel" href="tel:+15194040038">Call (519) 404-0038</a>
+</div>
+</div></section>
+<figure class="fr"><img src="assets/img/y4-vanity-800.webp" width="800" height="1000" alt="A finished bathroom with a marble-look shower behind a glass door and a dark wood vanity." fetchpriority="high"></figure>
+</div>
 <main>
-<section class="rooms" aria-labelledby="rooms-h">
-  <div class="w">
-    <div>
-      <p class="lbl">What we do</p>
-      <h2 id="rooms-h">One crew, one plan, one clean site.</h2>
-      <p class="note"><b>Clear estimates.</b> Scott is upfront about the work and the cost.</p>
-    </div>
-    <ul>
-      <li><b>Kitchen renovations</b><span>Cabinets, counters, sinks and lighting, planned together.</span></li>
-      <li><b>Bathroom renovations</b><span>Tubs, showers, vanities and tile, done in one go.</span></li>
-      <li><b>Basement finishing</b><span>Unfinished basements turned into rooms you use.</span></li>
-      <li><b>Fireplaces and built-ins</b><span>Stone fireplaces, shelves and cabinet walls.</span></li>
-    </ul>
-  </div>
-</section>
-<section class="quote" aria-label="Google review">
-  <div class="w">
-    <p class="by"><b>Greg Adriaanse</b><span>Google review</span></p>
-    <blockquote>If you want a job done right and a job done well, then Scott and his team are the renovators you are looking for. Scott does not cut corners and is absolutely upfront with everything.</blockquote>
-  </div>
-</section>
-<section class="visit" aria-labelledby="visit-h">
-  <div class="w">
-    <h2 id="visit-h">Call Scott and the team.</h2>
-    <div class="meta">
-      <div>
-        <span class="lbl">Find us</span>
-        <p class="ad2">78 Lancaster St W,<br>Kitchener, ON N2H 4T6</p>
-      </div>
-      <div>
-        <span class="lbl">Hours</span>
-        <dl class="hours"><dt>Monday to Friday</dt><dd>7 a.m. to 6 p.m.</dd><dt>Saturday and Sunday</dt><dd>Closed</dd></dl>
-        <p class="hnote">Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p>
-      </div>
-      <div>
-        <span class="lbl">Call</span>
-        <a class="btn tel" href="tel:+15194040038">Call (519) 404-0038</a>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="light panel"><div class="w">
+<div class="stmt">
+<h2>One crew, one plan, one clean site.</h2>
+<p>Clear estimates. Scott is upfront about the work and the cost.</p>
+</div>
+<div class="rooms">
+<p class="lbl">What he covers</p>
+<ul>
+<li><b>Kitchen renovations</b><span>Cabinets, counters, sinks and lighting, planned together.</span></li>
+<li><b>Bathroom renovations</b><span>Tubs, showers, vanities and tile, done in one go.</span></li>
+<li><b>Basement finishing</b><span>Unfinished basements turned into rooms you use.</span></li>
+<li><b>Fireplaces and <span class="nw">built-ins</span></b><span>Stone fireplaces, shelves and cabinet walls.</span></li>
+</ul>
+</div>
+</div></section>
+<section class="dark quote" aria-label="Google review"><div class="w">
+<p class="by"><b>Greg Adriaanse</b><span>Google review</span></p>
+<blockquote>If you want a job done right and a job done well, then Scott and his team are the renovators you are looking for. Scott does not cut corners and is absolutely upfront with everything.</blockquote>
+</div></section>
+<section class="light visit"><div class="w">
+<h2>Call Scott and the team.</h2>
+<div class="side">
+<div><p class="lbl">Find us</p><p class="ad">78 Lancaster St W,<br>Kitchener, ON N2H 4T6</p></div>
+<div><p class="lbl">Hours</p><dl class="hours"><dt>Monday to Friday</dt><dd>7 a.m. to 6 p.m.</dd><dt>Saturday and Sunday</dt><dd>Closed</dd></dl><p class="hnote">Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p></div>
+</div>
+</div></section>
 </main>
-<footer>
-  <div class="w">
-    <span>York Custom Renovators Inc. &middot; 78 Lancaster St W, Kitchener, ON N2H 4T6</span>
-    <a class="tel" href="tel:+15194040038">Call (519) 404-0038</a>
-  </div>
-</footer>
+<footer class="light"><div class="w">
+<span>York Custom Renovators Inc. &middot; 78 Lancaster St W, Kitchener, ON N2H 4T6</span>
+<a class="tel" href="tel:+15194040038">Call (519) 404-0038</a>
+</div></footer>
 </body>
 </html>
