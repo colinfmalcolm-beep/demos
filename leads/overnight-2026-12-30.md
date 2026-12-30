@@ -1,12 +1,12 @@
 # Overnight call list, 2026-12-30
 
-Six new prospects for Colin: trades in Guelph, Kitchener, Waterloo or Cambridge, 4.5 stars or more and 15 or more Google reviews, no website or a site that is clearly dead or outdated, and no business already in the repo. Every phone number below was found on the Google Maps listing by searching the exact number (signed out, desktop Chrome, 30 Dec 2026). Hours, rating, review count and photo count were read from the same listing on that date. No business here was contacted.
+Six new prospects for Colin: trades in Guelph, Kitchener, Waterloo or Cambridge, 4.5 stars or more and 15 or more Google reviews, no website or a site that is clearly dead or outdated, and no business already in the repo. Every phone number was found on the Google Maps listing by searching the exact number (signed out, desktop Chrome, 30 Dec 2026). Hours, rating, review count and photo count were read from the same listing on that date. No business here was contacted.
 
-**Status: sets 1 (AM Building Solutions), 2 (J&J Painting) and 3 (Royal City Plumbing and Gas Works) are built, live and verified. Set 4 to 6 are not built yet. Nothing here was exported and no critics were run.**
+**Status: sets 1 (AM Building Solutions), 2 (J&J Painting), 3 (Royal City Plumbing and Gas Works) and 4 (Tortuga Landscaping) are built, live and verified. Set 5 and 6 are not built yet. Nothing here was exported and no critics were run.**
 
 Notes on the rules used: the map was searched for the trade words in each city (general contractor, drywall, painting, plumbing, roofing, landscaping, renovation, tile). Businesses with a live modern site were dropped. Of the businesses with no site, two passed every filter: AM Building Solutions and Jcc Plumbing (4.9, 38 reviews, Guelph), which has no listing photos at all, so it is held as a spare. The rest below have a site that is dead or clearly outdated, checked in a browser on 30 Dec 2026.
 
-How each set was built: the builder read skills/motionsites references/craft.md and references/review.md and ran the review blocking list (no console errors, no failed requests, no horizontal overflow at 390, text readable, fonts loaded, layout not broken, no filler copy) before finishing each look.
+How each set was built: the builder read skills/motionsites references/craft.md and references/review.md and ran the review blocking list before finishing each look (no console errors, no failed requests, no sideways scroll at 390, text readable, fonts loaded, layout not broken, no filler copy). For sets 4 to 6 the builder also ran an early check: first screens only at 390 and 1440, screenshots, then a judgement as art director and as shop owner before the full pages were built. Look sources for sets 4 to 6 are in `docs/references-index.md`.
 
 ---
 
@@ -17,7 +17,7 @@ How each set was built: the builder read skills/motionsites references/craft.md 
 - **Phone:** (226) 979-7721
 - **Address:** 20 Taggart St Unit 5, Guelph, ON N1L 1M5
 - **Rating:** 4.9 from 31 Google reviews
-- **Hours:** Monday to Friday 9 a.m. to 5 p.m.; Saturday and Sunday closed. The listing shows "Hours might differ" for New Year's Eve and New Year's Day.
+- **Hours:** Monday to Friday 9 a.m. to 5 p.m.; Saturday and Sunday closed. Holiday note on the listing for New Year's Eve and New Year's Day.
 - **Photos on the listing:** 16
 - **Website status:** None. The listing shows "Add website".
 - **Why he fits:** A 4.9-rated builder with finished black-and-white kitchens, marble bathrooms and a wall of oak wardrobes already on his listing, and no website at all. The work sells itself; he has nowhere to send a caller.
@@ -109,7 +109,7 @@ Live check (signed out, at 1440x900 and 390x664): name, phone, rating and a tap-
 - **Website status:** Dead. whitewallrenovation.ca returns a 404 "DEPLOYMENT_NOT_FOUND" page.
 - **Why he fits:** 5.0 from 19 reviews and 340 photos of floors, decks, fences and living rooms, with a site that no longer loads.
 - **Slug:** `white-wall-renovation`
-- **Set status:** not built yet. Designs left to use: Moss Island (`moss-island.md`) plus reuses of the AXON, Facet Glass, Bookshop, Honey Bee and Laptop Dive shapes, or new ones from the MotionSites examples.
+- **Set status:** not built yet.
 
 ## 5. Tortuga Landscaping
 
@@ -123,7 +123,24 @@ Live check (signed out, at 1440x900 and 390x664): name, phone, rating and a tap-
 - **Website status:** Dead. tortugalandscaping.ca returns "404 The website at this address is currently unavailable".
 - **Why he fits:** 5.0 from 23 reviews for lawn work and snow removal, with only six photos and a dead site, so there is a clear "before" to improve on.
 - **Slug:** `tortuga-landscaping`
-- **Set status:** not built yet.
+- **Photos used:** the listing shows 6 photos but two pairs are the same picture, so there are 4 distinct owner images: the striped lawn, the ride-on mower, the snow plow truck and the green logo square. Mower (p01) and green logo (p06) in look 1; striped lawn (p04) in look 2; plow truck (p02) in look 4. Look 3 is type on cut-grass stripes (no photo) and look 5 is text and colour blocks only, because there are no more distinct photos and stock is not allowed. The two logo photos (p05, p06) are the business's own marks. Each photo used once, none upscaled.
+- **Review quoted on every look:** Luca Pandolfi, Google review (full text).
+- **Services on the looks (from the reviews and photos):** snow removal, snow plowing, lawn mowing, striped lawns.
+- **Set built:** 2 Jan 2027. Look sources (sets 4 to 6 need at least 2 of 5 from a real gallery reference, see `docs/references-index.md`): look 4 = Islandscapes (onepagelove.com/islandscapes), look 5 = Big Lawn Shark (onepagelove.com/big-lawn-shark). Looks 1 to 3 use MotionSites shapes: AXON, Bookshop / Folio, Moss Island (first use). Fonts: Archivo + IBM Plex Mono (1), Bodoni Moda + Libre Franklin (2), Bricolage Grotesque + Figtree + IBM Plex Mono (3), Figtree + Libre Franklin (4), Anton + Archivo (5). Square buttons, no pills, no banned font, no purple.
+
+| Look | Source it copies | Link | Live check at 1440 and 390 |
+|---|---|---|---|
+| look 1 | AXON (`axon.md`): dark index, photo card and logo card left, labelled blocks right | https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-1.html | pass |
+| look 2 | Bookshop / Folio (`folio-books-hero.md`): black page, giant serif wordmark, striped lawn tile, two text tiles | https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-2.html | pass |
+| look 3 | Moss Island (`moss-island.md`): dark green ground with cut-grass stripes, big headline low in the frame, numbered layers, centred quote | https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-3.html | pass |
+| look 4 | Reference: Islandscapes (onepagelove.com/islandscapes): full-bleed snow photo, spaced caps wordmark over a thin rule, headline low over the image, calm paper page | https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-4.html | pass |
+| look 5 | Reference: Big Lawn Shark (onepagelove.com/big-lawn-shark): green block with poster caps beside a pale block, four coloured service cards, one yellow call button | https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/look-5.html | pass |
+
+Early check (first screens only, 390 and 1440, screenshots viewed, judged as art director and as shop owner): all five passed. Fixes made before the full build: the logo card in look 1 was cropped too tight (now the whole green logo square); the plow photo in look 4 kept a faint old watermark at the bottom, so the crop now cuts it; the poster phone number in look 5 was under 48px tall on mobile. No look was cut.
+
+Live check (signed out, at 1440x900 and 390x664): name, phone, rating and a tap-to-call button sit in the first screen on all five; no text under 16px; every link and button at least 48px; no sideways scroll; no console errors; every image and font loads; no image shown wider than its file; ASCII only; no em dash or emoji. The live pages match the local files exactly.
+
+**My pick for Tortuga Landscaping: look 4.** The red plow truck in the snow carries the whole first screen behind "Snow cleared, without a call." A snow-day caller sees the plow that comes up their driveway, with the rating and the call button on the photo.
 
 ## 6. York Custom Renovators Inc.
 
