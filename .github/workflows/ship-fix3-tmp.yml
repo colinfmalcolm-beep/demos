@@ -1,0 +1,32 @@
+name: ship-fix3-tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-fix3-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch payload
+        run: |
+          set -e
+          curl -fsSL -o /tmp/x.b64 https://envs.sh/hF3ZBkTq.b64
+          echo "033760230ad5a4fb56214795acdac944d1e50a9ab1378760ef1b3f31c0a72e95  /tmp/x.b64" | sha256sum -c -
+          base64 -d /tmp/x.b64 > /tmp/p.tar.xz
+          echo "2c146b551702d0a5f2967ad640ea4db42aa424f7e57713f042618dd93754425a  /tmp/p.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/p.tar.xz -C "$GITHUB_WORKSPACE"
+          git status --short | head -20
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git add looks/wallfx/look-2.html looks/wallfx/styles.md references/wallfx.md
+          git commit -m "WALLFX look 2: facts strip cells now carry facts not already shown above the strip"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
