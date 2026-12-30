@@ -1,0 +1,32 @@
+name: ship-fix5-tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-fix5-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Payload
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/p.b64 https://envs.sh/xIr0UxZK.b64
+          base64 -d /tmp/p.b64 > /tmp/x.tar.xz
+          echo "a5ced204c8db1bfbbf57f78bc7d1fb5953b4b2bfaa8afa4befc749cb62da3275  /tmp/x.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/x.tar.xz -C "$GITHUB_WORKSPACE"
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name "gallery-bot"
+          git config user.email "gallery-bot@users.noreply.github.com"
+          git add looks/oz-floors/look-1.html looks/oz-floors/styles.md looks/renocontracting/look-2.html looks/renocontracting/look-3.html looks/renocontracting/look-4.html looks/renocontracting/look-5.html looks/renocontracting/styles.md looks/renocontracting/assets/fonts/chango-400-normal.woff2 references/oz-floors.md references/renocontracting.md docs/references-index.md
+          git rm -r --ignore-unmatch looks/renocontracting/assets/img looks/renocontracting/assets/fonts/caprasimo-400-normal.woff2
+          git commit -m "OZ Floors Look 1 owner column; Renocontracting Look 2 face, Look 3 box and photos, Look 4 and 5 photos"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
