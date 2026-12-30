@@ -60,7 +60,8 @@ h1{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:clamp(46
 .hero-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 34px}
 .hero-meta .score{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;font-size:28px;letter-spacing:-.02em;color:var(--accent);line-height:1.2}
 .hero-meta > span:not(.score){font-size:17px;color:var(--muted)}
-.hero-photo img{width:100%;height:auto}
+.hero-photo{max-width:100%;min-width:0;overflow:hidden}
+.hero-photo img{width:100%;max-width:100%;height:auto}
 
 @media (prefers-reduced-motion:no-preference){
   .hero-copy{animation:rise .6s cubic-bezier(.2,.6,.2,1) both}
