@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mike's Renovation | Call Mike | Decks, Fences and Basements in Cambridge, ON</title>
+<meta name="description" content="Call Mike. Tell him what you want built. Decks, fences, pergolas and basement finishing in Cambridge, Ontario. 5.0 from 7 Google reviews. Call (226) 606-8019.">
+<style>
+@font-face{font-family:"Bevan";src:url("assets/fonts/bevan-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Manrope";src:url("assets/fonts/manrope-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Manrope";src:url("assets/fonts/manrope-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--orange:#E8541C;--ink:#16110E;--paper:#FFFDF6;--text:#2A1B12;--mut:#5A2A14}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--orange);color:var(--text);font-family:"Manrope",sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-weight:400;font-family:"Bevan",serif;line-height:1;color:var(--ink)}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.kick{font:700 16px/1.2 "Manrope",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;background:var(--ink);color:var(--paper);font:700 17px/1 "Manrope",sans-serif;border:2px solid var(--ink);border-radius:0}
+.btn--orange{background:var(--orange);color:var(--ink);border-color:var(--orange)}
+.btn--paper{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+
+.top{padding-bottom:clamp(40px,5vw,76px)}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:10px 18px;padding:18px 0 clamp(24px,4vw,48px)}
+.brand{display:flex;flex-direction:column;gap:3px}
+.brand b{font:400 22px/1.1 "Bevan",serif;color:var(--ink)}
+.brand span{font:700 16px/1.3 "Manrope",sans-serif;color:var(--ink)}
+.mast__right{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.rate{font:700 17px/1.3 "Manrope",sans-serif;color:var(--ink);white-space:nowrap}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:32px clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(54px,7.6vw,116px);line-height:.95}
+.hero .sub{font:700 clamp(19px,1.6vw,23px)/1.35 "Manrope",sans-serif;color:var(--ink);margin-top:clamp(14px,1.8vw,22px)}
+.hero .hrs{font:700 17px/1.5 "Manrope",sans-serif;color:var(--ink);margin-top:clamp(14px,2vw,20px)}
+.hero .addr{font:400 17px/1.5 "Manrope",sans-serif;color:var(--text)}
+.hero .act{margin-top:clamp(16px,2vw,24px)}
+.note{background:var(--paper);border:2px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:14px 14px 16px}
+.note img{width:100%}
+.note figcaption{margin-top:12px;font:400 17px/1.45 "Manrope",sans-serif;color:var(--ink)}
+.note figcaption b{display:block;font:400 22px/1.15 "Bevan",serif;color:var(--ink);margin-bottom:2px}
+
+/* Services */
+.svc{padding:clamp(44px,6vw,84px) 0 clamp(44px,6vw,80px)}
+.svc h2{font-size:clamp(30px,3.8vw,58px);line-height:1.02;max-width:15em;margin-bottom:clamp(20px,2.8vw,36px)}
+.rows{list-style:none}
+.rows li{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:4px 36px;padding:18px 0;border-top:2px solid var(--ink);align-items:baseline}
+.rows li:last-child{border-bottom:2px solid var(--ink)}
+.rows h3{font-size:clamp(20px,2vw,27px);line-height:1.18}
+.rows p{color:var(--ink);max-width:34em}
+
+/* Reviews on paper cards */
+.revs{padding:0 0 clamp(48px,6vw,88px)}
+.revs h2{font-size:clamp(28px,3.4vw,52px);line-height:1.02;max-width:15em;margin-bottom:clamp(20px,2.8vw,36px)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--paper);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:20px 18px}
+.card--big{grid-column:1 / -1;padding:24px 22px}
+.card p{font:400 17px/1.5 "Manrope",sans-serif;color:var(--ink);max-width:46em}
+.card--big p{font:700 clamp(19px,1.8vw,26px)/1.4 "Manrope",sans-serif;max-width:28em}
+.card cite{display:block;margin-top:12px;font:700 17px/1.3 "Manrope",sans-serif;color:var(--ink);font-style:normal}
+.linkline{display:inline-flex;align-items:center;min-height:48px;margin-top:26px;font:700 17px/1 "Manrope",sans-serif;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+
+/* Call band */
+.call{background:var(--ink);padding:clamp(44px,6vw,84px) 0}
+.call h2{color:var(--orange);font-size:clamp(40px,5.2vw,84px);line-height:.98}
+.call__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px 56px;align-items:end}
+.call .sub{font:700 clamp(18px,1.5vw,22px)/1.4 "Manrope",sans-serif;color:var(--paper);margin-top:12px}
+.call__hint{font:400 17px/1.6 "Manrope",sans-serif;color:#D9CEC2;margin-top:14px}
+
+/* Footer */
+.foot{background:var(--ink);border-top:2px solid var(--orange);padding:clamp(30px,4vw,52px) 0 24px}
+.foot__cols{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:24px 40px}
+.foot__k{font:700 16px/1.2 "Manrope",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:6px}
+.foot p{color:var(--paper)}
+.fl{display:inline-flex;align-items:center;min-height:48px;font:700 17px/1.2 "Manrope",sans-serif;color:var(--orange);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.foot__base{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;border-top:2px solid #4A4038;margin-top:clamp(22px,3vw,36px);padding-top:18px;font:400 16px/1.4 "Manrope",sans-serif;color:#D9CEC2}
+.foot__name{font:400 20px/1.2 "Bevan",serif;color:var(--orange)}
+
+@media (max-width:860px){
+  .hero__grid{grid-template-columns:1fr}
+  .note{box-shadow:8px 8px 0 var(--ink)}
+  .rows li{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .call__grid{grid-template-columns:1fr}
+  .foot__cols{grid-template-columns:1fr 1fr}
+  .foot__cols > div:first-child{grid-column:1 / -1}
+}
+</style>
+</head>
+<body>
+
+<header class="top hero" id="top">
+  <div class="wrap">
+    <div class="mast">
+      <p class="brand"><b>Mike's Renovation</b><span>&amp; General Contracting</span></p>
+      <div class="mast__right">
+        <p class="rate">5.0 from 7 Google reviews</p>
+        <a class="btn" href="tel:+12266068019">Call (226) 606-8019</a>
+      </div>
+    </div>
+    <div class="hero__grid">
+      <div>
+        <h1>Call Mike.</h1>
+        <p class="sub">Tell him what you want built.</p>
+        <p class="hrs">Mon to Fri 7 a.m. to 9 p.m.<br>Sat and Sun 9 a.m. to 4 p.m.</p>
+        <p class="addr">190 Guelph Ave, Cambridge, ON N3C 1A6</p>
+        <p class="act"><a class="btn" href="tel:+12266068019">Call Mike: (226) 606-8019</a></p>
+      </div>
+      <figure class="note">
+        <img src="assets/img/mr-steps-480.webp" srcset="assets/img/mr-steps-480.webp 480w, assets/img/mr-steps-760.webp 760w" sizes="(max-width: 860px) 318px, 473px" width="480" height="289" alt="Cedar landing and steps with a wood railing at a brick back door" fetchpriority="high">
+        <figcaption><b>Built by Mike.</b> Cedar landing and steps at a back door.</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="svc" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <p class="kick">What Mike builds</p>
+      <h2 id="svc-h">Decks, fences, and the rooms inside.</h2>
+      <ul class="rows">
+        <li><h3>Decks</h3><p>Pressure-treated, cedar and composite. New builds, replacement, stairs and railings.</p></li>
+        <li><h3>Fences and gates</h3><p>Wood privacy fences built straight, with gates that close properly.</p></li>
+        <li><h3>Pergolas and covered decks</h3><p>Cedar pergolas, privacy screens and covers for the deck you already have.</p></li>
+        <li><h3>Basement finishing</h3><p>Framing, drywall, flooring, trim and pot lights. One room or the whole lower floor.</p></li>
+        <li><h3>Kitchens, bathrooms and trim</h3><p>Kitchen and bathroom upgrades, tile, flooring, baseboards and custom carpentry.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="revs" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <p class="kick">Google reviews</p>
+      <h2 id="rev-h">What owners say once the job is done.</h2>
+      <div class="cards">
+        <article class="card card--big">
+          <p>"Talk about quality work and efficiency! I couldn't be happier with the fence that Mike built at our home. The price I was quoted was what I paid. There weren't any extra charges or hidden fees."</p>
+          <cite>Tonya Haevens, Google review</cite>
+        </article>
+        <article class="card">
+          <p>"We are so happy and impressed with the job Mike did in our backyard... His attention to detail really shows!"</p>
+          <cite>Olga Vigil, Google review</cite>
+        </article>
+        <article class="card">
+          <p>"Mike does excellent work, efficiently and on time, definitely recommend him."</p>
+          <cite>Steve Matassa, Google review</cite>
+        </article>
+      </div>
+      <a class="linkline" href="https://www.google.com/maps?cid=1735158753936865668" target="_blank" rel="noopener">Read all 7 reviews on Google</a>
+    </div>
+  </section>
+
+  <section class="call" id="contact" aria-labelledby="call-h">
+    <div class="wrap call__grid">
+      <div>
+        <h2 id="call-h">Call Mike.</h2>
+        <p class="sub">Tell him what you want built.</p>
+      </div>
+      <div>
+        <a class="btn btn--orange" href="tel:+12266068019">(226) 606-8019</a>
+        <p class="call__hint">Mon to Fri 7 a.m. to 9 p.m.<br>Sat and Sun 9 a.m. to 4 p.m.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__cols">
+      <div>
+        <p class="foot__k">Shop</p>
+        <p>190 Guelph Ave<br>Cambridge, ON N3C 1A6</p>
+        <a class="fl" href="https://www.google.com/maps/dir/?api=1&amp;destination=190+Guelph+Ave,+Cambridge,+ON+N3C+1A6" target="_blank" rel="noopener">Directions</a>
+      </div>
+      <div>
+        <p class="foot__k">Area</p>
+        <p>Cambridge, Ontario and the towns around it.</p>
+      </div>
+      <div>
+        <p class="foot__k">More</p>
+        <a class="fl" href="https://www.facebook.com/mikesrgc" target="_blank" rel="noopener">Facebook: /mikesrgc</a><br>
+        <a class="fl" href="https://www.google.com/maps?cid=1735158753936865668" target="_blank" rel="noopener">Google listing</a>
+      </div>
+    </div>
+    <div class="foot__base">
+      <span class="foot__name">Mike's Renovation</span>
+      <span>Cambridge, Ontario</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

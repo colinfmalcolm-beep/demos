@@ -7,7 +7,7 @@ Related docs:
 - `docs/design-sources.md`: the allowed design sources (galleries, trade sources, open templates) and the rules.
 - `docs/critics-protocol.md`: how critics judge a set.
 - `docs/look-brief.md`: the brief every look follows, including the source rule and the required reading.
-- `docs/references/*.jpg`: gallery screenshots for sets 4 to 9.
+- `docs/references/*.jpg`: gallery screenshots for sets 4 to 10.
 
 ## Businesses
 
@@ -37,7 +37,7 @@ Each file holds one block per look. MotionSites looks name the design file; gall
 | Rumours Vintage | `rumours-vintage` | five-look set (from-zero rebuild, set 8) | [The Black Truffle](https://onepagelove.com/the-black-truffle); [Esooko](https://onepagelove.com/esooko); [Pursuit Yourself](https://onepagelove.com/pursuit-yourself); [Antica Fenice Venezia](https://onepagelove.com/antica-fenice-venezia); [Finery](https://onepagelove.com/finery) | [`references/rumours-vintage.md`](references/rumours-vintage.md) |
 | The Patch | `the-patch` | five-look set (redo, set 7) | [Capricci Boutique](https://onepagelove.com/capricci-boutique); [80s Fever by Vogue](https://onepagelove.com/80s-fever-by-vogue); [The Curious Fox](https://onepagelove.com/the-curious-fox); [Ryodgie Barnatia](https://onepagelove.com/ryodgie-barnatia); [Rysa](https://onepagelove.com/rysa) | [`references/the-patch.md`](references/the-patch.md) |
 | Guelph Cellphones | `guelph-cellphones` | shipped site | https://urbak.ch/ (URBAK, Geneva phone repair, refurbished phone and buyback shop, Awwwards nominee) | [`references/guelph-cellphones.md`](references/guelph-cellphones.md) |
-| Mike's Renovation | `mikes-renovation` | shipped site | https://constructionsbylucas.com.au/ (Constructions by Lucas, a Melbourne carpenter doing decking, fencing, pergolas and renovations) | [`references/mikes-renovation.md`](references/mikes-renovation.md) |
+| Mike's Renovation | `mikes-renovation` | shipped site; five-look set (from-zero rebuild, set 10) | Export: https://constructionsbylucas.com.au/ (Constructions by Lucas, a Melbourne carpenter doing decking, fencing, pergolas and renovations). Set 10: [Crafters](https://onepagelove.com/crafters); [Craftsman Ave](https://onepagelove.com/craftsman-ave); [Focal Point Homes](https://onepagelove.com/focal-point-homes); [Right of Way Contracting](https://onepagelove.com/right-of-way-contracting-corp); [Your Cabinet](https://onepagelove.com/your-cabinet) | [`references/mikes-renovation.md`](references/mikes-renovation.md) |
 | RenoContracting | `renocontracting` | shipped site | https://dlfcontracting.ca/ (DLF Contracting). Layout references also studied: Telha Clarke and Studio Dado (Awwwards Site of the Day) | [`references/renocontracting.md`](references/renocontracting.md) |
 | Sunrise Brothers | `sunrise-brothers` | shipped site | https://marvellco.com.au/ (Marvell Tile & Stone, Awwwards Site of the Day 2026). Design record: `exports/sunrise-brothers/README.md` | [`references/sunrise-brothers.md`](references/sunrise-brothers.md) |
 | Wall FX | `wallfx` | shipped site | https://actioninterior.com (Action Interior, cabinet refinishing studio, North Vancouver) | [`references/wallfx.md`](references/wallfx.md) |
@@ -84,6 +84,11 @@ Rule from set 5 on: no shape already used on am-building, mr-pro-plus, jj-painti
 | 9 Waterloo Garage Floors (from zero) | look 3 | Concrete Calculator | https://onepagelove.com/concrete-calculator | `docs/references/wgf-concrete-calculator-onepagelove.jpg` | A speckled terrazzo ground with one white card on top, a tab row, labelled rows inside and a bright orange action. The speckle suits a flake floor. |
 | 9 Waterloo Garage Floors (from zero) | look 4 | The Workshop 2023 | https://onepagelove.com/the-workshop-2023 | `docs/references/wgf-the-workshop-onepagelove.jpg` | A pale quiet page: a small wordmark and a short paragraph top-left, then one big centred photo in the middle of a lot of air. |
 | 9 Waterloo Garage Floors (from zero) | look 5 | XFit Workshop | https://onepagelove.com/xfit-workshop | `docs/references/wgf-xfit-workshop-onepagelove.jpg` | A dark ground, a huge white condensed headline with a white highlight strip behind the key words, a red block button and an outlined ghost button beside it. Loud and clear. |
+| 10 Mike's Renovation (from zero) | look 1 | Crafters | https://onepagelove.com/crafters | `docs/references/mr-crafters-onepagelove.jpg` | A split cover: a tall photo panel on the left, and on a pale paper panel a huge two-line Didone word, a thin accent rule and small tracked text. Editorial and sure. |
+| 10 Mike's Renovation (from zero) | look 2 | Craftsman Ave | https://onepagelove.com/craftsman-ave | `docs/references/mr-craftsman-ave-onepagelove.jpg` | A saturated yellow page: a boxed wordmark top-left, a centred typewriter headline, and a photo strip with a white caption bar at the foot. Loud, plain and warm. |
+| 10 Mike's Renovation (from zero) | look 3 | Focal Point Homes | https://onepagelove.com/focal-point-homes | `docs/references/mr-focal-point-homes-onepagelove.jpg` | One big darkened photo with a bold caps headline set over its foot, a short line of text and a solid call button. The photo does the selling. |
+| 10 Mike's Renovation (from zero) | look 4 | Right of Way Contracting | https://onepagelove.com/right-of-way-contracting-corp | `docs/references/mr-right-of-way-onepagelove.jpg` | A deep ground with a stamped slab-serif wordmark, a framed photo and ruled service rows. Solid, old-fashioned confidence. |
+| 10 Mike's Renovation (from zero) | look 5 | Your Cabinet (Neenah Paper) | https://onepagelove.com/your-cabinet | `docs/references/mr-your-cabinet-onepagelove.jpg` | A hot orange ground with a giant heavy slab headline and a white paper note card carrying the photo. Bold colour, one paper note. |
 
 ## How set 4 used them
 
@@ -119,6 +124,18 @@ All five are gallery references from onepagelove.com, none used on any earlier s
 - look 5 (Finery): paper page, "Hey Guelph, meet the racks." and grey paragraph left, ink Call and 2px outlined Find us buttons, then the goods heading in the same column so no dead band is left; rose panel right (max 450 wide) with the storefront photo card (1100 file at 418 wide on desktop), butter hours card, blue #4E93D6 address card and white review card. Below: white goods cards, butter consignment band, visit, ink footer.
 
 Style sheets and locked palettes: `looks/rumours-vintage/styles.md`. Source comment at the top of each look file.
+
+## How set 10 used them (Mike's Renovation, from zero)
+
+All five are gallery references from onepagelove.com, none used on any earlier set. New files in `looks/mikes-renovation/`; the export is left alone. Facts come from `exports/mikes-renovation/` (index, README, STYLE) and `references/mikes-renovation.md`. Owner photos only, from the export assets: the privacy deck on Look 1, the winter railing and bench on Look 2, the cedar pergola on Look 3, the valley deck on Look 4, the cedar landing and steps on Look 5. No price, warranty, free estimate, insurance or WSIB claim is in the export, so none is shown.
+
+- look 1 (Crafters): split cover. Left 42 percent on ink, the tall privacy-deck photo; right paper panel with the mast (name, 5.0 from 7 Google reviews), Bodoni Moda headline "Built by Mike.", a 4px pine rule, the sub line, hours, address and pine Call button. On a phone the paper panel comes first and the photo sits under it. Below: five service rows with 2px ink rules, a pine band with Tonya Haevens, two more reviews, ink call band, paper footer.
+- look 2 (Craftsman Ave): yellow page, Courier Prime. Boxed wordmark, rating and black Call button in the mast; centred headline "More than 25 years on the tools.", sub, hours, address, second Call button. Then the winter photo at max 640 on an ink band with a paper caption strip. Five numbered service rows, three paper review cards with 2px ink borders, ink call band, ink footer.
+- look 3 (Focal Point Homes): ink page, Public Sans. Centred pergola photo (max 860) with the chalk caps headline "Decks, fences, and the rooms inside.", sub, hours and a blue Call button on a dark foot over the photo; on a phone the text sits above the photo on ink. Then the intro, services on a chalk band, reviews, a blue call band, ink footer.
+- look 4 (Right of Way Contracting): navy page, Alfa Slab One and Karla. Amber slab headline "You deal with Mike." left, the valley photo in a 4px amber frame with a solid amber offset block right. Amber services band with navy 2px rules, white reviews band, navy call band, ink footer.
+- look 5 (Your Cabinet): orange page, Bevan and Manrope. Headline "Call Mike." and sub "Tell him what you want built." left, a paper note card with a 2px ink border and solid ink offset block holding the cedar landing photo right. Service rows with 2px ink rules, paper review cards, ink call band, ink footer.
+
+Style sheets and locked palettes: `looks/mikes-renovation/styles.md`. Source comment at the top of each look file.
 
 ## How set 9 used them (Waterloo Garage Floors, from zero)
 

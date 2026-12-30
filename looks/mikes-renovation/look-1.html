@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mike's Renovation | Built by Mike. Decks, Fences and Basements in Cambridge, ON</title>
+<meta name="description" content="Built by Mike. Decks, fences, pergolas and basement finishing in Cambridge, Ontario. More than 25 years on the tools. 5.0 from 7 Google reviews. Call (226) 606-8019.">
+<style>
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Jost";src:url("assets/fonts/jost-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Jost";src:url("assets/fonts/jost-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+:root{--paper:#EFEDE6;--ink:#131313;--pine:#17402F;--chalk:#F7F6F1;--muted:#4E4C45;--soft:#A9BFB4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"Jost",sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-weight:700;font-family:"Bodoni Moda",serif;line-height:1}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.kick{font:500 16px/1.2 "Jost",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--pine);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;background:var(--pine);color:var(--chalk);font:500 17px/1 "Jost",sans-serif;border:2px solid var(--pine);border-radius:0}
+.btn--chalk{background:var(--chalk);color:var(--ink);border-color:var(--chalk)}
+
+/* Hero split */
+.hero{display:grid;grid-template-columns:minmax(0,42%) minmax(0,58%);background:var(--paper)}
+.hero__photo{background:var(--ink);display:flex;align-items:center;justify-content:center}
+.hero__photo img{width:100%;height:auto}
+.hero__panel{padding:clamp(16px,2.4vw,36px) clamp(20px,3.6vw,56px) clamp(28px,3.6vw,52px);display:flex;flex-direction:column}
+.mast{display:flex;justify-content:space-between;align-items:flex-start;gap:6px 18px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column}
+.brand__name{font:500 18px/1.25 "Jost",sans-serif;letter-spacing:.02em}
+.brand__sub{font:400 16px/1.3 "Jost",sans-serif;color:var(--muted)}
+.rate{font:400 17px/1.3 "Jost",sans-serif;color:var(--muted);white-space:nowrap}
+.rate strong{font-weight:500;color:var(--ink)}
+.hero__body{margin:auto 0;padding-top:clamp(26px,5vh,64px)}
+.hero h1{font-size:clamp(52px,6.9vw,112px);line-height:.94;letter-spacing:-.01em}
+.rule{width:72px;height:4px;background:var(--pine);margin:clamp(14px,2vw,24px) 0 clamp(14px,2vw,22px)}
+.sub{font-size:clamp(18px,1.5vw,21px);line-height:1.45;max-width:30em}
+.hrs{font:500 17px/1.5 "Jost",sans-serif;margin-top:clamp(14px,2vw,22px)}
+.addr{font:400 17px/1.5 "Jost",sans-serif;color:var(--muted)}
+.act{margin-top:clamp(16px,2.2vw,26px)}
+
+/* Services */
+.svc{padding:clamp(46px,6vw,92px) 0 clamp(40px,5vw,72px)}
+.svc h2{font-size:clamp(32px,4vw,58px);max-width:16em;margin-bottom:clamp(24px,3vw,44px);line-height:1.04}
+.rows{list-style:none}
+.rows li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:6px 36px;padding:20px 0;border-top:2px solid var(--ink);align-items:baseline}
+.rows li:last-child{border-bottom:2px solid var(--ink)}
+.rows h3{font-size:clamp(24px,2.3vw,33px);line-height:1.1}
+.rows p{color:var(--ink);max-width:36em}
+
+/* Review band */
+.quote{background:var(--pine);color:var(--chalk);padding:clamp(44px,6vw,88px) 0}
+.kick--chalk{color:var(--soft)}
+.quote .q{font:700 clamp(26px,3.1vw,46px)/1.16 "Bodoni Moda",serif;max-width:22em}
+.quote footer{display:flex;gap:6px 14px;flex-wrap:wrap;align-items:baseline;margin-top:clamp(18px,2.4vw,30px)}
+.quote cite{font:500 17px/1.3 "Jost",sans-serif;font-style:normal}
+.quote footer span{font:400 17px/1.3 "Jost",sans-serif;color:var(--soft)}
+
+/* Two more reviews */
+.more{padding:clamp(40px,5vw,72px) 0 clamp(40px,5vw,70px)}
+.more__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,56px)}
+.more blockquote p{font:400 clamp(19px,1.7vw,24px)/1.4 "Jost",sans-serif;max-width:26em}
+.more cite{display:block;font:500 17px/1.3 "Jost",sans-serif;font-style:normal;margin-top:12px}
+.linkline{display:inline-flex;align-items:center;min-height:48px;margin-top:clamp(18px,2.4vw,30px);font:500 17px/1 "Jost",sans-serif;color:var(--pine);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+
+/* Call band */
+.call{background:var(--ink);color:var(--chalk);padding:clamp(44px,6vw,88px) 0}
+.call__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px 56px;align-items:end}
+.call h2{font-size:clamp(32px,3.8vw,60px);line-height:1.02;color:var(--chalk)}
+.call__hint{font:400 17px/1.5 "Jost",sans-serif;color:#C9C6BC;margin-top:14px}
+
+/* Footer */
+.foot{border-top:2px solid var(--ink);padding:clamp(30px,4vw,52px) 0 24px}
+.foot__cols{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:24px 40px}
+.foot__k{font:500 16px/1.2 "Jost",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--pine);margin-bottom:6px}
+.fl{display:inline-flex;align-items:center;min-height:48px;font:500 17px/1.2 "Jost",sans-serif;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.foot__base{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;border-top:2px solid var(--ink);margin-top:clamp(22px,3vw,36px);padding-top:18px;font:400 16px/1.4 "Jost",sans-serif;color:var(--muted)}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .hero__panel{order:1}
+  .hero__photo{order:2}
+  .hero__body{padding-top:24px}
+  .rows li{grid-template-columns:1fr}
+  .quote .q{font-size:clamp(25px,6.2vw,34px)}
+  .more__grid{grid-template-columns:1fr}
+  .call__grid{grid-template-columns:1fr}
+  .foot__cols{grid-template-columns:1fr 1fr}
+  .foot__cols > div:first-child{grid-column:1 / -1}
+}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="hero__photo">
+    <img src="assets/img/mr-privacy-640.webp" srcset="assets/img/mr-privacy-480.webp 480w, assets/img/mr-privacy-640.webp 640w" sizes="(max-width: 900px) calc(100vw - 0px), 42vw" width="640" height="854" alt="Cedar deck with a wood privacy wall and black balusters behind a brick house" fetchpriority="high">
+  </div>
+  <div class="hero__panel">
+    <div class="mast">
+      <p class="brand"><span class="brand__name">Mike's Renovation</span><span class="brand__sub">&amp; General Contracting</span></p>
+      <p class="rate"><strong>5.0</strong> from 7 Google reviews</p>
+    </div>
+    <div class="hero__body">
+      <h1>Built by<br>Mike.</h1>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="sub">Decks, fences, pergolas and basement finishing in Cambridge, Ontario.</p>
+      <p class="hrs">Mon to Fri 7 a.m. to 9 p.m.<br>Sat and Sun 9 a.m. to 4 p.m.</p>
+      <p class="addr">190 Guelph Ave, Cambridge, ON N3C 1A6</p>
+      <p class="act"><a class="btn" href="tel:+12266068019">Call Mike: (226) 606-8019</a></p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="svc" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <p class="kick">What Mike builds</p>
+      <h2 id="svc-h">Decks, fences, and the rooms inside.</h2>
+      <ul class="rows">
+        <li><h3>Decks</h3><p>Pressure-treated, cedar and composite. New builds, replacement, stairs and railings.</p></li>
+        <li><h3>Fences and gates</h3><p>Wood privacy fences built straight, with gates that close properly.</p></li>
+        <li><h3>Pergolas and covered decks</h3><p>Cedar pergolas, privacy screens and covers for the deck you already have.</p></li>
+        <li><h3>Basement finishing</h3><p>Framing, drywall, flooring, trim and pot lights. One room or the whole lower floor.</p></li>
+        <li><h3>Kitchens, bathrooms and trim</h3><p>Kitchen and bathroom upgrades, tile, flooring, baseboards and custom carpentry.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="quote" id="reviews" aria-labelledby="rev-k">
+    <div class="wrap">
+      <p class="kick kick--chalk" id="rev-k">Google reviews</p>
+      <blockquote>
+        <p class="q">"Talk about quality work and efficiency! I couldn't be happier with the fence that Mike built at our home. The price I was quoted was what I paid. There weren't any extra charges or hidden fees."</p>
+        <footer><cite>Tonya Haevens</cite><span>Google review</span></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="more" aria-label="More Google reviews">
+    <div class="wrap more__grid">
+      <blockquote>
+        <p>"We are so happy and impressed with the job Mike did in our backyard... His attention to detail really shows!"</p>
+        <cite>Olga Vigil, Google review</cite>
+      </blockquote>
+      <blockquote>
+        <p>"Mike does excellent work, efficiently and on time, definitely recommend him."</p>
+        <cite>Steve Matassa, Google review</cite>
+      </blockquote>
+    </div>
+    <div class="wrap">
+      <a class="linkline" href="https://www.google.com/maps?cid=1735158753936865668" target="_blank" rel="noopener">Read all 7 reviews on Google</a>
+    </div>
+  </section>
+
+  <section class="call" id="contact" aria-labelledby="call-h">
+    <div class="wrap call__grid">
+      <h2 id="call-h">Call Mike. Tell him what you want built.</h2>
+      <div>
+        <a class="btn btn--chalk" href="tel:+12266068019">(226) 606-8019</a>
+        <p class="call__hint">Mon to Fri 7 a.m. to 9 p.m.<br>Sat and Sun 9 a.m. to 4 p.m.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__cols">
+      <div>
+        <p class="foot__k">Shop</p>
+        <p>190 Guelph Ave<br>Cambridge, ON N3C 1A6</p>
+        <a class="fl" href="https://www.google.com/maps/dir/?api=1&amp;destination=190+Guelph+Ave,+Cambridge,+ON+N3C+1A6" target="_blank" rel="noopener">Directions</a>
+      </div>
+      <div>
+        <p class="foot__k">Area</p>
+        <p>Cambridge, Ontario and the towns around it.</p>
+      </div>
+      <div>
+        <p class="foot__k">More</p>
+        <a class="fl" href="https://www.facebook.com/mikesrgc" target="_blank" rel="noopener">Facebook: /mikesrgc</a><br>
+        <a class="fl" href="https://www.google.com/maps?cid=1735158753936865668" target="_blank" rel="noopener">Google listing</a>
+      </div>
+    </div>
+    <div class="foot__base">
+      <span>Mike's Renovation &amp; General Contracting</span>
+      <span>Cambridge, Ontario</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
