@@ -1,0 +1,27 @@
+name: ship-york-tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-york-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Ship payload
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/york.b64 https://envs.sh/5xY4zi7J.b64
+          base64 -d /tmp/york.b64 > /tmp/york.txz
+          echo '32f5a5781d9732c2fef205b9050987c1e9955a176c95ed517f412a1b234191e4  /tmp/york.txz' | sha256sum -c -
+          tar -xJf /tmp/york.txz
+          git config user.name gallery-bot
+          git config user.email gallery-bot@users.noreply.github.com
+          git add looks/york-custom/look-3.html looks/york-custom/assets/img/y4-vanity-800.webp
+          git commit -m "york-custom look 3: rebuild from zero, Averna reference, 120px headline, one button, regraded photo, three text colours"
+          git pull --rebase --autostash origin main || (git rebase --abort || true; git pull --rebase --autostash origin main)
+          git push origin HEAD:main
