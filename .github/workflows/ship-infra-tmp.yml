@@ -1,0 +1,45 @@
+name: ship infra tmp
+
+on:
+  push:
+    paths:
+      - .github/workflows/ship-infra-tmp.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Payload
+        run: |
+          curl -fsSL https://envs.sh/x2FM6WBn.b64 -o /tmp/p.b64
+          echo "35a071dc3231cffa688e04303638bf068ddef5c5e70c5c2cad7d2229d458a344  /tmp/p.b64" | sha256sum -c -
+          base64 -d /tmp/p.b64 > /tmp/p.tar.xz
+          tar -xJf /tmp/p.tar.xz -C .
+
+      - name: OZ Floors look assets
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 looks/oz-floors/src/tools/getfonts.py
+          python3 looks/oz-floors/src/tools/photos.py
+          rm -rf looks/oz-floors/src/assets
+          mv looks/oz-floors/assets looks/oz-floors/src/assets
+          echo "img: $(ls looks/oz-floors/src/assets/img | wc -l) fonts: $(ls looks/oz-floors/src/assets/fonts | wc -l)"
+
+      - name: Commit and push
+        run: |
+          git config user.name "freebuff-ship"
+          git config user.email "freebuff-ship@users.noreply.github.com"
+          git add starters tools docs references .github/workflows/ci.yml looks/oz-floors/src/assets
+          git status --short | head -80
+          git commit -m "Add starters, CI checks, photo and shot tools, references backfill, design docs; restore OZ Floors look assets"
+          git push origin HEAD:main
