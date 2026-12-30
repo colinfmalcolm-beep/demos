@@ -98,10 +98,26 @@ def assets():
 
 
 
+def clean(h):
+    """Remove plain phone repeats and photo captions before the page is written."""
+    import re
+    h = re.sub(r'<p class="lbl">Phone</p>\s*<a class="(?:big|p) tel" href="tel:[^"]*">[^<]*</a>', '', h)
+    def keep(m):
+        t = m.group(0); c = re.search(r'class="([^"]*)"', t); c = c.group(1).split() if c else []
+        x = re.sub(r'<[^>]+>', '', t).strip()
+        return t if ('btn' in c or x.startswith('Call')) else ''
+    h = re.sub(r'<a\b[^>]*href="tel:[^"]*"[^>]*>[^<]*</a>', keep, h)
+    h = re.sub(r'<p class="[^"]*">Phone</p>\s*', '', h)
+    h = re.sub(r'<figcaption[^>]*>.*?</figcaption>', '', h, flags=re.S)
+    h = re.sub(r'<p class="cap"><b>.*?</p>', '', h, flags=re.S)
+    return h
+
+
 def pages():
     import looks
     for i, fn in enumerate([looks.look1, looks.look2, looks.look3, looks.look4, looks.look5], 1):
         h = fn()
+        h = clean(h)
         assert all(ord(c) < 128 for c in h), "non-ascii in look %d" % i
         p = os.path.join(SRC, "look-%d.html" % i)
         open(p, "w", encoding="ascii", newline="\n").write(h)

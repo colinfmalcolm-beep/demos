@@ -39,6 +39,8 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px
 .slab-r .btn{min-height:48px;border-radius:6px;padding:0 20px}
 .panel{position:relative;isolation:isolate;flex:1;display:flex;flex-direction:column;justify-content:flex-end;border-radius:20px;overflow:hidden;background:#101013;min-height:calc(100vh - 140px);padding:clamp(20px,3vw,44px)}
 .panel .ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.panel .ph-m{display:none}
+@media(max-width:760px){.panel .ph-d{display:none}.panel .ph-m{display:block}}
 .panel .sc{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,6,8,.58) 0%,rgba(6,6,8,.08) 22%,rgba(6,6,8,.74) 46%,rgba(6,6,8,.95) 72%,rgba(6,6,8,.98) 100%)}
 .panel .rate{position:absolute;top:clamp(16px,2.4vw,30px);right:clamp(16px,2.4vw,30px);border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:6px 12px;font-size:16px;background:rgba(6,6,8,.35);backdrop-filter:blur(8px)}
 .panel .rate b{color:var(--acc)}
@@ -82,7 +84,7 @@ h1{font-size:clamp(36px,10.4vw,54px)}
 <div class="fx" id="top">
 <header class="slab w">
 <a class="brand" href="#top"><span class="sdot"></span>J&amp;J Painting</a>
-<div class="slab-r"><a class="p tel" href="tel:+12266006462">(226) 600-6462</a><a class="btn tel" href="tel:+12266006462">Call now</a></div>
+<div class="slab-r"><a class="btn tel" href="tel:+12266006462">Call now</a></div>
 </header>
 <section class="panel w">
 <img class="ph" src="assets/img/j2-room.jpg" width="1600" height="900" alt="A bedroom with a teal painted wall, white trim and a dark bed." fetchpriority="high"><div class="sc"></div>
@@ -91,7 +93,7 @@ h1{font-size:clamp(36px,10.4vw,54px)}
 <p class="eyebrow">Painter, Waterloo, Ontario</p>
 <h1>Rooms in a new colour.</h1>
 <p class="sub">Interior painting, kitchen cabinet refinishing and exterior work for homes in Waterloo.</p>
-<div class="act"><a class="btn tel" href="tel:+12266006462">Call (226) 600-6462</a><a class="p tel" href="tel:+12266006462">(226) 600-6462</a></div>
+<div class="act"><a class="btn tel" href="tel:+12266006462">Call (226) 600-6462</a></div>
 </div>
 <div class="corners"><span>J&amp;J Painting</span><span>52 Margaret Ave S, Waterloo, ON N2J 2C9</span></div>
 </section>
@@ -101,7 +103,7 @@ h1{font-size:clamp(36px,10.4vw,54px)}
 <section class="sec quote"><div class="w"><h2>In their words</h2><div><blockquote>What a phenomenal job J&amp;J painting did. The attention to detail was above and beyond. I will let the photos speak for themselves. Thank you so much Janice, John, Nathan and Glen. It was a pleasure doing business with you.</blockquote><p class="by">Sandi Davis, Google review</p></div></div></section>
 <section class="sec visit"><div class="w">
 <div><h2>Get in touch</h2><p class="ad2">52 Margaret Ave S, Waterloo, ON N2J 2C9</p><dl class="hours"><dt>Monday to Saturday</dt><dd>9 a.m. to 5 p.m.</dd><dt>Sunday</dt><dd>Closed</dd></dl><p class="hnote">Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p></div>
-<div class="side"><p class="lbl">Phone</p><a class="big tel" href="tel:+12266006462">(226) 600-6462</a><p>5.0 from 45 Google reviews<br>Waterloo, Ontario</p><p>Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p><a class="btn tel" href="tel:+12266006462">Call (226) 600-6462</a></div>
+<div class="side"><p>5.0 from 45 Google reviews<br>Waterloo, Ontario</p><p>Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p><a class="btn tel" href="tel:+12266006462">Call (226) 600-6462</a></div>
 </div></section>
 </main>
 <footer><div class="w"><span>J&amp;J Painting &middot; 52 Margaret Ave S, Waterloo, ON N2J 2C9</span><span>5.0 from 45 Google reviews</span></div></footer>

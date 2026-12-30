@@ -39,6 +39,8 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px
 .slab-r .btn{min-height:48px;border-radius:6px;padding:0 20px}
 .panel{position:relative;isolation:isolate;flex:1;display:flex;flex-direction:column;justify-content:flex-end;border-radius:20px;overflow:hidden;background:#101013;min-height:calc(100vh - 140px);padding:clamp(20px,3vw,44px)}
 .panel .ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.panel .ph-m{display:none}
+@media(max-width:760px){.panel .ph-d{display:none}.panel .ph-m{display:block}}
 .panel .sc{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,6,8,.58) 0%,rgba(6,6,8,.08) 22%,rgba(6,6,8,.74) 46%,rgba(6,6,8,.95) 72%,rgba(6,6,8,.98) 100%)}
 .panel .rate{position:absolute;top:clamp(16px,2.4vw,30px);right:clamp(16px,2.4vw,30px);border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:6px 12px;font-size:16px;background:rgba(6,6,8,.35);backdrop-filter:blur(8px)}
 .panel .rate b{color:var(--acc)}
@@ -82,16 +84,16 @@ h1{font-size:clamp(36px,10.4vw,54px)}
 <div class="fx" id="top">
 <header class="slab w">
 <a class="brand" href="#top"><span class="sdot"></span>Royal City Plumbing and Gas Works</a>
-<div class="slab-r"><a class="p tel" href="tel:+15198354721">(519) 835-4721</a><a class="btn tel" href="tel:+15198354721">Call now</a></div>
+<div class="slab-r"><a class="btn tel" href="tel:+15198354721">Call now</a></div>
 </header>
 <section class="panel w">
-<img class="ph" src="assets/img/r2-van.jpg" width="1400" height="788" alt="The Royal City Plumbing and Gas Works van, with a ladder on the roof rack." fetchpriority="high"><div class="sc"></div>
+<img class="ph ph-d" src="assets/img/r2-van.jpg" width="1400" height="788" alt="The Royal City Plumbing and Gas Works van, with a ladder on the roof rack." fetchpriority="high"><img class="ph ph-m" src="assets/img/r2-van-m.jpg" width="759" height="1210" alt="The Royal City Plumbing and Gas Works van, with the full company name on the side." fetchpriority="high"><div class="sc"></div>
 <p class="rate"><b>5.0</b> from 37 Google reviews</p>
 <div class="in">
 <p class="eyebrow">Plumber, Guelph, Ontario</p>
 <h1>Plumbing and gas, one plumber.</h1>
 <p class="sub">Repairs, new fixtures and gas work in Guelph, Kitchener and the towns around them.</p>
-<div class="act"><a class="btn tel" href="tel:+15198354721">Call (519) 835-4721</a><a class="p tel" href="tel:+15198354721">(519) 835-4721</a></div>
+<div class="act"><a class="btn tel" href="tel:+15198354721">Call (519) 835-4721</a></div>
 </div>
 <div class="corners"><span>Royal City Plumbing and Gas Works</span><span>4 Raspberry Ln, Guelph, ON N1E 7H6</span></div>
 </section>
@@ -101,7 +103,7 @@ h1{font-size:clamp(36px,10.4vw,54px)}
 <section class="sec quote"><div class="w"><h2>In their words</h2><div><blockquote>I would give Shaun six stars, if I could. He was knowledgeable, and did a thorough job, including cleaning up where he was working. He also resolved a problem I&#39;ve had other plumbers try to fix.</blockquote><p class="by">Dawn N, Google review</p></div></div></section>
 <section class="sec visit"><div class="w">
 <div><h2>Get in touch</h2><p class="ad2">4 Raspberry Ln, Guelph, ON N1E 7H6</p><dl class="hours"><dt>Monday to Friday</dt><dd>8 a.m. to 4 p.m.</dd><dt>Saturday and Sunday</dt><dd>Closed</dd></dl><p class="hnote">Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p></div>
-<div class="side"><p class="lbl">Phone</p><a class="big tel" href="tel:+15198354721">(519) 835-4721</a><p>5.0 from 37 Google reviews<br>Guelph, Ontario</p><p>Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p><a class="btn tel" href="tel:+15198354721">Call (519) 835-4721</a></div>
+<div class="side"><p>5.0 from 37 Google reviews<br>Guelph, Ontario</p><p>Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p><a class="btn tel" href="tel:+15198354721">Call (519) 835-4721</a></div>
 </div></section>
 </main>
 <footer><div class="w"><span>Royal City Plumbing and Gas Works &middot; 4 Raspberry Ln, Guelph, ON N1E 7H6</span><span>5.0 from 37 Google reviews</span></div></footer>

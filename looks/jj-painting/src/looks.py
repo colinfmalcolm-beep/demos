@@ -60,7 +60,7 @@ IMG = {
         l2=("j2-room.jpg", 1600, 900, "A bedroom with a teal painted wall, white trim and a dark bed."),
         l3=("j3-mural.jpg", 720, 900, "A painted mountain mural across a bedroom wall, ladder beside it."),
         l4=("j4-kitchen.jpg", 1400, 1050, "A kitchen with white painted cabinets, dark granite counters and a tiled floor."),
-        l5=("j5-hall.jpg", 1400, 875, "A hallway with freshly painted grey walls and a warm wood floor."),
+        l5=None,
     ),
     "royal-city-plumbing": dict(
         l1=[("r1-work.jpg", 760, 570, "A plumber working on pipework inside a vanity cabinet."), ("r1-van.jpg", 720, 540, "The Royal City Plumbing and Gas Works van parked on a street.")],
@@ -201,6 +201,8 @@ def look2(slug):
 .slab-r .btn{min-height:48px;border-radius:6px;padding:0 20px}
 .panel{position:relative;isolation:isolate;flex:1;display:flex;flex-direction:column;justify-content:flex-end;border-radius:20px;overflow:hidden;background:#101013;min-height:calc(100vh - 140px);padding:clamp(20px,3vw,44px)}
 .panel .ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.panel .ph-m{display:none}
+@media(max-width:760px){.panel .ph-d{display:none}.panel .ph-m{display:block}}
 .panel .sc{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,6,8,.58) 0%,rgba(6,6,8,.08) 22%,rgba(6,6,8,.74) 46%,rgba(6,6,8,.95) 72%,rgba(6,6,8,.98) 100%)}
 .panel .rate{position:absolute;top:clamp(16px,2.4vw,30px);right:clamp(16px,2.4vw,30px);border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:6px 12px;font-size:16px;background:rgba(6,6,8,.35);backdrop-filter:blur(8px)}
 .panel .rate b{color:var(--acc)}
@@ -240,6 +242,8 @@ h1{font-size:clamp(36px,10.4vw,54px)}
 .svc li{grid-template-columns:1fr;gap:2px}
 }""")
     ph = '<img class="ph" src="assets/img/%s" width="%d" height="%d" alt="%s" fetchpriority="high"><div class="sc"></div>' % p if p else ""
+    if slug == "royal-city-plumbing" and p:
+        ph = '<img class="ph ph-d" src="assets/img/%s" width="%d" height="%d" alt="%s" fetchpriority="high"><img class="ph ph-m" src="assets/img/r2-van-m.jpg" width="759" height="1210" alt="The Royal City Plumbing and Gas Works van, with the full company name on the side." fetchpriority="high"><div class="sc"></div>' % p
     svc = "".join("<li><b>%s</b><span>%s</span></li>" % s for s in T["svcs"])
     return """<!doctype html>
 <html lang="en">
@@ -304,14 +308,14 @@ h1.wordmark span{display:block}
 .hrow .rate b{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1;margin-right:4px;vertical-align:-2px;color:var(--acc)}
 .hrow .btn{min-height:54px;padding:0 26px}
 .tiles{padding:clamp(30px,4.4vw,64px) 0 clamp(30px,4vw,56px)}
-.tiles .w{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px);align-items:end}
+.tiles .w{display:flex;justify-content:center;align-items:flex-end}
 .tile{background:#141412;border:1px solid var(--line);display:grid;align-content:end;gap:6px;padding:clamp(14px,1.8vw,24px);min-height:clamp(180px,26vw,360px)}
-.tile.ph{padding:0;border:0;background:none;overflow:hidden}
+.tile.ph{padding:0;border:0;background:none;overflow:hidden;width:min(100%,400px)}
 .tile.ph img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/4.6}
 .tile .k{font-family:var(--serif);font-weight:600;font-size:clamp(44px,5.4vw,84px);line-height:.9;letter-spacing:-.02em;color:var(--acc)}
 .tile .t{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,44px);line-height:1.02;letter-spacing:-.01em}
 .tile .s{font-size:16px;color:var(--soft)}
-.tiles .w .tile:nth-child(1){margin-bottom:clamp(24px,4vw,56px)}
+.tiles .w .tile:nth-child(1){margin-bottom:0}
 .tiles .w .tile:nth-child(2){margin-bottom:clamp(12px,2vw,28px)}
 .tiles .cap{display:flex;justify-content:space-between;gap:12px;padding:8px 2px 0;font-size:16px;color:var(--soft)}
 .tiles .w figure.tile{display:grid;align-content:stretch;min-height:0}
@@ -345,8 +349,8 @@ h1.wordmark span{display:block}
         t1 = '<figure class="tile ph"><img src="assets/img/%s" width="%d" height="%d" alt="%s" fetchpriority="high"></figure>' % (p[0], p[1], p[2], p[3])
     else:
         t1 = '<div class="tile"><span class="k">5.0</span><span class="t">from %s Google reviews</span></div>' % T["cnt"]
-    t2 = '<div class="tile"><span class="t">%s</span><span class="s">%s</span></div>' % (T["svcs"][0][0], T["svcs"][0][1])
-    t3 = '<div class="tile"><span class="t">%s</span><span class="s">%s</span></div>' % (T["svcs"][1][0], T["svcs"][1][1])
+    t2 = ""
+    t3 = ""
     links = "".join("<li>%s</li>" % a for a, b in T["svcs"])
     return """<!doctype html>
 <html lang="en">

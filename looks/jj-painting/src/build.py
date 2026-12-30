@@ -27,7 +27,6 @@ LEADS = {
             "j2-room": ("p08", 4032, 2268, 1600, 900, 0.42, 0.5, 1.03, 3, 1.03, 80),
             "j3-mural": ("p21", 2419, 3024, 720, 900, 0.5, 0.5, 1.03, 3, 1.02, 80),
             "j4-kitchen": ("p05", 3024, 2268, 1400, 1050, 0.5, 0.45, 1.03, 3, 1.02, 80),
-            "j5-hall": ("p13", 3024, 1890, 1400, 875, 0.5, 0.42, 1.03, 4, 1.02, 80),
         },
     },
     "royal-city-plumbing": {
@@ -40,6 +39,7 @@ LEADS = {
             "r1-work": ("p01", 3024, 2268, 760, 570, 0.5, 0.45, 1.03, 3, 1.02, 80),
             "r1-van": ("p03", 2048, 1536, 720, 540, 0.5, 0.5, 1.03, 3, 1.02, 80),
             "r2-van": ("p00", 2048, 1152, 1400, 788, 0.5, 0.5, 1.03, 3, 1.02, 80),
+            "r2-van-m": ("p00", 759, 1210, 759, 1210, 0.96, 1.0, 1.03, 3, 1.02, 80),
         },
     },
 }
@@ -96,9 +96,25 @@ def assets(slug, raw_dir):
     print("fonts", slug, len(os.listdir(fonts)))
 
 
+def clean(h):
+    """Remove plain phone repeats and photo captions before the page is written."""
+    import re
+    h = re.sub(r'<p class="lbl">Phone</p>\s*<a class="(?:big|p) tel" href="tel:[^"]*">[^<]*</a>', '', h)
+    def keep(m):
+        t = m.group(0); c = re.search(r'class="([^"]*)"', t); c = c.group(1).split() if c else []
+        x = re.sub(r'<[^>]+>', '', t).strip()
+        return t if ('btn' in c or x.startswith('Call')) else ''
+    h = re.sub(r'<a\b[^>]*href="tel:[^"]*"[^>]*>[^<]*</a>', keep, h)
+    h = re.sub(r'<p class="[^"]*">Phone</p>\s*', '', h)
+    h = re.sub(r'<figcaption[^>]*>.*?</figcaption>', '', h, flags=re.S)
+    h = re.sub(r'<p class="cap"><b>.*?</p>', '', h, flags=re.S)
+    return h
+
+
 def pages(slug, looks):
     for i, fn in enumerate([looks.look1, looks.look2, looks.look3, looks.look4, looks.look5], 1):
         h = fn(slug)
+        h = clean(h)
         assert all(ord(c) < 128 for c in h), "non-ascii in %s look %d" % (slug, i)
         p = os.path.join("looks", slug, "look-%d.html" % i)
         open(p, "w", encoding="ascii", newline="\n").write(h)

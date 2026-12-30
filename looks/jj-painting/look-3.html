@@ -44,14 +44,14 @@ h1.wordmark span{display:block}
 .hrow .rate b{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1;margin-right:4px;vertical-align:-2px;color:var(--acc)}
 .hrow .btn{min-height:54px;padding:0 26px}
 .tiles{padding:clamp(30px,4.4vw,64px) 0 clamp(30px,4vw,56px)}
-.tiles .w{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px);align-items:end}
+.tiles .w{display:flex;justify-content:center;align-items:flex-end}
 .tile{background:#141412;border:1px solid var(--line);display:grid;align-content:end;gap:6px;padding:clamp(14px,1.8vw,24px);min-height:clamp(180px,26vw,360px)}
-.tile.ph{padding:0;border:0;background:none;overflow:hidden}
+.tile.ph{padding:0;border:0;background:none;overflow:hidden;width:min(100%,400px)}
 .tile.ph img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/4.6}
 .tile .k{font-family:var(--serif);font-weight:600;font-size:clamp(44px,5.4vw,84px);line-height:.9;letter-spacing:-.02em;color:var(--acc)}
 .tile .t{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,44px);line-height:1.02;letter-spacing:-.01em}
 .tile .s{font-size:16px;color:var(--soft)}
-.tiles .w .tile:nth-child(1){margin-bottom:clamp(24px,4vw,56px)}
+.tiles .w .tile:nth-child(1){margin-bottom:0}
 .tiles .w .tile:nth-child(2){margin-bottom:clamp(12px,2vw,28px)}
 .tiles .cap{display:flex;justify-content:space-between;gap:12px;padding:8px 2px 0;font-size:16px;color:var(--soft)}
 .tiles .w figure.tile{display:grid;align-content:stretch;min-height:0}
@@ -85,20 +85,20 @@ h1.wordmark span{display:block}
 <body id="top">
 <header class="fnav w">
 <a class="brand" href="#top">J&amp;J Painting</a>
-<div class="r"><a class="p tel" href="tel:+12266006462">(226) 600-6462</a><a class="btn tel" href="tel:+12266006462">Call now</a></div>
+<div class="r"><a class="btn tel" href="tel:+12266006462">Call now</a></div>
 </header>
 <main>
 <section class="hero w">
 <h1 class="wordmark">J&amp;J Painting</h1>
 <p class="line">Interior and exterior painting, Waterloo, Ontario.</p>
-<div class="hrow"><p class="rate"><b>5.0</b> from 45 Google reviews</p><a class="btn tel" href="tel:+12266006462">Call (226) 600-6462</a><a class="p tel" href="tel:+12266006462">(226) 600-6462</a></div>
+<div class="hrow"><p class="rate"><b>5.0</b> from 45 Google reviews</p><a class="btn tel" href="tel:+12266006462">Call (226) 600-6462</a></div>
 </section>
-<section class="tiles"><div class="w"><figure class="tile ph"><img src="assets/img/j3-mural.jpg" width="720" height="900" alt="A painted mountain mural across a bedroom wall, ladder beside it." fetchpriority="high"></figure><div class="tile"><span class="t">Interior painting</span><span class="s">Walls, ceilings and trim, in one colour or a full scheme.</span></div><div class="tile"><span class="t">Kitchen cabinet painting</span><span class="s">Cabinet doors and drawers repainted in the colour you choose.</span></div></div></section>
+<section class="tiles"><div class="w"><figure class="tile ph"><img src="assets/img/j3-mural.jpg" width="720" height="900" alt="A painted mountain mural across a bedroom wall, ladder beside it." fetchpriority="high"></figure></div></section>
 <nav class="links" aria-label="Services"><div class="w"><ul><li>Interior painting</li><li>Kitchen cabinet painting</li><li>Ceiling painting</li><li>Exterior painting</li><li>Accent walls</li><li>Garage door painting</li></ul></div></nav>
 <section class="q"><div class="w"><blockquote>What a phenomenal job J&amp;J painting did. The attention to detail was above and beyond. I will let the photos speak for themselves. Thank you so much Janice, John, Nathan and Glen. It was a pleasure doing business with you.</blockquote><p class="by">Sandi Davis, Google review</p></div></section>
 <section class="visit"><div class="w">
 <div><h2>Find us</h2><p class="ad2">52 Margaret Ave S, Waterloo, ON N2J 2C9</p><dl class="hours"><dt>Monday to Saturday</dt><dd>9 a.m. to 5 p.m.</dd><dt>Sunday</dt><dd>Closed</dd></dl><p class="hnote">Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p></div>
-<div class="side"><p class="lbl">Phone</p><a class="big tel" href="tel:+12266006462">(226) 600-6462</a><p>5.0 from 45 Google reviews<br>Waterloo, Ontario</p><p>Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p><a class="btn tel" href="tel:+12266006462">Call (226) 600-6462</a></div>
+<div class="side"><p>5.0 from 45 Google reviews<br>Waterloo, Ontario</p><p>Hours might differ on New Year&#39;s Eve and New Year&#39;s Day.</p><a class="btn tel" href="tel:+12266006462">Call (226) 600-6462</a></div>
 </div></section>
 </main>
 <footer><div class="w"><span>J&amp;J Painting &middot; 52 Margaret Ave S, Waterloo, ON N2J 2C9</span><span>5.0 from 45 Google reviews</span></div></footer>
