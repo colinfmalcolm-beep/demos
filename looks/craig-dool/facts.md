@@ -36,7 +36,7 @@ Google showed "Hours might differ" for Thursday 31 December (New Year's Eve) and
 | Grading and drainage | Liverpool Renovation review: "Did tons of grading and drainage work" |
 | Fence construction | Liverpool Renovation review: "built us a beautiful fence"; photo c02 shows a new cedar fence |
 | Concrete work (stamped concrete sidewalk) | Michelle Tyldesley review: "Craig and crew completed a stamped concrete sidewalk for us last year"; photos c04 (new concrete walkway), c00 (stone edge), c03 (forms and laser level) |
-| Deck construction | Service tag on the Liverpool Renovation review: "Services: General construction, Deck construction"; photo c03 shows deck posts and framing |
+| Deck construction | Service tag on the Liverpool Renovation review: "Services: General construction, Deck construction"; photo c03 shows the deck under construction |
 | General construction | Service tag on the Liverpool Renovation review: "Services: General construction, Deck construction" |
 | Property maintenance | The trade in the business name |
 
@@ -80,10 +80,10 @@ The listing has 9 photos. Eight were captured at original size (c00 to c07 below
 | c00 | 1440x810 | Stone edge laid along a wooden fence, with fresh topsoil | look 5, l5-edge (tight crop 740x465 of the finished edge: no broom, no rubble) |
 | c01 | 3120x4160 | Dark cabinets and a stone-pattern backsplash in a basement bar unit mid-fit | not used |
 | c02 | 4160x3120 | New cedar privacy fence along a lawn | look 4, l4-fence (crop leaves out the people at the right of the frame) |
-| c03 | 4160x3120 | Backyard with a laser level on a tripod, concrete forms, wheelbarrow and crew | look 2, l2-yard |
-| c04 | 3120x4160 | New concrete walkway poured beside a brick house and garage door | look 3, l3-walk (hero) |
+| c03 | 4160x3120 | Backyard with a laser level on a tripod, concrete forms, wheelbarrow and crew | look 3, l3-yard (hero, portrait crop of the deck build) |
+| c04 | 3120x4160 | New concrete walkway poured beside a brick house and garage door | look 2, l2-walk (hero, landscape crop of the finished walkway) |
 | c05 | 3120x4160 | Trench dug along a driveway, with an excavator and a worker in the hole | look 1, l1-trench (hero) |
-| c06 | 3120x4160 | Black pickup truck with the company name and phone number on the door | look 2, l2-truck (daylight, landscape crop) |
+| c06 | 3120x4160 | Black pickup truck with the company name and phone number on the door | not used |
 | c07 | 3120x4160 | Basement kitchenette with dark cabinets, stone-pattern backsplash and new plank flooring, mid-fit | look 5, l5-kitchenette |
 
 Every used photo appears in one look only and once in that look. No photo is shown larger than its saved size. Crops keep between 30 and 72 percent of the source area; `src/tools/photos.py` enforces a minimum of 25 percent and removes old crops that are no longer listed.
