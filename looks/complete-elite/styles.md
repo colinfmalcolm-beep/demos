@@ -61,6 +61,8 @@ All five: square buttons (radius 0), rules 2px, body 17px, no text under 16px, t
 - Look 4: facts strip rules and dividers at 4px.
 - Look 5: the decorative tone-tile band is dropped, the name is the first text on the page, the panel border and the rule under the name are gone; headline words reversed out in a sage block. Reference changed from Werner's Nomenclature of Colours to 8px.studio.
 
+Second fix pass, 30 Dec 2026: in Rubik Mono One the full stop sits in its own full-width cell, so it read as a gap ("WELCOME ."). Every full stop in a Rubik Mono One heading on Look 2 (h1, the reviews heading and the call-band heading) is wrapped in a span with `margin-left:-.24em`, so the stop sits tight to the last word at both widths. The other words and lines of the headline are unchanged.
+
 ## Banned list check
 
 - No cream, ivory, beige or paper ground. (L4 is pure white, no serif display.)

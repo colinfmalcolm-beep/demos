@@ -22,11 +22,10 @@ Source: `exports/wallfx/index.html` only.
 
 | Stem | Source | Crop px | Web widths | Look | Shows |
 |---|---|---|---|---|---|
-| wf-green | kitchen-green.jpg (1600x1085) | 1386x940, focus 50,50 | 1160, 760, 480, 360 | 2 | Kitchen cabinets sprayed in a deep green with white uppers and a white marble-look counter |
 | wf-hero | hero-kitchen.jpg (1655x1800) | 1433x1559, focus 50,42 | 1000, 760, 480 | 3 | A Kitchener kitchen with white sprayed cabinets, a grey island and new handles |
 | wf-white | kitchen-white.jpg (1300x746) | 1126x646, focus 50,50 | 760, 480 | 4 | A white corner cabinet sprayed by WALLFX with new black handles |
 
-Looks 1 and 5 are type-led with no photo.
+Not used: kitchen-green.jpg. It was on Look 2 in the first pass; the export frame is a sink close-up with a sponge, a tablet wrapper, two soap bottles and a green bottle at the edge, and a crop that keeps the sink keeps the clutter. Dropped on Colin's live review (30 Dec 2026); looks 1, 2 and 5 are type-led.
 
 ## References (all onepagelove.com, all new to the repo)
 
@@ -43,7 +42,7 @@ Screenshots: `docs/references/wf-screenstudio-onepagelove.jpg`, `wf-everline-stu
 | Look | Name | Ref | Ground | Display face | Shape |
 |---|---|---|---|---|---|
 | 1 | Teal Poster | Screen Studio | deep teal #0E4A50 | Bebas Neue 400 caps | centred poster, coral Call, 2x2 steps, three service blocks, no photo |
-| 2 | Wide Blush | Everline Studio | blush #F2CCC3 | Passion One 900 caps | giant caps headline left, small copy block under it, green kitchen photo band at wrap width |
+| 2 | Wide Blush | Everline Studio | blush #F2CCC3 | Passion One 900 caps | giant caps headline left, small copy block and forest Call under it, facts strip, services, steps, reviews; no photo |
 | 3 | Cobalt Slab | P. Studio | cobalt #1B4A9B | Familjen Grotesk 700 | headline on a tilted pink slab left, copy and Call right, four steps beside the portrait kitchen photo |
 | 4 | Mint Typewriter | Archiechie | pale mint #DCE8DF | Space Mono 700 | mono editorial, copy left, white corner cabinet photo filling the right column, ruled steps |
 | 5 | Flat Charcoal | Arc for Windows | charcoal #141518 | Titan One 400 caps | flat field, chunky centred caps headline, butter Call, no photo |

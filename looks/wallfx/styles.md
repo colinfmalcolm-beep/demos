@@ -20,11 +20,10 @@ Locked before any page was written. Facts come from `exports/wallfx/` only. Phot
 
 | Stem | Source | Crop px | Web widths | Used in | Shows |
 | --- | --- | --- | --- | --- | --- |
-| wf-green | kitchen-green.jpg (1600x1085) | 1386x940, focus 50,50 | 1160, 760, 480, 360 | Look 2 | Kitchen cabinets sprayed in a deep green with white uppers and a white marble-look counter |
 | wf-hero | hero-kitchen.jpg (1655x1800) | 1433x1559, focus 50,42 | 1000, 760, 480 | Look 3 | A Kitchener kitchen with white sprayed cabinets, a grey island and new handles |
 | wf-white | kitchen-white.jpg (1300x746) | 1126x646, focus 50,50 | 760, 480 | Look 4 | A white corner cabinet sprayed by WALLFX with new black handles |
 
-No photo repeats across looks. Looks 1 and 5 are type-led.
+Not used: kitchen-green.jpg. The first pass used it as a band on Look 2, but the export frame is a sink close-up with a sponge, a tablet wrapper, two soap bottles and a green bottle at the edge; a crop that keeps the sink keeps the clutter. Dropped on Colin's live review (30 Dec 2026) and the files are removed. Looks 1, 2 and 5 are type-led.
 
 ## References (all onepagelove.com, all new to the repo)
 
@@ -39,10 +38,15 @@ No photo repeats across looks. Looks 1 and 5 are type-led.
 | Look | Name | Ground | Ink / text | Accent | Display face | Body face | Shape | Headline (h1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Teal Poster | #0E4A50 deep teal | #F4EFE4 | coral #E2542C | Bebas Neue 400, caps | Public Sans 400/600 | centred poster: kick, centred caps headline, sub, coral Call, hours; 2x2 steps, 3 service blocks, 3 reviews, coral call band | Same cabinets. New kitchen. |
-| 2 | Wide Blush | #F2CCC3 blush | #1A1310 | forest #1F4038 | Passion One 900, caps | Archivo 400/600 | giant caps headline left, small-caps paragraph block under it, green kitchen photo band at wrap width, facts strip, services, steps, reviews | We spray the cabinets you already have. |
+| 2 | Wide Blush | #F2CCC3 blush | #1A1310 | forest #1F4038 | Passion One 900, caps | Archivo 400/600 | giant caps headline left, small paragraph block and Call under it, facts strip, services, steps, reviews; no photo | We spray the cabinets you already have. |
 | 3 | Cobalt Slab | #1B4A9B cobalt | #F5F1E8 | pale pink #F3B5AE | Familjen Grotesk 700 | Onest 400/600 | headline set on a tilted pink slab, Call, hours; then 4 steps left with the portrait kitchen photo filling the right column | The layout stays. The colour changes. |
 | 4 | Mint Typewriter | #DCE8DF pale mint | #14201B | brick #B23A22 | Space Mono 700 | IBM Plex Sans 400/600 | mono editorial: outline-style spaced wordmark, copy left, white cabinet photo filling the right column, ruled steps, ruled services, ink call band | From your kitchen, to the workshop, and back. |
 | 5 | Flat Charcoal | #141518 charcoal | #F5F3EE | butter #F2C14E | Titan One 400, caps | Public Sans 400/600 | flat field, chunky centred caps headline, butter Call, hours; 2x2 steps, 3 services, 3 reviews, butter call band | Doors off. Sprayed. Back on. |
+
+## Fix pass, 30 Dec 2026, after Colin's live review (Looks 1, 3 and 5 untouched)
+
+- Look 2: the green kitchen photo is dropped (sink close-up with clutter), and the look is carried on type alone. Hero padding adjusted so the facts strip follows the copy.
+- Look 4: in Space Mono the full stop sits in its own full-width cell, so it read as a gap ("back ."). Every full stop in a Space Mono heading on Look 4 (h1, the two h2s with stops, and the call-band heading) is wrapped in a span with `margin-left:-.2em`, so the stop sits tight to the last word at both widths.
 
 ## Rules for this set
 
