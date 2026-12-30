@@ -1,0 +1,34 @@
+name: ship j5 tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-j5-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Fetch and unpack payload
+        run: |
+          set -e
+          curl -fsSL -o /tmp/payload.b64 "https://envs.sh/JrfiBC4v.b64"
+          echo "3727349c58ffb6ee9df2e6651d155e86ca0992be01b6e56cc84f68e00bb386cc  /tmp/payload.b64" | sha256sum -c -
+          base64 -d /tmp/payload.b64 > /tmp/payload.tar.xz
+          tar -xJf /tmp/payload.tar.xz -C "$GITHUB_WORKSPACE"
+          git status --short
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git rm -q looks/royal-city-plumbing/assets/img/rc-kitchen-1200.webp looks/royal-city-plumbing/assets/img/rc-kitchen-800.webp
+          git add looks/royal-city-plumbing/look-3.html looks/royal-city-plumbing/assets/img/rc-work-1200.webp looks/royal-city-plumbing/assets/img/rc-work-800.webp looks/am-building/look-3.html
+          git commit -m "Royal City look 3 round 2: footer name only, scope line from their website, work photo from the listing (kitchen retired), review in dim cream, lifted band. AM Building: hero button at the right edge of the measure"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
