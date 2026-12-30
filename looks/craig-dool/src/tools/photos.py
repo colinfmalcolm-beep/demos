@@ -1,15 +1,17 @@
 """Download the Craig Dool Property Maintenance listing photos and cut the crops for each look.
 
 Run from the repo root. Pulls the original photos from the Google listing (the business's own
-uploads; c numbers follow facts.md), cuts each crop (20 to 30 percent by area), applies one
-grade per look and writes looks/craig-dool/assets/img/l{look}-{name}.jpg. Needs Pillow.
+uploads; c numbers follow facts.md), cuts each crop, applies one grade per look and writes
+looks/craig-dool/assets/img/l{look}-{name}.jpg. It also removes any old jpg in that folder that is
+no longer in JOBS. Needs Pillow.
 
 Every photo is used in one look only:
-  look 1: c05 trench excavation
-  look 2: c03 backyard grading and forms, c02 cedar fence
-  look 3: c06 company truck, c04 new concrete walkway
-  look 4: c01 basement bar unit mid-fit
-  look 5: c00 stone edge along a fence, c07 basement kitchenette
+  look 1: c05 trench excavation (hero)
+  look 2: c03 backyard grading and forms, c06 company truck
+  look 3: c04 new concrete walkway (hero)
+  look 4: c02 cedar fence
+  look 5: c00 finished stone edge (tight crop), c07 basement kitchenette
+c01 (basement bar unit mid-fit) is not used.
 """
 import os, sys, urllib.request
 from PIL import Image, ImageEnhance
@@ -61,18 +63,17 @@ def grade(im, look):
 
 # name: (source, crop w, crop h, x, y, out size (w, h), grade, jpeg quality)
 JOBS = {
-    # look 1 signal orange, type-led (Studio Dumbar)
+    # look 1 signal orange, type-led (Studio Dumbar): tall frame beside the headline
     "l1-trench": ("c05.jpg", 2650, 3533, 250, 300, (720, 960), "g1", 82),
-    # look 2 pale sky, photo-led (Vestre)
+    # look 2 pale sky, photo-led (Vestre): a pair, 4:3 each
     "l2-yard": ("c03.jpg", 3520, 2640, 320, 240, (1000, 750), "g2", 82),
-    "l2-fence": ("c02.jpg", 3520, 2640, 320, 240, (1000, 750), "g2", 82),
-    # look 3 dark blue-black (Active Theory)
-    "l3-truck": ("c06.jpg", 2650, 3533, 430, 260, (720, 960), "g3", 82),
+    "l2-truck": ("c06.jpg", 3060, 2295, 0, 1140, (1000, 750), "g2", 82),
+    # look 3 dark blue-black (Active Theory): tall frame in the hero
     "l3-walk": ("c04.jpg", 2650, 3533, 200, 290, (720, 960), "g3", 82),
-    # look 4 white, light (Herman Miller)
-    "l4-bar": ("c01.jpg", 2650, 3533, 230, 300, (720, 960), "g4", 82),
-    # look 5 ochre, one strong idea (Reform)
-    "l5-edge": ("c00.jpg", 1260, 709, 90, 50, (1260, 709), "g5", 84),
+    # look 4 white, light (Herman Miller): tall frame, daylight finished fence, no people in frame
+    "l4-fence": ("c02.jpg", 2340, 3120, 200, 0, (720, 960), "g4", 82),
+    # look 5 ochre, one strong idea (Reform): edge photo cut tight around the finished stones (no broom, no rubble)
+    "l5-edge": ("c00.jpg", 740, 465, 700, 320, (740, 465), "g5", 84),
     "l5-kitchenette": ("c07.jpg", 2650, 3533, 250, 320, (720, 960), "g5", 82),
 }
 
@@ -107,11 +108,17 @@ for name, (src, cw, ch, x, y, size, look, q) in JOBS.items():
     w, h = im.size
     if cw > w or ch > h or x + cw > w or y + ch > h:
         sys.exit("bad crop for %s: source is %dx%d" % (name, w, h))
-    # keep the cut inside 20 to 30 percent of the source area
+    # keep at least a quarter of the source area; the edge photo is a deliberate tight cut
     keep = (cw * ch) / float(w * h)
-    if not (0.70 <= keep <= 0.80):
-        sys.exit("crop for %s keeps %.0f%% of the source" % (name, keep * 100))
+    if keep < 0.25:
+        sys.exit("crop for %s keeps only %.0f%% of the source" % (name, keep * 100))
     crop = grade(im.crop((x, y, x + cw, y + ch)), look).resize(size, Image.LANCZOS)
     out = os.path.join(OUT, name + ".jpg")
     crop.save(out, quality=q, optimize=True, progressive=True)
     print("OK", name, "%dx%d" % size, os.path.getsize(out), "bytes", "keep %.0f%%" % (keep * 100), flush=True)
+
+# remove jpgs left over from an earlier photo list
+for fn in sorted(os.listdir(OUT)):
+    if fn.endswith(".jpg") and fn[:-4] not in JOBS:
+        os.remove(os.path.join(OUT, fn))
+        print("REMOVED", fn, flush=True)
