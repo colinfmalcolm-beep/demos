@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%236E4A2E'/%3E%3C/svg%3E">
+<title>D&amp;J Hardwood | More than 20 years laying floors | Brampton and the GTA</title>
+<meta name="description" content="More than 20 years laying floors. Hardwood, vinyl and stairs for Brampton homes. 5.0 from 52 Google reviews. Call Jim: (416) 873-6975.">
+<style>
+@font-face{font-family:"Tenor Sans";src:url("assets/fonts/tenor-sans-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Figtree";src:url("assets/fonts/figtree-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Figtree";src:url("assets/fonts/figtree-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--paper:#FBFAF8;--ink:#141414;--walnut:#6E4A2E;--muted:#625C54;--chalk:#FBFAF8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Figtree",sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2{font-weight:400;font-family:"Tenor Sans",sans-serif;line-height:1;color:var(--ink)}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.wrap--text{width:min(1040px,100% - 40px);margin-inline:auto}
+.kick{font:600 16px/1.2 "Figtree",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--walnut);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:var(--walnut);color:var(--chalk);font:600 17px/1 "Figtree",sans-serif;border:2px solid var(--walnut);border-radius:0}
+.btn--paper{background:var(--paper);color:var(--walnut);border-color:var(--paper)}
+
+.topline{display:flex;justify-content:space-between;align-items:center;gap:8px 18px;flex-wrap:wrap;padding:18px 0}
+.topline .note{font:600 17px/1.3 "Figtree",sans-serif}
+.rate{font:600 17px/1.3 "Figtree",sans-serif;color:var(--muted);white-space:nowrap}
+.rate b{color:var(--ink)}
+
+.hero{padding-bottom:clamp(44px,6vw,88px)}
+.word{font:400 clamp(34px,8vw,140px)/1 "Tenor Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin-top:clamp(18px,3vw,40px)}
+.hero h1{font-size:clamp(28px,3vw,50px);line-height:1.14;max-width:20em;margin-top:clamp(16px,2.4vw,28px)}
+.hero .sub{font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:var(--muted);max-width:34em;margin-top:14px}
+.hero .act{margin-top:clamp(16px,2.2vw,26px)}
+.hero .samples-line{font-size:17px;color:var(--muted);margin-top:12px}
+
+/* Services */
+.svc{padding:clamp(36px,5vw,72px) 0;border-top:2px solid var(--ink)}
+.svc h2{font-size:clamp(34px,4.2vw,68px);line-height:1.02;margin-bottom:clamp(20px,2.8vw,36px)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(24px,4vw,64px)}
+.col-k{font:600 16px/1.2 "Figtree",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.cols ul{list-style:none}
+.cols li{font:600 clamp(19px,1.6vw,22px)/1.3 "Figtree",sans-serif;padding:15px 0;border-top:2px solid var(--ink)}
+.cols li:last-child{border-bottom:2px solid var(--ink)}
+.after{margin-top:clamp(18px,2.4vw,30px);font-size:19px;color:var(--muted)}
+
+/* Reviews */
+.revs{padding:clamp(40px,5vw,72px) 0 clamp(46px,6vw,86px);border-top:2px solid var(--ink)}
+.revs h2{font-size:clamp(34px,4.2vw,64px);line-height:1.02;margin-bottom:clamp(20px,2.8vw,36px)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px)}
+.quotes blockquote{border-top:2px solid var(--ink);padding-top:16px;display:flex;flex-direction:column}
+.quotes p{font:600 clamp(18px,1.5vw,21px)/1.44 "Figtree",sans-serif}
+.quotes cite{display:block;margin-top:14px;font:400 17px/1.3 "Figtree",sans-serif;color:var(--muted);font-style:normal}
+.quotes cite b{display:block;font-weight:600;color:var(--ink)}
+
+/* Call band */
+.call{background:var(--walnut);color:var(--chalk);padding:clamp(46px,6vw,88px) 0}
+.call__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px 56px;align-items:end}
+.call h2{font-size:clamp(44px,6vw,104px);line-height:1;color:var(--chalk)}
+.call p{font-size:clamp(18px,1.5vw,21px);margin-top:12px}
+
+/* Footer */
+.foot{padding:clamp(28px,4vw,48px) 0 24px}
+.foot__cols{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:20px 40px}
+.foot__k{font:600 16px/1.2 "Figtree",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--walnut);margin-bottom:4px}
+.fl{display:inline-flex;align-items:center;min-height:48px;font:600 17px/1.2 "Figtree",sans-serif;color:var(--walnut);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.foot__base{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;border-top:2px solid var(--ink);margin-top:clamp(20px,3vw,32px);padding-top:16px;font:400 16px/1.4 "Figtree",sans-serif;color:var(--muted)}
+
+@media (max-width:900px){
+  .word{font-size:clamp(34px,9.6vw,60px);letter-spacing:.05em}
+  .hero h1{font-size:clamp(28px,7.4vw,38px)}
+  .cols{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .call__grid{grid-template-columns:1fr}
+  .foot__cols{grid-template-columns:1fr 1fr}
+  .foot__cols > div:first-child{grid-column:1 / -1}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap topline">
+    <p class="note">Floors and stairs, fitted by Jim.</p>
+    <p class="rate"><b>5.0</b> from 52 Google reviews</p>
+  </div>
+  <div class="wrap">
+    <p class="word">D&amp;J Hardwood</p>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap">
+    <p class="kick">Owner and installer, Brampton and the GTA</p>
+    <h1 id="hero-h">More than 20 years laying floors.</h1>
+    <p class="sub">Jim owns D&amp;J Hardwood and has been laying floors for more than 20 years. He brings the samples to your home, quotes the job and lays it with his crew.</p>
+    <p class="act"><a class="btn" href="tel:+14168736975">Call Jim: (416) 873-6975</a></p>
+    <p class="samples-line">Samples come to you. One call is all it takes to book a look at your space.</p>
+  </div>
+</section>
+
+<main>
+  <section class="svc" id="services" aria-labelledby="svc-h">
+    <div class="wrap--text">
+      <p class="kick">What Jim does</p>
+      <h2 id="svc-h">Floors and stairs.</h2>
+      <div class="cols">
+        <div>
+          <p class="col-k">Floors</p>
+          <ul>
+            <li>Hardwood and engineered wood</li>
+            <li>Vinyl plank and laminate</li>
+            <li>Sanding, staining and refinishing</li>
+            <li>Custom borders and inlays</li>
+          </ul>
+        </div>
+        <div>
+          <p class="col-k">Stairs</p>
+          <ul>
+            <li>Stair refinishing</li>
+            <li>Stair refacing and rebuilds</li>
+            <li>Treads, risers and handrails</li>
+            <li>Iron pickets and posts</li>
+          </ul>
+        </div>
+      </div>
+      <p class="after">Two floors in mind? Ask Jim.</p>
+    </div>
+  </section>
+
+  <section class="revs" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap--text">
+      <p class="kick">Google reviews</p>
+      <h2 id="rev-h">What owners say.</h2>
+      <div class="quotes">
+        <blockquote>
+          <p>"Very happy with the hardwood installation in our home. The crew at D&amp;J was professional and careful, and the finished floors look fantastic."</p>
+          <cite><b>Sanjay Degala</b>Google review</cite>
+        </blockquote>
+        <blockquote>
+          <p>"I highly recommend D&amp;J Hardwood to anyone looking for quality flooring work. Jim and his team were a pleasure to work with from start to finish."</p>
+          <cite><b>Rany Attalla</b>Google review</cite>
+        </blockquote>
+        <blockquote>
+          <p>"If you're looking for a company to do your hardwood, look no further. They were a pleasure to work with!"</p>
+          <cite><b>Matt Ly</b>Google review</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="call" id="contact" aria-labelledby="call-h">
+    <div class="wrap--text call__grid">
+      <h2 id="call-h">Call Jim.</h2>
+      <div>
+        <a class="btn btn--paper" href="tel:+14168736975">Call Jim: (416) 873-6975</a>
+        <p>Floors and stairs, fitted by Jim. Brampton and the GTA.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap--text">
+    <div class="foot__cols">
+      <div>
+        <p class="foot__k">D&amp;J Hardwood</p>
+        <p>Brampton and the GTA</p>
+        <a class="fl" href="tel:+14168736975">(416) 873-6975</a>
+      </div>
+      <div>
+        <p class="foot__k">Owner</p>
+        <p>Jim Casimiro, owner and installer.</p>
+      </div>
+      <div>
+        <p class="foot__k">More</p>
+        <p>5.0 from 52 Google reviews.</p>
+      </div>
+    </div>
+    <div class="foot__base">
+      <span>D&amp;J Hardwood, Brampton and the GTA</span>
+      <span>Owner: Jim Casimiro</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

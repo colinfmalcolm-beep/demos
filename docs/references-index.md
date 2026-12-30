@@ -7,7 +7,7 @@ Related docs:
 - `docs/design-sources.md`: the allowed design sources (galleries, trade sources, open templates) and the rules.
 - `docs/critics-protocol.md`: how critics judge a set.
 - `docs/look-brief.md`: the brief every look follows, including the source rule and the required reading.
-- `docs/references/*.jpg`: gallery screenshots for sets 4 to 10.
+- `docs/references/*.jpg`: gallery screenshots for sets 4 to 11.
 
 ## Businesses
 
@@ -17,6 +17,7 @@ Each file holds one block per look. MotionSites looks name the design file; gall
 |---|---|---|---|---|
 | AM Building Solutions | `am-building` | five-look set | MotionSites `vell-lookbook.md`; MotionSites `lumen-roof-hero.md`; MotionSites `reelmark-v2.md`; MotionSites `vasari-vhs-hero.md`; MotionSites `freight-scroll-hero.md` | [`references/am-building.md`](references/am-building.md) |
 | Artisan Tile | `artisan-tile` | five-look set | [Marvell Tile & Stone](https://marvellco.com.au); [Edifis](https://edifis.ca/en); [UNION©](https://unionconstruction.ca); [Composites.archi](https://www.composites.archi); [Goldkant Interior](https://goldkant.de) | [`references/artisan-tile.md`](references/artisan-tile.md) |
+| D&J Hardwood | `dj-hardwood` | shipped site; five-look set (from-zero rebuild, set 11) | Export: no reference recorded. Set 11: [Beechhouse](https://onepagelove.com/beechhouse); [Kirk House](https://onepagelove.com/kirk-house); [Interiors in Time](https://onepagelove.com/interiors-in-time); [Builders Table](https://onepagelove.com/builders-table); [Hastings Architecture](https://onepagelove.com/hastings-architecture) | [`references/dj-hardwood.md`](references/dj-hardwood.md) |
 | Brumar Flooring | `brumar-flooring` | five-look set | [FREITAG](https://freitag.ch); [Koto](https://koto.studio); [Locomotive](https://locomotive.ca); [Build in Amsterdam](https://www.buildinamsterdam.com); [Pangram Pangram Foundry](https://pangrampangram.com) | [`references/brumar-flooring.md`](references/brumar-flooring.md) |
 | Carriera Flooring | `carriera-flooring` | five-look set | [Mutina](https://www.mutina.it); [Bureau Borsche](https://bureauborsche.com); [Zajno](https://www.zajno.com); [Kvadrat](https://www.kvadrat.dk); [Studio Freight](https://studiofreight.com) | [`references/carriera-flooring.md`](references/carriera-flooring.md) |
 | Craig Dool Property Maintenance | `craig-dool` | five-look set | [Studio Dumbar](https://www.studiodumbar.com); [Vestre](https://vestre.com); [Active Theory](https://activetheory.net); [Herman Miller](https://www.hermanmiller.com); [Reform](https://www.reformcph.com) | [`references/craig-dool.md`](references/craig-dool.md) |
@@ -45,8 +46,8 @@ Each file holds one block per look. MotionSites looks name the design file; gall
 
 ## Notes
 
-- `looks/dj-hardwood`, `looks/oz-floors`, `looks/renocontracting`, `looks/wipe-test` hold screenshots or pages with no reference comment; so did `looks/waterloo-garage-floors` until 30 Dec 2026, when its screenshots were replaced by a new five-look set (set 9 below) naming five references. DJ Hardwood, OZ Floors and Wipe Test record none. The Patch looks were replaced on 30 Dec 2026 (set 7 below) and now name five references.
-- Exports with no recorded reference: `colin-malcolm-web-design`, `complete-elite` (named as a reference by Waterloo Garage Floors, no site URL), `dj-hardwood`, `kam-drywall`, `oz-floors`, `sonas-beauty`. The `rumours-vintage` export still records none; the new looks in `looks/rumours-vintage/` name five references (set 8 below).
+- `looks/oz-floors`, `looks/renocontracting`, `looks/wipe-test` hold screenshots or pages with no reference comment; so did `looks/waterloo-garage-floors` until 30 Dec 2026 (set 9 below) and `looks/dj-hardwood` until 30 Dec 2026 (set 11 below). OZ Floors and Wipe Test record none. The Patch looks were replaced on 30 Dec 2026 (set 7 below) and now name five references.
+- Exports with no recorded reference: `colin-malcolm-web-design`, `complete-elite` (named as a reference by Waterloo Garage Floors, no site URL), `dj-hardwood` (the new looks in `looks/dj-hardwood/` name five references, set 11 below), `kam-drywall`, `oz-floors`, `sonas-beauty`. The `rumours-vintage` export still records none; the new looks in `looks/rumours-vintage/` name five references (set 8 below).
 - Some sets share a reference across businesses (Studio Dumbar, Vestre, Active Theory, Herman Miller, Reform on Craig Dool, Renew Renovation and Seona's African Braids; AXON, Facet Glass, Bookshop, Honey Bee and Laptop Dive on JJ Painting and Royal City Plumbing). Each block is still written per business.
 
 ## Gallery references, sets 4 to 6
@@ -89,6 +90,11 @@ Rule from set 5 on: no shape already used on am-building, mr-pro-plus, jj-painti
 | 10 Mike's Renovation (from zero) | look 3 | Focal Point Homes | https://onepagelove.com/focal-point-homes | `docs/references/mr-focal-point-homes-onepagelove.jpg` | One big darkened photo with a bold caps headline set over its foot, a short line of text and a solid call button. The photo does the selling. |
 | 10 Mike's Renovation (from zero) | look 4 | Right of Way Contracting | https://onepagelove.com/right-of-way-contracting-corp | `docs/references/mr-right-of-way-onepagelove.jpg` | A deep ground with a stamped slab-serif wordmark, a framed photo and ruled service rows. Solid, old-fashioned confidence. |
 | 10 Mike's Renovation (from zero) | look 5 | Your Cabinet (Neenah Paper) | https://onepagelove.com/your-cabinet | `docs/references/mr-your-cabinet-onepagelove.jpg` | A hot orange ground with a giant heavy slab headline and a white paper note card carrying the photo. Bold colour, one paper note. |
+| 11 D&J Hardwood (from zero) | look 1 | Beechhouse | https://onepagelove.com/beechhouse | `docs/references/dj-beechhouse-onepagelove.jpg` | A pale ground with big colour blocks, a huge grotesque headline crossing them and a tall photo that sits on the block. Graphic and modern. |
+| 11 D&J Hardwood (from zero) | look 2 | Kirk House | https://onepagelove.com/kirk-house | `docs/references/dj-kirk-house-onepagelove.jpg` | One full-bleed photo with a centred serif headline, a small tracked caps line and one solid button. Calm and expensive. |
+| 11 D&J Hardwood (from zero) | look 3 | Interiors in Time | https://onepagelove.com/interiors-in-time | `docs/references/dj-interiors-in-time-onepagelove.jpg` | A white page with a centred two-line caps headline, first line in red, a small paragraph and a lot of air. Pure type, no photo. |
+| 11 D&J Hardwood (from zero) | look 4 | Builders Table | https://onepagelove.com/builders-table | `docs/references/dj-builders-table-onepagelove.jpg` | A dark page with a caps sans line over a light serif line, one accent button and a framed photo with a small label tab. Crafted and quiet. |
+| 11 D&J Hardwood (from zero) | look 5 | Hastings Architecture | https://onepagelove.com/hastings-architecture | `docs/references/dj-hastings-architecture-onepagelove.jpg` | A white page carried by a huge thin wide-tracked wordmark across the top and small type under it. Architectural restraint. |
 
 ## How set 4 used them
 
@@ -124,6 +130,18 @@ All five are gallery references from onepagelove.com, none used on any earlier s
 - look 5 (Finery): paper page, "Hey Guelph, meet the racks." and grey paragraph left, ink Call and 2px outlined Find us buttons, then the goods heading in the same column so no dead band is left; rose panel right (max 450 wide) with the storefront photo card (1100 file at 418 wide on desktop), butter hours card, blue #4E93D6 address card and white review card. Below: white goods cards, butter consignment band, visit, ink footer.
 
 Style sheets and locked palettes: `looks/rumours-vintage/styles.md`. Source comment at the top of each look file.
+
+## How set 11 used them (D&J Hardwood, from zero)
+
+All five are gallery references from onepagelove.com, none used on any earlier set. New files in `looks/dj-hardwood/`; the old screenshots and the export are left alone. Facts come from `exports/dj-hardwood/index.html`, the old set screenshots and tracker lead cs-049. Owner photos only: the bordered floor on Look 1, the oak floor on Look 2, the staircase on Look 4. Looks 3 and 5 are type-led. No address and no hours are in the repo, so neither is shown; there is no README for the export and no Google link.
+
+- look 1 (Beechhouse): paper page, Hanken Grotesk. Copy left with the mast (name, area, 5.0 from 52 Google reviews), the huge headline running past the column edge, sub and green Call button; right, a full-height pale oak block with the bordered-floor photo at its foot. Phone: text first with one Call button, then the photo. Below: two service lists with 2px ink rules, an oak "Samples come to you" band, three reviews, an ink call band, paper footer.
+- look 2 (Kirk House): walnut page, Prata and Manrope. Full-bleed oak floor photo (1440 file at 1440 wide) darkened with a walnut gradient; name and rating in the top bar, centred chalk serif headline, 2px copper rule, copper Call button. Phone: text block first, then the photo full width. Below: Jim Casimiro block, services on a chalk band, samples, reviews, a copper call band, walnut footer.
+- look 3 (Interiors in Time): type-led on paper, Anton and Source Sans 3. Mast, red kick, two-line caps headline "SAMPLES / COME TO YOU.", sub line, red Call button, small note. Then two service lists, the owner block, three reviews with 2px ink rules, a red call band, paper footer.
+- look 4 (Builders Table): espresso page, Figtree and Libre Caslon Text. Caps line "FLOORS AND STAIRS," over serif line "fitted by Jim.", paragraph, sage Call button; the staircase photo in a 2px frame with a label tab. Phone: text first, one Call button, then the frame. Below: service lists, a sage samples band, reviews, a cream call band, espresso footer.
+- look 5 (Hastings Architecture): type-led on white, Tenor Sans and Figtree. Top line (area, rating), giant wide-tracked wordmark "D&J HARDWOOD", kick, headline "More than 20 years laying floors.", owner paragraph, walnut Call button. Then service lists with 2px ink rules, reviews, a walnut call band, paper footer.
+
+Style sheets and locked palettes: `looks/dj-hardwood/styles.md`. Source comment at the top of each look file.
 
 ## How set 10 used them (Mike's Renovation, from zero)
 
