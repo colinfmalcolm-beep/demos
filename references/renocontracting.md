@@ -37,7 +37,7 @@ Facts from `exports/renocontracting/index.html` and its `README.md` only: Renoco
 
 - Reference URL: https://onepagelove.com/tallysoft. Screenshot: `docs/references/rc-tallysoft-onepagelove.jpg`.
 - What made it good: a pale mint hero beside a photo, then a deep green block carrying the list.
-- How it is used: pale mint #D9EFE4 ground, deep green #0E3B2E blocks, Lilita One 400 and Nunito Sans. Header row; one hero column with kick, headline "They call Allan.", lead, green Call button and hours (no photo: the deck picture was dropped on Colin's live review, 30 Dec 2026); deep green "What Allan does." block with seven items in two columns; "What people say." on mint with three reviews; deep green "Tell him what room you want to change." contact block.
+- How it is used: pale mint #D9EFE4 ground, deep green #0E3B2E blocks, Lilita One 400 and Nunito Sans. Header row; centred hero block with kick, headline "They call Allan.", lead, green Call button and hours (no photo: the deck picture was dropped on Colin's live review, 30 Dec 2026; centred on review, 30 Dec 2026, because the left-aligned hero left the right half empty at 1440); deep green "What Allan does." block with seven items in two columns; "What people say." on mint with three reviews; deep green "Tell him what room you want to change." contact block.
 
 ## Look 5: Blush Centre
 
