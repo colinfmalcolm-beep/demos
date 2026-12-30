@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Renew Renovation | Kitchens, bathrooms and decks in Cambridge</title>
+<!--
+  RENEW RENOVATION, LOOK 5: TEAL AND CHARCOAL (one strong idea)
+  Reference: Reform, https://www.reformcph.com/
+  What is taken: one huge plain-spoken statement fills the top of a coloured ground and says what they do,
+  with the facts stacked at its right; a wide photograph of finished work runs under it; strong flat colour
+  blocks below, a dark band with the work list beside a photo, and a full-width dark sign-off band.
+  Ground #0F6B69 (teal). Ink #F4F0E6. Muted #D6E6E2. Dark band #13201F with #F3EFE3 text. Soft #ABC5C1. Mint #8AD6CE.
+  Accent charcoal #13201F for buttons and labels on the light ground; teal and mint on the dark band.
+  Type: Archivo 800 for the statement and headings, Public Sans for text. Square corners, no rules.
+  Photos: r04 herringbone tile backsplash behind the sink (l5-tile), r05 white kitchen with a grey counter (l5-kitchen). No other look uses these photos. One grade g5.
+  Facts: Google listing for Renew renovation, (519) 569-1144, read 2026-12-30. See facts.md.
+-->
+<style>
+@font-face{font-family:"Archivo";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:500 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Public Sans";src:url("assets/fonts/public-sans.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+:root{
+  --ground:#0F6B69; --ink:#F4F0E6; --muted:#D6E6E2; --dark:#13201F; --light:#F3EFE3; --soft:#ABC5C1; --mint:#8AD6CE;
+  --accent:#13201F; --on-accent:#F3EFE3;
+  --shell:1280px; --pad:clamp(20px,4.5vw,64px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Public Sans",sans-serif;font-size:18px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2,h3,p,figure,blockquote,ul,dl,dt,dd{margin:0;padding:0}
+ul{list-style:none}
+.wrap{width:min(100% - 2 * var(--pad),var(--shell));margin-inline:auto}
+.eyebrow{font-family:"Public Sans",sans-serif;font-weight:700;font-size:16px;letter-spacing:.11em;text-transform:uppercase;line-height:1.35;color:var(--ink)}
+.bold{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1;text-wrap:balance}
+/* top bar */
+.top{padding:10px 0;background:var(--ground)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 24px}
+.brand{display:inline-flex;align-items:center;min-height:48px;font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(17px,1.8vw,21px);letter-spacing:-.02em;line-height:1}
+.top .mid{display:none;color:var(--muted);font-size:16px}
+.tel{display:inline-flex;align-items:center;min-height:48px;padding:0 2px;font-weight:700;font-size:17px;white-space:nowrap;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.tel:hover{text-decoration-color:var(--mint)}
+/* hero statement */
+.hero{padding-top:clamp(14px,2.4vw,34px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px clamp(24px,4.4vw,64px);align-items:start}
+.stmt{font-size:clamp(34px,4.6vw,70px);line-height:.99;letter-spacing:-.035em}
+.facts{display:flex;flex-direction:column;align-items:flex-start;gap:10px;width:clamp(230px,24vw,320px);padding-top:6px}
+.rate{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
+.rate b{font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(44px,4.2vw,60px);line-height:.9;letter-spacing:-.03em;color:var(--ink)}
+.rate span{font-size:17px;line-height:1.3;color:var(--muted)}
+.addr-line{font-size:17px;line-height:1.5;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 32px;border-radius:0;background:var(--accent);color:var(--on-accent);font-family:"Public Sans",sans-serif;font-weight:700;font-size:18px;letter-spacing:.01em;white-space:nowrap}
+.btn:hover{background:#243432}
+.facts .btn{margin-top:8px}
+/* full-width photo band */
+.edge{margin-top:clamp(18px,2.6vw,36px);display:flex;justify-content:center}
+.edge img{width:100%;max-width:1000px;height:auto}
+/* dark work band */
+.work{background:var(--dark);color:var(--light);margin-top:clamp(40px,5vw,76px);padding:clamp(40px,5.2vw,80px) 0}
+.work .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,80px);align-items:center}
+.work .eyebrow{color:var(--soft)}
+.work .sec-h{color:var(--light);font-size:clamp(32px,3.8vw,56px);margin-top:8px}
+.work p.lead{margin-top:14px;color:var(--soft);font-size:18px;max-width:36em}
+.svc{display:grid;grid-template-columns:1fr;margin-top:18px}
+.svc li{padding:9px 0}
+.svc li b{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:20px;letter-spacing:-.015em;line-height:1.3;color:var(--light)}
+.svc li span{display:block;color:var(--soft);font-size:16px;margin-top:2px;line-height:1.45}
+.work figure{display:flex;justify-content:flex-end}
+.work figure img{width:100%;max-width:440px}
+/* review section */
+.review{padding-top:clamp(40px,5.2vw,80px)}
+.review .in{max-width:1000px}
+.sec-h{font-size:clamp(30px,3.6vw,54px);margin-top:8px;letter-spacing:-.03em}
+.quote{font-family:"Public Sans",sans-serif;font-weight:500;font-size:clamp(20px,2vw,26px);line-height:1.5;margin-top:14px;text-wrap:pretty}
+.quote::before{content:"\201C"}
+.quote::after{content:"\201D"}
+.by{margin-top:14px;font-size:16px;color:var(--muted)}
+.by b{color:var(--ink);font-weight:700}
+/* sign-off band */
+.sign{background:var(--dark);color:var(--light);margin-top:clamp(40px,5.2vw,80px);padding:clamp(36px,4.8vw,74px) 0}
+.sign .wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px clamp(32px,6vw,96px);align-items:start}
+.sign .eyebrow{color:var(--soft)}
+.sign .sec-h{color:var(--light)}
+.addr{margin-top:18px;font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(21px,2vw,27px);letter-spacing:-.02em;line-height:1.25}
+.addr span{display:block;color:var(--soft);font-weight:400;font-family:"Public Sans",sans-serif;font-size:17px;letter-spacing:0;margin-top:8px;line-height:1.5}
+.htable{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:8px 28px;font-size:18px;max-width:26em}
+.htable dt{color:var(--soft)}
+.htable dd{font-weight:700;color:var(--light)}
+.hnote{margin-top:12px;color:var(--soft);font-size:16px;max-width:30em}
+.bigphone{display:inline-flex;align-items:center;min-height:72px;margin-top:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(34px,4.2vw,60px);letter-spacing:-.03em;line-height:1;color:var(--mint);white-space:nowrap}
+.bigphone:hover{color:var(--light)}
+.sign .side p{color:var(--soft);font-size:17px;max-width:24em;margin-top:6px}
+.sign .side .btn{margin-top:22px;background:var(--ground);color:var(--ink)}
+.sign .side .btn:hover{background:var(--light);color:var(--dark)}
+footer{padding:22px 0 36px;background:var(--ground)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;color:var(--muted);font-size:16px}
+footer b{color:var(--ink);font-weight:700}
+@media (min-width:960px){.top .mid{display:block}}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:16px}
+  .facts{width:100%;padding-top:0}
+  .work .wrap{grid-template-columns:1fr}
+  .work figure{justify-content:flex-start}
+  .work figure img{max-width:440px}
+  .sign .wrap{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+  body{font-size:17px}
+  .stmt{font-size:clamp(32px,9.2vw,40px)}
+  .rate b{font-size:44px}
+  .facts .btn{width:100%}
+  .svc li{padding:8px 0}
+  .brand{font-size:16px}
+  .tel{font-size:16px}
+  .top .wrap{gap:8px 12px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Renew Renovation</a>
+    <span class="mid">Construction company, 539 Parkview Crescent, Cambridge</span>
+    <a class="tel" href="tel:+15195691144">(519) 569-1144</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero wrap" aria-labelledby="h">
+    <h1 class="stmt bold" id="h">Kitchens, bathrooms and decks, start to finish.</h1>
+    <div class="facts">
+      <p class="rate"><b>4.9</b><span>from 30 Google reviews</span></p>
+      <p class="addr-line">539 Parkview Crescent, Cambridge, Ontario</p>
+      <a class="btn" href="tel:+15195691144">Call (519) 569-1144</a>
+    </div>
+  </section>
+
+  <section class="edge" aria-label="Recent work">
+    <img src="assets/img/l5-tile.jpg" width="1000" height="600" alt="A herringbone tile backsplash behind a kitchen sink, with a stainless tap." fetchpriority="high">
+  </section>
+
+  <section class="work" aria-labelledby="what">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">What we do</p>
+        <h2 class="sec-h bold" id="what">The work we take on.</h2>
+        <p class="lead">Renew Renovation is a construction company at 539 Parkview Crescent in Cambridge, Ontario. The work covers kitchens, bathrooms, basement finishing, decks, front entries and home renovations.</p>
+        <ul class="svc">
+          <li><b>Kitchen renovations</b><span>Cabinets, counters, backsplash tile, sinks and taps.</span></li>
+          <li><b>Bathroom renovations</b><span>Vanities, tiling, showers, tubs and lighting.</span></li>
+          <li><b>Basement finishing</b><span>Unfinished basement space turned into finished rooms.</span></li>
+          <li><b>Decks</b><span>Decks built from the frame up.</span></li>
+          <li><b>Front entry finishing</b><span>The area inside the front door, finished.</span></li>
+          <li><b>Home renovations</b><span>Renovation work room by room, small jobs and large.</span></li>
+        </ul>
+      </div>
+      <figure><img src="assets/img/l5-kitchen.jpg" width="800" height="600" alt="A white kitchen with a hexagon tile backsplash, a grey counter and a stainless microwave." loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <section class="review wrap" aria-labelledby="rev">
+    <div class="in">
+      <p class="eyebrow">From the reviews</p>
+      <h2 class="sec-h bold" id="rev">Good pricing and quality of work.</h2>
+      <blockquote class="quote">Great experience fast, good pricing and quality of work. A pleasure doing business with this company. Highly recommend</blockquote>
+      <p class="by"><b>Tinker Millar</b>, Google review</p>
+    </div>
+  </section>
+
+  <section class="sign" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Hours and address</p>
+        <h2 class="sec-h bold" id="visit-h">Call, and tell us about the job.</h2>
+        <p class="addr">539 Parkview Crescent, Cambridge<span>Cambridge, Ontario N3H 4Z9. Construction company.</span></p>
+        <dl class="htable">
+          <dt>Monday to Sunday</dt><dd>9 a.m. to 5 p.m.</dd>
+        </dl>
+        <p class="hnote">Hours might differ on New Year's Eve and New Year's Day.</p>
+      </div>
+      <div class="side">
+        <p class="eyebrow">Call us</p>
+        <a class="bigphone" href="tel:+15195691144">(519) 569-1144</a>
+        <p>4.9 from 30 Google reviews. Renew Renovation, 539 Parkview Crescent, Cambridge.</p>
+        <a class="btn" href="tel:+15195691144">Call (519) 569-1144</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><span><b>Renew Renovation</b> &middot; 539 Parkview Crescent, Cambridge, Ontario</span><span>4.9 from 30 Google reviews</span></div>
+</footer>
+</body>
+</html>
