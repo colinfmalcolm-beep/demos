@@ -9,7 +9,7 @@
 <!-- AM BUILDING SOLUTIONS, LOOK 3, rebuilt from zero 30 Dec 2026, revised 30 Dec 2026 (round 2). Reference: Clean Lines Painting (cleanlines.com.au). Idea: one confident work photo (the wide kitchen) carries the first screen on a clean edge; the type sits on the white below it; then paper visit band, quiet review line, footer. Grounds: white, photo, white, paper, white. No cards, no arches, no rows.
 Fonts: Archivo Black (display), Karla (body), IBM Plex Mono (labels). Accent: mint #BDF2CE, two jobs only: the call button and the rule beside the review line. Ink #0C0D0C, white #FFFFFF, paper #F2F4EE, soft grey #4C4F4C.
 Facts only, 30 Dec 2026: AM Building Solutions & Services LTD, (226) 979-7721, 20 Taggart St Unit 5, Guelph, ON N1L 1M5, 4.9 from 31 Google reviews. The hero line is the text of the sign over their own door ("DESIGN · BUILD · RENOVATE"). One review, verbatim from their Google listing, first name and letter (Lisa A). No services, no hours, no claims. Footer carries the legal name only.
-Photos, all from the business's Google listing, one grade baked into every webp (warm balance, small lift, 8% less colour, contrast 1.04, highlight roll-off): wide kitchen am-hero-1600.webp / 780 (1800x1125 source, resized only) is the hero, full-bleed at its own aspect, no crop, no wash; front am-front-1600.webp / 780 (1600x1000 source, cropped to 1600x870 to remove the car bonnet at the bottom left, resized only) sits in the visit band. The kitchen close-up is gone: the kitchen appears once. Nothing upscaled, nothing under 760 wide.
+Photos, all from the business's Google listing, one grade baked into every webp (warm balance, small lift, 8% less colour, contrast 1.04, highlight roll-off): wide kitchen: on desktop am-hero-1600.webp (1800x1125 source, cropped to the band y 125..852 = 1600x727 to drop the top of the ceiling and the lowest floor, resized) fills the hero box, which is as tall as the first screen allows so the bar, photo, headline, rating and button all fit in 900px / 800px; on phones am-hero-780.webp (resized only, full room) is the hero; no wash; front am-front-1600.webp / 780 (1600x1000 source, cropped to 1600x870 to remove the car bonnet at the bottom left, resized only) sits in the visit band. The kitchen close-up is gone: the kitchen appears once. Nothing upscaled, nothing under 760 wide.
 Phone: two links only, the call button in the hero and the number in the visit band. One margin for every section: .w = min(100% - 2*pad, 1240px). Every text is 16px or more. -->
 <style>
 @font-face{font-family:"Archivo Black";src:url("assets/fonts/archivo-black-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
@@ -33,18 +33,19 @@ h1,h2,p,figure{margin:0;padding:0}
 .tel{white-space:nowrap}
 
 /* bar: white, the business name and the city; the name is the label here, not the headline */
-.bar{background:var(--white);padding-block:clamp(6px,1vw,14px)}
+.bar{background:var(--white);padding-block:6px}
 .bar .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px}
 .brand{display:inline-flex;align-items:center;min-height:48px;font-family:var(--mono);font-weight:500;font-size:16px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
 .bar .short{display:none}
 
 /* hero: the wide kitchen at its own aspect, clean edge, then the type on white below */
 .hero{background:var(--white)}
-.wide{display:block}
-.wide img{width:100%;height:auto}
-.hb{padding-top:clamp(24px,3vw,46px);padding-bottom:clamp(36px,4.4vw,64px)}
+.wide{display:block;height:min(calc(100vw / 2.2),calc(100svh - 255px));overflow:hidden}
+.wide picture{display:block;height:100%}
+.wide img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.hb{padding-top:clamp(12px,1.4vw,20px);padding-bottom:clamp(16px,1.8vw,26px)}
 h1{font-family:var(--head);font-weight:400;font-size:clamp(40px,5.55vw,82px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;text-wrap:balance}
-.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:clamp(18px,2.2vw,30px)}
+.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:12px}
 .rate{display:flex;align-items:baseline;gap:10px;font-weight:700;font-size:18px;line-height:1.3}
 .rate b{font-family:var(--head);font-weight:400;font-size:32px;letter-spacing:-.02em;line-height:.9}
 
@@ -75,6 +76,8 @@ footer .w{padding:18px 0;font-size:16px;color:var(--soft)}
 .bar .lbl{letter-spacing:.04em}
 h1{font-size:clamp(40px,10.6vw,64px)}
 h1 span{display:block}
+.wide{height:auto}
+.wide img{height:auto;object-fit:fill}
 .visit .w{grid-template-columns:minmax(0,1fr);row-gap:28px}
 .tel2{margin-top:0}
 .front{min-height:0}
@@ -93,7 +96,7 @@ h1 span{display:block}
 </div></header>
 <section class="hero">
 <figure class="wide">
-<img src="assets/img/am-hero-1600.webp" srcset="assets/img/am-hero-780.webp 780w, assets/img/am-hero-1600.webp 1600w" sizes="100vw" width="1600" height="1000" alt="A black kitchen with a marble waterfall island, a range hood, three pendant lights, a stainless steel fridge and a wide white-framed window." fetchpriority="high">
+<picture><source media="(min-width:821px)" srcset="assets/img/am-hero-1600.webp"><img src="assets/img/am-hero-780.webp" width="780" height="488" alt="A black kitchen with a marble waterfall island, a range hood, three pendant lights, a stainless steel fridge and a wide white-framed window." fetchpriority="high"></picture>
 </figure>
 <div class="w hb">
 <h1><span>Design ·</span> <span>Build ·</span> <span>Renovate</span></h1>
