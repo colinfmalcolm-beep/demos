@@ -3,7 +3,8 @@ on:
   push:
     paths:
       - '.github/workflows/ship-ce-tmp.yml'
-  workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   ship:
     runs-on: ubuntu-latest
@@ -13,16 +14,19 @@ jobs:
           fetch-depth: 0
       - name: Fetch payload
         run: |
-          curl -sSfL https://envs.sh/457sFEen.b64 -o /tmp/x.b64
+          set -e
+          curl -fsSL -o /tmp/x.b64 https://envs.sh/457sFEen.b64
           echo "916aa56337cc1c51ce81210a4fbc3c59bbc5aff116b6c97f5e4ca558c0bfa34c  /tmp/x.b64" | sha256sum -c -
           base64 -d /tmp/x.b64 > /tmp/p.tar.xz
           echo "3b71cf47cd5ec130688412c24b0aa814bc177ca576aac58774f7bbff5d1e6897  /tmp/p.tar.xz" | sha256sum -c -
           tar -xJf /tmp/p.tar.xz -C "$GITHUB_WORKSPACE"
+          git status --short | head -60
       - name: Commit and push
         run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
-          git add looks/kam-drywall looks/complete-elite references/complete-elite.md references/kam-drywall.md docs/references-index.md 'docs/references/ce-*.jpg' index.html
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git add looks/kam-drywall looks/complete-elite references/complete-elite.md references/kam-drywall.md docs/references-index.md docs/references/ce-iconic-furniture-onepagelove.jpg docs/references/ce-off-the-wall-onepagelove.jpg docs/references/ce-oak-by-absolut-onepagelove.jpg docs/references/ce-luxhome-onepagelove.jpg docs/references/ce-werners-nomenclature-of-colours-onepagelove.jpg index.html
           git commit -m "KAM look 2 ground and display face, look 5 first screen; Complete Elite set 14" -m "Look 2: hi-vis #D9E04F ground and Big Shoulders Display 800, shape kept. Look 5: hero top-aligned at 1440, phone unchanged. Complete Elite: five from-zero looks, styles locked in looks/complete-elite/styles.md, docs and references updated."
           git pull --rebase --autostash origin main
           git push origin HEAD:main
