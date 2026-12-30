@@ -1,0 +1,35 @@
+name: ship j9 tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-j9-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Fetch and unpack payload
+        run: |
+          set -e
+          curl -fsSL -o /tmp/payload.b64 "https://envs.sh/q8FiT32M.b64"
+          echo "919464bfe9154f59d7979ffab3b70b4f136f51f766cd5444dd0a32f72536c7a4  /tmp/payload.b64" | sha256sum -c -
+          base64 -d /tmp/payload.b64 > /tmp/payload.tar.xz
+          tar -xJf /tmp/payload.tar.xz -C "$GITHUB_WORKSPACE"
+          wc -c references/bank2.md references/bank2.json
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git add references/bank2.md references/bank2.json
+          git diff --cached --quiet && { echo 'nothing to commit'; exit 0; }
+          git commit -m "Add reference bank 2: references/bank2.md and references/bank2.json (29 sites by shape)"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
+          git rev-parse HEAD
