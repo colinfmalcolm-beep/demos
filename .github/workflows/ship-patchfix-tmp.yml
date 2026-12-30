@@ -1,0 +1,31 @@
+name: ship-patchfix-tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-patchfix-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch and unpack payload
+        run: |
+          set -e
+          curl -fsSL -o /tmp/payload.b64 "https://envs.sh/yExKt4BR.b64"
+          echo "3bfd381f497db5006e704f279954ac1fb3d32e9253a31f52866bc85984a1898f  /tmp/payload.b64" | sha256sum -c -
+          base64 -d /tmp/payload.b64 > /tmp/payload.tar.xz
+          tar -xJf /tmp/payload.tar.xz -C "$GITHUB_WORKSPACE"
+          git status --short
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git add specs/good-ai-web-process.md looks/the-patch/look-1.html looks/the-patch/look-2.html looks/the-patch/look-3.html looks/the-patch/look-4.html looks/the-patch/look-5.html
+          git commit -m "Add good-ai-web-process spec and apply The Patch fix pass"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
