@@ -1,0 +1,42 @@
+name: Publish tracker
+
+on:
+  push:
+    paths:
+      - .github/workflows/tracker-publish.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the tracker build
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -X POST "https://temp.sh/ThuUL/tracker.tar.gz" -o /tmp/tracker.tar.gz
+          echo "886e14dfa59754abe075da19a43966aea832198cbe80529fd2e921754d0155da  /tmp/tracker.tar.gz" | sha256sum -c -
+          rm -rf tracker
+          mkdir -p tracker
+          tar -xzf /tmp/tracker.tar.gz -C tracker
+          test -f tracker/index.html
+          test -f tracker/robots.txt
+          test -f tracker/assets/index-9pGJOlVo.js
+          test -f tracker/assets/index-Cuqb_2Zp.css
+          test -f tracker/fonts/archivo-latin-800-normal.woff2
+          find tracker -type f | sort
+      - name: Commit tracker files
+        run: |
+          set -euo pipefail
+          git config user.name "Call Sheet publish"
+          git config user.email "actions@users.noreply.github.com"
+          git add tracker
+          if git diff --cached --quiet; then
+            echo "No tracker changes"
+          else
+            git commit -m "Publish Call Sheet tracker static site"
+            git push
+          fi
