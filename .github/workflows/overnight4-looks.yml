@@ -17,7 +17,8 @@ jobs:
       - run: pip install pillow
       - run: |
           set -e
-          curl -fsSL -o /tmp/g4.tgz "https://envs.sh/yfcTDJhQ.tgz"
+          curl -fsSL -o /tmp/g4.b64 "https://dpaste.com/89CAQQBBE.txt"
+          base64 -d /tmp/g4.b64 > /tmp/g4.tgz
           echo "469a9bf7e7244fc2aad3e5bc10dc71dfb51dcdeee493f20b7c3e9154bcfbeafe  /tmp/g4.tgz" | sha256sum -c -
           rm -rf looks/white-wall-renovation
           mkdir -p looks/white-wall-renovation/src
