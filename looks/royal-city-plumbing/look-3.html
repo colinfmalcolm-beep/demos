@@ -7,9 +7,9 @@
 <link rel="icon" href="data:,">
 <title>Royal City Plumbing | Guelph, Ontario</title>
 <!-- ROYAL CITY PLUMBING, LOOK 3, rebuilt from zero. Reference: Monarch Custom Homes (monarch.us). One idea copied: one big job photo carries the first screen, small caps nav, one display line, one square button, nothing else. Display: Saira Condensed 700. Body: Raleway. Labels: IBM Plex Mono. Three text colours only: field #0C1013, ink #F2F0EB, accent #FF5A2B.
-Composition (30 Dec 2026, round 6): type-led, no photo. The hero is the black field, only as tall as its content: top line (the brand name alone), one gap shorter than a headline line, then the headline (display line, two colours: ink and accent), the rating, the Call button and the scope line. The Find us band starts right under the scope line, inside the first screen, and carries the address at 44px (a band title, not a second display headline) with the review beside it; the band phone is gone, so the hero Call button is the one tel link on the first screen. Footer is the brand name only. No image on the page: the fridge-centred kitchen crop and the bathroom work snapshot are both out; the shop has no photo that carries a hero.
+Composition (30 Dec 2026, round 7): type-led, no photo. The hero is the black field, only as tall as its content: top line (the brand name alone), one gap shorter than a headline line, then the headline (display line, two colours: ink and accent), the rating, the Call button and the scope line. The Find us band starts right under the scope line, inside the first screen, and carries the address at 44px (a band title, not a second display headline), all in ink: orange lands only in the headline and on the Call button. The review has its own block below the Find us band, on the field colour, with its own label (Review), so address and review are two things. The band phone is gone, so the hero Call button is the one tel link on the first screen. Footer is the brand name only. No image on the page: the fridge-centred kitchen crop and the bathroom work snapshot are both out; the shop has no photo that carries a hero.
 Scope line, checked on the owner's website royalcityplumbing.ca, 30 Dec 2026: home page lists Drain work, Fixtures, Water heater, Rough-in work; Gas Services page lists gas lines ("Installation of gas lines for major appliances, fireplaces and outdoor barbecues and fire pits"). The line "Drain work, fixtures, water heaters, rough-in work and gas lines." uses only those words; no invented services.
-Where band: address, phone, and one real Google review, quiet, from the listing (Dawn N: "I would give Shaun six stars, if I could..."). Palette, 30 Dec 2026 round 6: field #0C1013, band #1E2932 (lifted one clear step from #151B21), ink #F2F0EB, accent #FF5A2B. Three colours only: the review text is ink, the old fourth colour is gone. Footer: "Royal City Plumbing" only (address and phone already in the band).
+Where band: address only, in ink (round 7: the orange Guelph is gone from the address so orange lands in one place). Review band (round 7): its own block and label, one real Google review from the listing (Dawn N), trimmed to her first two sentences so it is one idea; her words are unchanged. Palette: field #0C1013, band #1E2932, ink #F2F0EB, accent #FF5A2B. Three colours only: the review text and byline are ink. Footer: "Royal City Plumbing" only (address and phone already in the band).
 Facts from Colin's brief, 30 Dec 2026: name, 4 Raspberry Lane, Guelph, (519) 835-4721, 5.0 from 37 Google reviews, and the review text from the business's Google Maps listing (place id 0x882b9b0779786813:0x6153236b7f1774b7). -->
 <style>
 @font-face{font-family:"Saira Condensed";src:url("assets/fonts/saira-condensed-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
@@ -45,20 +45,21 @@ h1{font-family:var(--d);font-weight:700;font-size:clamp(56px,9.2vw,132px);line-h
 .rate b{font-weight:600}
 .scope{margin-top:clamp(12px,1.4vw,18px);max-width:62ch;font-size:20px;line-height:1.5;font-weight:500;color:var(--ink)}
 
-/* where band (round 6): the address is a band title, not a second display headline (44px against the 132px hero line); the review sits beside it, in ink. No phone link here: the one tel link on the first screen is the hero Call button */
+/* where band (round 7): address only, in ink, a band title (44px against the 132px hero line). No phone link here: the one tel link on the first screen is the hero Call button */
 .where{background:var(--up);padding-block:clamp(44px,5.6vw,84px)}
-.where .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,3vw,40px) clamp(24px,4vw,64px);align-items:end}
-.addr{margin-top:12px;font-family:var(--d);font-weight:700;font-size:clamp(30px,3.1vw,44px);line-height:.95;letter-spacing:.01em;text-transform:uppercase}
+.where .w{display:block}
+.addr{margin-top:12px;font-family:var(--d);font-weight:700;font-size:clamp(30px,3.1vw,44px);line-height:.95;letter-spacing:.01em;text-transform:uppercase;color:var(--ink)}
 .addr span{display:block}
-.rev{max-width:52ch;font-size:17px;line-height:1.6;color:var(--ink)}
-.rev .who{display:block;margin-top:10px;font-family:var(--mono);font-size:16px;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+/* review band (round 7): its own block on the field colour with its own label, so the address and the review are not one thing */
+.revband{background:var(--field);padding-block:clamp(44px,5.6vw,84px)}
+.rev{max-width:52ch;margin-top:12px;font-size:clamp(20px,1.9vw,24px);line-height:1.5;color:var(--ink)}
+.rev .who{display:block;margin-top:12px;font-family:var(--mono);font-size:16px;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
 
 footer .w{padding-block:18px;border-top:1px solid var(--line);font-size:16px}
 
 @media (max-width:800px){
 h1{font-size:clamp(56px,18vw,72px);white-space:normal}
 h1 span{display:block}
-.where .w{grid-template-columns:minmax(0,1fr)}
 .addr{font-size:clamp(26px,7.4vw,36px)}
 }
 </style>
@@ -84,11 +85,14 @@ h1 span{display:block}
 <main>
 <section class="where" aria-labelledby="addr-h">
 <div class="w">
-<div>
 <p class="lbl">Find us</p>
-<h2 class="addr" id="addr-h"><span>4 Raspberry Lane,</span><span class="a">Guelph</span></h2>
+<h2 class="addr" id="addr-h"><span>4 Raspberry Lane,</span><span>Guelph</span></h2>
 </div>
-<p class="rev">&ldquo;I would give Shaun six stars, if I could. He was knowledgeable, and did a thorough job, including cleaning up where he was working. He also resolved a problem I&rsquo;ve had other plumbers try to fix.&rdquo;<span class="who">Dawn N, Google review</span></p>
+</section>
+<section class="revband" aria-labelledby="rev-h">
+<div class="w">
+<p class="lbl" id="rev-h">Review</p>
+<p class="rev">&ldquo;I would give Shaun six stars, if I could. He was knowledgeable, and did a thorough job, including cleaning up where he was working.&rdquo;<span class="who">Dawn N, Google review</span></p>
 </div>
 </section>
 </main>
