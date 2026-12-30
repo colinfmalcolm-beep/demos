@@ -7,11 +7,11 @@ no longer in JOBS. Needs Pillow.
 
 Every photo is used in one look only:
   look 1: c05 trench excavation (hero)
-  look 2: c03 backyard grading and forms, c06 company truck
-  look 3: c04 new concrete walkway (hero)
-  look 4: c02 cedar fence
+  look 2: c04 new concrete walkway (hero, landscape crop of the finished walkway)
+  look 3: c03 deck build and laser level (hero, portrait crop)
+  look 4: c02 cedar fence (hero of the work row)
   look 5: c00 finished stone edge (tight crop), c07 basement kitchenette
-c01 (basement bar unit mid-fit) is not used.
+c01 (basement bar unit mid-fit) and c06 (company truck) are not used.
 """
 import os, sys, urllib.request
 from PIL import Image, ImageEnhance
@@ -65,11 +65,10 @@ def grade(im, look):
 JOBS = {
     # look 1 signal orange, type-led (Studio Dumbar): tall frame beside the headline
     "l1-trench": ("c05.jpg", 2650, 3533, 250, 300, (720, 960), "g1", 82),
-    # look 2 pale sky, photo-led (Vestre): a pair, 4:3 each
-    "l2-yard": ("c03.jpg", 3520, 2640, 320, 240, (1000, 750), "g2", 82),
-    "l2-truck": ("c06.jpg", 3060, 2295, 0, 1140, (1000, 750), "g2", 82),
-    # look 3 dark blue-black (Active Theory): tall frame in the hero
-    "l3-walk": ("c04.jpg", 2650, 3533, 200, 290, (720, 960), "g3", 82),
+    # look 2 pale sky, photo-led (Vestre): one big 4:3 daylight photo of finished concrete under the headline
+    "l2-walk": ("c04.jpg", 3120, 2340, 0, 1200, (1000, 750), "g2", 82),
+    # look 3 dark blue-black (Active Theory): tall portrait frame filling its column in the hero
+    "l3-yard": ("c03.jpg", 2400, 3120, 880, 0, (720, 960), "g3", 82),
     # look 4 white, light (Herman Miller): tall frame, daylight finished fence, no people in frame
     "l4-fence": ("c02.jpg", 2340, 3120, 200, 0, (720, 960), "g4", 82),
     # look 5 ochre, one strong idea (Reform): edge photo cut tight around the finished stones (no broom, no rubble)
