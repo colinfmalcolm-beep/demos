@@ -1,0 +1,37 @@
+name: ship-patch-tmp
+on:
+  push:
+    paths:
+      - '.github/workflows/ship-patch-tmp.yml'
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch and unpack payload
+        run: |
+          set -e
+          cd /tmp
+          curl -fsSL -o p1 "https://envs.sh/hGqD9Iwb.txt"
+          curl -fsSL -o p2 "https://envs.sh/Un1yP5xH.txt"
+          curl -fsSL -o p3 "https://envs.sh/3DKqzSod.txt"
+          cat p1 p2 p3 > payload.b64
+          echo "6f33a5e764f04a4cae327c0cd70530ca7f2b3822cd6d2a70415ed27e638e66bf  payload.b64" | sha256sum -c -
+          base64 -d payload.b64 > payload.tar.xz
+          sha256sum payload.tar.xz
+          tar -xJf payload.tar.xz -C "$GITHUB_WORKSPACE"
+          cd "$GITHUB_WORKSPACE"
+          git status --short | head -50
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name 'gallery-bot'
+          git config user.email 'gallery-bot@users.noreply.github.com'
+          git add -A looks/the-patch docs/references-index.md docs/references references/the-patch.md
+          git commit -m "The Patch redo: five new looks from new gallery sources"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
