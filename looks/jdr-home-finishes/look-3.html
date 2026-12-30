@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23F2D272'/%3E%3C/svg%3E">
+<title>JDR Home Finishes | Pick the colour. Josh paints it. | Guelph and the area</title>
+<meta name="description" content="Cabinet spraying and painting in Guelph. 5.0 from 24 Google reviews. Call Josh: (519) 993-5223.">
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("assets/fonts/bricolage-grotesque-800-normal.woff2") format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Public Sans";src:url("assets/fonts/public-sans-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Public Sans";src:url("assets/fonts/public-sans-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--butter:#F2D272;--ink:#1B1F1C;--body:#2C312D;--muted:#555B53;--sage:#A9BFA1;--green:#1E4D3B;--cream:#F3F0DE;--blue:#5F7894}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--butter);color:var(--ink);font-family:"Public Sans",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;background:var(--ink);color:var(--butter);font:600 18px/1 "Public Sans",sans-serif;border:2px solid var(--ink);border-radius:0;text-align:center}
+.kick{font:600 16px/1.3 "Public Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(32px,4.2vw,58px);line-height:1;letter-spacing:-.02em;max-width:15em}
+
+/* Hero: four paint cards edge to edge */
+.cards{display:grid;grid-template-columns:1.2fr 1fr 1fr .8fr;min-height:clamp(430px,33vw,470px);overflow:hidden}
+.card{min-width:0;padding:clamp(22px,2vw,30px);display:flex;flex-direction:column}
+.card.copy{justify-content:space-between;padding-right:clamp(18px,1.6vw,24px)}
+.card .brand{font:800 21px/1.15 "Bricolage Grotesque",sans-serif;letter-spacing:-.01em}
+.card.copy h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(30px,2.55vw,38px);line-height:1;letter-spacing:-.02em;margin-top:12px}
+.card.copy .sub{font-size:17px;line-height:1.5;color:var(--body);margin-top:12px;max-width:24em}
+.card.copy .kick{margin-bottom:8px;font-size:16px}
+.card.copy > div{width:100%}
+.card.copy .rate{font:400 16px/1.35 "Public Sans",sans-serif;color:var(--body)}
+.card.copy .rate b{font-weight:600;color:var(--ink)}
+.card.copy .hrs{font:600 16px/1.4 "Public Sans",sans-serif;margin-top:8px}
+.card.copy .hrs span{font-weight:400;color:var(--body)}
+.card.copy .btn{align-self:flex-start;margin-top:16px;padding:0 20px}
+.card.sage{background:var(--sage);justify-content:flex-end}
+.card.green{background:var(--green);color:var(--cream);justify-content:flex-end}
+.card.place{background:#4A6480;color:var(--cream);justify-content:flex-end}
+.ctag{font:800 24px/1.12 "Bricolage Grotesque",sans-serif;letter-spacing:-.015em;max-width:8em}
+.card.place .ctag{font-size:20px;max-width:10em}
+
+/* Services on butter */
+.svc{padding:clamp(44px,6vw,84px) 0 clamp(16px,2vw,28px)}
+.svc h2{margin-top:8px}
+.lead{color:var(--body);max-width:40em;margin-top:16px;font-size:18px}
+.svc-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:44px;margin-top:clamp(24px,3vw,40px);border-bottom:2px solid var(--ink)}
+.svc-list li{border-top:2px solid var(--ink);padding:18px 0 22px}
+.svc-list h3{font:800 21px/1.2 "Bricolage Grotesque",sans-serif;letter-spacing:-.01em}
+.svc-list p{color:var(--body);margin-top:6px}
+
+/* Reviews on deep green */
+.revs{background:var(--green);color:var(--cream);padding:clamp(44px,6vw,84px) 0}
+.revs .kick{color:#B9CDB6}
+.revs h2{color:var(--cream)}
+.revs-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px 32px;flex-wrap:wrap}
+.revs-head p{color:#B9CDB6;font-size:17px;max-width:26em;margin-top:10px}
+.glink{display:inline-flex;align-items:center;min-height:48px;min-width:48px;font:600 17px/1.3 "Public Sans",sans-serif;color:var(--cream);border-bottom:2px solid var(--butter);padding:0 2px}
+.revs-list{display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px;margin-top:clamp(22px,3vw,36px)}
+.rev{border-top:2px solid #4F7A64;padding-top:18px}
+.rev blockquote{font:600 19px/1.45 "Public Sans",sans-serif}
+.rev .who{font:800 17px/1.3 "Bricolage Grotesque",sans-serif;margin-top:14px}
+.rev .job{font:400 16px/1.35 "Public Sans",sans-serif;color:#B9CDB6}
+
+/* Ink call band */
+.band{background:var(--ink);color:var(--butter);padding:clamp(40px,5.4vw,76px) 0}
+.band h2{color:var(--butter);max-width:14em}
+.band p{color:#D9D3B8;max-width:38em;margin-top:14px;font-size:18px}
+.band .btn{background:var(--butter);color:var(--ink);border-color:var(--butter);margin-top:22px}
+
+/* Footer */
+.foot{padding:32px 0 44px}
+.foot-in{display:flex;justify-content:space-between;align-items:flex-start;gap:18px 32px;flex-wrap:wrap}
+.fname{font:800 21px/1.2 "Bricolage Grotesque",sans-serif}
+.fname span{display:block;font:400 16px/1.4 "Public Sans",sans-serif;color:var(--body);margin-top:4px}
+.farea{font:400 16px/1.5 "Public Sans",sans-serif;color:var(--body);max-width:22em;margin-top:12px}
+.fphone{display:inline-flex;align-items:center;min-height:48px;min-width:48px;font:600 18px/1 "Public Sans",sans-serif}
+.flinks{list-style:none;display:flex;flex-wrap:wrap;gap:0 18px}
+.flinks a{display:inline-flex;align-items:center;min-height:48px;min-width:48px;font:600 16px/1 "Public Sans",sans-serif;padding:0 2px;border-bottom:2px solid var(--ink)}
+
+@media (max-width:1280px){
+  .cards{display:flex;flex-direction:column;min-height:0}
+  .card.copy{padding:18px 20px 24px;justify-content:flex-start}
+  .card.copy > div + div{margin-top:20px}
+  .card.copy h1{font-size:clamp(34px,6vw,46px);margin-top:14px}
+  .card.copy .btn{margin-top:18px}
+  .card.sage,.card.green,.card.place{padding:16px 20px 18px}
+  .ctag{max-width:none;font-size:22px}
+  .card.place .ctag{max-width:none;font-size:19px}
+  .svc-list{grid-template-columns:1fr}
+  .revs-list{grid-template-columns:1fr;gap:22px}
+}
+</style>
+</head>
+<body>
+
+<header class="cards">
+  <div class="card copy">
+    <div>
+      <p class="kick">Painter in Guelph and the area</p>
+      <p class="brand">JDR Home Finishes</p>
+      <h1>Pick the colour. Josh paints it.</h1>
+      <p class="sub">Cabinets, islands, stairs, walls, doors and trim. Colour suggestions come before the first coat.</p>
+    </div>
+    <div>
+      <p class="rate"><b>5.0</b> from 24 Google reviews</p>
+      <p class="hrs">Open Mon to Fri, 8 am to 5 pm. <span>Closed weekends.</span></p>
+      <a class="btn" href="tel:+15199935223">Call Josh: (519) 993-5223</a>
+    </div>
+  </div>
+  <div class="card sage"><p class="ctag">Cabinets, islands, refacing, new doors.</p></div>
+  <div class="card green"><p class="ctag">Stairs, trim, walls, doors, the outside too.</p></div>
+  <div class="card place"><p class="ctag">Guelph, Fergus, Elora, Rockwood, Kitchener, Waterloo and Cambridge.</p></div>
+</header>
+
+<main>
+  <section class="svc">
+    <div class="wrap">
+      <p class="kick">What Josh takes on</p>
+      <h2>Kitchens first. Then the rest of the house.</h2>
+      <p class="lead">Cabinet spraying is the main job. Stairs, trim, doors and the outside of the house are on the same list. If yours is not here, call and ask.</p>
+      <ul class="svc-list">
+        <li><h3>Kitchen cabinets and cupboards, sprayed</h3><p>Doors, drawer fronts and boxes, refinished with a sprayer.</p></li>
+        <li><h3>Kitchen islands</h3><p>Islands refinished in a new colour. One client took a dark island to white.</p></li>
+        <li><h3>Cabinet refacing and new doors</h3><p>Refacing and new doors when a repaint is not enough.</p></li>
+        <li><h3>Stairs, painted and stained</h3><p>Treads, risers and handrails.</p></li>
+        <li><h3>Interior painting</h3><p>Walls, ceilings, window trim, casings, doors and accent walls, plus colour suggestions before the first coat.</p></li>
+        <li><h3>Exterior doors and windows</h3><p>Garage doors, entrance doors and window frames, with new weather stripping where it is needed.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="revs">
+    <div class="wrap">
+      <div class="revs-head">
+        <div>
+          <p class="kick">Reviews</p>
+          <h2>Five stars, twenty-four times.</h2>
+          <p>On Facebook, 100% of 10 reviewers recommend JDR.</p>
+        </div>
+        <a class="glink" href="https://www.google.com/maps/place/?q=place_id:ChIJkZAaW2e-Ma0RVf1S0qqK1JA" target="_blank" rel="noopener">Read all 24 reviews on Google</a>
+      </div>
+      <div class="revs-list">
+        <figure class="rev">
+          <blockquote>Friends and family always ask if we got new cabinets. When we tell them they were painted, they can hardly believe it.</blockquote>
+          <figcaption><span class="who">Ted and Tina</span><br><span class="job">Kitchen cabinets painted</span></figcaption>
+        </figure>
+        <figure class="rev">
+          <blockquote>Josh is a very meticulous painter who takes a great deal of pride in his work. Our house looks amazing.</blockquote>
+          <figcaption><span class="who">Debbie Shaw</span><br><span class="job">Garage doors, entrance doors and windows</span></figcaption>
+        </figure>
+        <figure class="rev">
+          <blockquote>To say we'd recommend Josh is an understatement! Until the next project!</blockquote>
+          <figcaption><span class="who">Sheena Holzamer</span><br><span class="job">Upper floor, trim, doors and stairs</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Tell Josh what needs painting.</h2>
+      <p>JDR Home Finishes is owned and run by Josh in Guelph, Ontario. There is no storefront: Josh comes to your home.</p>
+      <a class="btn" href="tel:+15199935223">Call Josh: (519) 993-5223</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="fname">JDR Home Finishes<span>Guelph and the area</span></p>
+      <p class="farea">Serving Guelph, Fergus, Elora, Rockwood, Kitchener, Waterloo and Cambridge.</p>
+    </div>
+    <a class="fphone" href="tel:+15199935223">(519) 993-5223</a>
+    <ul class="flinks">
+      <li><a href="https://www.facebook.com/jdrhomefinishes" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://www.instagram.com/jdr_home_finishes" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.google.com/maps/place/?q=place_id:ChIJkZAaW2e-Ma0RVf1S0qqK1JA" target="_blank" rel="noopener">Google reviews</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

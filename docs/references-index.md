@@ -7,7 +7,7 @@ Related docs:
 - `docs/design-sources.md`: the allowed design sources (galleries, trade sources, open templates) and the rules.
 - `docs/critics-protocol.md`: how critics judge a set.
 - `docs/look-brief.md`: the brief every look follows, including the source rule and the required reading.
-- `docs/references/*.jpg`: gallery screenshots for sets 4 to 11.
+- `docs/references/*.jpg`: gallery screenshots for sets 4 to 12.
 
 ## Businesses
 
@@ -18,6 +18,7 @@ Each file holds one block per look. MotionSites looks name the design file; gall
 | AM Building Solutions | `am-building` | five-look set | MotionSites `vell-lookbook.md`; MotionSites `lumen-roof-hero.md`; MotionSites `reelmark-v2.md`; MotionSites `vasari-vhs-hero.md`; MotionSites `freight-scroll-hero.md` | [`references/am-building.md`](references/am-building.md) |
 | Artisan Tile | `artisan-tile` | five-look set | [Marvell Tile & Stone](https://marvellco.com.au); [Edifis](https://edifis.ca/en); [UNION©](https://unionconstruction.ca); [Composites.archi](https://www.composites.archi); [Goldkant Interior](https://goldkant.de) | [`references/artisan-tile.md`](references/artisan-tile.md) |
 | D&J Hardwood | `dj-hardwood` | shipped site; five-look set (from-zero rebuild, set 11) | Export: no reference recorded. Set 11: [Beechhouse](https://onepagelove.com/beechhouse); [Kirk House](https://onepagelove.com/kirk-house); [Interiors in Time](https://onepagelove.com/interiors-in-time); [Builders Table](https://onepagelove.com/builders-table); [Hastings Architecture](https://onepagelove.com/hastings-architecture) | [`references/dj-hardwood.md`](references/dj-hardwood.md) |
+| JDR Home Finishes | `jdr-home-finishes` | shipped site; five-look set (from-zero rebuild, set 12) | Export: no reference recorded. Set 12: [Heaven in Color](https://onepagelove.com/heaven-in-color); [Dumbo Townhouses](https://onepagelove.com/dumbo-townhouses); [Colourcode](https://onepagelove.com/colourcode); [2nd Floor](https://onepagelove.com/2nd-floor); [Snowhouse Studio 2024](https://onepagelove.com/snowhouse-studio-2024) | [`references/jdr-home-finishes.md`](references/jdr-home-finishes.md) |
 | Brumar Flooring | `brumar-flooring` | five-look set | [FREITAG](https://freitag.ch); [Koto](https://koto.studio); [Locomotive](https://locomotive.ca); [Build in Amsterdam](https://www.buildinamsterdam.com); [Pangram Pangram Foundry](https://pangrampangram.com) | [`references/brumar-flooring.md`](references/brumar-flooring.md) |
 | Carriera Flooring | `carriera-flooring` | five-look set | [Mutina](https://www.mutina.it); [Bureau Borsche](https://bureauborsche.com); [Zajno](https://www.zajno.com); [Kvadrat](https://www.kvadrat.dk); [Studio Freight](https://studiofreight.com) | [`references/carriera-flooring.md`](references/carriera-flooring.md) |
 | Craig Dool Property Maintenance | `craig-dool` | five-look set | [Studio Dumbar](https://www.studiodumbar.com); [Vestre](https://vestre.com); [Active Theory](https://activetheory.net); [Herman Miller](https://www.hermanmiller.com); [Reform](https://www.reformcph.com) | [`references/craig-dool.md`](references/craig-dool.md) |
@@ -47,7 +48,7 @@ Each file holds one block per look. MotionSites looks name the design file; gall
 ## Notes
 
 - `looks/oz-floors`, `looks/renocontracting`, `looks/wipe-test` hold screenshots or pages with no reference comment; so did `looks/waterloo-garage-floors` until 30 Dec 2026 (set 9 below) and `looks/dj-hardwood` until 30 Dec 2026 (set 11 below). OZ Floors and Wipe Test record none. The Patch looks were replaced on 30 Dec 2026 (set 7 below) and now name five references.
-- Exports with no recorded reference: `colin-malcolm-web-design`, `complete-elite` (named as a reference by Waterloo Garage Floors, no site URL), `dj-hardwood` (the new looks in `looks/dj-hardwood/` name five references, set 11 below), `kam-drywall`, `oz-floors`, `sonas-beauty`. The `rumours-vintage` export still records none; the new looks in `looks/rumours-vintage/` name five references (set 8 below).
+- Exports with no recorded reference: `colin-malcolm-web-design`, `complete-elite` (named as a reference by Waterloo Garage Floors, no site URL), `dj-hardwood` (the new looks in `looks/dj-hardwood/` name five references, set 11 below), `jdr-home-finishes` (the new looks in `looks/jdr-home-finishes/` name five references, set 12 below), `kam-drywall`, `oz-floors`, `sonas-beauty`. The `rumours-vintage` export still records none; the new looks in `looks/rumours-vintage/` name five references (set 8 below).
 - Some sets share a reference across businesses (Studio Dumbar, Vestre, Active Theory, Herman Miller, Reform on Craig Dool, Renew Renovation and Seona's African Braids; AXON, Facet Glass, Bookshop, Honey Bee and Laptop Dive on JJ Painting and Royal City Plumbing). Each block is still written per business.
 
 ## Gallery references, sets 4 to 6
@@ -94,6 +95,11 @@ Rule from set 5 on: no shape already used on am-building, mr-pro-plus, jj-painti
 | 11 D&J Hardwood (from zero) | look 2 | Kirk House | https://onepagelove.com/kirk-house | `docs/references/dj-kirk-house-onepagelove.jpg` | One full-bleed photo with a centred serif headline, a small tracked caps line and one solid button. Calm and expensive. |
 | 11 D&J Hardwood (from zero) | look 3 | Interiors in Time | https://onepagelove.com/interiors-in-time | `docs/references/dj-interiors-in-time-onepagelove.jpg` | A white page with a centred two-line caps headline, first line in red, a small paragraph and a lot of air. Pure type, no photo. |
 | 11 D&J Hardwood (from zero) | look 4 | Builders Table | https://onepagelove.com/builders-table | `docs/references/dj-builders-table-onepagelove.jpg` | A dark page with a caps sans line over a light serif line, one accent button and a framed photo with a small label tab. Crafted and quiet. |
+| 12 JDR Home Finishes (from zero) | look 1 | Heaven in Color | https://onepagelove.com/heaven-in-color | `docs/references/jdr-heaven-in-color-onepagelove.jpg` | A white page with a light serif headline, a colour swatch set inline in the sentence, and a full-width tile grid under it. Airy and colour-led. |
+| 12 JDR Home Finishes (from zero) | look 2 | Dumbo Townhouses | https://onepagelove.com/dumbo-townhouses | `docs/references/jdr-dumbo-townhouses-onepagelove.jpg` | A flat saturated ground, a huge light sans headline stacked left and a full-width photo strip. Confident and plain. |
+| 12 JDR Home Finishes (from zero) | look 3 | Colourcode | https://onepagelove.com/colourcode | `docs/references/jdr-colourcode-onepagelove.jpg` | Full-height vertical colour columns edge to edge, each with a tiny line of text at its foot. Pure colour and type. |
+| 12 JDR Home Finishes (from zero) | look 4 | 2nd Floor | https://onepagelove.com/2nd-floor | `docs/references/jdr-2nd-floor-onepagelove.jpg` | A warm paper page with a script headline, pencil-drawn marks and a quiet sans body. Friendly and hand-made. |
+| 12 JDR Home Finishes (from zero) | look 5 | Snowhouse Studio 2024 | https://onepagelove.com/snowhouse-studio-2024 | `docs/references/jdr-snowhouse-studio-2024-onepagelove.jpg` | A saturated ground with giant heavy grotesque type filling the width edge to edge. Poster loud. |
 | 11 D&J Hardwood (from zero) | look 5 | Hastings Architecture | https://onepagelove.com/hastings-architecture | `docs/references/dj-hastings-architecture-onepagelove.jpg` | A white page carried by a huge thin wide-tracked wordmark across the top and small type under it. Architectural restraint. |
 
 ## How set 4 used them
@@ -130,6 +136,18 @@ All five are gallery references from onepagelove.com, none used on any earlier s
 - look 5 (Finery): paper page, "Hey Guelph, meet the racks." and grey paragraph left, ink Call and 2px outlined Find us buttons, then the goods heading in the same column so no dead band is left; rose panel right (max 450 wide) with the storefront photo card (1100 file at 418 wide on desktop), butter hours card, blue #4E93D6 address card and white review card. Below: white goods cards, butter consignment band, visit, ink footer.
 
 Style sheets and locked palettes: `looks/rumours-vintage/styles.md`. Source comment at the top of each look file.
+
+## How set 12 used them (JDR Home Finishes, from zero)
+
+All five are gallery references from onepagelove.com, none used on any earlier set, none from D&J Hardwood. New files in `looks/jdr-home-finishes/`; the export in `exports/jdr-home-finishes/` is left alone and its look is not carried over. Facts come from `exports/jdr-home-finishes/index.html`: name, owner Josh, (519) 993-5223, 5.0 from 24 Google reviews, hours (Mon to Fri, 8 am to 5 pm, closed weekends), the six services and the three Google reviews (Ted and Tina, Debbie Shaw, Sheena Holzamer). Service area only: no street address anywhere. Owner photos only: the kitchen photo on Look 2 and the staircase photo on Look 4. The third export photo (island close-up) reads soft and is not used. Looks 1, 3 and 5 are type-led. Nothing was published to exports/ and no critic panel was run.
+
+- look 1 (Heaven in Color): white paper, Newsreader light serif and Public Sans. Centred serif headline with a square colour chip set inline, centred sub, Call button, hours, then five swatch tiles, two-column services with 2px ink rules, three reviews, deep green call band, paper footer. No photo.
+- look 2 (Dumbo Townhouses): harbour blue, Jost light and Public Sans. Split hero: giant light Jost headline "Kitchens first." left with mast, sub, butter Call button and hours; the kitchen photo fills the full height of the right column. Then services in mint on blue, reviews on a pale mint band, a butter call strip, deep blue footer.
+- look 3 (Colourcode): butter ground, Bricolage Grotesque and Public Sans. Hero is four vertical paint cards edge to edge: butter copy card (label, brand, headline "Pick the colour. Josh paints it.", sub, rating, hours, ink Call button), sage, deep green and dusty blue cards with short true lines. Then services on butter, reviews on deep green, ink call band, butter footer. No photo.
+- look 4 (2nd Floor): blush paper, Caveat script and Onest. Script brand and headline "Josh comes to your home." left in ink blue with an ink Call button and hours; the staircase photo in a 2px ink frame on the right. Services as six ruled rows with coral square ticks, three reviews, ink call band with the script line, blush footer.
+- look 5 (Snowhouse Studio 2024): deep green, Archivo Black and Archivo. Giant "SPRAYED." word filling the width, headline "New cabinets, without new cabinets.", sub, butter Call button and hours; ruled service rows; one big pull quote then two small reviews; butter call band, deep green footer. No photo.
+
+Style sheets and locked palettes: `looks/jdr-home-finishes/styles.md`. Source comment at the top of each look file.
 
 ## How set 11 used them (D&J Hardwood, from zero)
 
