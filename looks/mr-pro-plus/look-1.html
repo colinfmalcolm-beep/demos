@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Mr. PRO+ Contractor | Kitchen and bathroom renovation</title>
+<!--
+  MR. PRO+ CONTRACTOR, LOOK 1. SHAPE COPIED FROM: orvante-agency.md (Orvante Agency, MotionSites examples)
+  Same page shape as the example, not its mood:
+  1. Light paper hero: one tall black-and-white photo standing on the paper, a wide uppercase display title
+     at the top left, a small about block and a dark pill button under it, a small stats frame bottom left,
+     a pill nav top left and a dark pill button top right.
+  2. A full-width black bar under the hero with three tracked uppercase labels.
+  3. A black statement section: small label, heading, one big centred quote, then a sub-line.
+  4. A black trust panel with a 1px border: heading and paragraph left, fact cards right.
+  5. A black visit block and a footer.
+  Ground #D8D7D3 paper, ink #111. Lower sections #000, text #F4F4F4. No accent colour: the photo is the colour.
+  Type: Archivo 700 for display and labels, Public Sans for text.
+  Photo: l1-kitchen (s00), finished white kitchen with an island, black and white, tall frame in the hero. Only this look uses it. Grade g1.
+  Facts: Google listing for Mr. PRO+ Contractor, (226) 789-8147, read 2026-12-30. See facts.md.
+-->
+<style>
+@font-face{font-family:"Archivo";src:url("assets/fonts/archivo.woff2") format("woff2");font-weight:500 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Public Sans";src:url("assets/fonts/public-sans.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+:root{
+  --paper:#D8D7D3; --ink:#111111; --soft:#2B2B27; --frame:#C7C6C2; --tile:#B7B6B2;
+  --black:#000000; --off:#F4F4F4; --grey:#9A9A9A; --dim:#6F6F6F;
+  --shell:1320px; --pad:clamp(20px,4.2vw,60px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--black)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Public Sans",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3,p,figure,blockquote,ul,dl,dt,dd{margin:0;padding:0}
+ul{list-style:none}
+.wrap{width:min(100% - 2 * var(--pad),var(--shell));margin-inline:auto}
+.eyebrow{font-family:"Archivo",sans-serif;font-weight:600;font-size:16px;letter-spacing:.12em;text-transform:uppercase;line-height:1.4}
+.disp{font-family:"Archivo",sans-serif;font-weight:700;letter-spacing:-.03em;line-height:.95;text-transform:uppercase;text-wrap:balance}
+/* hero paper */
+.hero{background:var(--paper);padding-top:14px;overflow-x:clip}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.nav{display:inline-flex;align-items:center;gap:2px;background:#FFFFFF;border-radius:999px;padding:4px}
+.brand{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--ink);color:#FFFFFF;font-family:"Archivo",sans-serif;font-weight:700;font-size:16px;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+.nav a.link{display:none;align-items:center;min-height:48px;padding:0 18px;border-radius:999px;font-weight:500;font-size:16px}
+.nav a.link:hover{background:#ECEBE7}
+.topnote{display:none;font-size:16px;color:var(--soft);margin-left:auto;margin-right:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;background:var(--ink);color:#FFFFFF;font-family:"Public Sans",sans-serif;font-weight:600;font-size:17px;letter-spacing:-.005em;white-space:nowrap;transition:transform .2s ease,background .2s ease}
+.btn:hover{background:#2A2A26}
+.btn:active{transform:scale(.97)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(20px,4vw,60px);align-items:start;padding-top:clamp(22px,4vw,54px);padding-bottom:clamp(24px,3.4vw,48px)}
+.hero-copy .eyebrow{display:flex;align-items:center;gap:8px;color:var(--soft)}
+.hero-copy .eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink);flex:none}
+.title{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(40px,5.3vw,80px);line-height:.86;letter-spacing:-.055em;text-transform:uppercase;margin-top:14px}
+.about{margin-top:clamp(16px,2vw,26px);max-width:32ch;color:var(--soft);font-size:17px;line-height:1.55}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:20px}
+.see{display:inline-flex;align-items:center;min-height:48px;font-weight:600;font-size:17px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.see:hover{color:#3A3A34}
+.frame{margin-top:clamp(22px,3vw,42px);display:grid;grid-template-columns:1.25fr .75fr;gap:10px;background:var(--frame);padding:10px;max-width:560px}
+.tile{padding:16px 18px;border-radius:8px;min-width:0}
+.tile.dark{background:var(--ink);color:var(--off)}
+.rate{display:flex;align-items:baseline;gap:9px;white-space:nowrap}
+.rate b{font-family:"Archivo",sans-serif;font-weight:700;font-size:44px;line-height:.9;letter-spacing:-.02em}
+.rate span{font-size:16px;line-height:1.3}
+.tile.dark .addr{margin-top:8px;font-size:16px;line-height:1.4;color:#D6D6D2}
+.est{margin-top:12px;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:6px;background:#FFFFFF;color:var(--ink);font-weight:600;font-size:16px}
+.tile.light{background:var(--tile);color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.tile.light b{font-family:"Archivo",sans-serif;font-weight:700;font-size:17px;letter-spacing:.02em;text-transform:uppercase;line-height:1.25}
+.tile.light span{font-size:16px;line-height:1.4;color:#2B2B27}
+.shot{position:relative;justify-self:end;width:100%;max-width:520px}
+.shot img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.plate{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:10px;padding:10px 16px;background:rgba(17,17,17,.9);color:#FFFFFF;font-family:"Archivo",sans-serif;font-weight:700;font-size:16px;letter-spacing:.04em;text-transform:uppercase;line-height:1.2}
+.plate i{display:inline-block;width:14px;height:14px;background:#FFFFFF;flex:none;clip-path:polygon(0 0,100% 0,50% 100%)}
+/* black bar */
+.bar{background:var(--black);color:var(--off)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding-top:10px;padding-bottom:10px}
+.bar p{font-family:"Archivo",sans-serif;font-weight:600;font-size:16px;letter-spacing:.08em;text-transform:uppercase;line-height:1.3}
+.bar p.g{color:var(--dim)}
+.bar .mid{display:none;align-items:center;gap:10px}
+.bar .mid i{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#FFFFFF;color:#000;font-style:normal;font-size:17px;line-height:1}
+/* statement */
+.statement{background:var(--black);color:var(--off);padding:clamp(56px,7vw,112px) 0 clamp(48px,5.6vw,88px);text-align:center}
+.statement .in{max-width:920px;margin-inline:auto}
+.statement .eyebrow{color:var(--grey)}
+.statement h2{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(22px,2.6vw,36px);letter-spacing:-.02em;line-height:1.1;text-transform:uppercase;margin-top:12px;color:#FFFFFF}
+.bigq{font-family:"Public Sans",sans-serif;font-weight:500;font-size:clamp(22px,3vw,42px);line-height:1.3;letter-spacing:-.028em;margin-top:22px;text-wrap:pretty;color:var(--off)}
+.bigq::before{content:"\201C"}
+.bigq::after{content:"\201D"}
+.by{margin-top:18px;font-size:16px;color:var(--grey)}
+.by b{color:#FFFFFF;font-weight:600}
+.subline{margin-top:clamp(40px,5vw,76px);font-size:clamp(18px,1.8vw,24px);line-height:1.4;letter-spacing:-.015em;color:#FFFFFF}
+.subline span{display:block;margin-top:6px;color:var(--grey);font-size:16px;letter-spacing:0}
+/* trust panel */
+.panel-wrap{background:var(--black);padding-bottom:clamp(56px,7vw,110px)}
+.panel{border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:clamp(22px,3.2vw,46px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,3.4vw,52px);color:var(--off);background:#050505}
+.panel h2{font-family:"Public Sans",sans-serif;font-weight:500;font-size:clamp(30px,3.5vw,52px);line-height:1.03;letter-spacing:-.035em;color:#FFFFFF}
+.panel .lead{margin-top:18px;font-size:16px;line-height:1.6;color:#B9B9B9;max-width:36ch}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.card{border-radius:8px;padding:20px;min-width:0}
+.card.a{background:#D6D6D6;color:var(--ink)}
+.card.a b{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:46px;line-height:.9;letter-spacing:-.02em}
+.card.a span{display:block;margin-top:6px;font-size:16px;line-height:1.4}
+.card.b{background:#242424;color:var(--off)}
+.card.b b{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;line-height:1.15}
+.card.b span{display:block;margin-top:8px;font-size:16px;line-height:1.45;color:#B9B9B9}
+.card.c{grid-column:1 / -1;background:#161616;color:var(--off)}
+.card.c h3{font-family:"Archivo",sans-serif;font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:#FFFFFF}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;margin-top:14px}
+.svc li b{display:block;font-family:"Archivo",sans-serif;font-weight:600;font-size:18px;letter-spacing:-.005em;line-height:1.3;color:#FFFFFF}
+.svc li span{display:block;margin-top:2px;font-size:16px;line-height:1.45;color:#B9B9B9}
+/* visit */
+.visit{background:var(--black);color:var(--off);padding:clamp(56px,7vw,110px) 0 clamp(48px,6vw,92px)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(32px,6vw,96px);align-items:start}
+.visit .eyebrow{color:var(--grey)}
+.visit h2{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(30px,4vw,58px);line-height:.98;letter-spacing:-.035em;text-transform:uppercase;color:#FFFFFF;margin-top:10px}
+.addr{margin-top:18px;font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(20px,2vw,26px);letter-spacing:-.01em;line-height:1.25;text-transform:uppercase;color:#FFFFFF}
+.addr span{display:block;margin-top:8px;font-family:"Public Sans",sans-serif;font-weight:400;font-size:16px;letter-spacing:0;line-height:1.5;text-transform:none;color:#B9B9B9}
+.htable{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:8px 28px;font-size:17px;max-width:30em}
+.htable dt{color:#B9B9B9}
+.htable dd{font-weight:600;color:#FFFFFF}
+.hnote{margin-top:12px;font-size:16px;color:#B9B9B9;max-width:30em}
+.bigphone{display:inline-flex;align-items:center;min-height:64px;margin-top:8px;font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(34px,4.2vw,58px);letter-spacing:-.03em;line-height:1;color:#FFFFFF;white-space:nowrap}
+.bigphone:hover{color:#D6D6D6}
+.visit .side p{color:#B9B9B9;font-size:16px;max-width:27em;margin-top:6px}
+.visit .side .btn{margin-top:20px;background:#FFFFFF;color:var(--ink)}
+.visit .side .btn:hover{background:#D6D6D6}
+footer{background:var(--black);color:#8A8A8A;font-size:16px;padding:0 0 34px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:1px solid rgba(255,255,255,.16);padding-top:22px}
+footer b{color:#FFFFFF;font-weight:600}
+@media (min-width:700px){.topnote{display:inline}}
+@media (min-width:1000px){.nav a.link{display:inline-flex}.bar .mid{display:inline-flex}}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:22px}
+  .shot{justify-self:start;max-width:560px}
+  .panel{grid-template-columns:1fr}
+  .visit .wrap{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+  body{font-size:16px}
+  .title{font-size:clamp(38px,11.2vw,50px)}
+  .about{max-width:34ch}
+  .frame{grid-template-columns:1fr;max-width:420px}
+  .card.a b{font-size:40px}
+  .rate b{font-size:40px}
+  .acts .btn{flex:1 1 100%}
+  .nav{background:none;padding:0}
+  .nav .brand{background:none;color:var(--ink);padding:0 2px;letter-spacing:0}
+  .topcall{background:none;color:var(--ink);padding:0 2px;font-size:16px;min-height:48px}
+  .topcall:hover{background:none;color:var(--ink)}
+  .topcall .lbl{display:none}
+  .svc{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .bar p.g{display:none}
+}
+</style>
+</head>
+<body>
+<section class="hero" id="top">
+  <div class="wrap top">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top">Mr. PRO+ Contractor</a>
+      <a class="link" href="#work">Work</a>
+      <a class="link" href="#reviews">Reviews</a>
+      <a class="link" href="#visit">Visit</a>
+    </nav>
+    <span class="topnote">Kitchener, Ontario</span>
+    <a class="btn tel topcall" href="tel:+12267898147"><span class="lbl">Call </span>(226) 789-8147</a>
+  </div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Kitchen and bathroom renovation</p>
+      <h1 class="title">Kitchens,<br>bathrooms,<br>renovations.</h1>
+      <p class="about">Mr. PRO+ Contractor is a construction company at 206 Green Valley Dr in Kitchener, Ontario.</p>
+      <div class="acts">
+        <a class="btn" href="tel:+12267898147">Call (226) 789-8147</a>
+        <a class="see" href="#work">See the work</a>
+      </div>
+      <div class="frame">
+        <div class="tile dark">
+          <p class="rate"><b>4.8</b><span>from 21 Google reviews</span></p>
+          <p class="addr">206 Green Valley Dr, Kitchener</p>
+          <p class="est">Free estimates</p>
+        </div>
+        <div class="tile light">
+          <b>Serving</b>
+          <span>Kitchener, Waterloo, Cambridge and the GTA.</span>
+        </div>
+      </div>
+    </div>
+    <figure class="shot">
+      <img src="assets/img/l1-kitchen.jpg" width="720" height="960" alt="A finished white kitchen with an island, white cabinets and a stainless stove, in black and white." fetchpriority="high">
+      <figcaption class="plate"><i></i>Mr. PRO+ Contractor</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="bar">
+  <div class="wrap">
+    <p>Kitchen and bathroom renovation</p>
+    <p class="mid g">Scroll <i>&darr;</i></p>
+    <p class="g">Kitchener, Ontario</p>
+  </div>
+</div>
+
+<section class="statement" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap in">
+    <p class="eyebrow">From the reviews</p>
+    <h2 id="rev-h">A new kitchen and laundry, in two weeks.</h2>
+    <blockquote class="bigq">I hired him to build a completely new kitchen and laundry area, and we're very happy with the work. The whole project was completed in just two weeks: one week for the infrastructure work (electrical, plumbing and drainage) and one week for installation.</blockquote>
+    <p class="by"><b>Hojjat Noori</b>, Google review</p>
+    <p class="subline">Kitchen remodeling, bathroom remodeling and full renovations.<span>Serving Kitchener, Waterloo, Cambridge and the GTA.</span></p>
+  </div>
+</section>
+
+<section class="panel-wrap" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="panel">
+      <div>
+        <h2 id="work-h">The work we take on.</h2>
+        <p class="lead">The work is kitchens and bathrooms: kitchen remodeling, bathroom remodeling and full renovations, with the plumbing, drainage and electrical work done as part of the job.</p>
+      </div>
+      <div class="cards">
+        <div class="card a">
+          <b>4.8</b>
+          <span>from 21 Google reviews</span>
+        </div>
+        <div class="card b">
+          <b>Free estimates</b>
+          <span>Kitchener, Waterloo, Cambridge and the GTA.</span>
+        </div>
+        <div class="card c">
+          <h3>What we do</h3>
+          <ul class="svc">
+            <li><b>Kitchen remodeling</b><span>New kitchens, from cabinet design and installation to the electrical, plumbing and drainage behind them.</span></li>
+            <li><b>Bathroom remodeling</b><span>New bathrooms, from demolition and waterproofing to the finished tile and fixtures.</span></li>
+            <li><b>Full renovation</b><span>A whole property renovated as one job, from the first day to the last.</span></li>
+            <li><b>Plumbing and drainage</b><span>Plumbing and new drain lines for kitchen and laundry sinks, tied into the existing system.</span></li>
+            <li><b>Electrical</b><span>New wiring and connections for the fridge, microwave, dishwasher and laundry.</span></li>
+            <li><b>Repairs and leaks</b><span>A leak found, diagnosed and fixed, with a clear price before the work starts.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hours and address</p>
+      <h2 id="visit-h">Call, and book the work.</h2>
+      <p class="addr">206 Green Valley Dr, Kitchener<span>Kitchener, Ontario N2P 1G9. Construction company.</span></p>
+      <dl class="htable">
+        <dt>Monday to Friday</dt><dd>7 a.m. to 9 p.m.</dd>
+        <dt>Saturday and Sunday</dt><dd>8:30 a.m. to 7:30 p.m.</dd>
+      </dl>
+      <p class="hnote">Hours might differ on New Year's Eve and New Year's Day.</p>
+    </div>
+    <div class="side">
+      <p class="eyebrow">Call us</p>
+      <a class="bigphone" href="tel:+12267898147">(226) 789-8147</a>
+      <p>4.8 from 21 Google reviews. Mr. PRO+ Contractor, 206 Green Valley Dr, Kitchener.</p>
+      <p>Free estimates. Serving Kitchener, Waterloo, Cambridge and the GTA.</p>
+      <a class="btn" href="tel:+12267898147">Call (226) 789-8147</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap"><span><b>Mr. PRO+ Contractor</b> &middot; 206 Green Valley Dr, Kitchener, Ontario</span><span>4.8 from 21 Google reviews</span></div>
+</footer>
+</body>
+</html>
