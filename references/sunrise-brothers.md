@@ -11,7 +11,7 @@ Business slug: `sunrise-brothers` (shipped export: `exports/sunrise-brothers/`).
 
 ## Set 16: five looks from zero (`looks/sunrise-brothers/`)
 
-Rebuilt from zero in `looks/sunrise-brothers/`, 30 Dec 2026. The export in `exports/sunrise-brothers/` is left alone; its facts were read, its look (paper #F1EFE7, Bricolage Grotesque and Public Sans, sunrise mark) was not carried over. Style sheet locked before code: `looks/sunrise-brothers/styles.md`.
+Rebuilt from zero in `looks/sunrise-brothers/`, 30 Dec 2026; fix pass after Colin's live review the same day (Look 1 closing heading, Look 3 type led, Look 5 new structure; Looks 2 and 4 untouched). The export in `exports/sunrise-brothers/` is left alone; its facts were read, its look (paper #F1EFE7, Bricolage Grotesque and Public Sans, sunrise mark) was not carried over. Style sheet locked before code: `looks/sunrise-brothers/styles.md`.
 
 ## Look 1: Slate Poster
 
@@ -29,7 +29,7 @@ Rebuilt from zero in `looks/sunrise-brothers/`, 30 Dec 2026. The export in `expo
 
 - Reference URL: https://onepagelove.com/kitchen-sink-studios. Screenshot: `docs/references/sb-kitchen-sink-studios-onepagelove.jpg`.
 - What made it good: a strong colour surround and one centred paper panel with a heavy border, so the message reads like a ticket handed over the counter.
-- How it is used: brick #A82C1E ground, Epilogue 800 and IBM Plex Sans. Centred cream ticket panel with a 4px ink border (headline "Tell us what you want to change.", lead, brick Call button, hours, email); the mid-renovation bathroom photo as a band at wrap width; services in two columns on red; three steps; three reviews; ink call band; brick footer.
+- How it is used: brick #A82C1E ground, Epilogue 800 and IBM Plex Sans. Centred cream ticket panel with a 4px ink border (headline "Tell us what you want to change.", lead, brick Call button, hours, email); services in two columns on red; three steps; three reviews; ink call band; brick footer. Type led, no photo. (First pass put the mid-renovation bathroom photo as a band under the ticket; dropped on Colin's live review, 30 Dec 2026: half-taped drywall, a bare bulb and an orange bucket sell nothing.)
 
 ## Look 4: Grey Split
 
@@ -40,5 +40,5 @@ Rebuilt from zero in `looks/sunrise-brothers/`, 30 Dec 2026. The export in `expo
 ## Look 5: Charcoal Job
 
 - Reference URL: https://onepagelove.com/rosebud-american-kitchen-bar. Screenshot: `docs/references/sb-rosebud-american-kitchen-bar-onepagelove.jpg`.
-- What made it good: a near-black ground, warm cream text and one warm accent, with a centred caps poster over the fold.
-- How it is used: charcoal #17191C ground, Sora 800 caps and Archivo. Centred poster hero (headline "Straight from the jobs.", the export mosaic line, amber Call button, hours); below it the marble-look walk-in shower photo filling the left column beside the six services; three steps; three reviews; amber call band; charcoal footer.
+- What made it good: a near-black ground, warm cream text and one warm amber accent kept for the action.
+- How it is used: charcoal #17191C ground, Sora 800 and Archivo. Left-aligned sentence-case hero (headline "Straight from the jobs.", the export mosaic line) with the contact block right (amber Call button, hours, email); then the marble-look walk-in shower photo beside the three reviews; services in a 3 x 2 grid ruled at the foot; steps as numbered rows; contact section (address, links, hours); charcoal footer. No centred caps, no amber band. (First pass was a centred caps poster with an amber call band, which repeated Look 1; rebuilt on Colin's live review, 30 Dec 2026.)

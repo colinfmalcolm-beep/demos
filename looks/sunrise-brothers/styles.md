@@ -23,9 +23,10 @@ The export's own look (paper `#F1EFE7`, Bricolage Grotesque + Public Sans, sunri
 | --- | --- | --- | --- | --- |
 | L1 room | `work-room.webp` (1200x825) | 25% | `sb-room-1038/760/480/360.webp` | Look 1 |
 | L2 detail | `work-detail.webp` (1000x1000) | 25% | `sb-detail-760/480.webp` | Look 2 |
-| L3 process | `process-bath.webp` (1400x840) | 25% | `sb-process-1160/760/480/360.webp` | Look 3 |
 | L4 bath | `hero-bath.webp` (1000x1250) | 25% | `sb-bath-760/480.webp` | Look 4 |
 | L5 shower | `work-shower.webp` (1200x1440) | 25% | `sb-shower-760/480.webp` | Look 5 |
+
+Not used at all: `process-bath.webp`. It went on Look 3 in the first pass and was dropped on Colin's live review (30 Dec 2026): the frame is a bathroom mid-renovation with half-taped drywall, a bare bulb and an orange bucket on the floor. Look 3 is type led.
 
 ## References (five, all new to the repo; previews in `docs/references/sb-*`)
 
@@ -33,9 +34,9 @@ The export's own look (paper `#F1EFE7`, Bricolage Grotesque + Public Sans, sunri
 | --- | --- | --- | --- |
 | L1 | Stoneleigh Wines | stoneleigh-wines | Deep slate ground, centred uppercase caps in a tall face, one small tracked line above, quiet small caps below |
 | L2 | Tileables | tileables | Pale cool ground, rows that read as tiles: thick rules between rows, a square tile image |
-| L3 | Kitchen Sink Studios | kitchen-sink-studios | Strong colour surround, one centred paper panel with a heavy border, ruled rows inside |
+| L3 | Kitchen Sink Studios | kitchen-sink-studios | Strong colour surround, one centred paper panel with a heavy border, ruled rows inside (type led, no photo) |
 | L4 | Sawdust Art Festival | sawdust-art-festival | Muted grey ground, a tall vertical photo panel beside the copy, small tracked labels |
-| L5 | Rosebud American Kitchen Bar | rosebud-american-kitchen-bar | Near-black ground, warm cream text, centred big caps poster over the fold, one warm accent |
+| L5 | Rosebud American Kitchen Bar | rosebud-american-kitchen-bar | Near-black ground, warm cream text, one warm amber accent kept for the action only |
 
 ## The five looks
 
@@ -43,9 +44,9 @@ The export's own look (paper `#F1EFE7`, Bricolage Grotesque + Public Sans, sunri
 | --- | --- | --- | --- | --- | --- |
 | L1 Slate Poster | `#14284B` navy | `#F2EFE8` / `#F2B441` amber | League Gothic 400 caps | Archivo | Centred caps hero; photo band at wrap width; 2-col services; 3-col steps; 3 reviews |
 | L2 Tile Rows | `#D9E5EC` pale sky | `#16222B` ink / `#1F4FA8` cobalt | Gabarito 700 caps | Onest | Split hero (copy left, square tile photo right); services as 6 ruled rows; 3-col steps; 3 reviews |
-| L3 Red Ticket | `#A82C1E` brick | `#FFF1E6` cream / `#1A1210` ink | Epilogue 800 | IBM Plex Sans | Centred cream ticket panel on red; photo band; 2-col services on red; 3-col steps; reviews cols; ink call band |
+| L3 Red Ticket | `#A82C1E` brick | `#FFF1E6` cream / `#1A1210` ink | Epilogue 800 | IBM Plex Sans | Centred cream ticket panel on red; 2-col services on red; 3-col steps; reviews cols; ink call band. Type led, no photo |
 | L4 Grey Split | `#D8D6D0` concrete | `#1B1B1A` ink / `#0F5C5C` teal | Wix Madefor Display 800 | Outfit | Split hero (portrait photo left, copy right); 3-col steps; 6 ruled service rows; 3 reviews; contact + hours |
-| L5 Charcoal Job | `#17191C` charcoal | `#F3EFE7` / `#F2B441` amber | Sora 800 caps | Archivo | Centred caps poster hero; split section (shower photo left, services right); 3-col steps; 3 reviews; amber call band |
+| L5 Charcoal Job | `#17191C` charcoal | `#F3EFE7` / `#F2B441` amber | Sora 800 | Archivo | Left-aligned statement hero with a contact block right; shower photo beside the three reviews; services in a 3 x 2 grid; steps as numbered rows; contact section with hours. No centred caps, no amber band |
 
 Display faces used in earlier sets (not reused here): Hanken Grotesk, Prata, Manrope, Anton, Source Sans 3, Figtree, Libre Caslon Text, Tenor Sans, Newsreader, Jost, Bricolage Grotesque, Caveat, Archivo Black, Unbounded, Big Shoulders Display, Plus Jakarta Sans, Space Grotesk, Syne, Poiret One, Rubik Mono One, Oswald, Josefin Sans, Anybody, Bebas Neue, Passion One, Familjen Grotesk, Space Mono, Titan One.
 
@@ -58,6 +59,13 @@ Display faces used in earlier sets (not reused here): Hanken Grotesk, Prata, Man
 - L5: "Straight from the jobs."
 
 Kick line on every look: "Guelph, Ontario" or "Renovation and tile work". The header holds the name (first text) and the rating; the hero holds the headline, one Call button and the hours. No fact is shown twice on the same screen.
+
+## Fix pass (30 Dec 2026, after Colin's live review; Looks 2 and 4 accepted, untouched)
+
+- Look 1: the closing band headline is now "Call, or send an email." (was "Tell us what you want to change.", which already stands as step 01 on the same page).
+- Look 3: the mid-renovation photo band is removed; the look is type led, no photo.
+- Look 5: rebuilt on a new structure so it does not read as Look 1. Left-aligned sentence-case Sora 800 hero with the contact block (Call, hours, email) in the right column; then the walk-in shower photo beside the three reviews; services in a 3 x 2 grid ruled at the foot; steps as numbered rows; contact section (address, links, hours) closing the page. No centred caps and no amber band. The "Tell us what you want to change." line stands once, as step 01.
+
 
 ## Hard rules (all five)
 
