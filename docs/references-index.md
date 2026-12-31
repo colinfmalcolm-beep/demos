@@ -364,3 +364,12 @@ Wolfs Flooring and Renovations, `looks/wolfs-flooring/new/index.html` (built 31 
 - [Marvell Tile & Stone](https://www.marvellco.com.au/): gridded trade reference, photos overlapping display type. Taken: square edges, photo over a solid architectural block, one tall tile setting the gallery height with a square at its foot. Not taken: white-on-light contrast, one-screen site, scroll animation.
 
 Sources recorded in `leads/wolfs-flooring-facts.md` section 3. The five-look set in `looks/wolfs-flooring/` keeps its own references in `references/wolfs-flooring.md`.
+
+Happy ST Nails, `looks/happy-st-nails/new/index.html` (built 31 Dec 2026). Four live references opened at 1440 and 390 on 31 Dec 2026; screenshots kept in `docs/references/` as `hs-afterco-1440-2026-12-31.jpg`, `hs-afterco-390-2026-12-31.jpg`, `hs-hagenhall-1440-2026-12-31.jpg`, `hs-hagenhall-390-2026-12-31.jpg`, `hs-nailhouse-1440-2026-12-31.jpg`, `hs-nailhouse-390-2026-12-31.jpg`, `hs-24denails-1440-2026-12-31.jpg`, `hs-24denails-390-2026-12-31.jpg` (local reference copies, the same practice as the Wolfs Flooring and OZ FLOORS new pages).
+
+- [After Co.](https://www.aftercollaborative.com/): cream editorial with an oversized serif wordmark, a framed photo plate and quiet caption type. Taken: warm light field, large serif type on a calm ground, thin frame around the lead photo, plain captions. Not taken: side index menu, slider controls, tiny caption type.
+- [Studio Hagen Hall](https://studiohagenhall.com/): one full-viewport interior image with the wordmark set huge across it. Taken: one decisive photo per moment, square geometry, calm typography. Not taken: full-bleed hero, condensed sans wordmark.
+- [Nail House](https://www.nailhouseguelph.com/): local Guelph nail competitor with prices, durations and online booking. Taken: services and hours as plain readable text. Not taken: template builder blocks, price tables, heavy filler copy, and their sideways scroll at 390 (980px wide).
+- [24 De Nails](http://24denails.com/): local Guelph nail-art competitor with a large gallery. Taken: let nail-art photos carry the work section with a plain source line. Not taken: stock-model hero, the "Quality beats quantity" headline, floating CALL US and BOOK NOW buttons.
+
+Sources recorded in `leads/happy-st-nails-facts.md` section 3. The five-look sets in the repo keep their own references; this page is the single direction at `looks/happy-st-nails/new/`.
