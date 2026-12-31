@@ -218,3 +218,33 @@ Live check:
 - First screen at 390 unchanged: photo ends at 833 inside the 844 fold. All four sections, headings and CTA visible in the first screen at all four viewports.
 - Page weight: 284,840 B raw (278.2 KiB), 272,881 B over the network (266.5 KiB).
 - Page commit: 0ad95a9b6e5660dc3955b1378cc7148f468cd0ae.
+
+## 9. Round 4 fix (2026-12-31)
+
+One fault from Colin's review, fixed and checked live. Nothing else changed: headline size and two-colour split, arch photo and crop, button, and the 768 and 390 hero layouts stay as in round 3.
+
+- Hero: at 820px and wider the copy block (lead, proof, buttons) is top-aligned with the photo instead of vertically centred in the photo's height, so the lead starts directly under the headline with one gap (the h1 bottom margin: 32px at 1440, 26.6px at 1024). The hero band height stays as tall as its content (the photo sets it: 815 at 1440, 652 at 1024). At 768 and 390 (below 820px) the rule does not apply, so every hero element keeps its round 3 position and the hero height stays 548 and 857.
+
+Hero elements after round 4 (live, top to bottom in px):
+
+| Viewport | Hero height | Kicker | h1 | Lead | Proof | Button row | Arch photo |
+|---|---|---|---|---|---|---|---|
+| 1440x900 | 815 | 106 to 127 | 135 to 247 | 279 to 342 | 356 to 407 | 427 to 481 | 279 to 759 |
+| 1024x768 | 652 | 101 to 122 | 130 to 209 | 236 to 290 | 304 to 355 | 375 to 429 | 236 to 607 |
+| 768x1024 | 548 | 93 to 113 | 121 to 181 | 261 to 315 | 329 to 380 | 400 to 454 | 201 to 514 |
+| 390x844 | 857 | 72 to 93 | 97 to 206 | 218 to 267 | 275 to 325 | 337 to 391 | 405 to 833 |
+
+- Header: top bar 0 to 68 at 1440, 1024 and 768; 0 to 56 at 390. Brand link 12 to 56 (6 to 50 at 390). Nav hidden at 390.
+- Button row: the marigold button is 257x54 at 1440, 1024 and 768, and 343x54 at 390. The "See services" link sits inside the button row at 432 to 476 (1440), 380 to 424 (1024) and 405 to 449 (768); it is hidden at 390.
+- Arch photo: 384x480 at 1440, 297x371 at 1024, 250x313 at 768, 343x429 at 390. Crop, radius, grade and position are unchanged.
+- h1: 114.48px at 1440, 81.41px at 1024, 61.06px at 768, 54.6px at 390; same ivory and marigold split.
+- Gap from h1 to lead: 32px at 1440, 27px at 1024; 80px at 768 and 12px at 390 (unchanged from round 3).
+
+Live check:
+- Passed at 1440x900, 1024x768, 768x1024 and 390x844, first screen and full page. Live HTML sha256 1cc2ef633a7726f24b04d50f944b4668f5ad476fa299a83102203adf6ce8799f equals the repo file.
+- 0 console errors, 0 failed requests, 0 scripts, 7 requests on one host (document, 2 fonts, 4 images).
+- No visible text under 16px. All tap areas at least 44px. No en or em dashes; hyphens only in the phone number. No prices, no caption, no filler lines, no emoji, no sideways scroll. Rating 4.9 once, 72 once, Nicole Chen once, "Call or text to book." twice, "Reviews praise the threading." once outside the menu.
+- First screen at 1440 and 1024: button and arch photo end inside the fold (photo ends at 759 of 900 and 607 of 768; hero ends at 815 and 652). At 390, photo ends at 833 inside the 844 fold.
+- Other sections unchanged: services 802/662/630/752, work 793/653/505/898, review 420/336/295/442, visit 589/503/635/607, footer 217/208/298/382. Services columns end 1469/1392, 1193/1128, 1075/1010; at 390 the menu ends 1512 and the note sits 1527 to 1552. Visit columns end together at 3314 (1440) and 2724 (1024); stacked layout unchanged at 768 and 390.
+- Page weight: 284,895 B raw (278.2 KiB), 272,898 B over the network (266.5 KiB).
+- Page commit: c656159030078e460c717224201af53ab2e62472.
