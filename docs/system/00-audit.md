@@ -1,6 +1,8 @@
-# Audit of the current system and the 7 live pages
+# Audit of the current system and the 7 live pages (historical)
 
-Date: 31 December 2026. Read-only. No demo page was edited.
+> **Historical record, 30 December 2026. Do not follow this file as rules.** The 85-point rubric, the 9 categories (including category 9 Technical), the 9/12 whole-page score and the D1 to D10 default-dump rules described here were replaced on 31 December 2026. Current rules: `08-critic-rubric.md` (95-point rubric), `06-layout-composition.md` (B1 to B12 default patterns), `12-quality-standard.md`, `13-presentation-library.md`. Full replacement table: `14-retro-audit-2026-12-31.md` section 5. Kept only as the record of what was found on 30 Dec.
+
+Date: 30 December 2026. Read-only. No demo page was edited.
 
 ## 1. What was checked
 
