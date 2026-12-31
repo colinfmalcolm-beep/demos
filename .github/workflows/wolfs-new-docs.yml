@@ -1,0 +1,44 @@
+name: wolfs-new-docs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wolfs-new-docs.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Add the Wolfs row to the ledger and the references index note
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          row = '| 2026-12-31 | Wolfs Flooring and Renovations (looks/wolfs-flooring/new/) | Flooring contractor, tile and bathroom renovations, Waterloo | F asymmetric / architectural, A editorial supporting | Asymmetric split: headline, lead, proof and Call button left on paper; tall cropped hex-mosaic shower-floor photo right, bleeding to the right edge over a stepped ink block; stacked at 899px and below | Bricolage Grotesque 800 (variable 200 to 800) | Hanken Grotesk 400 to 700 (variable 100 to 900) | none (labels in Hanken Grotesk 700 caps) | #F2ECDF paper (hero and services); #E6DCC8 sand (floors and reviews); #1E2427 slate (tile and visit); #14191B footer | #1D1A16 on light; #F5F0E6 on dark | #3D7885 | Cool grey floor tiles in c05 and shadowed tile in c00; tuned so the button label holds 4.75:1 and the button edge clears 3:1 on paper, sand and slate | Built 2026-12-31 with the new system. Six own Google photos (hero c02 26/30, c04 25/30, c05 24/30, c00 25/30, c09 26/30, c07 24/30), each used once, 25% crops, one grade strength 0.8; largest file 232 KB, no photo upscaled at DPR 1. Rating 5.0 from 33 Google reviews once; no email; the website listed on Google is broken and not linked; no prices, warranty, licence, insurance, free estimate, years, crew size or walk-ins. Sections: asymmetric hero on paper; travertine band and basement band on sand; staggered tile triptych on slate; ruled three-row services ledger on paper; one large and two short Google reviews on sand; contact split with address and hours on slate; footer. Local QA 2026-12-31 at 1440, 1024, 768 and 390: 0 console errors, 0 failed requests, no sideways scroll, 0 text under 16px, 0 taps under 44px, no upscaled images; loaded about 572 KB at 1440 and 363 KB at 390 at DPR 1. Facts ledger: leads/wolfs-flooring-facts.md. |'
+          sec = '## Single-direction page references (31 Dec 2026)\n\nWolfs Flooring and Renovations, `looks/wolfs-flooring/new/index.html` (built 31 Dec 2026). Three live references opened at 1440 and 390 on 31 Dec 2026; screenshots kept in `docs/references/` as `wolfs-vetta-1440-2026-12-31.jpg`, `wolfs-vetta-390-2026-12-31.jpg`, `wolfs-clayworks-1440-2026-12-31.jpg`, `wolfs-clayworks-390-2026-12-31.jpg`, `wolfs-marvell-1440-2026-12-31.jpg`, `wolfs-marvell-390-2026-12-31.jpg` (local reference copies, the same way the OZ FLOORS new page keeps its reference shots).\n\n- [Vetta Design & Build](https://www.vettabuild.ca/): asymmetric split hero with a tall right-edge photo, ruled service ledger, square filled button and underline links. Taken: split hero, ledger rows, square button, photo bleeding over a stepped block. Not taken: serif luxury look, stock-house photo, their sideways scroll at 390.\n- [Clayworks](https://clay-works.com/): quiet warm ground, full-bleed material bands, plain labels. Taken: full-width floor band opening a chapter, uncrowded gallery tiles, plain text labels. Not taken: cookie modal, product labels, tiny caption type.\n- [Marvell Tile & Stone](https://www.marvellco.com.au/): gridded trade reference, photos overlapping display type. Taken: square edges, photo over a solid architectural block, one tall tile setting the gallery height with a square at its foot. Not taken: white-on-light contrast, one-screen site, scroll animation.\n\nSources recorded in `leads/wolfs-flooring-facts.md` section 3. The five-look set in `looks/wolfs-flooring/` keeps its own references in `references/wolfs-flooring.md`.\n'
+          l = Path('docs/system/ledger.md')
+          s = l.read_text(encoding='utf-8')
+          if 'Wolfs Flooring and Renovations (looks/wolfs-flooring/new/)' not in s:
+              oz = '| 2026-12-31 | OZ FLOORS (looks/oz-floors/new/) |'
+              i = s.index(oz); j = s.index('\n', i)
+              s = s[:j] + '\n' + row + s[j:]
+              l.write_text(s, encoding='utf-8')
+              print('ledger row added')
+          r = Path('docs/references-index.md')
+          t = r.read_text(encoding='utf-8')
+          if 'Single-direction page references (31 Dec 2026)' not in t:
+              r.write_text(t.rstrip('\n') + '\n\n' + sec, encoding='utf-8')
+              print('references note added')
+          PY
+          rm .github/workflows/wolfs-new-docs.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/system/ledger.md docs/references-index.md
+          git add -u .github/workflows/wolfs-new-docs.yml
+          git commit -m 'Record Wolfs Flooring row in design ledger and references index'
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
