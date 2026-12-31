@@ -12,7 +12,7 @@
   Paradise Barbershop, 105 Silvercreek Pkwy N, Unit 102, Guelph, ON N1H 8M1.
   Facts ledger: leads/paradise-barbershop-facts.md (read 2026-12-31).
   Facts on this page: F1 name, F2 category, F3 address, F4 phone, F5 rating 4.9 from 377 Google reviews,
-  F6 hours, F7 services and prices (Booksy), F8 booking link (Booksy), F10 review Kristin Markoff.
+  F6 hours, F7 services and prices (Booksy), F8 booking link (Booksy), F10 review Kristin Markoff, F11 review Vanessa Abrahams.
   Photo source: Paradise Barbershop Booksy gallery, 26 work photos, opened 2026-12-31.
   One grade for all photos: starters/photo-grade.mjs, strength 1.0, WebP quality 78.
   Asset pipeline: tools/paradise-new/build-assets.mjs, run by .github/workflows/paradise-new-assets.yml.
@@ -20,7 +20,7 @@
   Hero lead: b06, 2340x2340 source, crop 1872x2340 at left 234 top 0 (4:5), export 936x1170.
   Hero tile fade: b18, 2340x2340, crop 1872x2340 at left 234 top 0, export 480x600.
   Hero tile kid: b20, 1440x1440, crop 1152x1440 at left 144 top 0, export 480x600.
-  Work side part: b02, 879x879, crop only 703x879 at left 0 top 0 (4:5), export 700x875.
+  Work side part: b02, 879x879, crop only 688x860 at left 0 top 0 (4:5), export 688x860, shown at max 344px CSS wide.
   Work kid curly: b25, 1079x1079, crop 863x1079 at left 108 top 0, export 850x1063.
   Visit interior: b19, 710x710 source, crop 700x700 at left 5 top 0, export 700x700, shown at max 350px CSS wide.
   No srcset: one file per photo so the pixel size is the real size.
@@ -123,20 +123,20 @@ h1 span{display:block}
 /* 3. Work: two whole cuts, same width, shared bottom line, side part lead left, kid curly top right */
 .work{background:var(--paper);padding:clamp(72px,9vw,128px) 0}
 .work h2{max-width:14ch;margin-bottom:clamp(24px,3vw,40px)}
-.sheet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;align-items:end;max-width:714px;margin-inline:auto}
+.sheet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;align-items:end;max-width:702px;margin-inline:auto}
 .shot{overflow:hidden;background:#D9D3C8;aspect-ratio:4/5}
 .shot img{width:100%;height:100%;object-fit:cover}
 .shot-a{grid-column:1;grid-row:1}
 .shot-b{grid-column:2;grid-row:1}
 
-/* 4. Reviews: blue quotation band, one review told whole at reading size */
+/* 4. Reviews: blue quotation band, two reviews side by side at reading size */
 .reviews{background:var(--blue);color:var(--white);padding:clamp(72px,9vw,128px) 0 clamp(72px,9vw,120px)}
 .rev-grid{display:block}
 .reviews .label{color:#D6E4EC}
 .reviews h2{color:var(--white);max-width:13ch;margin-bottom:clamp(24px,3vw,40px)}
-.quote-main{max-width:920px}
-.quote-main blockquote{font-size:clamp(23px,2.35vw,34px);line-height:1.36;letter-spacing:-.005em;max-width:23em;color:var(--white)}
-.quote-main figcaption{margin-top:18px;font-size:16px;font-weight:600;letter-spacing:.04em;color:#D6E4EC}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.quotes blockquote{font-size:clamp(22px,2.05vw,30px);line-height:1.36;letter-spacing:-.005em;color:var(--white)}
+.quotes figcaption{margin-top:18px;font-size:16px;font-weight:600;letter-spacing:.04em;color:#D6E4EC}
 
 /* 5. Visit: shop interior, address, large phone, hours and booking on pale blue */
 .visit{background:var(--pale);color:var(--ink);padding:clamp(72px,9vw,128px) 0}
@@ -199,7 +199,7 @@ footer a:hover{text-decoration-color:var(--white)}
   .sheet{grid-template-columns:minmax(0,1fr);row-gap:12px}
   .shot-a,.shot-b{grid-column:1;grid-row:auto}
   .reviews{padding:56px 0 60px}
-  .quote-main blockquote{font-size:22px}
+  .quotes{grid-template-columns:minmax(0,1fr);row-gap:32px}
   .visit{padding:56px 0 60px}
   .visit-grid{grid-template-columns:minmax(0,1fr);gap:24px}
   .visit-photo{max-width:350px}
@@ -298,7 +298,7 @@ footer a:hover{text-decoration-color:var(--white)}
       <h2 id="work-h">Recent cuts.</h2>
       <div class="sheet">
         <figure class="shot shot-a">
-          <img src="assets/img/work-side-part-700.webp" width="700" height="875" alt="A classic side part with a clean skin fade around the ear, seen from the side." loading="lazy" decoding="async">
+          <img src="assets/img/work-side-part-688.webp" width="688" height="860" alt="A classic side part with a clean skin fade around the ear, seen from the side." loading="lazy" decoding="async">
         </figure>
         <figure class="shot shot-b">
           <img src="assets/img/work-kid-curly-850.webp" width="850" height="1063" alt="A kid with a curly top, a hard part and a skin fade, seen in profile against a white wall." loading="lazy" decoding="async">
@@ -311,10 +311,16 @@ footer a:hover{text-decoration-color:var(--white)}
     <div class="wrap rev-grid">
       <p class="label">Reviews</p>
       <h2 id="reviews-h">What clients say.</h2>
-      <figure class="quote-main">
-        <blockquote>We have tried a few different barbershops in Guelph for my 6 year old son. Went last minute to Paradise to get my son a fade for his school pictures the next day. Ermias did an amazing job, took time, was patient and treated my son like a grown man not a kid.</blockquote>
-        <figcaption>Kristin Markoff</figcaption>
-      </figure>
+      <div class="quotes">
+        <figure>
+          <blockquote>We have tried a few different barbershops in Guelph for my 6 year old son. Went last minute to Paradise to get my son a fade for his school pictures the next day. Ermias did an amazing job, took time, was patient and treated my son like a grown man not a kid.</blockquote>
+          <figcaption>Kristin Markoff</figcaption>
+        </figure>
+        <figure>
+          <blockquote>Ermias cuts my son's hair regularly and I am very pleased with his work! My son leaves looking like a superstar every time! ... Totally recommend!</blockquote>
+          <figcaption>Vanessa Abrahams</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
