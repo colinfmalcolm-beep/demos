@@ -31,7 +31,7 @@ Every line on the page comes from this table. No other fact is used.
 | F16 | Directions link | https://www.google.com/maps/dir/?api=1&destination=OZ+FLOORS%2C+2575+Dundas+St+W+%2321%2C+Mississauga%2C+ON+L5K+2M6 | Old export exports/oz-floors/index.html; brief asks for the directions link | verified |
 
 Conflicts and wording notes:
-- The old export meta description says "sold and laid by Ozi and his crew". The brief does not name a crew. The page does not say "crew". It uses only "flooring store and installer", "Ozi owns OZ FLOORS" and "Ozi works the showroom floor".
+- The old export meta description says "sold and laid by Ozi and his crew". The brief does not name a crew. The page does not say "crew". It uses only "flooring store and installer" and "Ozi owns OZ FLOORS".
 - The brief writes "Mississauga Home and Design Centre"; the old export uses an ampersand. The page uses the brief wording.
 - The old export uses a star row, Schibsted Grotesk and Public Sans on cream and green. None of that is carried into the new page.
 - Reviews are copied word for word, including curly quotes. No review summaries, review dates or star counts are added.
@@ -44,8 +44,8 @@ Only two photos exist in the repo for OZ FLOORS. No stock, AI, generated or borr
 
 | Photo | Original | Crop (focus) | Area removed | Files used (real pixels) | Grade | Used once in | Largest shown CSS box |
 |---|---|---|---|---|---|---|---|
-| oz-stair (curved oak stair bullnose with oak floor), referenced as ../assets/img/ | exports/oz-floors/assets/img/stair.jpg, 1800x2152 | 1506x1800 at focus 100,100 (right and bottom edge) | 30.0 percent | oz-stair-480.webp 480x574; oz-stair-760.webp 760x908; oz-stair-1160.webp 1160x1386 | strength 1, q80 (existing processed files) | Work section, tall portrait photo, 7 of 12 columns | 691px wide at 1440 and wider; 527px at 1024; 707px at 768; 354px at 390. Each selected file is at or above the shown CSS width at DPR 1 and 2; no upscaling. |
-| oz-racks (rack wall of sample boards), referenced as ../assets/img/ | exports/oz-floors/assets/img/racks-close.jpg, 1400x1625 | 1212x1407 at focus 55,40 | 25.0 percent | oz-racks-480.webp 480x557; oz-racks-760.webp 760x882; oz-racks-1160.webp 1160x1347 | strength 1, q80 (existing processed files) | Showroom section, 5 of 11 grid columns | 542px wide at 1440; 407px at 1024; 707px at 768; 354px at 390. Each selected file is at or above the shown CSS width; no upscaling. |
+| oz-stair (curved oak stair bullnose with oak floor), referenced as ../assets/img/ | exports/oz-floors/assets/img/stair.jpg, 1800x2152 | 1506x1800 at focus 100,100 (right and bottom edge) | 30.0 percent | oz-stair-480.webp 480x574; oz-stair-760.webp 760x908; oz-stair-1160.webp 1160x1386 | strength 1, q80 (existing processed files) | Work section, tall portrait photo, 7 of 12 columns | 686px wide at 1440; 514px at 1024; 560px at 768 (capped); 339px at 390. Each selected file is at or above the shown CSS width at DPR 1 and 2; no upscaling. |
+| oz-racks (rack wall of sample boards), referenced as ../assets/img/ | exports/oz-floors/assets/img/racks-close.jpg, 1400x1625 | 1212x1407 at focus 55,40 | 25.0 percent | oz-racks-480.webp 480x557; oz-racks-760.webp 760x882; oz-racks-1160.webp 1160x1347 | strength 1, q80 (existing processed files) | Showroom section, 5 of 11 grid columns | 542px wide at 1440; 400px at 1024; 691px at 768; 339px at 390. Each selected file is at or above the shown CSS width; no upscaling. |
 
 Photo scoring (0 to 3 each, 30 total; order: resolution, sharpness, light, composition, subject position, negative space, desktop crop, mobile crop, appeal, relevance):
 - oz-stair: 3, 2, 2, 2, 3, 1, 2, 2, 3, 3 = 23/30. It carries the work: curved oak bullnose, oak floor and a real home in warm light, and it matches Tom Kavassalis's review and F11. The 30 percent crop removes most of the dark table and flowers at the top left but leaves a small table edge and a dark item behind the balusters at the far left; small at display size, accepted with the existing processed crop. No further CSS crop is added.
@@ -76,7 +76,7 @@ Headline lock:
 - H1: OZ FLOORS
 - Kicker: Flooring store and installer, Mississauga, Ontario
 - Lead: Hardwood, laminate and luxury vinyl plank.
-- Section headlines: "Curved oak stairs and oak floor."; "Three floor types."; "Ozi works the showroom floor."; "What customers say."; "Call Ozi, or come to the showroom."
+- Section headlines: "Curved oak stairs and oak floor."; "Three floor types."; "Sample boards on the showroom wall."; "What customers say."; "Call Ozi, or come to the showroom."
 - No vague hero line, no poetic line, no banned words (Unlock, Seamless, Transform, Cutting-edge, Elevate).
 
 Type lock:
@@ -103,7 +103,7 @@ Page composition plan (each section a different composition; grounds: honey twic
 1. Hero, honey field. Top bar inside hero: brand left, four anchor links right on desktop (hidden on phones to keep the first screen compact). Kicker, giant h1 OZ FLOORS, then a three-column fact row on desktop: lead left; rating, big tel link and Call button in the middle; hours right. On phones one column in this exact order: kicker, name, lead, rating, tel link, Call button, hours. All of it must sit inside 390x664 without scrolling.
 2. Work, paper field, asymmetric 7/5 split with the stair photo first in the DOM (left on desktop, above on phones) and text bottom-aligned at its right: kicker "The work", h2 "Curved oak stairs and oak floor.", one sentence F11. Photo used once.
 3. Floor types, espresso field. Kicker and h2 "Three floor types.", then three full-width board rows. Each row has one 8px seam (honey, washed, paper), the floor type name in huge Darker Grotesque on the left, plain description on the right. Names and descriptions exactly from F8 to F10. No numbers, no cards. At 720px and up the name and description sit side by side; below, stacked.
-4. Showroom, paper field, reversed asymmetric 5/1/5 split: text left (kicker "The showroom", h2 "Ozi works the showroom floor.", copy from F7 and the rack wall), racks photo right and smaller than the stair. Photo used once. Stacks text then photo on phones.
+4. Showroom, paper field, reversed asymmetric 5/1/5 split: text left (kicker "The showroom", h2 "Sample boards on the showroom wall.", copy from F7 and the rack wall), racks photo right and smaller than the stair. Photo used once. Stacks text then photo on phones.
 5. Reviews, washed grey field. Two-column quote composition: Tom Kavassalis's review in large Darker Grotesque as the lead quote on the left; Melissa Ricci and James Goldstein in Radio Canada in a narrow right column, each with an 8px espresso bar above. Names plus "Google review"; no stars, no rating repeated. Google listing link once at the foot of the section, label "Read all reviews on Google".
 6. Visit, honey field. Kicker, h2 "Call Ozi, or come to the showroom.", then split: address, unit line, large tel link and Call plus Get directions buttons left; hours list (thick top and bottom bars, three day rows, holiday note) right. Phone and directions may repeat as primary actions. Google listing is not repeated here.
 7. Footer, espresso field. Identity, town (Mississauga, Ontario), phone tel link, one-line hours summary, Directions and Back to top. No address or category repeated.
@@ -114,7 +114,7 @@ Facts on the page and where they appear (S5 map):
 - F4 phone: hero tel link and Call button (primary action), Visit tel link and Call button, footer tel link.
 - F5 rating: hero only, once.
 - F6 hours: hero compact summary, Visit full days plus holiday note, footer one-line summary.
-- F7 Ozi: Showroom heading and copy.
+- F7 Ozi: Showroom copy ("Ozi owns OZ FLOORS"); the heading names the sample boards on the showroom wall.
 - F8 to F10: Floor types rows, each once. F11: Work section, once.
 - F12 to F14: Reviews, each once.
 - F15 Google listing: reviews link once. F16 directions: Visit button and footer link.
@@ -141,40 +141,44 @@ Live measurements on 2026-12-31 at DPR 1, after lazy images loaded. Actual file 
 | 1440 | oz-racks | oz-racks-760.webp (760) | 541.8 | 628.8 | No |
 | 1024 | oz-stair | oz-stair-760.webp (760) | 514.4 | 614.6 | No |
 | 1024 | oz-racks | oz-racks-480.webp (480) | 400.5 | 464.7 | No |
-| 768 | oz-stair | oz-stair-760.webp (760) | 691.5 | 826.2 | No |
+| 768 | oz-stair | oz-stair-760.webp (760) | 560 | 669 | No |
 | 768 | oz-racks | oz-racks-760.webp (760) | 691.5 | 802.5 | No |
 | 390 | oz-stair | oz-stair-480.webp (480) | 339 | 405.4 | No |
 | 390 | oz-racks | oz-racks-480.webp (480) | 339 | 393.4 | No |
 
-Note: the browser's naturalWidth under w descriptors is density-adjusted (for example 358 px at 390) and is not the file's pixel width. The real files are 480, 760 and 1160 px wide, and each is wider than its shown CSS box at every width. No upscaling.
+Note: the browser's naturalWidth under w descriptors is density-adjusted (for example 358 px at 390) and is not the file's pixel width. The real files are 480, 760 and 1160 px wide, and each is wider than its shown CSS box at every width. No upscaling. Round 1 caps the stair photo at 560px wide between 600 and 899px viewport, so at 768 it shows at 560x669.
 
 ### Live check at 1440, 1024, 768, 390
 
 URL: https://colinfmalcolm-beep.github.io/demos/looks/oz-floors/new/
-Commits: pipeline a14fc83c154256929a9514aa824cd08bb9cee59c; fonts and OFL files e310dc65b0da6734458d8bb2116ec0fb6c101d36 (Actions run 52979403409, success); page 63054cdc4a6b5d3f29cfb2d2a5758a8deba5f878. Pages build and deployment for the page commit completed with success.
-Live HTML matched the local file (22,418 bytes served; the only difference is one trailing newline). Checked 2026-12-31 in fresh browser contexts after deploy, with lazy images scrolled into view.
+Commits: pipeline a14fc83c154256929a9514aa824cd08bb9cee59c; fonts and OFL files e310dc65b0da6734458d8bb2116ec0fb6c101d36 (Actions run 52979403409, success); page 63054cdc4a6b5d3f29cfb2d2a5758a8deba5f878; round 1 page commit 301241e957cc5c84c3d83ec67303e28754fedb2d. Pages build and deployment completed with success.
+Live HTML matched the local file (22,418 bytes served at first check; 22,744 bytes and sha256 4f10e5ac8e3bdd01971fcc3a668cb5d794e2165936c1ad75d46855b7d143e7f8 after round 1). Checked 2026-12-31 in fresh browser contexts after deploy, with lazy images scrolled into view.
 
 | Check | 1440x900 | 1024x768 | 768x1024 | 390x664 |
 |---|---|---|---|---|
 | Console errors / page errors | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
 | Failed requests / HTTP 400+ | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
 | Sideways scroll (scrollWidth vs clientWidth) | 1425 vs 1425, none | 1009 vs 1009, none | 753 vs 753, none | 375 vs 375, none |
-| Page height | 4765 | 3780 | 4837 | 4639 |
+| Page height | 4771 | 3786 | 4686 | 4627 |
 | Images loaded / upscaled | 2 / 0 | 2 / 0 | 2 / 0 | 2 / 0 |
 | Text under 16px | 0 | 0 | 0 | 0 |
 | Tap targets under 44px | 0 | 0 | 0 | 0 |
 | Fonts | both loaded | both loaded | both loaded | both loaded |
-| Loaded transfer / decoded (bytes) | 298,411 / 312,933 | 216,003 / 230,525 | 298,411 / 312,933 | 151,399 / 165,921 |
+| Loaded transfer (bytes) | 298,502 | 216,094 | 298,502 | 151,490 |
 
 Loaded transfer includes the HTML, both fonts and the two selected photos; the page is under 1 MB at every width. All assets are local and relative. No JavaScript runs. Both fonts report status loaded at every width.
 
 Links and keys: 15 anchors. Every phone link is tel:+14169191386. The Google listing link appears once (reviews). The directions link appears twice (Visit and footer). No mailto or email. Google listing and directions URLs returned HTTP 200. Nav anchors move to Floors, Showroom, Reviews and Visit; Back to top returns scrollY to 0. First Tab focus shows a 4px solid outline. Hard-rule scan of the live body text: 0 en or em dashes, 0 exclamation marks, 0 script tags, one h1, five h2, the three review names, "4.9" once, "132" once.
 
-First screen at 390x664 (top to bottom, px): brand 9 to 53; kicker 80 to 142.4; h1 152.4 to 205.4; lead 223.4 to 279.5; rating 293.5 to 317.8; tel link 321.8 to 365.8; Call button 379.8 to 435.8; hours 451.8 to 527.4. All are inside 664 without scrolling, and the tel link and Call button point to tel:+14169191386. At 1440, 1024 and 768 the last hero fact ends at 511.5, 447.6 and 457.1.
+First screen at 390x664 after round 1 (top to bottom, px): brand 9 to 53; kicker 80 to 121.6 (two lines, rule dropped); h1 131.6 to 184.6; lead 202.6 to 258.7; rating 272.7 to 297; tel link 301 to 345; Call button 359 to 415; hours 431 to 506.6. All are inside 664 without scrolling, and the tel link and Call button point to tel:+14169191386. At 1440, 1024 and 768 the last hero fact ends at 511.5, 447.6 and 457.1.
 
-Live screenshots viewed at 1440, 1024, 768 and 390, first screen and full page: `work/shots/live-{1440,1024,768,390}-{first,full}.jpg` (working files). All showed the intended layout, both photos, all sections and no clipping.
+Live screenshots viewed at 1440, 1024, 768 and 390, first screen and full page: `work/shots/live-{1440,1024,768,390}-{first,full}.jpg` and after round 1 `work/shots/fix-live-{1440,1024,768,390}-{first,full}.jpg` (working files). All showed the intended layout, both photos, all sections and no clipping.
 
-Repo weight: page 22,419 bytes, two woff2 fonts 49,264 bytes, two OFL licence files 8,798 bytes and all six srcset photo files 837,338 bytes (sum 917,419 bytes, under 1 MB). If only the files a browser loads at 390 are counted (page, fonts, 480w photos) the transfer is 151,399 bytes; at 1440 it is 298,411 bytes.
+Repo weight after round 1: page 22,744 bytes, two woff2 fonts 49,264 bytes, two OFL licence files 8,798 bytes and all six srcset photo files 837,338 bytes (sum 917,744 bytes, under 1 MB). If only the files a browser loads at 390 are counted (page, fonts, 480w photos) the transfer is 151,490 bytes; at 1440 it is 298,502 bytes.
+
+### Round 1 fixes (Colin live review, 2026-12-31)
+
+Six faults fixed on page commit 301241e957cc5c84c3d83ec67303e28754fedb2d; nothing else changed. 1. At 390 the hero kicker sets on two lines ("Flooring store and installer," / "Mississauga, Ontario") and drops its rule at 560px and below. 2. Footer hours use non-breaking spaces so no time splits; at 390 they break between the two sets: "Mon to Fri 9 a.m. to 6 p.m." / "Sat 10 a.m. to 5 p.m. Closed Sunday.", and stay on one line at 768, 1024 and 1440. 3. Footer hours top margin is 12px (was 4px); gap from the phone link to the hours line is 12px at 768. 4. Work photo is capped at 560px wide between 600 and 899px viewport; at 768 it shows at 560x669, left aligned, caption below, no upscale. 5. Work text is top-aligned with the photo top at 1440 and 1024 (text box offset 0, kicker 6px down), not bottom-aligned. 6. Showroom heading is "Sample boards on the showroom wall."; the line under it is unchanged. Live re-check at 1440, 1024, 768 and 390 after deploy: 0 console errors, 0 page errors, 0 failed requests, 0 HTTP 400+; no sideways scroll; 0 text under 16px; 0 tap targets under 44px; both fonts loaded; both photos loaded and not upscaled.
 
 ### Scroll test S1 to S8, first-screen 390x664 and fact count
 
