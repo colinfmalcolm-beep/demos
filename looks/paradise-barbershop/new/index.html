@@ -152,7 +152,7 @@ h1 span{display:block}
 .visit-photo{grid-column:1;grid-row:1;overflow:hidden;background:#C9D6DC;aspect-ratio:1/1;width:100%;max-width:350px}
 .visit-photo img{width:100%;height:100%;object-fit:cover}
 .visit-copy{grid-column:2;grid-row:1 / span 2}
-.visit h2{max-width:14ch;margin-bottom:18px}
+.visit h2{margin-bottom:18px}
 .addr{font-size:20px;line-height:1.5;font-weight:500;margin-bottom:6px}
 .bigphone{display:inline-flex;align-items:center;min-height:48px;font-family:var(--display);font-weight:800;font-size:clamp(40px,5vw,76px);line-height:1;letter-spacing:.01em;color:var(--ink);text-decoration:none;margin:4px 0 20px}
 .bigphone:hover{text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:3px;text-underline-offset:6px}
@@ -178,14 +178,17 @@ footer a:hover{text-decoration-color:var(--white)}
   .hero-photos{max-width:620px}
   .lead{max-width:40ch}
   .menu-grid{grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,40px)}
-  .menu h2{max-width:16ch}
+  .menu h2{max-width:11ch}
   .work-grid{grid-template-columns:minmax(0,1fr)}
   .work .label,.work h2,.sheet{grid-column:1;grid-row:auto}
   .work h2{margin-bottom:clamp(24px,3vw,40px)}
   .sheet{justify-content:start}
-  .reviews h2{max-width:13ch}
   .visit-grid{grid-template-columns:minmax(0,300px) minmax(0,1fr);column-gap:clamp(24px,3.6vw,40px);row-gap:24px}
   .visit-photo{max-width:300px}
+}
+@media (min-width:681px) and (max-width:1000px){
+  .sched div{column-gap:10px}
+  .sched dt,.sched dd{font-size:17px}
 }
 @media (max-width:680px){
   body{font-size:16.5px}
