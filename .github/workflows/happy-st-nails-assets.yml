@@ -1,0 +1,79 @@
+name: happy-st-nails-assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/happy-st-nails/build-assets.mjs'
+      - '.github/workflows/happy-st-nails-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install sharp
+        run: npm install --no-save --no-package-lock sharp@0.35.6 --no-audit --no-fund
+      - name: Build assets
+        run: node tools/happy-st-nails/build-assets.mjs
+      - name: Check assets are present
+        run: |
+          ls -la looks/happy-st-nails/new/assets/img
+          ls -la looks/happy-st-nails/new/assets/fonts
+          test -s looks/happy-st-nails/new/assets/img/hero-pink-orchid-1400.webp
+          test -s looks/happy-st-nails/new/assets/img/work-marble-480.webp
+          test -s looks/happy-st-nails/new/assets/img/visit-sign-520.webp
+          test -s looks/happy-st-nails/new/assets/fonts/gloock-latin.woff2
+          test -s looks/happy-st-nails/new/assets/fonts/plus-jakarta-sans-latin-wght.woff2
+          test -s looks/happy-st-nails/new/assets/fonts/OFL-Gloock.txt
+          test -s looks/happy-st-nails/new/assets/fonts/OFL-PlusJakartaSans.txt
+          test "$(ls looks/happy-st-nails/new/assets/img/*.webp | wc -l)" = "18"
+      - name: Add the Happy ST Nails row to the ledger and the references index note
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          row = '| 2026-12-31 | Happy ST Nails (looks/happy-st-nails/new/) | Nail salon, Guelph | A editorial, D experience-led supporting | Framed photo on a field: kicker, h1, lead, rating, Call button and See the work left on shell; 4:3 framed pink-orchid nail photo right with a yellow offset block; copy stacks above the photo at 899px and below | Gloock 400 | Plus Jakarta Sans 400 to 700 (variable 200 to 800) | none (labels in Plus Jakarta Sans 700 caps) | #F8EAE3 shell (hero and visit); #FCF5EB cream (services); #F1D8D0 rose (reviews); #143A2D pine (work); #0E2A21 footer | #143A2D on light; #FCF5EB on dark | #EFD53A | Yellow lettering on the green shop sign in h00, with the pine sampled from the same sign; button label #123126 holds 9.54:1 and a 2px pine border separates the button from shell | Built 2026-12-31 with the new system. Six own Google listing uploads (hero h02 26/30, work lead h09 25/30, line art h06 28/30, botanical h03 21/30, marble h04 28/30, visit sign h00 22/30), each used once, crops 20 or 25 percent, one grade strength 0.8; 18 webp files 733,004 bytes, largest 109,898 bytes; no photo upscaled at DPR 1 (hero 520w at 1440 and 390, gallery 760/480/420w at 1440, 1200/760/480/420w at larger DPR). Rating 4.9 from 188 Google reviews once; no prices, email, social links, online booking, walk-ins or years; phone is the one booking route. Sections: framed-photo hero on shell; split-head three-row ruled manicure, pedicure and nail-art menu on cream with phone price note; staggered four-photo tray on pine; large Selena Nelson quote plus Kennedy McDougall and Adie Bartlett quotes on rose; visit with framed shop-sign photo, address, Call, Directions, accessibility and hours on shell; pine-deep footer. Local QA 2026-12-31 at 1440, 1024, 768 and 390 plus a 23-width sweep from 320 to 1440: 0 console errors, 0 failed requests, no sideways scroll, 0 text under 16px, 0 taps under 44px, no image upscaled; loaded 202 KB at 1440 and 1024, 201 KB at 768 and 187 KB at 390 at DPR 1. Facts ledger: leads/happy-st-nails-facts.md. |'
+          sec = 'Happy ST Nails, `looks/happy-st-nails/new/index.html` (built 31 Dec 2026). Four live references opened at 1440 and 390 on 31 Dec 2026; screenshots kept in `docs/references/` as `hs-afterco-1440-2026-12-31.jpg`, `hs-afterco-390-2026-12-31.jpg`, `hs-hagenhall-1440-2026-12-31.jpg`, `hs-hagenhall-390-2026-12-31.jpg`, `hs-nailhouse-1440-2026-12-31.jpg`, `hs-nailhouse-390-2026-12-31.jpg`, `hs-24denails-1440-2026-12-31.jpg`, `hs-24denails-390-2026-12-31.jpg` (local reference copies, the same practice as the Wolfs Flooring and OZ FLOORS new pages).\n\n- [After Co.](https://www.aftercollaborative.com/): cream editorial with an oversized serif wordmark, a framed photo plate and quiet caption type. Taken: warm light field, large serif type on a calm ground, thin frame around the lead photo, plain captions. Not taken: side index menu, slider controls, tiny caption type.\n- [Studio Hagen Hall](https://studiohagenhall.com/): one full-viewport interior image with the wordmark set huge across it. Taken: one decisive photo per moment, square geometry, calm typography. Not taken: full-bleed hero, condensed sans wordmark.\n- [Nail House](https://www.nailhouseguelph.com/): local Guelph nail competitor with prices, durations and online booking. Taken: services and hours as plain readable text. Not taken: template builder blocks, price tables, heavy filler copy, and their sideways scroll at 390 (980px wide).\n- [24 De Nails](http://24denails.com/): local Guelph nail-art competitor with a large gallery. Taken: let nail-art photos carry the work section with a plain source line. Not taken: stock-model hero, the "Quality beats quantity" headline, floating CALL US and BOOK NOW buttons.\n\nSources recorded in `leads/happy-st-nails-facts.md` section 3. The five-look sets in the repo keep their own references; this page is the single direction at `looks/happy-st-nails/new/`.\n'
+          l = Path('docs/system/ledger.md')
+          s = l.read_text(encoding='utf-8')
+          if 'Happy ST Nails (looks/happy-st-nails/new/)' not in s:
+              anchor = '| 2026-12-31 | Wolfs Flooring and Renovations (looks/wolfs-flooring/new/) |'
+              if anchor in s:
+                  i = s.index(anchor); j = s.index('\n', i)
+                  s = s[:j] + '\n' + row + s[j:]
+              else:
+                  s = s.rstrip('\n') + '\n' + row + '\n'
+              l.write_text(s, encoding='utf-8')
+              print('ledger row added')
+          r = Path('docs/references-index.md')
+          t = r.read_text(encoding='utf-8')
+          if 'Happy ST Nails, `looks/happy-st-nails/new/index.html`' not in t:
+              src = 'Sources recorded in `leads/wolfs-flooring-facts.md` section 3.'
+              if src in t:
+                  i = t.index(src); j = t.index('\n', i)
+                  t = t[:j+1] + '\n' + sec + t[j+1:]
+              else:
+                  t = t.rstrip('\n') + '\n\n' + sec
+              r.write_text(t, encoding='utf-8')
+              print('references note added')
+          PY
+      - name: Commit assets and docs
+        run: |
+          git config user.name 'happy-st-bot'
+          git config user.email 'happy-st-bot@users.noreply.github.com'
+          git add -A -f looks/happy-st-nails/new/assets
+          git add docs/system/ledger.md docs/references-index.md
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m "Add Happy ST Nails new page assets, ledger row and references note"
+            git pull --rebase --autostash origin main
+            git push
+          fi
