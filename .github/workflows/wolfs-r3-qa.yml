@@ -1,0 +1,72 @@
+name: wolfs-r3-qa
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wolfs-r3-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Record live QA round 3 in facts and ledger
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          f = Path('leads/wolfs-flooring-facts.md')
+          raw = f.read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == 'aceba844fbe747e4bacd5f5ba57a8f4562f4dc0b835df33fb096944c9974956b', 'unexpected facts base'
+          t = raw.decode('utf-8')
+          tail_anchor = '- 390x844 and 360x844 first screens: brand, tel link, kicker (two lines), h1, lead, rating, Call button, See the work and hero photo top at 390; at 360 the Call button ends at y 453 and the hero photo starts at y 539, all inside 844.\n'
+          assert t.endswith(tail_anchor)
+          parts = [
+            '\n### Live QA round 3 2026-12-31 (fix pass)\n\n',
+            'Page commit `7772c2e587a62b937684a1028af9d27a68350a94` (removed its own workflow; served HTML SHA-256 ',
+            '`ddcad0f9cf7d279245c2e81c648a107cb5a259265a88e367cca632658b6fbf63` equals the local file). Checked at ',
+            '`https://colinfmalcolm-beep.github.io/demos/looks/wolfs-flooring/new/` in fresh browser contexts at DPR 1, ',
+            'viewports 1440x900, 1024x768, 768x1024, 390x844 and 360x844; top and full-page screenshots viewed at 360, 390 ',
+            'and 1440, plus hero at 360 and 390 and visit at 1440 and 390 (`work/r5-shots/live-r3-*`):\n',
+            '- 0 console errors, 0 failed requests, 0 page errors, 0 HTTP 400+ at all five widths; both fonts loaded; all six images decoded.\n',
+            '- No sideways scroll: scrollWidth equals clientWidth at 1425, 1009, 753, 375 and 345.\n',
+            '- 0 text nodes under 16px and 0 links or controls under 44px at all five widths.\n',
+            '- Fix 1 live: the visit copy block holds only the Contact kicker, h2 "Call to ask for a quote.", Call button and Directions link; address and hours unchanged; no paragraph under the h2; copy block 198.2 / 177.7 / 166 / 255.4 / 255.4px tall and section 447.5 / 386.8 / 551.6 / 641 / 641px tall at 1440, 1024, 768, 390 and 360.\n',
+            '- Fix 2 live: at 360 and 390 the hero kicker breaks as "FLOORING AND" / "RENOVATIONS, WATERLOO" (two lines, 41.6px tall); the two-line break holds at 350, 355, 365, 440 and 450; at 455, 460, 480, 560, 768, 1024 and 1440 it is one line (20.8px tall).\n',
+            '- Image pixels against shown width, no image upscaled at DPR 1: 1440 loads hero-800 shown 574, travertine-1900 shown 1240, basement-700 shown 570, herringbone-700 shown 629, backsplash-700 shown 581, hex-700 shown 581; 1024 loads hero-800 shown 418, travertine-1100 shown 929, basement-700 shown 428, herringbone-700 shown 470, backsplash-700 shown 434, hex-480 shown 434; 768 loads hero-800 shown 692, travertine-700 shown 692, basement-700 shown 692, herringbone-700 shown 350, backsplash-700 shown 323, hex-480 shown 323; 390 loads hero-800 shown 339, travertine-700 shown 339, basement-700 shown 339, herringbone-700 shown 339, backsplash-700 shown 339, hex-480 shown 339; 360 loads hero-800 shown 309, travertine-700 shown 309, basement-700 shown 309, herringbone-700 shown 309, backsplash-700 shown 309, hex-480 shown 309.\n',
+            '- First screen 390x844: brand, top-bar tel link, kicker (two lines), h1 "Floors, tile and bathrooms.", lead, rating "5.0 from 33 Google reviews", Call button (y 403.3 to 459.3), See the work (y 409.3 to 453.3) and the hero photo top at y 489.3, all inside 844. First screen 360x844: brand, tel link, kicker (two lines), h1, lead, rating, Call button (y 397.3 to 453.3), See the work (y 465.3 to 509.3) and the hero photo top at y 539.3, all inside 844.\n',
+            '- Loaded transfer at DPR 1: 566,519 bytes (553 KB) at 1440, 403,783 bytes (394 KB) at 1024, 357,729 bytes (349 KB) at 768, 390 and 360 (HTML, both woff2 fonts and the six selected webp files). Under 1 MB at every width.\n',
+            '- No visual fault found in any live screenshot: kicker breaks cleanly with no orphan word, visit block clean with no gap, no overlap, no clipped heading, no broken image, no missing font.\n',
+          ]
+          t = t + ''.join(parts)
+          f.write_text(t, encoding='utf-8')
+          print('facts updated', len(t))
+          l = Path('docs/system/ledger.md')
+          u = l.read_text(encoding='utf-8')
+          assert hashlib.sha256(l.read_bytes()).hexdigest() == '3a7f7e90b4dc2ece4424b66ad2f2e4376f31e21d90c2ab475ce73c74d0a38d07', 'unexpected ledger base'
+          old = 'Live QA round 3 recorded below after the live check.'
+          assert u.count(old) == 1
+          new = ('Live QA round 3 2026-12-31 on GitHub Pages (page commit 7772c2e587a62b937684a1028af9d27a68350a94): '
+                 '0 console errors, 0 failed requests, no sideways scroll at 1440, 1024, 768, 390 and 360, 0 text under 16px, '
+                 '0 taps under 44px, no upscaled images; visit block holds only the Contact kicker, h2, Call button, Directions '
+                 'link, address and hours; hero kicker breaks "FLOORING AND" / "RENOVATIONS, WATERLOO" at 360 and 390 and '
+                 'stays one line at 455 and up (tested to 1440); loaded 553 KB at 1440, 394 KB at 1024 and 349 KB at 768, 390 '
+                 'and 360 at DPR 1; 390x844 and 360x844 first screens show brand, tel link, kicker, h1, lead, rating, Call '
+                 'button, See the work and the hero photo top.')
+          u = u.replace(old, new)
+          l.write_text(u, encoding='utf-8')
+          print('ledger updated', len(u))
+          PY
+          rm .github/workflows/wolfs-r3-qa.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add leads/wolfs-flooring-facts.md docs/system/ledger.md
+          git add -u .github/workflows/wolfs-r3-qa.yml
+          git commit -m 'Record Wolfs Flooring round 3 live QA in facts and ledger'
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
