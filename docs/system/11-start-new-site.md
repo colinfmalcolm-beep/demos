@@ -50,14 +50,15 @@ If question 2 has no answer, stop and pick a different shop. Weak photos sank th
 
 **Prompt:** "Reference analysis" in `10-prompt-library.md`.
 
-## Step 5. Type, colour, layout plan (35 minutes)
+## Step 5. Content plan, page composition plan, type and colour (45 minutes)
 
-1. Pick faces and colours from the shop's evidence with `05-typography-colour.md`. Check the last ledger rows for the same pairing in this trade.
-2. Write the section-by-section layout plan with `06-layout-composition.md`: each section's job, shape, ground colour, and phone reflow. No three sections in a row with the same shape.
-3. Wireframe the first screen at 390 and 1440, and the section rhythm as a strip. Check all confirmed facts fit the plan; drop or fetch anything missing.
-4. Done when: the design brief, type/colour block and layout plan are complete, and the content gate in `07-content-business.md` is answered.
+1. Write the content plan and copy deck with `07-content-business.md`: every section's job, the facts it uses (ledger IDs), the exact copy, and the confirmed and N/A sections.
+2. Pick faces and colours from the shop's evidence with `05-typography-colour.md`. Check the last ledger rows for the same pairing in this trade.
+3. Art-direct the whole page from top to bottom with the template in `02-design-directions.md` section 5 and the rules in `06-layout-composition.md`: one row per section with its job, facts, named composition, presentation type (`07-content-business.md` section 4), relationship and transition, ground and density. No two consecutive sections share a composition or ground; no composition or ground more than twice; any pattern from the dump list in `06` section 3 gets a written justification.
+4. Wireframe the first screen at 390 and 1440. Check the rhythm strip, the narrative (beginning, middle, end) and the content gate in `07-content-business.md`. Density follows the information; the last section is the visit/contact conclusion.
+5. Done when: the content plan, page composition plan, design brief and type/colour block are complete and pass the plan review at the end of `02-design-directions.md` section 5.
 
-**Prompt:** "Design plan" in `10-prompt-library.md`.
+**Prompts:** "Content plan and copy deck" and "Page composition plan" in `10-prompt-library.md`.
 
 ## Step 6. Build (2 to 4 hours)
 
@@ -89,20 +90,29 @@ If question 2 has no answer, stop and pick a different shop. Weak photos sank th
 1. Hand the page to a fresh critic (another agent or model, no build history) with the screenshots at 3 widths, live URL, facts ledger, design plan and references. Do not give your own notes or scores.
 2. The critic uses `08-critic-rubric.md` and returns the 100-point table plus issues in the required format.
 3. If under 85 or any category under its minimum or any critical defect: fix every critical and major issue, re-shoot, run a fresh pass (up to 3 passes).
-4. Done when: total 85+, category minimums met, zero critical defects, or a written blocker report to Colin.
+4. Done when: total 85+, every category at or above its minimum (whole-page composition 9/12 or more), zero critical defects, or a written blocker report to Colin.
 
 **Prompt:** "Independent critic" in `10-prompt-library.md`.
 
-## Step 10. Deploy and check live (15 minutes)
+## Step 10. Scroll test (15 minutes)
+
+1. On the finished page (not yet deployed), take full-page screenshots at 1440 and 390 after scrolling so lazy images load.
+2. Run rows S1 to S8 in `09-technical-qa.md` section 3 at both widths: default dumps, lists, cards, distinct compositions, repeated information, identity, flow, ending.
+3. If any row fails, return to the page composition plan, redesign the failing sections, rebuild, re-run the critic if a composition changed, and repeat the test.
+4. Done when: S1 to S8 pass at both 390 and 1440 and the critic scored whole-page composition at 9/12 or more. Do not deploy before this.
+
+**Prompt:** "Final scroll test" in `10-prompt-library.md`.
+
+## Step 11. Deploy and check live (15 minutes)
 
 1. Copy the page and assets to `exports/<slug>/` (or the instructed path) with relative links. Never overwrite a live page without instruction.
 2. Commit and push to main. Wait for Pages and CI.
-3. Open the live URL with `?v=<random>` at 1440, 768 and 390. Re-check hero crop, images, phone link, booking link, gallery.
-4. Done when: CI is green for the export, live matches local, no broken links or images.
+3. Open the live URL with `?v=<random>` at 1440, 768 and 390. Re-check hero crop, images, phone link, booking link, gallery, and repeat the scroll test S1 to S8.
+4. Done when: CI is green for the export, live matches local, no broken links or images, and the scroll test passes on the live URL.
 
-**Prompt:** "Final technical audit" in `10-prompt-library.md`.
+**Prompts:** "Final technical audit" and "Final scroll test" in `10-prompt-library.md`.
 
-## Step 11. Show the owner (20 minutes)
+## Step 12. Show the owner (20 minutes)
 
 1. Open the live page on a phone.
 2. Say the one idea, then show 3 things: the work, the way to call or book, the hours and location.
@@ -142,8 +152,9 @@ exports/<slug>/                    shipped copy when approved
 - [ ] At least 3 opened references with principles adapted.
 - [ ] Type and colour recorded with evidence and contrast checks.
 - [ ] Services, hours, area, location, contact/booking, real proof, CTA and footer present where facts exist.
-- [ ] No three consecutive sections with the same layout; every section has a job.
+- [ ] Page composition plan complete: every section has its own named composition, no two consecutive sections share a composition or ground, no composition or ground more than twice, no unjustified default dump; every section has a job.
+- [ ] Scroll test S1 to S8 pass at 390 and 1440, before deploy and on the live URL.
 - [ ] Technical QA: every row passes (or recorded exception).
-- [ ] Independent critic: 85+ total, category minimums met, zero critical defects.
+- [ ] Independent critic: 85+ total, category minimums met (whole-page composition 9/12 or more), zero critical defects.
 - [ ] Live URL checked with cache buster at 1440, 768, 390; CI green.
 - [ ] Ledger, references index, owner log updated.

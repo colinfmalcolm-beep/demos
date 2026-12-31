@@ -2,7 +2,7 @@
 
 This is a pass/fail list. It is separate from the 100-point critic score. A page does not ship while any row fails, except rows marked "record exception" where the reason is written down. Critical technical defects also fail the critic gate (see `08-critic-rubric.md` section 4).
 
-Test the built page and the live URL after deploy. Use a cache buster on the live URL: `?v=<random>`.
+Test the built page before deploy (the scroll test in section 3 is a hard gate) and the live URL after deploy. Use a cache buster on the live URL: `?v=<random>`.
 
 ## 1. Tools
 
@@ -24,13 +24,33 @@ If Playwright is not installed, use the browser in the preview panel: set the vi
 | L1 | Sideways scroll | `document.documentElement.scrollWidth <= window.innerWidth` at 1440, 768, 390, 360 | No value over the viewport width. The 1425 vs 1440 scrollbar difference is fine; content overflow is not. |
 | L2 | First screen fits | Full-screen screenshot at 1440x900, 768x1024, 390x844, 390x664 | Headline, primary action and proof are visible without scrolling; nothing clipped by browser chrome. |
 | L3 | Hero subject complete | Look at first-screen screenshots at all 3 widths | Haircut, face, product or room edge complete, with margin from frame edges. Headline does not cover the subject. |
-| L4 | Section rhythm | Read the full-page screenshot top to bottom | No three consecutive sections share the same layout shape or ground; no empty band, missing image or half-height box. |
+| L4 | Full-page render | Read the full-page screenshot top to bottom | No empty band, missing image, half-height box, clipped section or section with no content. Section rhythm and composition are checked in S4. |
 | L5 | Text overflow | Search the page at 390 and 1440 for clipped headlines, horizontal scroll inside a block, numbers or long words breaking out | Nothing clipped. Phone numbers wrap or scale, never overflow. |
 | L6 | Sticky or fixed elements | Scroll to the bottom on a phone | Fixed header or call bar does not cover the footer, the CTA or form controls. |
 | L7 | Zoom | Browser zoom 200 percent at 1440 | No content lost, no overlap. |
 | L8 | No-JS reading | Disable JavaScript | All content is visible and readable; no section is gated by a script. Preloader absent or lifted. |
 
-## 3. Links and actions
+## 3. Whole-page scroll test
+
+Run on the finished page at 1440x900 and 390x844, full page, after scrolling so lazy images load, before deploy (hard gate in `01-workflow.md` Stage 18) and again on the live URL. Read the page as a first-time visitor from top to bottom. The section rules and the dump list are in `06-layout-composition.md` sections 2 to 4; the plan is in `02-design-directions.md` section 5.
+
+| ID | Check | How | Pass criterion |
+|---|---|---|---|
+| S1 | Default information dumps | Compare every section with the dump list D1 to D10 in `06-layout-composition.md` section 3 and with the plan's justifications | Every dump pattern used has a written justification and is composed for its content. Zero unjustified dumps. |
+| S2 | Too many lists | Count sections whose main content is a bullet list, numbered list or icon row | At most two list-style sections on the page, never consecutive; neither is the default services or about content unless the plan justifies it. |
+| S3 | Repetitive cards | Count groups of 3 or more identical cards (same shape, size and internal order) and any block that appears in two places | At most one justified group of identical cards; no card group in two sections; no block shape in more than two sections. |
+| S4 | Distinct compositions | Check each section against its named composition in the plan | Every section has its own named composition; no two consecutive sections share a composition or ground; no composition or ground appears more than twice. |
+| S5 | Repeated information | Match every fact on the page to the ledger and count appearances | Each fact appears once. Exceptions: the shop name and town, and the primary action (phone, booking, directions) may repeat. Rating appears once. No full contact block twice. |
+| S6 | Identity kept | Compare the first screen with the middle of the page and the footer | Same type roles, colour roles, accent logic and photo grade from top to bottom; no new face, accent or treatment appears below the first screen. |
+| S7 | Flow and transitions | Scroll the full page at 390 and at 1440; check every seam against the plan | Every section has a stated relationship to the one above and below; at least one deliberate transition device at each seam (`06-layout-composition.md` section 4). |
+| S8 | Ending | Read the last two sections | The last section is the visit/contact conclusion with one primary action and the hours integrated once; the page ends with the shop identity, not a floating generic CTA or a repeated contact block. |
+| S9 | Redesign and re-test | If any of S1 to S8 fails at 390 or at 1440 | Return to the page composition plan, redesign the failing sections, rebuild, and repeat S1 to S8 on fresh screenshots at both widths. |
+
+Answer these questions for the record at each width: does the bottom look like a generic AI-generated landing page, are there too many lists, are there repetitive cards, does every section have a distinct composition, is information unnecessarily repeated, does the site keep its visual identity throughout, is there a natural visual flow, does the final contact section feel like a deliberate conclusion.
+
+**Pass:** S1 to S8 pass at both 390 and 1440, and the independent critic scored category 9 at 9/12 or more with no category 9 automatic-fail condition. A failure returns the page to the plan or to corrections; the page does not deploy.
+
+## 4. Links and actions
 
 | ID | Check | How | Pass criterion |
 |---|---|---|---|
@@ -44,7 +64,7 @@ If Playwright is not installed, use the browser in the preview panel: set the vi
 | A8 | Forms (if any) | Submit a test message | Real destination, labels, validation, success state; no form that goes nowhere. |
 | A9 | No dead or placeholder links | Search source for `href="#"`, "example", "TODO", "lorem" | None left. |
 
-## 4. Text, readability, contrast
+## 5. Text, readability, contrast
 
 | ID | Check | How | Pass criterion |
 |---|---|---|---|
@@ -57,7 +77,7 @@ If Playwright is not installed, use the browser in the preview panel: set the vi
 | T7 | Alt text | Inspect every `img` | Descriptive alt for meaningful images; empty alt only for decorative duplicates; no "image of" or keyword stuffing. |
 | T8 | Copy rules | Search page text for em dash (U+2014), en dash (U+2013), emoji, "!", "best", "premier", "quality", "passion", "luxury", "with care" | No em or en dashes, no emoji, no exclamation marks, no unsupported claims. |
 
-## 5. Images
+## 6. Images
 
 | ID | Check | How | Pass criterion |
 |---|---|---|---|
@@ -70,7 +90,7 @@ If Playwright is not installed, use the browser in the preview panel: set the vi
 | I7 | Lazy loading | Inspect loading attributes | Hero eager with `fetchpriority="high"`; below-fold images `loading="lazy" decoding="async"`. |
 | I8 | Photo truth | Compare each photo with the ledger and source | Only this shop's real work or place; no stock, no AI, no other location; hero may repeat once as a chip, gallery photos once. |
 
-## 6. Performance budgets
+## 7. Performance budgets
 
 Measured in Chromium after a full scroll on the live URL; numbers move with caching and compression. The 31 Dec audit measured 79 KB to 1,469 KB for the 7 pages, so these budgets are realistic.
 
@@ -88,7 +108,7 @@ Measured in Chromium after a full scroll on the live URL; numbers move with cach
 
 The Paradise template failed P2 and P9 at 1,469 KB because four 1920px gallery files (226 to 336 KB each) loaded with the first view. Do not repeat that.
 
-## 7. Accessibility and controls
+## 8. Accessibility and controls
 
 | ID | Check | Pass criterion |
 |---|---|---|
@@ -100,7 +120,7 @@ The Paradise template failed P2 and P9 at 1,469 KB because four 1920px gallery f
 | C6 | Preloader (if used) | Overlay with page rendering underneath; under 1.0s total; once per session; skipped with reduced motion; does not block clicks; without JS it does not show. |
 | C7 | Language and title | `lang="en-CA"` (or correct); `<title>` is specific; meta description is 120 to 160 characters and true. |
 
-## 8. Content and hard rules
+## 9. Content and hard rules
 
 | ID | Check | Pass criterion |
 |---|---|---|
@@ -111,19 +131,19 @@ The Paradise template failed P2 and P9 at 1,469 KB because four 1920px gallery f
 | F5 | Required sections | Compare with the ledger's content gate | Every confirmed must-have section is present; every N/A has a reason. |
 | F6 | Page comment | Read the top-of-file comment | Source of facts, photo files and crops, font files, accent source, grade strength are recorded. |
 
-## 9. Deploy and live check
+## 10. Deploy and live check
 
 | ID | Check | Pass criterion |
 |---|---|---|
 | D1 | Self-contained export | All CSS, JS, fonts, images inside the export folder; relative paths only; exact case matches file names. |
 | D2 | No hotlinks | No external font, image or script URLs; no analytics. |
 | D3 | CI | GitHub Actions export check is green for the changed export; no red rows. |
-| D4 | Live URL | Open with cache buster at 1440, 768, 390; compare with local screenshots; repeat L1, L2, I1, A1 to A5. |
+| D4 | Live URL | Open with cache buster at 1440, 768, 390; compare with local screenshots; repeat L1, L2, I1, A1 to A5 and the scroll test S1 to S8. |
 | D5 | Mobile browser | Test on a real phone if available (Safari iOS or Chrome Android): hero, call button, sticky bar, gallery, footer. |
 | D6 | No live overwrite | No live page or export was changed without instruction; the frozen barber template was not touched. |
 | D7 | Records | `ledger.md`, `docs/references-index.md` and the facts ledger are updated. |
 
-## 10. Report template
+## 11. Report template
 
 ```markdown
 # Technical QA: <business> (<slug>)
@@ -135,6 +155,7 @@ The Paradise template failed P2 and P9 at 1,469 KB because four 1920px gallery f
 | Group | Rows | Result | Notes / evidence |
 |---|---|---|---|
 | Layout | L1-L8 | pass / fail | |
+| Whole-page scroll test | S1-S9 | pass / fail | 390 and 1440, before deploy and live |
 | Actions | A1-A9 | pass / fail | |
 | Text | T1-T8 | pass / fail | |
 | Images | I1-I8 | pass / fail | |
@@ -147,4 +168,4 @@ Failures: <ID, what failed, fix, re-test result>
 Exceptions (record exception rows only): <ID, reason, accepted by>
 ```
 
-A row marked "record exception" passes only when the reason is written in the report. Rows L1, L3, A1, T1, T2, I1, I2, F1, F2 and D6 have no exception.
+A row marked "record exception" passes only when the reason is written in the report. Rows L1, L3, A1, T1, T2, I1, I2, F1, F2, S1 to S8 and D6 have no exception.
