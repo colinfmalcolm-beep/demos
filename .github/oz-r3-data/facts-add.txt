@@ -1,0 +1,10 @@
+
+### Round 3 copy fix (2026-12-31)
+
+One copy fault fixed; nothing else changed. Page commit 59293cd6d4cba3650dd358c349b5fc4baacba432; final page 22,734 bytes, sha256 e72aa32317130586898a4a196bd3a865bd18ef189302c1ed2acfc24dfbcf6b27.
+
+The Showroom body line changed from "Ozi owns OZ FLOORS. The sample boards sit on the rack wall." to "Ozi owns OZ FLOORS. Come in and he will help you pick." The first sentence stays. The second sentence removes the repeat of "sample boards" and "wall" from the heading ("Sample boards on the showroom wall."). It is supported by F13, Melissa Ricci's review line "Oz was very welcoming and helpful in the floor selection process." No new claim is added. Heading, photos, crops, layout, palette, type pair, reviews and footer stay as built.
+
+Paragraph CSS is unchanged: max-width 360px, 20px type on 30px lines. At 1440, 1024, 768 and 390 the paragraph is 2 lines and 60px tall; its width is 360px at 1440, 1024 and 768 and 339px at 390, identical to round 2. Showroom section heights are unchanged: 828.8px at 1440, 608.05px at 1024, 1125.34px at 768 and 716.17px at 390. Page heights stay 4771, 3786, 4843 and 4627.
+
+Live re-check after Pages deployed commit 59293cd, cache buster on every URL, fresh browser contexts at DPR 1: at 1440, 1024, 768 and 390 there were 0 console errors, 0 page errors, 0 failed requests, 0 HTTP 400+ responses, no sideways scroll, both fonts loaded, both photos loaded at their round 2 sizes and not upscaled, 0 text under 16px and 0 tap targets under 44px. The heading stays "Sample boards on the showroom wall." Screenshots of the Showroom section at 1440 and 390 were viewed: work/shots/r3-live-showroom-1440.jpg and work/shots/r3-live-showroom-390.jpg. Full-page screenshots work/shots/r3-live-{1440,1024,768,390}-full.jpg were saved. Process note: the connected GitHub app staged a one-file temporary workflow in commit c6c6cd46d088b85ccf8a196e0782205241310e56; it applied the one-line edit, checked sha256 and removed itself in page commit 59293cd; the .github tree has no temporary files.
