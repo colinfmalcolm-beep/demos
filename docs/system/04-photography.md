@@ -1,8 +1,31 @@
-# Photography system
+# Photography system and art direction
 
-Photos decide whether the page looks real. The rules below apply to every photo of a shop: score first, then choose roles, then crop for each screen size, then one grade, then web sizes.
+Photos decide whether the page looks real. The rules below apply to every photo of a shop: score first, then art-direct each photo to a screen, then choose roles, then crop for each screen size, then one grade, then web sizes.
 
-No stock photos. No AI images of the shop's work. No upscaling past the real pixels. No photo of another shop's work, a supplier showroom or a builder rendering presented as the shop's own.
+No stock photos. No AI images of the shop's work. No upscaling past the real pixels. No photo of another shop's work, a supplier showroom or a builder rendering presented as the shop's own. Never fabricate work. The photography art direction rules are part of the quality standard (`12-quality-standard.md`).
+
+## 0. Art direction: evaluate every photo against the screen it will fill
+
+For every candidate photo, before choosing its role, write one line on each of these. A photo that is good in general but wrong for the planned screen is not the hero.
+
+| Check | Question |
+|---|---|
+| Resolution | Real pixel width and height. Enough for the largest display size at DPR 2 (1.6x or more of CSS width)? |
+| Sharpness | Crisp at 100 percent? Any softness, noise or phone-processing smear? |
+| Composition | One clear subject? Deliberate frame? Clean edges? |
+| Lighting | Directional, natural, even enough to read the work? Mixed colour? |
+| Colour | True to the product and the room? Does it fit the page's one grade? |
+| Subject placement | Where is the subject in the frame? Which third, which edge, which direction is it looking or opening? |
+| Negative space | Is there a clean area for type or an action, and does it make the composition? |
+| Crop | What does the desktop frame keep, and what does the phone frame keep? Is the subject whole in both? |
+| Relevance | Does it show the exact service, place or person the page sells? |
+| Desktop fit | Does it work in the planned desktop frame (full-bleed, wide band, split, framed, tile)? |
+| Mobile fit | Does it work in the planned phone frame (tall 4:5 to 9:16, band, tile)? |
+
+**Choose the hero by the intended composition.** Decide the first-screen composition from the design strategy first (wide photo then type; split with a shared edge; framed photo; full-bleed with type low; type-led with photo lower), then choose the photo that makes that composition work. Do not pick the biggest or prettiest photo and then force a frame around it. That is how the Paradise hero lost the haircut.
+
+**Vary proportions and placement.** The hero, support and gallery photos must not all sit in the same box. Mix a wide band, a tall portrait, a square detail, a small framed chip or a full-bleed image, with a reason for each. Identical photo boxes on every page are a template tell.
+
 
 ## 1. Where photos come from
 
@@ -59,14 +82,15 @@ A hero must satisfy all of these:
 
 - The gallery exists to prove range or quality. Minimum 3 good photos for a gallery. With 1 or 2 good photos, do not build a gallery; use the photos as single featured images.
 - Photo order: strongest first (and the strongest photo must be visible without interaction), then variety (work, place, people, detail), then second-best last.
-- **Pattern by count** (see `06-layout-composition.md` for markup patterns):
-  - 2 to 3 photos: two-up or three-up grid, or stacked editorial pairs.
-  - 4 to 6 photos: 2-column grid on desktop, single column or 2-column on phone, or a scroll-snap strip with visible progress and arrow buttons.
+- **Pattern by count** (see `06-layout-composition.md` and `13-presentation-library.md` section 2 for markup patterns):
+  - 2 to 3 photos: two-up or three-up grid, or stacked editorial pairs at different proportions.
+  - 4 to 6 photos: 2-column grid with one feature photo, single column or 2-column on phone, or a scroll-snap strip with visible progress and arrow buttons.
   - 7 or more photos: a contact-sheet grid with a visible "show more" button or a filter only if it maps to real services.
+- Vary proportions and placement: one feature photo plus smaller tiles, a tall portrait beside a wide band, or a small inset chip. Never a page where every photo is an identical 4:3 tile in a 3-column grid.
 - If a strip or carousel is used, the next photo must be partly visible or there must be a visible next control, a counter, and keyboard arrow support. An invisible swipe-only gallery is banned: the Paradise template showed 1 of 4 photos and nothing else.
 - No captions used as labels under photos (banned). Alt text describes the photo for screen readers. If a photo needs a location or scope to be understood, write that into the section's copy instead.
 - Never show a photo wider than its real pixels. A 640px kitchen photo is a 300px tile at most, not a 539px feature.
-- Gallery images are lazy-loaded below the fold, with `width` and `height` set and `srcset`/`sizes` for the real display widths. Do not ship four 300 KB gallery files at 1920px for 1440px slots.
+- Gallery images are lazy-loaded below the fold, with `width` and `height` set and `sizes`/`srcset` for the real display widths. Do not ship four 300 KB gallery files at 1920px for 1440px slots.
 
 ## 5. Cropping and responsive crops
 
@@ -112,9 +136,10 @@ A hero must satisfy all of these:
 
 Write this before building:
 
-- Hero: file, source, real size, crop boxes (desktop and phone), score, direction fit.
-- Support: 1 to 2 files with their job (shopfront, owner at work, detail).
-- Gallery: files in order, count, pattern, and which are lazy-loaded.
+- Intended first-screen composition (pattern name from `06-layout-composition.md` section 2) and why the hero photo makes it work.
+- Hero: file, source, real size, crop boxes (desktop and phone), score, direction fit, subject check at 1440, 1200, 390 and 375.
+- Support: 1 to 2 files with their job (shopfront, owner at work, detail), proportion and placement.
+- Gallery: files in order, count, pattern, proportions, placement, and which are lazy-loaded.
 - Rejected: the rest, with the one criterion that failed (so nobody re-adds them later).
 - Grade: script, strength, any single treatment.
 - If no hero passes: state "type-led, no hero photo" and which 1 or 2 photos are used as accents.
