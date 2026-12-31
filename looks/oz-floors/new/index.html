@@ -44,4 +44,334 @@
   --btn-hover:#3A2A1D;
   --display:"Darker Grotesque",system-ui,sans-serif;
   --body:"Radio Canada",system-ui,sans-serif;
-  --pad:c
+  --pad:clamp(18px,4vw,40px);
+  --gap:clamp(24px,4.5vw,64px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--espresso);font-family:var(--body);font-weight:400;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+::selection{background:var(--honey);color:var(--espresso)}
+.wrap{width:min(1240px,100% - 2 * var(--pad));margin-inline:auto}
+:focus-visible{outline:4px solid var(--espresso);outline-offset:4px}
+.floors :focus-visible,.foot :focus-visible{outline-color:var(--paper)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 26px;background:var(--espresso);color:var(--paper);font-family:var(--body);font-weight:600;font-size:18px;line-height:1.15;letter-spacing:.005em;text-align:center;text-decoration:none;border:0;border-radius:0;cursor:pointer}
+.btn:hover{background:var(--btn-hover)}
+.btn:focus-visible{outline-color:var(--espresso);outline-offset:4px}
+.kicker{display:flex;align-items:center;gap:12px;font-family:var(--body);font-size:16px;font-weight:700;line-height:1.3;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--espresso)}
+.kicker::before{content:"";width:28px;height:6px;background:var(--honey);flex:none}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:800;text-wrap:balance}
+h2{font-size:clamp(40px,4.8vw,72px);line-height:.95;letter-spacing:-.008em}
+
+/* 1. Hero: type-led flat honey field, full wordmark, facts below, no photo */
+.hero{background:var(--honey);color:var(--espresso);padding:0 0 clamp(30px,4vw,56px)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-family:var(--display);font-weight:800;font-size:24px;line-height:1;letter-spacing:.005em;text-decoration:none;white-space:nowrap}
+.nav{display:none}
+.hero .kicker{margin:clamp(18px,3vw,40px) 0 10px}
+.hero .kicker::before{background:var(--espresso)}
+h1{font-size:clamp(56px,17vw,228px);line-height:.8;letter-spacing:-.012em;margin:0 0 clamp(18px,2.4vw,30px);white-space:nowrap}
+.hero-facts{display:flex;flex-direction:column;align-items:flex-start}
+.lead{font-size:clamp(23px,2.2vw,32px);line-height:1.22;font-weight:600;letter-spacing:-.005em;margin:0 0 14px;max-width:26ch}
+.rating{font-size:18px;line-height:1.35;font-weight:500;margin:0 0 2px}
+.rating strong{font-weight:700}
+.hero-phone{display:inline-flex;align-items:center;min-height:44px;font-family:var(--display);font-weight:800;font-size:clamp(32px,3.5vw,50px);line-height:1;letter-spacing:.005em;color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.26em;white-space:nowrap;margin:2px 0 14px}
+.hero-call{width:100%;margin:0 0 16px}
+.hero-hours{display:flex;flex-direction:column;font-size:18px;line-height:1.4;font-weight:500;margin:0}
+.hero-hours span{white-space:nowrap}
+@media (max-width:560px){
+  .hero .kicker{display:block;letter-spacing:.09em}
+  .hero .kicker::before{display:none}
+}
+@media (min-width:600px){
+  .hero-facts{display:grid;grid-template-areas:"lead lead" "rating hours" "phone hours" "call hours";grid-template-columns:minmax(0,1.2fr) minmax(min-content,.8fr);column-gap:24px;align-items:start}
+  .lead{grid-area:lead;margin:0 0 16px;max-width:22ch}
+  .rating{grid-area:rating;margin:0 0 4px}
+  .hero-phone{grid-area:phone;margin:4px 0 14px}
+  .hero-call{grid-area:call;justify-self:start;width:auto;margin:0}
+  .hero-hours{grid-area:hours;margin-top:2px}
+}
+@media (min-width:720px){
+  .nav{display:flex;align-items:center;gap:clamp(14px,2.2vw,32px)}
+  .nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font-size:17px;font-weight:600;line-height:1.2;text-decoration:none}
+  .nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+}
+@media (min-width:960px){
+  .topbar{min-height:76px}
+  .brand{font-size:26px}
+  .hero-facts{grid-template-areas:"lead rating hours" "lead phone hours" "lead call hours";grid-template-columns:minmax(0,4.7fr) minmax(0,4.1fr) minmax(min-content,3.2fr);column-gap:clamp(24px,3vw,44px)}
+  .lead{grid-area:lead;margin:0;max-width:19ch}
+  .rating{grid-area:rating;margin:0 0 4px}
+  .hero-phone{grid-area:phone;margin:4px 0 14px}
+  .hero-call{grid-area:call;margin:0}
+  .hero-hours{grid-area:hours;margin-top:2px}
+}
+
+/* 2. Work: stair photo carries the work, asymmetric 7/5 split */
+.work{background:var(--paper);padding:clamp(52px,6.5vw,96px) 0}
+.work-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.work-photo{margin:0}
+.work-photo img{width:100%;height:auto}
+.work-text{align-self:end;padding-bottom:4px}
+.work h2{font-size:clamp(40px,4.5vw,66px);margin-bottom:16px}
+.work-text p:last-child{font-size:20px;line-height:1.5;font-weight:500;margin:0}
+@media (min-width:900px){
+  .work-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,4.6vw,64px);align-items:start}
+  .work-text{align-self:start;padding:6px 0 0}
+}
+
+/* 3. Floor types: espresso field, three board rows with 8px seams */
+.floors{background:var(--espresso);color:var(--paper);padding:clamp(54px,6.5vw,92px) 0 clamp(48px,6vw,84px)}
+.floors .kicker{color:var(--honey)}
+.floors-head{padding-bottom:clamp(24px,3vw,40px)}
+.floors h2{font-size:clamp(46px,6vw,92px);line-height:.9}
+.type-row{border-top:8px solid var(--seam)}
+.t-hard{--seam:var(--honey)}
+.t-lam{--seam:var(--washed)}
+.t-vin{--seam:var(--paper)}
+.type-in{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:clamp(22px,2.8vw,36px) 0 clamp(26px,3.2vw,40px)}
+.type-row h3{font-size:clamp(46px,5.9vw,92px);line-height:.86;letter-spacing:-.01em;text-wrap:balance}
+.type-row p{font-size:clamp(18px,1.6vw,22px);line-height:1.45;font-weight:500;color:var(--soft);margin:0;max-width:38ch;align-self:end}
+@media (min-width:720px){
+  .type-in{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(24px,4vw,64px);align-items:end;padding:clamp(26px,3.2vw,44px) 0 clamp(30px,3.6vw,48px)}
+}
+
+/* 4. Showroom: reversed asymmetric split, racks photo smaller than the stair */
+.showroom{background:var(--paper);padding:clamp(56px,7vw,100px) 0}
+.show-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.show-text h2{font-size:clamp(40px,4.6vw,68px);margin-bottom:16px;max-width:11em}
+.show-text p:last-child{font-size:20px;line-height:1.5;font-weight:500;color:var(--muted-paper);margin:0;max-width:30ch}
+.show-photo{margin:0}
+.show-photo img{width:100%;height:auto}
+@media (min-width:900px){
+  .show-grid{grid-template-columns:minmax(0,5fr) minmax(0,1fr) minmax(0,5fr);gap:24px;align-items:center}
+  .show-text{grid-column:1}
+  .show-photo{grid-column:3}
+}
+
+/* 5. Reviews: washed grey field, one large display quote and two secondary quotes */
+.reviews{background:var(--washed);color:var(--espresso);padding:clamp(56px,7vw,100px) 0}
+.reviews h2{font-size:clamp(42px,5vw,76px);margin-bottom:clamp(26px,3.4vw,44px)}
+.rev-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.rev figure{margin:0}
+.rev blockquote{margin:0}
+.rev-lead blockquote p{font-family:var(--display);font-weight:800;font-size:clamp(32px,3.6vw,54px);line-height:1.06;letter-spacing:-.005em;margin:0;text-wrap:balance}
+.rev figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:16px}
+.rev cite{font-style:normal;font-weight:700;font-size:18px;line-height:1.3}
+.rev .src{font-size:16px;font-weight:500;line-height:1.3;color:var(--muted)}
+.rev-lead figcaption::before{content:"";width:28px;height:6px;background:var(--honey);flex:none}
+.rev-side{display:grid;gap:24px}
+.rev-side figure{border-top:8px solid var(--espresso);padding-top:18px}
+.rev-side blockquote p{font-size:clamp(20px,1.7vw,23px);line-height:1.45;font-weight:500;margin:0;text-wrap:balance}
+@media (min-width:900px){
+  .rev-grid{grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(40px,6vw,96px);align-items:start}
+}
+.quiet{display:inline-flex;align-items:center;min-height:44px;margin-top:clamp(26px,3vw,38px);font-size:18px;font-weight:600;line-height:1.25;color:var(--espresso);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.quiet:hover{text-decoration-color:var(--honey)}
+
+/* 6. Visit: honey field, address and phone left, hours list right */
+.visit{background:var(--honey);color:var(--espresso);padding:clamp(56px,7vw,100px) 0 clamp(52px,6vw,88px)}
+.visit .kicker::before{background:var(--espresso)}
+.visit h2{font-size:clamp(40px,5.2vw,86px);line-height:.92;max-width:14em;margin-bottom:clamp(26px,3.2vw,44px)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+.visit-main address{font-style:normal;font-weight:600;font-size:clamp(22px,2.2vw,30px);line-height:1.3}
+.unit{font-size:19px;line-height:1.45;font-weight:500;margin:8px 0 0}
+.visit-phone{display:inline-flex;align-items:center;min-height:44px;font-family:var(--display);font-weight:800;font-size:clamp(42px,5.4vw,76px);line-height:.95;letter-spacing:-.005em;color:inherit;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:.24em;white-space:nowrap;margin-top:clamp(18px,2.4vw,30px)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(16px,2vw,24px)}
+.actions .btn{width:100%}
+.btn-line{background:transparent;color:var(--espresso);border:3px solid var(--espresso)}
+.btn-line:hover{background:var(--espresso);color:var(--paper)}
+.visit-hours h3{display:flex;align-items:center;gap:12px;font-family:var(--body);font-size:16px;font-weight:700;line-height:1.3;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px}
+.visit-hours h3::before{content:"";width:28px;height:6px;background:var(--espresso);flex:none}
+.visit-hours dl{margin:0;border-top:6px solid var(--espresso);border-bottom:6px solid var(--espresso);padding:6px 0}
+.visit-hours dl div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:10px 0}
+.visit-hours dt{font-size:20px;font-weight:600;line-height:1.35}
+.visit-hours dd{font-size:20px;font-weight:500;line-height:1.35;margin:0;text-align:right}
+.visit-hours .note{font-size:18px;font-weight:600;line-height:1.4;margin:14px 0 0}
+@media (min-width:560px){
+  .actions .btn{width:auto}
+}
+@media (min-width:900px){
+  .visit-grid{grid-template-columns:minmax(0,6.4fr) minmax(0,5.6fr);gap:clamp(40px,5vw,80px);align-items:start}
+  .visit-hours{padding-top:6px}
+  .actions .btn{min-width:220px}
+}
+
+/* 7. Footer: espresso identity strip */
+.foot{background:var(--espresso);color:var(--paper);padding:32px 0 40px}
+.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px 40px}
+.foot-brand{display:inline-flex;align-items:center;min-height:44px;font-family:var(--display);font-weight:800;font-size:30px;line-height:1;letter-spacing:.005em;text-decoration:none}
+.foot-id p{font-size:16px;line-height:1.45;color:var(--soft);margin:6px 0 0;max-width:27ch}
+.foot-facts a{display:inline-flex;align-items:center;min-height:44px;font-family:var(--display);font-weight:800;font-size:24px;line-height:1;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px}
+.foot-facts p{font-size:16px;line-height:1.45;color:var(--soft);margin:12px 0 0}
+.foot-links{display:flex;flex-wrap:wrap;gap:4px 24px}
+.foot-links a{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:600;line-height:1.2;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.foot-links a:hover{text-decoration-color:var(--honey)}
+</style>
+</head>
+<body>
+
+<!-- 1. HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="#top" aria-label="OZ FLOORS, back to top">OZ FLOORS</a>
+      <nav class="nav" aria-label="On this page">
+        <a href="#floors">Floors</a>
+        <a href="#showroom">Showroom</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </div>
+    <p class="kicker">Flooring store and installer, Mississauga, Ontario</p>
+    <h1>OZ FLOORS</h1>
+    <div class="hero-facts">
+      <p class="lead">Hardwood, laminate and luxury vinyl plank.</p>
+      <p class="rating"><strong>4.9</strong> from 132 Google reviews</p>
+      <a class="hero-phone" href="tel:+14169191386">(416) 919-1386</a>
+      <a class="btn hero-call" href="tel:+14169191386">Call (416) 919-1386</a>
+      <p class="hero-hours"><span>Mon to Fri 9 a.m. to 6 p.m.</span><span>Sat 10 a.m. to 5 p.m.</span><span>Closed Sunday.</span></p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- 2. WORK: stair photo used once -->
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="wrap work-grid">
+      <figure class="work-photo">
+        <img src="../assets/img/oz-stair-760.webp" srcset="../assets/img/oz-stair-480.webp 480w, ../assets/img/oz-stair-760.webp 760w, ../assets/img/oz-stair-1160.webp 1160w" sizes="(max-width: 899px) 92vw, (max-width: 1288px) 52vw, 691px" width="1160" height="1386" alt="Curved oak stair bullnose turning into an oak floor." loading="lazy" decoding="async">
+      </figure>
+      <div class="work-text">
+        <p class="kicker">The work</p>
+        <h2 id="work-h">Curved oak stairs and oak floor.</h2>
+        <p>OZ FLOORS also fits stairs, trim and curved walls.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FLOOR TYPES: three board rows on espresso -->
+  <section class="floors" id="floors" aria-labelledby="floors-h">
+    <div class="wrap floors-head">
+      <p class="kicker">Floor types</p>
+      <h2 id="floors-h">Three floor types.</h2>
+    </div>
+    <div class="types">
+      <article class="type-row t-hard">
+        <div class="wrap type-in">
+          <h3>Hardwood</h3>
+          <p>Solid and engineered hardwood in pale oak, honey and dark espresso.</p>
+        </div>
+      </article>
+      <article class="type-row t-lam">
+        <div class="wrap type-in">
+          <h3>Laminate</h3>
+          <p>A wide range of wood looks, from washed grey to warm brown. A practical floor for busy rooms.</p>
+        </div>
+      </article>
+      <article class="type-row t-vin">
+        <div class="wrap type-in">
+          <h3>Luxury vinyl plank</h3>
+          <p>Stands up to water and traffic. Good for basements, condos and kitchens.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4. SHOWROOM: Ozi and the rack wall, photo used once -->
+  <section class="showroom" id="showroom" aria-labelledby="showroom-h">
+    <div class="wrap show-grid">
+      <div class="show-text">
+        <p class="kicker">The showroom</p>
+        <h2 id="showroom-h">Sample boards on the showroom wall.</h2>
+        <p>Ozi owns OZ FLOORS. The sample boards sit on the rack wall.</p>
+      </div>
+      <figure class="show-photo">
+        <img src="../assets/img/oz-racks-760.webp" srcset="../assets/img/oz-racks-480.webp 480w, ../assets/img/oz-racks-760.webp 760w, ../assets/img/oz-racks-1160.webp 1160w" sizes="(max-width: 899px) 92vw, (max-width: 1288px) 42vw, 542px" width="1160" height="1347" alt="Sample boards on the rack wall of the OZ FLOORS showroom." loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5. REVIEWS: washed grey field, quotes verbatim -->
+  <section class="reviews" id="reviews" aria-labelledby="reviews-h">
+    <div class="wrap">
+      <p class="kicker">Google reviews</p>
+      <h2 id="reviews-h">What customers say.</h2>
+      <div class="rev-grid rev">
+        <figure class="rev-lead">
+          <blockquote>
+            <p>&ldquo;I especially liked the attention to detail in the areas around the stairs and curved walls.&rdquo;</p>
+          </blockquote>
+          <figcaption><cite>Tom Kavassalis</cite><span class="src">Google review</span></figcaption>
+        </figure>
+        <div class="rev-side">
+          <figure>
+            <blockquote>
+              <p>&ldquo;Oz was very welcoming and helpful in the floor selection process.&rdquo;</p>
+            </blockquote>
+            <figcaption><cite>Melissa Ricci</cite><span class="src">Google review</span></figcaption>
+          </figure>
+          <figure>
+            <blockquote>
+              <p>&ldquo;Their professionalism, attention to detail, and quality of work really stood out.&rdquo;</p>
+            </blockquote>
+            <figcaption><cite>James Goldstein</cite><span class="src">Google review</span></figcaption>
+          </figure>
+        </div>
+      </div>
+      <a class="quiet" href="https://www.google.com/maps/place/?q=place_id:ChIJ4eUURNpDK4gRTdCtGErpwyg" target="_blank" rel="noopener noreferrer">Read all reviews on Google</a>
+    </div>
+  </section>
+
+  <!-- 6. VISIT: honey field, contact and hours, primary action at the close -->
+  <section class="visit" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <p class="kicker">Visit</p>
+      <h2 id="visit-h">Call Ozi, or come to the showroom.</h2>
+      <div class="visit-grid">
+        <div class="visit-main">
+          <address>2575 Dundas St W #21<br>Mississauga, ON L5K 2M6</address>
+          <p class="unit">Unit 21, Mississauga Home and Design Centre.</p>
+          <a class="visit-phone" href="tel:+14169191386">(416) 919-1386</a>
+          <div class="actions">
+            <a class="btn" href="tel:+14169191386">Call (416) 919-1386</a>
+            <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=OZ+FLOORS%2C+2575+Dundas+St+W+%2321%2C+Mississauga%2C+ON+L5K+2M6" target="_blank" rel="noopener noreferrer">Get directions</a>
+          </div>
+        </div>
+        <div class="visit-hours">
+          <h3>Hours</h3>
+          <dl>
+            <div><dt>Monday to Friday</dt><dd>9 a.m. to 6 p.m.</dd></div>
+            <div><dt>Saturday</dt><dd>10 a.m. to 5 p.m.</dd></div>
+            <div><dt>Sunday</dt><dd>Closed</dd></div>
+          </dl>
+          <p class="note">Holiday hours can change. Call ahead.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 7. FOOTER -->
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-id">
+      <a class="foot-brand" href="#top" aria-label="OZ FLOORS, back to top">OZ FLOORS</a>
+      <p>Mississauga, Ontario.</p>
+    </div>
+    <div class="foot-facts">
+      <a href="tel:+14169191386">(416) 919-1386</a>
+      <p>Mon&nbsp;to&nbsp;Fri&nbsp;9&nbsp;a.m.&nbsp;to&nbsp;6&nbsp;p.m. Sat&nbsp;10&nbsp;a.m.&nbsp;to&nbsp;5&nbsp;p.m.&nbsp;Closed&nbsp;Sunday.</p>
+    </div>
+    <div class="foot-links">
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=OZ+FLOORS%2C+2575+Dundas+St+W+%2321%2C+Mississauga%2C+ON+L5K+2M6" target="_blank" rel="noopener noreferrer">Directions</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
