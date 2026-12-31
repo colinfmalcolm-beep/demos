@@ -11,11 +11,11 @@
 @font-face{font-family:"Work Sans";src:url("assets/fonts/work-sans-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Work Sans";src:url("assets/fonts/work-sans-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
 :root{--bg:#F7F1E9;--ink:#131313;--soft:#4B463E;--line:#DAD2C4;--acc:#393257;--btn:#393257;--btnink:#fff;--f:"Work Sans",Arial,sans-serif;--d:"Libre Caslon Display",Georgia,serif;--pad:clamp(20px,4vw,56px)}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;background:var(--bg)}body{margin:0;font-family:var(--f);color:var(--ink);background:var(--bg);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:none}:focus-visible{outline:3px solid var(--acc,var(--ink));outline-offset:3px}h1,h2,h3,p,figure,blockquote{margin:0;padding:0}ul{margin:0;padding:0;list-style:none}.w{width:min(100% - 2 * var(--pad),1200px);margin-inline:auto}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;background:var(--btn);color:var(--btnink);font-family:var(--f);font-weight:700;font-size:18px;line-height:1.1;white-space:nowrap;flex:none}.btn:hover{filter:brightness(1.1)}footer{border-top:1px solid var(--line)}footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding:20px 0 28px;font-size:16px;color:var(--soft)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;background:var(--bg)}body{margin:0;font-family:var(--f);color:var(--ink);background:var(--bg);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:none}:focus-visible{outline:3px solid var(--acc,var(--ink));outline-offset:3px}h1,h2,h3,p,figure,blockquote{margin:0;padding:0}ul{margin:0;padding:0;list-style:none}.w{width:min(100% - 2 * var(--pad),1200px);margin-inline:auto}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;background:var(--btn);color:var(--btnink);font-family:var(--f);font-weight:700;font-size:18px;line-height:1.1;white-space:nowrap;flex:none}.btn:hover{filter:brightness(1.1)}footer{border-top:1px solid var(--line)}footer .w{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:6px 24px;padding:20px 0 28px;font-size:16px;color:var(--soft)}
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;background:#141414;color:#fff;overflow:hidden}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 56%}
-.hero .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.26) 0%,rgba(10,10,10,.08) 34%,rgba(10,10,10,.5) 62%,rgba(10,10,10,.88) 100%)}
-.hero .top{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:24px var(--pad);font-weight:600;font-size:17px}
+.hero .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.62) 0%,rgba(10,10,10,.55) 7%,rgba(10,10,10,.22) 22%,rgba(10,10,10,.08) 34%,rgba(10,10,10,.5) 62%,rgba(10,10,10,.88) 100%)}
+.hero .top{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;justify-content:flex-end;align-items:baseline;gap:16px;padding:24px var(--pad);font-weight:600;font-size:17px}
 .hero .top .city{letter-spacing:.04em}
 .hero .inner{position:relative;z-index:2;padding:0 var(--pad) clamp(32px,6vh,72px);width:min(100%,1240px)}
 h1{font-family:var(--d);font-weight:400;font-size:clamp(64px,10.6vw,128px);line-height:.95;letter-spacing:-.005em;text-shadow:0 2px 24px rgba(0,0,0,.35)}
@@ -23,15 +23,17 @@ h1{font-family:var(--d);font-weight:400;font-size:clamp(64px,10.6vw,128px);line-
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px;margin-top:24px}
 .rating{font-size:17px;font-weight:600;color:#F3EFE7}
 .band{padding:clamp(56px,8vw,112px) 0}
-.band h2{font-family:var(--d);font-weight:400;font-size:clamp(40px,5vw,72px);line-height:1.02;letter-spacing:-.005em;max-width:15em}
+.band h2{font-family:var(--d);font-weight:400;font-size:clamp(40px,5vw,72px);line-height:1.02;letter-spacing:-.005em;max-width:15em;text-wrap:balance}
 .band .intro{margin-top:18px;font-size:19px;line-height:1.6;color:var(--soft);max-width:39em}
-.pair{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(14px,2.6vw,34px);align-items:start;margin-top:44px}
-.pair img{width:100%;max-width:700px}
-.svc{display:grid;grid-template-columns:1fr 1fr;gap:10px 40px;margin-top:38px;padding-top:26px;border-top:1px solid var(--line);font-size:18px}
-.svc li{padding:10px 0;border-bottom:1px solid var(--line)}
+.pair{display:grid;grid-template-columns:.86fr 1fr;gap:clamp(14px,2.6vw,34px);align-items:stretch;margin-top:44px}
+.pair img{width:100%;height:auto}
+.pair img:first-child{aspect-ratio:3/4}
+.pair img+img{height:100%;object-fit:cover;object-position:52% 55%}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:10px 40px;margin-top:44px;font-size:18px}
+.svc li{padding:6px 0}
 .svc b{font-weight:600}
 .quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,4vw,44px) clamp(28px,5vw,72px);align-items:start;margin-top:40px}
-.quotes blockquote{font-family:var(--d);font-size:clamp(24px,2.6vw,34px);line-height:1.28;max-width:24em}
+.quotes blockquote{font-family:var(--d);font-size:clamp(24px,2.6vw,34px);line-height:1.22;max-width:24em}
 .quotes cite{display:block;margin-top:10px;font-family:var(--f);font-style:normal;font-size:16px;font-weight:600;color:var(--soft);letter-spacing:.02em}
 .plain{border-top:1px solid var(--line);padding:clamp(30px,4vw,48px) 0}
 .plain .w{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 32px}
@@ -39,6 +41,7 @@ h1{font-family:var(--d);font-weight:400;font-size:clamp(64px,10.6vw,128px);line-
 .plain p{font-size:17px;color:var(--soft)}
 @media (max-width:760px){
 .pair{grid-template-columns:1fr}
+.pair img+img{height:auto;aspect-ratio:3/4}
 .quotes{grid-template-columns:1fr}
 .svc{grid-template-columns:1fr}
 .hero .inner{padding-bottom:28px}
@@ -51,7 +54,7 @@ h1{font-family:var(--d);font-weight:400;font-size:clamp(64px,10.6vw,128px);line-
 <section class="hero">
 <img src="assets/img/mural-1440.avif" width="1440" height="1080" alt="A painted mountain mural across a bedroom wall in pink, rose and violet, with a step ladder beside it." fetchpriority="high">
 <div class="scrim"></div>
-<div class="top"><span>J&amp;J Painting</span><span class="city">Waterloo, Ontario</span></div>
+<div class="top"><span class="city">Waterloo, Ontario</span></div>
 <div class="inner">
 <h1>J&amp;J Painting</h1>
 <p class="lede">Interior and exterior painting, kitchen cabinet refinishing and accent walls in Waterloo.</p>
@@ -80,6 +83,6 @@ h1{font-family:var(--d);font-weight:400;font-size:clamp(64px,10.6vw,128px);line-
 </div>
 </div></section>
 <section class="plain"><div class="w"><a class="tel" href="tel:+12266006462">(226) 600-6462</a><p>Monday to Saturday, 9 a.m. to 5 p.m. Sunday closed.</p></div></section>
-<footer><div class="w"><span>J&amp;J Painting, 52 Margaret Ave S, Waterloo, ON N2J 2C9</span><span>Painter in Waterloo, Ontario</span></div></footer>
+<footer><div class="w"><span>J&amp;J Painting, 52 Margaret Ave S, Waterloo, ON N2J 2C9</span></div></footer>
 </body>
 </html>
