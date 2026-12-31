@@ -6,7 +6,7 @@ Read this first. It is the short entry for a builder chat. Full rules live in `d
 
 - One-page demo sites for local shops in Guelph and area, served on GitHub Pages at `https://colinfmalcolm-beep.github.io/demos/...`.
 - Every page is self-contained: local CSS, JS, fonts and images, relative lowercase paths (`./assets/...`), no hotlinks, no analytics.
-- One page per shop. `robots.txt` blocks search engines. Pages live at `looks/<slug>/index.html` and ship in `exports/<slug>/`. There is no `looks/<slug>/new/` path.
+- One page per shop. `robots.txt` blocks search engines. Current builds live at `looks/<slug>/new/index.html` and ship in `exports/<slug>/index.html`; older `looks/<slug>/look-N.html` trials are legacy. Never overwrite an approved page; changes go to a new version path.
 
 ## 2. Hard rules (never break)
 

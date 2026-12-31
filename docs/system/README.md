@@ -18,7 +18,7 @@ This upgrade answers Colin's verdict: the pages are clean but too alike, some fe
 | 12-column ledger, no repeat check | Extended ledger: business name, industry, display and body font, palette, archetype, hero composition, gallery arrangement, service presentation, visual identity, reference sites, plus the do-not-repeat check (`ledger.md`) |
 | QA widths 1440, 768, 390 | Named required widths 1440, 1200, 390, 375; added keyboard, focus visible, contrast, 44px taps, links and anchors, real pixels, font loading, no sideways scroll, DPR 2, no-JS, reduced motion, performance, SEO metadata and LocalBusiness JSON-LD matching the facts record (`09-technical-qa.md`) |
 | 13 prompts tied to the 85 rubric | 12 ready prompts, including pre-build strategy, photo and crop, copy deck, page composition plan, master design, page build, critic with the new rubric, technical QA and scroll test (`10-prompt-library.md`) |
-| Five-look sets and `looks/<slug>/new/` paths | One page per shop at `looks/<slug>/`. `looks/<slug>/new/` does not exist. Approved pages are never overwritten; changes go to a new version path (`11-start-new-site.md`) |
+| Five-look sets | One page per shop. Current builds live at `looks/<slug>/new/index.html`; shipped pages at `exports/<slug>/index.html`; older `looks/<slug>/look-N.html` trials are legacy and are not a model. Approved pages are never overwritten; changes go to a new version path (`11-start-new-site.md`) |
 
 New files: `12-quality-standard.md` (fixed principles versus business-specific choices), `13-presentation-library.md` (2 to 5 ways to present each content type), `14-retro-audit-2026-12-31.md` (inventory, scores, ranked plan, replaced rules). Rewritten: `00` banner only, `01`, `02`, `03`, `06`, `08`, `09`, `10`, `11`, `ledger`, this README. Edited: `04`, `05`, `07`, `AGENTS.md`. `00-audit.md` is now historical and is not a rule source.
 
@@ -48,7 +48,7 @@ New files: `12-quality-standard.md` (fixed principles versus business-specific c
 | Stage | Read this | What it gives you |
 |---|---|---|
 | Start here, any new shop | `11-start-new-site.md` | The runbook: 12 steps, prompts and tools for each |
-| Why rules changed (31 Dec 2026) | `14-retro-audit-2026-12-31.md` | Inventory of all 35 pages, scores against the new rubric, ranked improvement plan, full replaced-rules table |
+| Why rules changed (31 Dec 2026) | `14-retro-audit-2026-12-31.md` | Inventory of all 41 active pages (37 businesses, including the six 31 Dec new-system builds), scores against the new rubric, ranked improvement plan, full replaced-rules table |
 | Fixed versus business-specific | `12-quality-standard.md` | The quality standard: fixed principles, business-specific choices, 5-second tests, swap test, lower-half test |
 | Whole job, start to finish | `01-workflow.md` | 21 stages, deliverables, exit gates, how the 95-point gate works |
 | Pre-build design strategy | `02-design-directions.md` | Strategy block, directions A to H, anti-repetition, page composition plan template |

@@ -63,7 +63,7 @@ If question 2 has no answer, stop and pick a different shop. Weak photos sank th
 
 ## Step 6. Build (2 to 4 hours)
 
-1. Create `looks/<slug>/index.html` with local `assets/fonts/` and `assets/img/`.
+1. Create `looks/<slug>/new/index.html` with local `assets/fonts/` and `assets/img/` (older five-look trials sit at `looks/<slug>/look-N.html` and are legacy).
 2. Copy shared parts from `starters/` only where they fit (square button, focus ring, call bar, photo grade). Do not inherit a layout from starters or from another shop.
 3. Write the top comment: facts source and IDs, photo files and crops, font files, accent source, grade strength.
 4. Build every section from the plan. Real content only. Width and height on every image. Relative paths only.
@@ -109,7 +109,7 @@ If question 2 has no answer, stop and pick a different shop. Weak photos sank th
 
 ## Step 11. Deploy and check live (15 minutes)
 
-1. Copy the page and assets to `exports/<slug>/` (or the instructed path) with relative links. Never overwrite a live page or export without instruction. Improvements to an approved page go to a new version path (for example `looks/<slug>/v2/`) and the ledger notes it.
+1. Copy the page and assets to `exports/<slug>/` (or the instructed path) with relative links. Never overwrite a live page, a `new/` build or an export without instruction. Improvements to an approved page go to a new version path (for example `looks/<slug>/v2/`) and the ledger notes it. The six 31 Dec builds at `looks/<slug>/new/` are live but not yet approved or picked.
 2. Commit and push to main through the connected GitHub app. Wait for Pages and CI.
 3. Open the live URL with `?v=<random>` at 1440, 1200, 768, 390 and 375. Re-check hero crop, images, phone link, booking link, gallery, metadata, and repeat the scroll test S1 to S8.
 4. Done when: CI is green for the export, live matches local, no broken links or images, and the scroll test passes on the live URL.
@@ -139,10 +139,10 @@ If question 2 has no answer, stop and pick a different shop. Weak photos sank th
 
 ```
 leads/<slug>-facts.md              facts ledger
-looks/<slug>/index.html            the page (and the working build)
+looks/<slug>/new/index.html        the page (current build path)
+looks/<slug>/new/assets/img/       processed web images
+looks/<slug>/new/assets/fonts/     self-hosted woff2 + licence files
 looks/<slug>/raw/                  original photos (not shipped)
-looks/<slug>/assets/img/           processed web images
-looks/<slug>/assets/fonts/         self-hosted woff2 + licence files
 docs/references/<...>.jpg          reference screenshots
 docs/system/ledger.md              design row updated
 exports/<slug>/                    shipped copy when approved
