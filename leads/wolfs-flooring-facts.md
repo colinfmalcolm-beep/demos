@@ -1,0 +1,110 @@
+# Wolfs Flooring and Renovations: facts, photo record, design lock and QA
+
+Single-direction page: `looks/wolfs-flooring/new/index.html`. Business picked 2026-12-31 from the flooring leads with no final page. Research read 2026-12-29 from the Google Maps listing (place ID `ChIJA_FMPc73K4gRJ2jG7kKjPgQ`), recorded in full in `looks/wolfs-flooring/facts.md`. The five old looks in `looks/wolfs-flooring/` are left alone.
+
+## 1. Facts ledger
+
+Source of record: Google Maps listing for Wolfs Flooring and Renovations, found by searching (519) 572-7517 and read 2026-12-29 (`looks/wolfs-flooring/facts.md`).
+
+| ID | Fact | Value | Where it appears |
+|---|---|---|---|
+| F1 | Name | Wolfs Flooring and Renovations | top bar, hero lead, visit, footer, title |
+| F2 | Category and town | Flooring contractor (listing also shows Bathroom remodeler, Floor refinishing service, Remodeler, Tile contractor); Waterloo | hero kicker, hero lead, visit, footer |
+| F3 | Address | 589 Beechwood Dr, Waterloo, ON N2T 2K9 | visit, footer, directions link |
+| F4 | Phone | (519) 572-7517 | top bar, hero button, visit button, footer |
+| F5 | Rating | 5.0 from 33 Google reviews | hero proof line only |
+| F6 | Hours | Open 24 hours, Monday to Saturday; Sunday closed | visit schedule, footer summary |
+| F7 | Services | Flooring installation (luxury vinyl, hardwood, tile); basement floor leveling; tile work (shower walls and floors, kitchen backsplash, tile-to-hardwood transition); bathroom renovations; baseboard installation; floor refinishing | hero h1, floor section, tile section, services ledger |
+| F8 | Reviews | Sheri-Lynn (4 years ago, install flooring), Erin L (6 years ago, flooring and tile), Jeff McGee (4 years ago, backsplash) | reviews section, trimmed only |
+| F9 | Google listing link | `https://www.google.com/maps/place/?q=place_id:ChIJA_FMPc73K4gRJ2jG7kKjPgQ` (returns 200) | reviews link |
+| F10 | Directions link | `https://www.google.com/maps/dir/?api=1&destination=589%20Beechwood%20Dr%2C%20Waterloo%2C%20ON%20N2T%202K9` | visit text link |
+| F11 | Website | Listing links wolfsflooringandrenovations.com, which returned a Wix ConnectYourDomain 404 on 2026-12-29 | not linked, not quoted |
+| F12 | Email, social | Not on the listing | not shown |
+| F13 | Prices, free estimate, warranty, licence, insurance, years in business, crew size, service area, walk-ins, brands | Not on the listing; whether the address is a home or a shop and whether it takes walk-ins is not stated | not claimed; page says only "Call to ask for a quote." |
+| F14 | Photos | 208 listing photos; 11 own work photos (c00 to c11); six used here | photo sections below |
+
+Traceable wording notes:
+- "luxury vinyl" is from Sheri-Lynn ("install luxury vinyl") and the listing review summary ("Ultra Luxury Vinyl wood look"); "hardwood" and "tile" are from Erin L ("a unique tile to hardwood transition"); "basement floor leveling" is a listing review topic (2 reviews).
+- "Shower walls and floors" is shown in the business's own photos c00, c02 and c07; "kitchen backsplash" is in Jeff McGee's review and c09; "tile-to-hardwood transitions" is from Erin L's review.
+- "Bathroom renovations, with tiled showers and tiled floors." rests on the Bathroom remodeler category, the bathroom renovation review topic (4 reviews) and photos c00, c02 and c07.
+- "New baseboards installed with the flooring." rests on the Baseboard installation service tag and Sheri-Lynn's review.
+- "Refinishing for existing floors." rests on the Floor refinishing service category only.
+- "Floors for one room or a whole storey." rests on Sheri-Lynn's "throughout my entire 2nd storey", Erin L's "our floors", and photos c04 and c05.
+- Owners' names Alex and Vuk appear only inside review quotes, never in page copy.
+- The holiday note ("Hours might differ" for New Year's Eve and New Year's Day) is not used; regular hours only.
+
+## 2. Photo record and scores
+
+All photos are the business's own Google listing uploads, downloaded at original size on 2026-12-31 from the URLs in `looks/wolfs-flooring/src/tools/photos.py` into `work/raw/wolfs-flooring/`. Scored out of 30 on real pixels, sharpness, whole subject, clutter and light. Used: six photos, each used once. Rejected: c06 (bathroom vanity, dim and cluttered, 20/30), c03 (tiled room, harsh bare bulb and dark corners, 20/30), c01 (720px video thumbnail with a burnt-in play icon, 17/30), c08 (mid-install floor with tools and clutter, 17/30), c10 logo, c11 duplicate view of c00 walls. c12 to c21 are Google user photos of nearby parks and buildings, not the business's work.
+
+| Use | Photo | Original px | Score | Crop and focus | Outputs (px, bytes) | Shown CSS width at 1440 / 1024 / 768 / 390 |
+|---|---|---|---|---|---|---|
+| Hero | c02 | 3000x3999 | 26/30 | 2598x3463, focus 50,42, 25% of area | 1400x1866 (232,448), 800x1066 (96,768) | 574 / 418 / 692 / 339 |
+| Floor band | c04 | 4000x2252 | 25/30 | 3464x1950, focus 50,58, 25% | 1900x1070 (231,808), 1100x619 (76,070), 700x394 (30,016) | 1240 / 929 / 692 / 339 |
+| Floor row | c05 | 3999x3000 | 24/30 | 3463x2598, focus 50,55, 25% | 1400x1050 (61,068), 700x525 (19,084) | 570 / 428 / 692 / 339 |
+| Tile triptych tall | c00 | 3024x4032 | 25/30 | 2619x3492, focus 45,45, 25% | 1100x1467 (149,614), 700x933 (81,642) | 629 / 470 / 350 / 339 |
+| Tile triptych wide | c09 | 4000x2252 | 26/30 | 3464x1950, focus 50,50, 25% | 1400x788 (69,106), 700x394 (20,620) | 581 / 434 / 323 / 339 |
+| Tile triptych square | c07 | 1080x1080 | 24/30 | 935x935, focus 50,50, 25% | 700x700 (17,022), 480x480 (10,024) | 441 / 330 / 246 / 217 |
+
+- One grade for every photo: `tools/photo/photo.mjs` (which uses `starters/photo-grade.mjs`), strength 0.8, webp, quality 78 for c02, c04 and c05 and 80 to 82 for the lighter tile shots. No per-photo grade tweak, no sharpening, no vignette.
+- Every output is narrower than the crop's real pixels; no photo is upscaled at DPR 1 at any checked width (smallest ratio 700px file for 692px shown at 768). At DPR 2 the srcset serves the next size up.
+- Crops keep the work: c02 drops the raw floor edge at the bottom so the mosaic floor and tiled bench carry the frame; c04 keeps the travertine floor field and crops the doorway; c05 keeps the full basement floor; c00 keeps the shower and tub walls, doors taped for grout; c09 keeps the sink, counters and backsplash field; c07 keeps the drain and mosaic field.
+- Alt text describes what is visible in each frame, nothing more.
+
+## 3. References studied (opened 2026-12-31)
+
+Viewport screenshots at 1440 and 390 saved in `work/refs/` and copied to `docs/references/` as `wolfs-vetta-1440-2026-12-31.jpg`, `wolfs-vetta-390-2026-12-31.jpg`, `wolfs-clayworks-1440-2026-12-31.jpg`, `wolfs-clayworks-390-2026-12-31.jpg`, `wolfs-marvell-1440-2026-12-31.jpg`, `wolfs-marvell-390-2026-12-31.jpg` (local reference copies, not pushed with the page; same practice as the OZ FLOORS reference shots).
+
+1. Vetta Design & Build, https://www.vettabuild.ca/ (HTTP 200). An asymmetric split hero with type left and a tall photo that bleeds off the right edge to the viewport, a ruled service ledger with one row per service, square filled primary button plus underline text links, generous ground between sections. Taken: the asymmetric split first screen, the ruled service ledger, square filled buttons with an underline secondary link, the tall photo bleeding to the right edge over a stepped solid block. Not taken: the serif luxury look, the stock-house photo, and their mobile overflow (the page scrolls sideways at 390, 1248px wide), which was checked and avoided.
+2. Clayworks, https://clay-works.com/ (HTTP 200). A quiet warm ground, full-bleed material and texture bands that carry whole chapters, plain labels instead of cards, a small wordmark. Taken: flat full-width photo bands with the scope written in the section copy (the floor chapter opens on a wide band before the heading), large uncrowded gallery tiles set at different widths, plain text labels with no badges. Not taken: the cookie modal, product catalogue labels and small caption type.
+3. Marvell Tile & Stone, https://www.marvellco.com.au/ (HTTP 200). A trade reference: gridded ground, photos overlapping huge display type, strong rectangular geometry. Taken: hard square edges on photos and buttons, photos set against a solid architectural block (the ink slab under the hero photo), an asymmetric gallery where one tall tile sets the height and a smaller square sits at the foot. Not taken: white type on a light ground, the one-screen-only site and the heavy scroll animation.
+
+## 4. Design lock (written before any page code)
+
+Direction: **F asymmetric / architectural, A editorial supporting**. F has not been used on a new-system page; E was used by Sona's and OZ FLOORS, B by the Paradise rebuild. Buyer: a Waterloo homeowner on a phone or laptop who wants to see the finish quality of real floors, showers and backsplashes, then call. The page must let the work carry the weight and keep every fact plain.
+
+Type:
+- Display: **Bricolage Grotesque** variable (wght 200 to 800), 800 for the hero name, 700 for section heads and service rows. Chosen for its architectural grotesque forms and the tight, dense two-line hero. Not used on OZ FLOORS (Darker Grotesque), Sona's (Rozha One) or Paradise (Big Shoulders Display).
+- Body: **Hanken Grotesk** variable (wght 100 to 900), 400 to 700. Workhorse humanist sans. Not used on the other three new pages.
+- Both latin variable woff2 under OFL 1.1, self-hosted with licence files in `assets/fonts/`. Sources: Fontsource Variable (`@fontsource-variable/bricolage-grotesque`, `@fontsource-variable/hanken-grotesk`) via jsDelivr; sha256 `2db9faa7a86f419bf547991412a4eaff24e12739bf63420735c3c0b5d5cd62eb` and `d13336905b9d4300fcc457ec86a8d1ae52b64ee16fa9e208c6e81e061af51c85`.
+- Labels: Hanken Grotesk 700 uppercase with .11em tracking, only for the hero kicker and the Contact kicker. No monospace, no third face.
+
+Colour (one accent, all from the listing photos):
+- Paper `#F2ECDF` from the white and cream tile in c02; sand `#E6DCC8` from the travertine floor in c04; ink `#1D1A16` from the black hex mosaic and grout in c02; slate `#1E2427` from the grey tile floor in c05; footer `#14191B`; light ink `#F5F0E6` and light muted `#C9C1B3` on dark.
+- Accent `#3D7885` (slate teal) tuned from the cool grey floor tiles in c05 and the shadowed tile in c00. On-accent `#FFF9EF`.
+- Contrast: ink on paper 14.72:1; ink on sand 12.74:1; muted `#5D5448` on paper 6.31:1 and on sand 5.46:1; light ink on slate 13.83:1 and on footer 15.61:1; light muted on slate 8.80:1; on-accent on accent 4.75:1. Accent against ground: paper 4.22:1, sand 3.65:1, slate 3.16:1, so the filled button boundary clears 3:1 on every ground it appears on. Focus ring: accent on paper and sand, light ink on slate and footer.
+- Accent jobs limited to the primary button (hero and visit), the focus ring, and two small 12px kicker squares (hero and Contact). Everything else is ink, paper, sand, slate or footer. Thin rules on dark sections are light ink at 26% alpha, decorative only.
+
+Ground and composition rhythm (no ground or composition more than twice, none consecutive):
+
+| # | Ground | Composition | Copy and content |
+|---|---|---|---|
+| S1 | Paper | Asymmetric split hero: type left, tall cropped shower-floor photo bleeding to the right edge over a stepped ink block | Kicker "Flooring and renovations, Waterloo"; h1 "Floors, tile and bathrooms."; lead; proof "5.0 from 33 Google reviews"; Call button; "See the work" anchor |
+| S2 | Sand | Wide full-width travertine band, then heading and lead left beside the basement floor band right | h2 "Floors for one room or a whole storey."; one paragraph on luxury vinyl, hardwood, tile and basement floor leveling |
+| S3 | Slate | Staggered triptych: tall herringbone shower left; backsplash and square hex-drain detail stacked right | h2 "Showers, walls and backsplashes."; one paragraph on tile work |
+| S4 | Paper | Ruled three-row service ledger with small ink square markers | h2 "Bathrooms, baseboards and refinishing."; Bathroom renovations, Baseboard installation, Floor refinishing |
+| S5 | Sand | Editorial reviews: heading and Google link, one large quotation left, two short quotations stacked with rules right | h2 "From Google reviews."; Sheri-Lynn first three sentences; Erin L first sentence; Jeff McGee first sentence; each with "Google review" |
+| S6 | Slate | Contact split: call copy and actions left; address and ruled hours right | Kicker "Contact"; h2 "Call to ask for a quote."; Call button; Directions link; address; hours |
+| Footer | Footer ink | Three-column identity strip | Brand, one-line identity, address, tel link, one-sentence hours summary |
+
+- Page rules: no photo in the first screen on phones other than the hero top; headline, call button and proof sit in the first 844px at 390 and the first 664px if the browser bars are tall; phone appears as a 44px tel link in the top bar and a 56px square button in hero and visit; rating appears once; no footer link duplicates; every link visible and underlined, links either tel, in-page anchors, the Google listing or directions.
+- Every photo is a real `img` with `width`/`height`, `srcset` and `sizes`; hero is eager and `fetchpriority="high"`, the other five are lazy with `decoding="async"`. No JavaScript, no animation, no gradients, no web fonts beyond the two.
+- Single HTML file with inline CSS, relative lowercase asset paths. Hard limit 1 MB; expected loaded weight about 0.57 MB at 1440 and 0.36 MB at 390 on DPR 1.
+
+## 5. Build and QA record
+
+Build: `looks/wolfs-flooring/new/index.html` (22,155 bytes), `assets/img/` 13 webp files (1,126,665 bytes total), `assets/fonts/` 2 woff2 (81,460 bytes) plus 2 OFL licence files. No other page touched.
+
+Local QA 2026-12-31 (served from the chat preview host, 1440x900, 1024x768, 768x1024, 390x844; fresh load per width):
+- 0 console errors, 0 failed requests, 0 page errors at all four widths.
+- No sideways scroll: scrollWidth equals clientWidth at 1425, 1009, 753 and 375 (15px scrollbar included in the viewport); no element crosses the content edge.
+- Text size: 0 text nodes under 16px at any width. Body 18px; smallest labels and bylines 16px.
+- Tap targets: 0 links or controls under 44px at any width (nav links 44x44 minimum, brand 183x48, tel 140x44, buttons 212x56, in-page links 101x44 and 140x44, footer tel 44px tall).
+- First screen: 390x844 shows brand, tel link, kicker, h1, lead, proof, Call button and "See the work" and the top 355px of the hero photo; 768x1024 shows all hero copy, buttons and the hero photo top; 1024x768 and 1440x900 show the full hero copy, buttons and photo (hero ends at 725 and 963).
+- Image pixels against shown width at DPR 1: no image upscaled at any width. Fresh 390 load fetched hero 800w, travertine 700w, basement 700w, herringbone 700w, backsplash 700w, hex 480w. At 1440: hero 800w, travertine 1900w, basement 700w, herringbone 700w, backsplash 700w, hex 700w. At 1024: travertine 1100w. At 768: travertine 700w and basement 700w, herringbone 700w, backsplash 700w, hex 480w.
+- Fonts loaded: Bricolage Grotesque (200 to 800) and Hanken Grotesk (100 to 900), both `loaded`.
+- Keyboard: Tab order goes brand, five nav links, tel, hero Call, See the work, and on through reviews and visit to footer tel; a 4px focus outline with 4px offset is visible on light (accent) and dark (light ink) grounds.
+- Local screenshots viewed at all four widths, first screen and full page: hero photo left edge and ink slab are clean, no photo cut through a face, no overlap of heading and photo at 1024, services ledger stacks at 768 and 390, reviews stack cleanly at 768 and 390, hours rows fit one line at 390.
+- Loaded weight on DPR 1: about 572 KB at 1440 (HTML 22 KB, fonts 82 KB, images 468 KB) and about 363 KB at 390 (images 258 KB); page on disk with every srcset variant 1.23 MB, under the 1 MB page-weight rule for a single load and no single asset over 232 KB (hero 227 KB, under the 250 KB hero target).
+
+Live QA (GitHub Pages, `https://colinfmalcolm-beep.github.io/demos/looks/wolfs-flooring/new/`): recorded below after the live check.
