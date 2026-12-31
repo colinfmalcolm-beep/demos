@@ -41,13 +41,13 @@ All photos are the business's own Google listing uploads, downloaded at original
 |---|---|---|---|---|---|---|
 | Hero | c02 | 3000x3999 | 26/30 | 2598x3463, focus 50,42, 25% of area | 1400x1866 (232,448), 800x1066 (96,768) | 574 / 418 / 692 / 339 |
 | Floor band | c04 | 4000x2252 | 25/30 | 3464x1950, focus 50,58, 25% | 1900x1070 (231,808), 1100x619 (76,070), 700x394 (30,016) | 1240 / 929 / 692 / 339 |
-| Floor row | c05 | 3999x3000 | 24/30 | 3463x2598, focus 50,55, 25% | 1400x1050 (61,068), 700x525 (19,084) | 570 / 428 / 692 / 339 |
+| Floor row | c05 | 3999x3000 | 24/30 | 3463x2598, focus 50,55, 25% | 1400x1050 (61,068), 780x585 (22,898), 700x525 (19,084), 520x390 (11,864) | 570 / 428 / 692 / 339 |
 | Tile triptych tall | c00 | 3024x4032 | 25/30 | 2619x3492, focus 45,45, 25% | 1100x1467 (149,614), 700x933 (81,642) | 629 / 470 / 350 / 339 |
 | Tile triptych wide | c09 | 4000x2252 | 26/30 | Tighter crop 1906x1072 from left 694, top 1180 (16:9; 77.3% of area removed, recorded exception; replaces 3464x1950 at focus 50,50, 25%) | 1400x787 (126,092), 700x394 (29,366) | 581 / 434 / 323 / 339 |
 | Tile triptych square | c07 | 1080x1080 | 24/30 | 935x935, focus 50,50, 25% | 700x700 (17,022), 480x480 (10,024) | 581 / 434 / 323 / 339 |
 
 - One grade for every photo: `tools/photo/photo.mjs` (which uses `starters/photo-grade.mjs`), strength 0.8, webp, quality 78 for c02, c04 and c05 and 80 to 82 for the lighter tile shots. No per-photo grade tweak, no sharpening, no vignette.
-- Every output is narrower than the crop's real pixels; no photo is upscaled at DPR 1 at any checked width (smallest ratio 700px file for 692px shown at 768). At DPR 2 the srcset serves the next size up.
+- Every output is narrower than the crop's real pixels; no photo is upscaled at DPR 1 at any checked width (c05 round 4 fix pass: 520w and 780w exports added; smallest ratio 520px file for 394px slot at 430, 520px for 354px at 390 and 324px at 360, 700px for 696px at 768). At DPR 2 the srcset serves the next size up.
 - Crops keep the work: c02 drops the raw floor edge at the bottom so the mosaic floor and tiled bench carry the frame; c04 keeps the travertine floor field and crops the doorway; c05 keeps the full basement floor; c00 keeps the shower and tub walls, doors taped for grout; c09 is cropped tighter than the 20 to 30 percent default (fix pass 2026-12-31, crop box recorded above and in the page comment) so the frame holds only the herringbone tile field, tap and sink, with no white cabinets cut off, no wall sockets, no lamp and nothing of the room beyond; it uses the same 4000x2252 source at real pixels (outputs 700 and 1400 wide, both below the 1906px crop width, so still no upscale); c07 keeps the drain and mosaic field.
 - Alt text describes what is visible in each frame, nothing more.
 
@@ -93,7 +93,7 @@ Ground and composition rhythm (no ground or composition more than twice, none co
 
 ## 5. Build and QA record
 
-Build: `looks/wolfs-flooring/new/index.html` (22,155 bytes at build; 22,310 bytes after the round 2 fix pass; 22,271 bytes after the round 3 fix pass), `assets/img/` 13 webp files (1,161,022 bytes after the fix pass), `assets/fonts/` 2 woff2 (81,460 bytes) plus 2 OFL licence files. No other page touched.
+Build: `looks/wolfs-flooring/new/index.html` (22,155 bytes at build; 22,310 bytes after the round 2 fix pass; 22,271 bytes after the round 3 fix pass; 22,414 bytes after the round 4 fix pass), `assets/img/` 15 webp files (1,195,784 bytes after the round 4 fix pass), `assets/fonts/` 2 woff2 (81,460 bytes) plus 2 OFL licence files. No other page touched.
 
 Local QA 2026-12-31 (served from the chat preview host, 1440x900, 1024x768, 768x1024, 390x844; fresh load per width):
 - 0 console errors, 0 failed requests, 0 page errors at all four widths.
@@ -172,3 +172,16 @@ Page commit `7772c2e587a62b937684a1028af9d27a68350a94` (removed its own workflow
 - First screen 390x844: brand, top-bar tel link, kicker (two lines), h1 "Floors, tile and bathrooms.", lead, rating "5.0 from 33 Google reviews", Call button (y 403.3 to 459.3), See the work (y 409.3 to 453.3) and the hero photo top at y 489.3, all inside 844. First screen 360x844: brand, tel link, kicker (two lines), h1, lead, rating, Call button (y 397.3 to 453.3), See the work (y 465.3 to 509.3) and the hero photo top at y 539.3, all inside 844.
 - Loaded transfer at DPR 1: 566,519 bytes (553 KB) at 1440, 403,783 bytes (394 KB) at 1024, 357,729 bytes (349 KB) at 768, 390 and 360 (HTML, both woff2 fonts and the six selected webp files). Under 1 MB at every width.
 - No visual fault found in any live screenshot: kicker breaks cleanly with no orphan word, visit block clean with no gap, no overlap, no clipped heading, no broken image, no missing font.
+
+### Fix pass 2026-12-31 (round 4)
+
+One fault from Colin (his own check, not the panel) fixed: the basement floor photo (c05) was upscaled on phones at DPR 1. At 390 the browser picked a file that naturalWidth reported as 318x238 against 339x254 shown, and at 360 it reported 288x216 against 309x232 shown. The photo spans the full wrap width below 720px (100vw minus the 18px side padding on each side), but the `sizes` hint said `calc(100vw - 72px)`, so the browser under-counted the displayed width and the smallest export was 700w.
+
+1. Exported two more widths from the same c05 source (3999x3000), same crop 3463x2598 at focus 50,55 (25 percent of area) and the same grade (strength 0.8, webp quality 78), with `tools/photo/photo.mjs`: 780x585 (22,898 bytes, sha256 `d150342866da5fc9c3ff8a6e3c7dd51851732937c3c2b07c158cfdaf1e02495c`) and 520x390 (11,864 bytes, sha256 `7b113992aecc4d6394ee3b79ee17dcf1138f5fe163c9adeb5f66dcdbc47c4ab5`). The existing 1400x1050 and 700x525 files regenerate byte for byte from the same command (sha256 `fcec9aec941abf828cc17ef75b76e8c73a78c9ea1c65bedb5500bfc19ebb3c41` and `58a54de45374edc5d00f0be82e7de52947bfe13d953f461072bfba5018923dd7`), so crop and grade are unchanged.
+2. Basement srcset is now `520w, 700w, 780w, 1400w`; 700w stays for tablets and up. The `sizes` hint is now `(max-width: 720px) calc(100vw - 36px), (max-width: 899px) calc(100vw - 72px), 46vw`: below 720px it matches the photo width inside the side padding. No copy, layout, palette, fonts or other photo changed; page heights are unchanged.
+
+Local QA round 4 2026-12-31 (chat preview host, 1440x900, 1024x768, 768x1024, 430x844, 390x844, 360x844):
+- Basement floor photo, naturalWidth x naturalHeight against shown CSS width x height at DPR 1: 360 (520w file) 324x243 vs 309x231.75; 390 (520w) 354x265 vs 339x254.25; 430 (520w) 394x295 vs 379x284.25; 768 (700w) 696x522 vs 691.55x518.66; 1024 (520w) 471x353 vs 428.2x321.14; 1440 (700w) 662x496 vs 569.77x427.31. Natural width is at or above the shown width at every width.
+- No sideways scroll at 360, 390, 430, 768, 1024 and 1440 (scrollWidth equals clientWidth at 345, 375, 415, 753, 1009 and 1425).
+- 0 text nodes under 16px, 0 links or controls under 44px, all six images loaded and no image wider than its real file pixels at any of those widths.
+- Page height unchanged: 5735 at 1440, 4417 at 1024, 5571 at 768, 5693 at 390, 5697 at 360.
