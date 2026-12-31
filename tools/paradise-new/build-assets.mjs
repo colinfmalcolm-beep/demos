@@ -36,14 +36,14 @@ const SRC = {
   b15: CDN + "6da35c5fd596466e8265c7b8ab4b71-paradise-barbershop-inspiration-b1598f920bc348039d237912b7f511-booksy.jpeg",
   b18: CDN + "7fd3efcf60354c429f0eba0ab5e990-paradise-barbershop-inspiration-745fde78f99d493494ed3d0cc5834b-booksy.jpeg",
   b20: CDN + "37bfbb1c559149d19066ec14c95eaf-paradise-barbershop-inspiration-76f49cb6d6934868845c9fb6f34e62-booksy.jpeg",
-  b24: CDN + "7602c914298f4d149bd8f85c6bb8ec-paradise-barbershop-inspiration-df0a28a0fed541828ef4260cb256e1-booksy.jpeg",
+  b19: CDN + "b81633c9c9984ec0bb36f1d5e91757-paradise-barbershop-inspiration-e52814e0ee5041178a152da8a24563-booksy.jpeg",
   b25: CDN + "d0644007a8c644a9b6ac1a34aa7ad6-paradise-barbershop-inspiration-c610bad2918e403d9a9168d92b9707-booksy.jpeg",
 };
 
 // name, source key, source size, crop {left, top, width, height}, export width, quality
 // Largest CSS boxes: hero lead 410 (needs 820), hero tiles 198 (396),
-// work curly top 570 (1140), work kid curly 412 (824), work side part 301 (602),
-// storefront 531 (1062). Phone boxes: work photos 343 (686), storefront 343 (686).
+// work curly top 576 (1152), work kid curly 416 (832), work side part 305 (610),
+// shop interior 350 (700). Phone boxes: work photos 343 (686), interior 343 (686).
 const JOBS = [
   ["hero-lead", "b06", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, 936, 78],
   ["hero-tile-fade", "b18", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, 480, 78],
@@ -51,7 +51,7 @@ const JOBS = [
   ["work-curly-top", "b15", [1536, 1536], { left: 154, top: 0, width: 1228, height: 1536 }, 1180, 78],
   ["work-kid-curly", "b25", [1079, 1079], { left: 108, top: 0, width: 863, height: 1079 }, 850, 78],
   ["work-side-part", "b02", [879, 879], { left: 0, top: 0, width: 703, height: 879 }, 700, 78],
-  ["storefront", "b24", [2340, 2340], { left: 480, top: 344, width: 1090, height: 1362 }, 1080, 76],
+  ["interior", "b19", [710, 710], { left: 5, top: 0, width: 700, height: 700 }, 700, 78],
 ];
 
 const FONTS = [

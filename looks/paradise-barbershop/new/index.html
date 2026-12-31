@@ -12,10 +12,9 @@
   Paradise Barbershop, 105 Silvercreek Pkwy N, Unit 102, Guelph, ON N1H 8M1.
   Facts ledger: leads/paradise-barbershop-facts.md (read 2026-12-31).
   Facts on this page: F1 name, F2 category, F3 address, F4 phone, F5 rating 4.9 from 377 Google reviews,
-  F6 hours, F7 services and prices (Booksy), F8 booking link (Booksy), F10 review Kristin Markoff,
-  F13 barbers (Booksy), F14 amenities (Booksy), F15 photos (Booksy gallery).
+  F6 hours, F7 services and prices (Booksy), F8 booking link (Booksy), F10 review Kristin Markoff.
   Photo source: Paradise Barbershop Booksy gallery, 26 work photos, opened 2026-12-31.
-  One grade for all photos: starters/photo-grade.mjs, strength 1.0, WebP quality 78 (storefront 76).
+  One grade for all photos: starters/photo-grade.mjs, strength 1.0, WebP quality 78.
   Asset pipeline: tools/paradise-new/build-assets.mjs, run by .github/workflows/paradise-new-assets.yml.
   Each photo is exported at or above twice its largest shown CSS width, and no image is upscaled.
   Hero lead: b06, 2340x2340 source, crop 1872x2340 at left 234 top 0 (4:5), export 936x1170.
@@ -24,7 +23,7 @@
   Work curly top: b15, 1536x1536, crop 1228x1536 at left 154 top 0, export 1180x1476.
   Work kid curly: b25, 1079x1079, crop 863x1079 at left 108 top 0, export 850x1063.
   Work side part: b02, 879x879, crop 703x879 at left 0 top 0, export 700x875.
-  Storefront: b24, 2340x2340, tight crop on the Paradise front and sign, 1090x1362 at left 480 top 344, export 1080x1350.
+  Visit interior: b19, 710x710 source, crop 700x700 at left 5 top 0, export 700x700, shown at max 350px CSS wide.
   No srcset: one file per photo so the pixel size is the real size.
   Fonts: Big Shoulders Display (display, variable 400 to 900, latin subset), Public Sans (body, variable 400 to 700).
   Font licence files sit beside the woff2 files.
@@ -96,8 +95,7 @@ h1 span{display:block}
 .menu{background:var(--ink);color:var(--white);padding:clamp(72px,9vw,128px) 0}
 .menu-grid{display:grid;grid-template-columns:minmax(0,0.82fr) minmax(0,1.18fr);gap:clamp(32px,5vw,88px);align-items:start}
 .menu .label{color:var(--muted-dark)}
-.menu h2{color:var(--white);max-width:12ch;margin-bottom:18px}
-.menu-note{font-size:18px;line-height:1.55;max-width:30ch;color:var(--muted-dark);margin-bottom:18px}
+.menu h2{color:var(--white);max-width:12ch;margin-bottom:22px}
 .menu .quiet{text-decoration-color:#9CC7E2}
 .menu .quiet:hover{text-decoration-color:var(--white)}
 .menu-list{display:grid;gap:clamp(28px,3vw,42px)}
@@ -109,18 +107,15 @@ h1 span{display:block}
 .time{font-size:16px;color:#CDD6DD;text-align:right;white-space:nowrap}
 .price{font-family:var(--display);font-weight:700;font-size:clamp(26px,2.5vw,38px);line-height:1;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 
-/* 3. Work: three whole cuts on a shared bottom line, stepping down left to right, with the count and link at the top right */
-.work{background:var(--paper);padding:clamp(72px,9vw,128px) 0 0;position:relative;z-index:2}
-.work h2{max-width:14ch;margin-bottom:clamp(28px,4vw,52px)}
+/* 3. Work: three whole cuts on a shared bottom line, stepping down left to right */
+.work{background:var(--paper);padding:clamp(72px,9vw,128px) 0}
+.work h2{max-width:14ch;margin-bottom:clamp(24px,3vw,40px)}
 .sheet{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1.12fr) minmax(0,0.82fr);column-gap:clamp(12px,1.6vw,24px);align-items:end}
 .shot{overflow:hidden;background:#D9D3C8;aspect-ratio:4/5}
 .shot img{width:100%;height:100%;object-fit:cover}
 .shot-a{grid-column:1;grid-row:1}
 .shot-b{grid-column:2;grid-row:1}
 .shot-c{grid-column:3;grid-row:1}
-.sheet-note{grid-column:3;grid-row:1;align-self:start;justify-self:start;display:block}
-.sheet-note p{font-size:18px;line-height:1.45;color:var(--muted-paper);max-width:22ch;margin-bottom:8px}
-.sheet-note strong{color:var(--ink);font-weight:700}
 
 /* 4. Reviews: blue quotation band, one review told whole at reading size */
 .reviews{background:var(--blue);color:var(--white);padding:clamp(72px,9vw,128px) 0 clamp(72px,9vw,120px)}
@@ -131,25 +126,25 @@ h1 span{display:block}
 .quote-main blockquote{font-size:clamp(23px,2.35vw,34px);line-height:1.36;letter-spacing:-.005em;max-width:23em;color:var(--white)}
 .quote-main figcaption{margin-top:18px;font-size:16px;font-weight:600;letter-spacing:.04em;color:#D6E4EC}
 
-/* 5. Visit: storefront window, address, large phone, hours and booking on pale blue */
+/* 5. Visit: shop interior, address, large phone, hours and booking on pale blue */
 .visit{background:var(--pale);color:var(--ink);padding:clamp(72px,9vw,128px) 0}
-.visit-grid{display:grid;grid-template-columns:minmax(0,0.84fr) minmax(0,1.16fr);gap:clamp(28px,4.5vw,72px);align-items:start}
-.visit-photo{overflow:hidden;background:#C9D6DC;aspect-ratio:4/5}
+.visit-grid{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:clamp(28px,4.5vw,72px);align-items:start}
+.visit-photo{overflow:hidden;background:#C9D6DC;aspect-ratio:1/1;width:100%;max-width:350px}
 .visit-photo img{width:100%;height:100%;object-fit:cover}
-.visit h2{max-width:12ch;margin-bottom:18px}
+.visit h2{max-width:14ch;margin-bottom:18px}
 .addr{font-size:20px;line-height:1.5;font-weight:500;margin-bottom:6px}
 .bigphone{display:inline-flex;align-items:center;min-height:48px;font-family:var(--display);font-weight:800;font-size:clamp(40px,5vw,76px);line-height:1;letter-spacing:.01em;color:var(--ink);text-decoration:none;margin:4px 0 20px}
 .bigphone:hover{text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:3px;text-underline-offset:6px}
 .visit .actions{margin-bottom:28px}
-.hours{margin-bottom:20px}
+.hours{margin-bottom:0}
 .sched{display:grid;gap:2px;max-width:440px}
 .sched div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:5px 0}
 .sched dt,.sched dd{font-size:18px;font-weight:500}
 .sched dd{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.practical,.staff{font-size:16px;line-height:1.55;color:var(--muted-paper);max-width:48ch;margin-bottom:8px}
 
 footer{background:var(--ink);color:var(--white);padding:clamp(40px,5vw,64px) 0 clamp(28px,4vw,44px);border-top:1px solid var(--line-dark)}
-.foot-grid{display:grid;grid-template-columns:1.05fr 1.2fr 1fr;gap:20px clamp(24px,4vw,56px);align-items:start}
+.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px}
+.foot-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
 .foot-name{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(28px,2.6vw,38px);line-height:1;letter-spacing:.02em;margin-bottom:8px}
 footer p{font-size:16px;line-height:1.5;color:var(--muted-dark);margin-bottom:6px}
 footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--white);text-decoration:underline;text-decoration-color:#9CC7E2;text-decoration-thickness:2px;text-underline-offset:5px}
@@ -162,15 +157,9 @@ footer a:hover{text-decoration-color:var(--white)}
   .lead{max-width:40ch}
   .menu-grid{grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,40px)}
   .menu h2{max-width:16ch}
-  .sheet{grid-template-columns:minmax(0,1.55fr) minmax(0,1.12fr) minmax(0,0.82fr);grid-template-rows:auto auto}
-  .sheet-note{grid-column:1/-1;grid-row:1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 28px;margin-bottom:20px}
-  .sheet-note p{margin-bottom:0;max-width:34ch}
-  .shot-a{grid-column:1;grid-row:2}
-  .shot-b{grid-column:2;grid-row:2}
-  .shot-c{grid-column:3;grid-row:2}
-  .visit-grid{grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:clamp(24px,3.6vw,40px)}
-  .foot-grid{grid-template-columns:1fr 1fr}
-  .foot-grid > div:first-child{grid-column:1/3}
+  .sheet{grid-template-columns:minmax(0,1.55fr) minmax(0,1.12fr) minmax(0,0.82fr)}
+  .visit-grid{grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,3.6vw,40px)}
+  .visit-photo{max-width:300px}
 }
 @media (max-width:680px){
   body{font-size:16.5px}
@@ -189,28 +178,22 @@ footer a:hover{text-decoration-color:var(--white)}
   .hero-tiles{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:12px}
   .hero-tiles img{height:auto;aspect-ratio:4/5}
   .menu{padding:56px 0 60px}
-  .menu-note{font-size:17px;max-width:34ch}
   .rows{gap:14px}
-  .rows li{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:12px;row-gap:2px;align-items:center}
-  .svc{grid-column:1;grid-row:1/3;font-size:clamp(22px,6.4vw,28px);line-height:1;white-space:nowrap}
+  .rows li{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:18px;row-gap:2px;align-items:center}
+  .svc{grid-column:1;grid-row:1/3;font-size:clamp(20px,5.9vw,27px);line-height:1;white-space:nowrap}
   .time{grid-column:2;grid-row:1;font-size:16px;line-height:1.15}
   .price{grid-column:2;grid-row:2;font-size:26px}
-  .work{padding:56px 0 0}
-  .sheet{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;row-gap:12px}
-  .sheet-note{grid-column:1;grid-row:1;display:block;margin-bottom:6px}
-  .shot-a{grid-column:1;grid-row:2}
-  .shot-b{grid-column:1;grid-row:3}
-  .shot-c{grid-column:1;grid-row:4}
-  .sheet-note p{font-size:16px}
+  .work{padding:56px 0}
+  .sheet{grid-template-columns:minmax(0,1fr);row-gap:12px}
+  .shot-a,.shot-b,.shot-c{grid-column:1;grid-row:auto}
   .reviews{padding:56px 0 60px}
   .quote-main blockquote{font-size:22px}
   .visit{padding:56px 0 60px}
   .visit-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .visit-photo{max-width:350px}
   .addr{font-size:18px}
   .sched dt,.sched dd{font-size:17px}
   footer{padding:36px 0 28px}
-  .foot-grid{grid-template-columns:1fr;gap:4px}
-  .foot-grid > div:first-child{grid-column:auto}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -261,8 +244,7 @@ footer a:hover{text-decoration-color:var(--white)}
       <div class="menu-head">
         <p class="label">The menu</p>
         <h2 id="menu-h">Cuts, fades and shaves.</h2>
-        <p class="menu-note">Nine services with the times and prices listed on Booksy.</p>
-        <a class="quiet" href="https://booksy.com/en-ca/17895_paradise-barbershop_barbershop_974036_guelph" target="_blank" rel="noopener">See all times on Booksy</a>
+        <a class="quiet" href="https://booksy.com/en-ca/17895_paradise-barbershop_barbershop_974036_guelph" target="_blank" rel="noopener">Book on Booksy</a>
       </div>
       <div class="menu-list">
         <div class="menu-group">
@@ -291,7 +273,7 @@ footer a:hover{text-decoration-color:var(--white)}
   <section class="work" id="work" aria-labelledby="work-h">
     <div class="wrap">
       <p class="label">The work</p>
-      <h2 id="work-h">Three cuts from the Booksy gallery.</h2>
+      <h2 id="work-h">Recent cuts.</h2>
       <div class="sheet">
         <figure class="shot shot-a">
           <img src="assets/img/work-curly-top-1180.webp" width="1180" height="1476" alt="A young man with a curly top, a hard part and a skin fade, seen in profile in the chair." loading="lazy" decoding="async">
@@ -302,10 +284,6 @@ footer a:hover{text-decoration-color:var(--white)}
         <figure class="shot shot-c">
           <img src="assets/img/work-side-part-700.webp" width="700" height="875" alt="A classic side part with a clean skin fade around the ear, seen from the side." loading="lazy" decoding="async">
         </figure>
-        <div class="sheet-note">
-          <p><strong>26</strong> photos on Booksy. Three of them here.</p>
-          <a class="quiet" href="https://booksy.com/en-ca/17895_paradise-barbershop_barbershop_974036_guelph" target="_blank" rel="noopener">See all 26 on Booksy</a>
-        </div>
       </div>
     </div>
   </section>
@@ -313,10 +291,10 @@ footer a:hover{text-decoration-color:var(--white)}
   <section class="reviews" id="reviews" aria-labelledby="reviews-h">
     <div class="wrap rev-grid">
       <p class="label">Reviews</p>
-      <h2 id="reviews-h">From the chair to Google.</h2>
+      <h2 id="reviews-h">What clients say.</h2>
       <figure class="quote-main">
         <blockquote>We have tried a few different barbershops in Guelph for my 6 year old son. Went last minute to Paradise to get my son a fade for his school pictures the next day. Ermias did an amazing job, took time, was patient and treated my son like a grown man not a kid.</blockquote>
-        <figcaption>Kristin Markoff, Google review</figcaption>
+        <figcaption>Kristin Markoff</figcaption>
       </figure>
     </div>
   </section>
@@ -324,11 +302,11 @@ footer a:hover{text-decoration-color:var(--white)}
   <section class="visit" id="visit" aria-labelledby="visit-h">
     <div class="wrap visit-grid">
       <figure class="visit-photo">
-        <img src="assets/img/storefront-1080.webp" width="1080" height="1350" alt="The Paradise Barbershop storefront on Silvercreek Parkway, with the blue and orange sign above the windows." loading="lazy" decoding="async">
+        <img src="assets/img/interior-700.webp" width="700" height="700" alt="Inside Paradise Barbershop: three barber chairs, mirrors and black cabinets along a white wall." loading="lazy" decoding="async">
       </figure>
       <div class="visit-copy">
         <p class="label">Visit</p>
-        <h2 id="visit-h">On Silvercreek Parkway North.</h2>
+        <h2 id="visit-h">Find us in Guelph.</h2>
         <p class="addr">105 Silvercreek Pkwy N, Unit 102<br>Guelph, ON N1H 8M1</p>
         <a class="bigphone" href="tel:+16477077571">(647) 707-7571</a>
         <div class="actions">
@@ -342,8 +320,6 @@ footer a:hover{text-decoration-color:var(--white)}
             <div><dt>Sunday</dt><dd>11 a.m. to 7 p.m.</dd></div>
           </dl>
         </div>
-        <p class="practical">Parking space. Credit cards accepted. Child-friendly. Wi-Fi. Accessible for people with disabilities.</p>
-        <p class="staff">Booksy lists Ermias Okbalidet, Hermon and Zoltan as barbers.</p>
       </div>
     </div>
   </section>
@@ -353,17 +329,11 @@ footer a:hover{text-decoration-color:var(--white)}
   <div class="wrap foot-grid">
     <div>
       <p class="foot-name">Paradise Barbershop</p>
-      <p>Barber shop, Guelph, Ontario</p>
+      <p>Barber shop in Guelph, Ontario</p>
     </div>
-    <div>
-      <p>105 Silvercreek Pkwy N, Unit 102, Guelph, ON N1H 8M1</p>
-      <a href="tel:+16477077571">(647) 707-7571</a>
-    </div>
-    <div>
-      <p>Hours: Mon to Sat 9 a.m. to 9 p.m. Sun 11 a.m. to 7 p.m.</p>
+    <div class="foot-links">
+      <a href="https://booksy.com/en-ca/17895_paradise-barbershop_barbershop_974036_guelph" target="_blank" rel="noopener">Book on Booksy</a>
       <a href="#top">Back to top</a>
-      <span aria-hidden="true">&nbsp;&nbsp;</span>
-      <a href="https://booksy.com/en-ca/17895_paradise-barbershop_barbershop_974036_guelph" target="_blank" rel="noopener">Booksy</a>
     </div>
   </div>
 </footer>
