@@ -143,7 +143,48 @@ For each direction: the first screen idea, the section order that usually works,
 - If the scorecard points to a direction that is blocked by repetition, keep the direction but change the core composition (for example A becomes a framed split instead of full-bleed type over photo), or pick the second-highest direction if it is within 2 points.
 - Never choose a direction because "it has not been used yet". Fit comes first; then variety. Record the final choice and the reason.
 
-## 5. Design strategy output
+## 5. Page-level composition plan
+
+The direction decides the family of the page. The page-level composition plan decides every section, top to bottom, before type, colour or code. Write it after the direction is locked (Stage 6 in `01-workflow.md`) and before the build (Stage 9). Section rules (distinct compositions, repetition limits, the default dump list, transitions) live in `06-layout-composition.md` sections 2 to 4. The presentation menu for each information type lives in `07-content-business.md` section 4.
+
+The plan must show:
+
+1. **One row per section, including the first screen.** Each row names the composition for that section in plain words (for example "full-width kitchen photo at its own aspect, headline below on white"; "editorial service menu: 5 ruled rows, 220px label column, one sentence each"; "large quotation on a green band, set left in 46px serif"). Two sections cannot share a name.
+2. **A composition chosen for the content.** The composition follows from what the section must say. Services are not automatically a card grid, reviews are not automatically three boxes, steps are not automatically 01/02/03.
+3. **A written justification for any default pattern.** If a section uses a pattern from the dump list in `06-layout-composition.md` section 3, the plan says in one sentence why that pattern is the best presentation here and how it is composed for this shop. No justification, no pattern.
+4. **The seam on each side.** For each section: its relationship to the section above and to the section below, and the transition out (shared edge, ground change, image overlap or bleed, rule or numeral carry-over, type scale jump, whitespace shift).
+5. **The narrative.** Beginning (first screen and one proof or story block), middle (work, services, reviews, story blocks alternating image-led and type-led compositions), end (visit/contact conclusion with one primary action and the hours integrated once). The final section is a deliberate conclusion, not a repeated contact block.
+6. **Rhythm proof.** After the table, one line listing the composition and ground of every section in order, checked against the limits: no two consecutive sections share a composition or ground; no composition or ground appears more than twice.
+7. **Density.** Say for each section whether it is a full-screen moment, a half-screen block or a compact band. Density follows the information; do not stretch or shrink every section to the same height.
+
+Copy this template into the design plan and ledger:
+
+```markdown
+### Page composition plan: <business>
+
+- Direction / hero pattern:
+- First screen 1440: <grid, photo position, type position, action, proof>
+- First screen 390: <crop, stack order, type size, action position>
+
+| # | Section and job | Facts (ledger IDs) | Composition name and how it is built | Presentation type (07 section 4) | Dump justification (J, or none) | Relationship to section above | Transition out | Ground | Density |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | First screen: ... | | | | | start | | | |
+| 2 | ... | | | | | | | | |
+| 3 | ... | | | | | | | | |
+| 4 | ... | | | | | | | | |
+| 5 | ... | | | | | | | | |
+
+- Rhythm strip (composition / ground, in order):
+- Repetition check: consecutive repeats <none / list>; composition or ground used more than twice <none / list>
+- Narrative check: beginning <...>; middle <...>; end <...>
+- Mobile reflow per section:
+- Motion used (toolkit only, or none):
+- Deliberately left out:
+```
+
+The plan fails review when a section has no composition of its own, when two consecutive sections share a composition or ground, when a default dump has no justification, or when the last section does not close the page. Fix the plan, not the CSS.
+
+## 6. Design strategy output
 
 Copy this block into the ledger before building.
 
@@ -166,7 +207,7 @@ Copy this block into the ledger before building.
 - Type and colour: see ledger entry
 ```
 
-## 6. Worked examples (from the 31 Dec 2026 audit)
+## 7. Worked examples (from the 31 Dec 2026 audit)
 
 These show the scorecard applied to real local shops. They are examples of the decision, not templates to copy.
 
