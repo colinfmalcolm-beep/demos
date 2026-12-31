@@ -41,17 +41,15 @@ const SRC = {
 
 // name, source key, source size, crop {left, top, width, height}, export width, quality
 // Largest CSS boxes: hero lead 410 (needs 820), hero tiles 198 (396),
-// work side part 347 (694), work kid curly 417 (834), shop interior 350 (700).
-// Phone boxes: work photos 343 (686), interior 343 (686). 768: side part 313 (626), kid 376 (752).
+// work side part 350 (700), work kid curly 350 (700), shop interior 350 (700).
+// Phone boxes: work photos 343 (686), interior 343 (686).
 const JOBS = [
   ["hero-lead", "b06", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, 936, 78],
   ["hero-tile-fade", "b18", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, 480, 78],
   ["hero-tile-kid", "b20", [1440, 1440], { left: 144, top: 0, width: 1152, height: 1440 }, 480, 78],
-  // Side part: source is an 879 square. Crop 816 wide (full height) and build a 4:5 frame 816x1020
-  // with the top edge extended 52px (wall air) and the bottom 72px feathered into a blurred
-  // continuation, so the whole cut reads with air above and no hard neck cut.
-  ["work-side-part", "b02", [879, 879], { left: 0, top: 0, width: 816, height: 879 }, 700, 78],
   ["work-kid-curly", "b25", [1079, 1079], { left: 108, top: 0, width: 863, height: 1079 }, 850, 78],
+  // Side part: crop only, no extension or blend. 4:5 from the 879 square: 703x879 at left 0 top 0.
+  ["work-side-part", "b02", [879, 879], { left: 0, top: 0, width: 703, height: 879 }, 700, 78],
   ["interior", "b19", [710, 710], { left: 5, top: 0, width: 700, height: 700 }, 700, 78],
 ];
 
@@ -96,33 +94,11 @@ async function main() {
     const h = Math.round((w * crop.height) / crop.width);
     const upright = await sharp(s.file).autoOrient().toBuffer();
     const dst = path.join(OUT_IMG, `${name}-${w}.webp`);
-    if (name === "work-side-part") {
-      const FW = crop.width, FH = Math.round((FW * 5) / 4), TOP = 52, FADE = 72;
-      const g = await grade(upright, { strength: 1 }).png().toBuffer();
-      const srcBuf = await sharp(g).extract(crop).png().toBuffer();
-      const topStrip = await sharp(srcBuf).extract({ left: 0, top: 0, width: FW, height: 8 })
-        .resize({ width: FW, height: TOP + 8, fit: "fill" }).blur(6).toBuffer();
-      const bg = await sharp(g).resize({ width: FW, height: FH, fit: "cover", position: "centre" })
-        .blur(24).modulate({ brightness: 0.94 }).toBuffer();
-      const raw = await sharp(srcBuf).ensureAlpha().raw().toBuffer();
-      for (let y = 879 - FADE; y < 879; y++) {
-        const t = (y - (879 - FADE)) / FADE;
-        const a = Math.round(255 * (1 - t * t * (3 - 2 * t)));
-        for (let x = 0; x < FW; x++) raw[(y * FW + x) * 4 + 3] = a;
-      }
-      const fg = await sharp(raw, { raw: { width: FW, height: 879, channels: 4 } }).png().toBuffer();
-      const canvas = await sharp({ create: { width: FW, height: FH, channels: 3, background: "#b9b6b2" } })
-        .composite([{ input: bg, left: 0, top: 0 }, { input: topStrip, left: 0, top: 0 }, { input: fg, left: 0, top: TOP }])
-        .png().toBuffer();
-      await sharp(canvas).resize({ width: w, height: Math.round((w * FH) / FW), fit: "fill" })
-        .webp({ quality: q, effort: 6 }).toFile(dst);
-    } else {
-      await grade(upright, { strength: 1 })
-        .extract({ left: crop.left, top: crop.top, width: crop.width, height: crop.height })
-        .resize({ width: w, height: h, fit: "fill" })
-        .webp({ quality: q, effort: 6 })
-        .toFile(dst);
-    }
+    await grade(upright, { strength: 1 })
+      .extract({ left: crop.left, top: crop.top, width: crop.width, height: crop.height })
+      .resize({ width: w, height: h, fit: "fill" })
+      .webp({ quality: q, effort: 6 })
+      .toFile(dst);
     const kb = Math.round(fs.statSync(dst).size / 1024);
     const om = await sharp(dst).metadata();
     report.push({ file: `${name}-${w}.webp`, out: `${om.width}x${om.height}`, kb });
