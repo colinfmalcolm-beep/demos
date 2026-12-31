@@ -51,7 +51,7 @@ const JOBS = [
   ["work-curly-top", "b15", [1536, 1536], { left: 154, top: 0, width: 1228, height: 1536 }, 1180, 78],
   ["work-kid-curly", "b25", [1079, 1079], { left: 108, top: 0, width: 863, height: 1079 }, 850, 78],
   ["work-side-part", "b02", [879, 879], { left: 0, top: 0, width: 703, height: 879 }, 700, 78],
-  ["storefront", "b24", [2340, 2340], { left: 480, top: 380, width: 1145, height: 1431 }, 1140, 76],
+  ["storefront", "b24", [2340, 2340], { left: 480, top: 344, width: 1090, height: 1362 }, 1080, 76],
 ];
 
 const FONTS = [
