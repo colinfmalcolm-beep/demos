@@ -248,3 +248,33 @@ Live check:
 - Other sections unchanged: services 802/662/630/752, work 793/653/505/898, review 420/336/295/442, visit 589/503/635/607, footer 217/208/298/382. Services columns end 1469/1392, 1193/1128, 1075/1010; at 390 the menu ends 1512 and the note sits 1527 to 1552. Visit columns end together at 3314 (1440) and 2724 (1024); stacked layout unchanged at 768 and 390.
 - Page weight: 284,895 B raw (278.2 KiB), 272,898 B over the network (266.5 KiB).
 - Page commit: c656159030078e460c717224201af53ab2e62472.
+
+## 10. Round 5 fixes (2026-12-31)
+
+Critic pass on the live page: 91.5/100, four minor faults, no critical or major faults. Fixed exactly these four and nothing else. No content, price, service, quote or photo added. Review count, hours facts and all other copy unchanged.
+
+- F1 services grid: inside `@media (min-width:681px)` added `.svc-menu li:nth-child(5){grid-row:span 2}` so Head and body massage fills rows 1 and 2 of the right column; Makeup and Bridal makeup sit in rows 3 and 4. Facial and Bridal makeup now end on the same line: 1442.2 at 1440, 1166.2 at 1024, 1016.2 at 768 (difference 0). The vertical divider (border-left on items 5, 6 and 7, each 1px) runs from the top rule to the bottom rule with no gap. Every cell is filled: 8 of 8 at three widths (4 rows x 2 columns). Head and body massage spans 154.7px at 1440, 130px at 1024 and 130px at 768. Single column at 680 and narrower unchanged: at 390 all seven rows, heights and positions match round 4 (menu 1052.1 to 1513.1, note 1527.1 to 1551.8). Because row 1 no longer takes the massage row height, the services band is 774.8 at 1440, 635.5 at 1024 and 572.1 at 768 (was 802, 662, 630).
+- F2 hero at 768: changed the top-align media query from `min-width:820px` to `min-width:681px`, in the same block as F1. At 768 the lead starts 20px under the h1 (was 80px), the proof and buttons move up with it (button row 340.2 to 394.2, was 399.9 to 453.9), the photo stays 250x312.5 at 201.2 to 513.7, and the hero height stays 547.7. Positions at 1440, 1024 and 390 are identical to round 4. At 680 and narrower the stacked layout is unchanged: checked old live against new at 680, hero, menu and note are identical.
+- F3 footer name: added `.foot p.foot-name{font-size:clamp(28px,2.6vw,38px);line-height:1.05;color:var(--ivory);margin-bottom:8px}` after the `.foot p` rule. Computed at 1440: 37.44px ivory (rgb 251,245,233), one line, text 393.5px in a 504.7px column. At 1024, 768 and 390: 28px ivory, one line, text 294.4px in 356.5, 700.8 and 343px columns. Both footer labels stay 16px marigold (rgb 237,177,43) and the other footer lines stay 16px muted grey-blue.
+- F4 footer hours: replaced the three footer hours lines with one sentence, "Closed Tuesdays. Open 9 a.m. to 7 p.m. other days." The footer now has one hours paragraph at all four widths (one line at 1440, two lines at 1024, 768 and 390). Visit keeps the full ruled schedule: Monday 9 a.m. to 7 p.m., Tuesday Closed, Wednesday to Sunday 9 a.m. to 7 p.m.
+
+Hero elements after round 5 (live, top to bottom in px):
+
+| Viewport | Hero height | Kicker | h1 | Lead | Proof | Button row | Arch photo |
+|---|---|---|---|---|---|---|---|
+| 1440x900 | 815 | 106 to 126.8 | 134.8 to 247 | 279 to 342 | 356 to 407 | 427 to 481 | 279 to 759 |
+| 1024x768 | 652.2 | 100.8 to 121.6 | 129.6 to 209.3 | 235.9 to 289.9 | 303.9 to 354.9 | 374.9 to 428.9 | 235.9 to 607.1 |
+| 768x1024 | 547.7 | 92.6 to 113.4 | 121.4 to 181.2 | 201.2 to 255.2 | 269.2 to 320.2 | 340.2 to 394.2 | 201.2 to 513.7 |
+| 390x844 | 857.3 | 72 to 92.8 | 96.8 to 206 | 218 to 267.3 | 275.3 to 324.5 | 336.5 to 390.5 | 404.5 to 833.3 |
+
+- h1 sizes: 114.48, 81.408, 61.056 and 54.6px. Arch photo: 384x480, 297x371.2, 250x312.5 and 343x428.8. Button: 257.2x54 at 1440, 1024 and 768; 343x54 at 390. Header 0 to 68 at 1440, 1024 and 768; 0 to 56 at 390.
+- Gap from h1 to lead: 32px at 1440, 26.6px at 1024, 20px at 768, 12px at 390. Photo top equals lead top at 1440, 1024 and 768.
+
+Live check:
+- Passed at 1440x900, 1024x768, 768x1024 and 390x844, first screen and full page. Live HTML sha256 bd22e955e1841c235c536e18aabc78571bdd9340361900f84e48cd2cb3b6183f equals the repo file and the GitHub raw file.
+- 0 console errors, 0 failed requests, 0 scripts, 7 requests on one host (document, 2 fonts, 4 images). All four photos loaded after scroll.
+- No visible text under 16px. All tap areas at least 44px high. No en or em dashes; hyphens only in the phone number. Rating 4.9 once, 72 once, Nicole Chen once, "Call or text to book." twice (hero proof and Visit heading), "Reviews praise the threading." once outside the menu. No prices, no exclamation marks, no sideways scroll.
+- Sections (top to bottom, px): 1440 hero 0 to 815, services 815 to 1589.8, work 1589.8 to 2382.6, review 2382.6 to 2802.1, visit 2802.1 to 3390.9, footer 3390.9 to 3595.8. 1024: 0 to 652.2, services to 1287.7, work to 1940.6, review to 2276.1, visit to 2779.5, footer to 2965.7. 768: 0 to 547.7, services to 1119.8, work to 1624.8, review to 1919.4, visit to 2553.9, footer to 2828. 390: 0 to 857.3, services to 1609.8, work to 2508.2, review to 2949.7, visit to 3556.7, footer to 3914.9.
+- Other sections unchanged: work 793/653/505/898, review 420/336/295/442, visit 589/503/635/607. Services 775/636/572/753 (shorter at the three wide widths because the menu no longer holds an empty half-row; 390 unchanged at 752.5). Footer 204.9/186.2/274.1/358.2 (shorter because the hours copy is one sentence).
+- Page weight: 285,049 B raw (HTML 20,555 + images 228,878 + fonts 35,616), 272,924 B over the network.
+- Page commit: 51eddb5b595022b9becdf4c8cda72e373ba24b13.
