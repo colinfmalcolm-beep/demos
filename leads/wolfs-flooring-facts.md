@@ -26,9 +26,9 @@ Source of record: Google Maps listing for Wolfs Flooring and Renovations, found 
 Traceable wording notes:
 - "luxury vinyl" is from Sheri-Lynn ("install luxury vinyl") and the listing review summary ("Ultra Luxury Vinyl wood look"); "hardwood" and "tile" are from Erin L ("a unique tile to hardwood transition"); "basement floor leveling" is a listing review topic (2 reviews).
 - "Shower walls and floors" is shown in the business's own photos c00, c02 and c07; "kitchen backsplash" is in Jeff McGee's review and c09; "tile-to-hardwood transitions" is from Erin L's review.
-- "Bathroom renovations, with tiled showers and tiled floors." rests on the Bathroom remodeler category, the bathroom renovation review topic (4 reviews) and photos c00, c02 and c07.
-- "New baseboards installed with the flooring." rests on the Baseboard installation service tag and Sheri-Lynn's review.
-- "Refinishing for existing floors." rests on the Floor refinishing service category only.
+- "Tiled showers with mosaic floors." (services row, fix pass 2026-12-31) rests on the Bathroom remodeler category, the bathroom renovation review topic (4 reviews) and photos c00, c02 and c07 (tiled shower walls, a tiled tub surround and hex mosaic shower floors).
+- "Fitted together with the new floor." (services row, fix pass 2026-12-31) rests on the Baseboard installation service tag and Sheri-Lynn's review (new baseboards installed together with the luxury vinyl).
+- "For floors that are already down." (services row, fix pass 2026-12-31) rests on the Floor refinishing service category only.
 - "Floors for one room or a whole storey." rests on Sheri-Lynn's "throughout my entire 2nd storey", Erin L's "our floors", and photos c04 and c05.
 - Owners' names Alex and Vuk appear only inside review quotes, never in page copy.
 - The holiday note ("Hours might differ" for New Year's Eve and New Year's Day) is not used; regular hours only.
@@ -43,12 +43,12 @@ All photos are the business's own Google listing uploads, downloaded at original
 | Floor band | c04 | 4000x2252 | 25/30 | 3464x1950, focus 50,58, 25% | 1900x1070 (231,808), 1100x619 (76,070), 700x394 (30,016) | 1240 / 929 / 692 / 339 |
 | Floor row | c05 | 3999x3000 | 24/30 | 3463x2598, focus 50,55, 25% | 1400x1050 (61,068), 700x525 (19,084) | 570 / 428 / 692 / 339 |
 | Tile triptych tall | c00 | 3024x4032 | 25/30 | 2619x3492, focus 45,45, 25% | 1100x1467 (149,614), 700x933 (81,642) | 629 / 470 / 350 / 339 |
-| Tile triptych wide | c09 | 4000x2252 | 26/30 | 3464x1950, focus 50,50, 25% | 1400x788 (69,106), 700x394 (20,620) | 581 / 434 / 323 / 339 |
-| Tile triptych square | c07 | 1080x1080 | 24/30 | 935x935, focus 50,50, 25% | 700x700 (17,022), 480x480 (10,024) | 441 / 330 / 246 / 217 |
+| Tile triptych wide | c09 | 4000x2252 | 26/30 | Tighter crop 1906x1072 from left 694, top 1180 (16:9; 77.3% of area removed, recorded exception; replaces 3464x1950 at focus 50,50, 25%) | 1400x787 (126,092), 700x394 (29,366) | 581 / 434 / 323 / 339 |
+| Tile triptych square | c07 | 1080x1080 | 24/30 | 935x935, focus 50,50, 25% | 700x700 (17,022), 480x480 (10,024) | 581 / 434 / 323 / 339 |
 
 - One grade for every photo: `tools/photo/photo.mjs` (which uses `starters/photo-grade.mjs`), strength 0.8, webp, quality 78 for c02, c04 and c05 and 80 to 82 for the lighter tile shots. No per-photo grade tweak, no sharpening, no vignette.
 - Every output is narrower than the crop's real pixels; no photo is upscaled at DPR 1 at any checked width (smallest ratio 700px file for 692px shown at 768). At DPR 2 the srcset serves the next size up.
-- Crops keep the work: c02 drops the raw floor edge at the bottom so the mosaic floor and tiled bench carry the frame; c04 keeps the travertine floor field and crops the doorway; c05 keeps the full basement floor; c00 keeps the shower and tub walls, doors taped for grout; c09 keeps the sink, counters and backsplash field; c07 keeps the drain and mosaic field.
+- Crops keep the work: c02 drops the raw floor edge at the bottom so the mosaic floor and tiled bench carry the frame; c04 keeps the travertine floor field and crops the doorway; c05 keeps the full basement floor; c00 keeps the shower and tub walls, doors taped for grout; c09 is cropped tighter than the 20 to 30 percent default (fix pass 2026-12-31, crop box recorded above and in the page comment) so the frame holds only the herringbone tile field, tap and sink, with no white cabinets cut off, no wall sockets, no lamp and nothing of the room beyond; it uses the same 4000x2252 source at real pixels (outputs 700 and 1400 wide, both below the 1906px crop width, so still no upscale); c07 keeps the drain and mosaic field.
 - Alt text describes what is visible in each frame, nothing more.
 
 ## 3. References studied (opened 2026-12-31)
@@ -93,7 +93,7 @@ Ground and composition rhythm (no ground or composition more than twice, none co
 
 ## 5. Build and QA record
 
-Build: `looks/wolfs-flooring/new/index.html` (22,155 bytes), `assets/img/` 13 webp files (1,126,665 bytes total), `assets/fonts/` 2 woff2 (81,460 bytes) plus 2 OFL licence files. No other page touched.
+Build: `looks/wolfs-flooring/new/index.html` (22,155 bytes at build; 22,310 bytes after the fix pass), `assets/img/` 13 webp files (1,161,022 bytes after the fix pass), `assets/fonts/` 2 woff2 (81,460 bytes) plus 2 OFL licence files. No other page touched.
 
 Local QA 2026-12-31 (served from the chat preview host, 1440x900, 1024x768, 768x1024, 390x844; fresh load per width):
 - 0 console errors, 0 failed requests, 0 page errors at all four widths.
@@ -107,7 +107,22 @@ Local QA 2026-12-31 (served from the chat preview host, 1440x900, 1024x768, 768x
 - Local screenshots viewed at all four widths, first screen and full page: hero photo left edge and ink slab are clean, no photo cut through a face, no overlap of heading and photo at 1024, services ledger stacks at 768 and 390, reviews stack cleanly at 768 and 390, hours rows fit one line at 390.
 - Page folder size with every srcset variant on disk: 1.23 MB; a single load fetches one variant per image (weights below). No single asset is over 232 KB (hero 227 KB, under the 250 KB hero target).
 
-Live QA 2026-12-31 on GitHub Pages (page commit `f90e1bff9e54345577a65af08b09470e6d57e962`; assets commit `fa83e13a07e373ffe47431ead7a7d0989359ed6a`; served HTML SHA-256 `3a3ba1da469091979b4d53ad6e9f3288bedba423d932dc5b0ecdbe3779442785` equals the local file). Checked at `https://colinfmalcolm-beep.github.io/demos/looks/wolfs-flooring/new/` in fresh browser contexts at DPR 1, viewports 1440x900, 1024x768, 768x1024 and 390x844; top and full-page screenshots viewed for every width (`work/r5-shots/live-{1440,1024,768,390}-{top,full}.png`):
+### Fix pass 2026-12-31 (round 2)
+
+Four faults from Colin's live review fixed; nothing else on the page changed, every fact kept, same direction, fonts and palette.
+
+1. Tile triptych: removed the 76% width and right-offset rule on the hex-drain photo (c07) and its 64% mobile rule, and set its `sizes` to match c09. c07 now fills the right column at the same width and flush left and right edges as the backsplash above it at every width: 1440 580.8px each, 1024 434.1 each, 768 323.1 each, 390 339 each; vertical gaps 24 / 20.5 / 15.4 / 16px; no dark void, no new photo, the left tall photo keeps its stagger.
+2. Services descriptions now add a true detail from this record and do not restart with the row label: "Tiled showers with mosaic floors." (Bathroom renovations); "Fitted together with the new floor." (Baseboard installation); "For floors that are already down." (Floor refinishing). Same three rows, no promises, no prices.
+3. Reviews: the right column now stretches to the row height, with the two quotes at the top and bottom and one rule centred between them by equal free space. At 1440 the left column is 710x366.8 and the right 458x366.8; both bylines end on the same line (y 4967.8), no hole below the quotes, quote text unchanged (main quote 30px, 8 lines; side quotes 21.6px, 2 lines each). At 1024 both columns end at y 3745; at 768 and 390 the stacked order and rules are unchanged.
+4. Backsplash c09: tighter recrop from the same 4000x2252 source at real pixels, box left 694, top 1180, 1906x1072 (16:9; 77.3% of area removed). The frame holds only the herringbone tile field, the tap and the sink; no cabinets (so none cut off), no wall sockets, no lamp and nothing of the room beyond. Outputs 1400x787 (126,092 bytes) and 700x394 (29,366 bytes), both under the 1906px crop width, so still no upscale; page comment and photo record updated.
+
+Local QA round 2 2026-12-31 (chat preview host, 1440x900, 1024x768, 768x1024, 390x844; reload per width; tile, services and reviews screenshots viewed at 1440 and 390, top and full page at all four):
+- 0 console errors, 0 failed requests, 0 page errors at all four widths.
+- No sideways scroll: scrollWidth equals clientWidth at 1425, 1009, 753 and 375.
+- 0 text nodes under 16px and 0 links or controls under 44px at all four widths.
+- No image upscaled at DPR 1: c09 and c07 are served the 700w file at 1440 (581px shown), 1024 (434px), 768 (323px) and 390 (339px).
+- 390x844 first screen still shows brand, top-bar tel link, kicker, h1, lead, rating, Call button, See the work and the hero photo top (y 489).
+; assets commit `fa83e13a07e373ffe47431ead7a7d0989359ed6a`; served HTML SHA-256 `3a3ba1da469091979b4d53ad6e9f3288bedba423d932dc5b0ecdbe3779442785` equals the local file). Checked at `https://colinfmalcolm-beep.github.io/demos/looks/wolfs-flooring/new/` in fresh browser contexts at DPR 1, viewports 1440x900, 1024x768, 768x1024 and 390x844; top and full-page screenshots viewed for every width (`work/r5-shots/live-{1440,1024,768,390}-{top,full}.png`):
 - 0 console errors, 0 failed requests, 0 page errors at all four widths; both fonts loaded; all six images decoded.
 - No sideways scroll: scrollWidth equals clientWidth at 1425, 1009, 753 and 375; no element crosses the content edge.
 - 0 text nodes under 16px and 0 links or controls under 44px at all four widths (top-bar tel link 140x44, hero Call button 212x56, See the work 101x44, reviews link 44px tall, directions link 44px tall, footer tel 44px tall).
