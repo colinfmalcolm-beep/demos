@@ -1,0 +1,162 @@
+# Audit of the current system and the 7 live pages
+
+Date: 31 December 2026. Read-only. No demo page was edited.
+
+## 1. What was checked
+
+Pages checked live on GitHub Pages with a random cache buster, full page, at 1440x900, 768x1024 and 390x844, scrolled in steps so lazy images loaded:
+
+1. `looks/paradise-barbershop/template.html` (current trade template)
+2. `looks/jj-painting/look-1.html`
+3. `looks/white-wall-renovation/look-2.html`
+4. `looks/royal-city-plumbing/look-3.html`
+5. `looks/york-custom/look-3.html`
+6. `looks/am-building/look-3.html`
+7. `looks/mr-pro-plus/look-2.html`
+
+Also read: all five attached spec files, `specs/good-ai-web-process.md`, `docs/look-brief.md`, `docs/critics-protocol.md`, `docs/design-sources.md`, `docs/references-index.md`, `references/bank2.md`, `references/bank2.json`.
+
+Also checked over the network on 31 December 2026:
+
+- All 29 `bank2.json` URLs: 27 answer HTTP 200 with matching titles. `https://lkbny.com/` now redirects to `https://licariconstruction.com/`. Two sites put a Cloudflare check in front of automated requests and answer 403: `interiorsbydesignuk.com` and `wam.studio`. They are not recorded as dead.
+- Gallery entry points: Awwwards main and category pages (barber, gym, coffee, beauty) answer 200. One Page Love main and tag pages (barber, cafe, gym, hair, tattoo, landscaping, electrician) answer 200. Refero answers 200. Godly redirects to `https://recent.design/` and answers 200. SiteInspire, Land-book and Behance answer bot checks (429, 403, 403) to automated requests.
+- All 7 pages: no sideways scroll, no broken images, no console errors at any of the 3 widths.
+
+Not verified: how any shop owner reacted to these 7 pages (no owner log entry was found in the repo), live Google listing facts (not re-read), and rendering in Safari or Firefox (Chromium only).
+
+## 2. Measurements
+
+Transfer size is the Chromium transfer total after a full scroll (HTML, CSS, fonts, images); it shifts with caching and compression. Section heights are from the live DOM.
+
+| Page | Page height 1440 / 390 | Transfer | Photos on page | Hero type 1440 | Main issue |
+|---|---|---|---|---|---|
+| Paradise Barbershop template | 3390 / 3300 | 1469 KB | 5 (1 hero + 4 gallery) | 158px condensed | Hero crop cuts the haircut; below the hero goes flat |
+| J&J Painting look 1 | 3246 / 3688 | 96 KB | 3 | 128px serif | Supporting photos are weak and mismatched; thin facts |
+| White Wall look 2 | 3054 / 2540 | 317 KB | 1 | 232px serif | Reviews are long paragraphs set at 32px; one photo only |
+| Royal City Plumbing look 3 | 1111 / 949 | 79 KB | 0 | 132px condensed | The page is a poster: no services, hours, or area detail |
+| York Custom look 3 | 3369 / 2376 | 94 KB | 1 | 120px serif | Photo is 800px shown at 800px and is a bathroom only; headline covers kitchens and basements |
+| AM Building look 3 | 1607 / 1354 | 162 KB | 2 | 80px heavy sans | Nothing about services or hours; page ends almost at once |
+| Mr. PRO+ look 2 | 2791 / 3430 | 104 KB | 1 | 164px heavy sans | Ordinary kitchen photo fills the hero window; rating and phone repeated |
+
+## 3. What the strongest pages do well
+
+These decisions are kept:
+
+- **AM Building, hero.** One decisive, sharp, daylight photo of the finished kitchen, full width, no scrim, then the headline and call button on clean white under it. It proves the work in one glance. This is the best first screen in the set.
+- **York Custom, identity.** A giant Bodoni headline, one real renovation photo in a rounded frame, dark field against warm light panels, and one accent (gold) doing one small job. It looks like one designer made the whole page.
+- **White Wall, type as identity.** A 232px wordmark, a striped monogram made in CSS, a deep green used for one band, and a short trades list in two columns. No photo is needed to hold the first screen.
+- **Royal City, headline.** "Plumbing in Guelph." says the trade and the city with two colours. Clear, specific, no vague promise. The type choice (Saira Condensed) fits a trade.
+- **Mr. PRO+, hero idea.** "RE [photo] MODEL" is a real idea, not a template. A shop owner remembers it.
+- **J&J, hero.** A mural photo with a worker in frame is the right kind of subject: the work and a person doing it.
+- **Lower pages that hold up:** York (dark, light, dark alternation, big quote, clear call column with address and hours) and AM (paper visit band with the shopfront beside the address).
+- **Facts discipline.** Every one of these pages is honest about the facts it has. The weakness is what it leaves out, not what it invents.
+
+## 4. What is wrong
+
+### 4.1 The barber hero crop
+
+- Source: a close head shot on black, cropped 25 percent, focus 50,0, saved as a square 2000x2000.
+- Desktop: a square image in a 1399x874 frame with `object-position: 50% 0%` shows the top 62 percent of the square. The bottom 38 percent, the fade and beard, is cut off. The 158px headline then covers the chin and beard area.
+- Phone: the square in a 361x788 frame shows only 46 percent of the image width, with `object-position: 64% 0%`. Both sides of the head are cut.
+- The same photo looks soft because the face fills half the frame from a listing photo.
+- Verdict: the failure is photo choice plus crop math, not the one-photo idea. A barber hero must show the haircut from hairline to neck, and the frame must be chosen from the subject, not the other way round.
+
+### 4.2 Every page is the same skeleton
+
+Five of seven first screens are one photo with type on it (four with text laid over the photo, one with the photo in a strip). Two are type-led. Every page then runs the same order: heading, short list, one or two long reviews, phone or visit band, footer. Colours and fonts change; the composition does not. A plumber, a painter, a renovator and a barber should not get the same page shape.
+
+### 4.3 Minimalism costs business information
+
+What the 7 pages leave out (from the live DOM):
+
+- **Services in plain words:** missing on Royal City, AM, White Wall (only 6 to 10 word lines), York (no descriptions for fireplaces and built-ins).
+- **Hours in hero or visit block:** missing on Royal City, AM; one small line on White Wall and J&J.
+- **Area served:** missing on all 7 except a city name; no page says which towns or neighbourhoods are covered.
+- **Booking:** the Paradise comment says the shop has a Booksy page, but the page has no booking link.
+- **Prices or estimate process:** no page explains what a quote includes or what happens after the call.
+- **FAQs:** none on any page.
+- **Email:** not offered on any page that has a phone only (correct if no real email exists).
+- **Footer:** Paradise has no footer; Royal City and J&J footer is one name line; footers do not repeat address, phone or hours.
+- **Photo proof:** York has one photo for four services; White Wall has one photo for five trades; Royal City and AM have none or two.
+
+A stranger on a phone can learn the name, the phone and one claim within 5 seconds. They cannot learn what is included, when the shop is open, whether it serves their town, or what happens next.
+
+### 4.4 What reads generic or AI-made
+
+- Cream ground, serif display, small caps labels, one hairline, one muted accent: J&J, White Wall, York (which uses dark/light instead of cream but the same family).
+- A long review set in the display face at 30 to 60px with the reviewer's name in mono caps: three of seven pages. The device is now a tell.
+- Lower-case or sentence-case statements that sound profound but say nothing: "One crew, one plan." and "painted with care."
+- Repeated small mono uppercase labels with 0.14em tracking on nearly every block.
+- The same section recipe (heading, paragraph, two-column list, quote) with the same 100px gap.
+- The card/box reflex is gone, but it was replaced by an equally fixed reflex: big type, lots of air, one quote, nothing else.
+- Words that fail the specificity test: "professional, on time and detail-oriented" as a review section heading (taken from the review itself, so it repeats the quote), "Walls, cabinets and trim, painted with care."
+
+### 4.5 Where the process kills originality
+
+- One fixed format is applied to every trade: the template plus five look variants that are all judged against the same shape family.
+- The five-look set spreads the builder across five pages. Only one look is ever fully finished; the rest are throwaway.
+- Picking "a reference look" first, then pouring the shop into it, reverses the right order. The shop's photos, facts and customers should pick the layout. The reference should sharpen that choice, not replace it.
+- The 16 MotionSites shapes were used up by set 5, so later sets were forced into gallery shapes by availability, not fit. "No shape used in the same city" is a real need, but it was enforced on named shapes instead of on compositions.
+- The 9.5 gate is measured on screenshots against an art-director ideal, not against the customer's job. It rewards taste signals (big type, empty space, one photo) and cannot see missing services, hours or a cropped haircut.
+- The builder chooses the reference, the direction and the critic's input, then the builder fixes the gaps the critic named. There is no step where anyone other than the builder states what a real customer needs to find on the page.
+
+### 4.6 Rules that are needlessly restrictive
+
+| Old rule | Where it lives | Why it gets in the way |
+|---|---|---|
+| One photo format for every trade | attached specs, `template.html` | Four trades with different customer jobs get one composition |
+| Five looks per business | `docs/look-brief.md` | Four pages of effort are discarded; none gets deep polish |
+| No scroll or 3D motion at all | rejected trials, carried into later briefs | Bans movement because bad parallax was rejected, not because movement is wrong |
+| Banned font list (Inter, Roboto, Arial, DM Sans, Playfair, Fraunces, Cormorant, Instrument) | `docs/look-brief.md` | Did not stop the AI look: Fraunces is on White Wall look 2, which was one of the better pages. A ban list is no substitute for a reason to choose a face |
+| Never more than 2 typefaces | `refs/expensive-spec.md` | A third face with one clear job (a mark, numerals, a hand-painted sign) is legitimate |
+| Three colours only, no pure black or white | `refs/expensive-spec.md` | AM Building and Mr. PRO+ both use pure white and read clean; the rule was already ignored |
+| Hero must show name, city, rating, call button and 23+ words | `refs/hero-shapes.md` | Forces the same five-item cluster into every first screen and penalises a shop with few real reviews |
+| No cards, no badges, no icons, no bento, no rules | project notes in `docs/references-index.md` | Techniques are not the problem; purposeless use is |
+| One phone mention per screen | `docs/look-brief.md` | Real pages need a phone in the visit block and footer; the rule is really about one competing primary action |
+| Gallery is one photo per view, swipe only, no arrows, dots or thumbnails | `refs/expensive-spec.md` | Hides 3 of 4 photos; a thumb or a visible next control costs nothing and gets the work seen |
+| Every page gets a preloader | `refs/preloader-spec.md` | An 0.8s curtain on every shop page is ceremony; it is only useful when the hero is heavy and it covers the settle |
+| Fixed 20 to 30 percent crop | `tools/photo/photo.mjs` | A good guard for batch work, but a hero sometimes needs a wider frame to keep the subject whole |
+| Facts from the Google listing only | `docs/design-sources.md` | The listing often lacks services, booking and prices that the shop's own site has |
+
+## 5. Why the gate passed pages Colin called bad
+
+1. **It measured resemblance, not usefulness.** The critic compared the page to its reference and scored taste. Missing services, hours and booking links cost nothing on that scorecard.
+2. **The critic never saw the facts ledger.** It could not know the shop has a Booksy page, 98 photos or 7-day hours, so it could not flag their absence.
+3. **The rubric was one number.** There was no separate mobile, content, photography or conversion score, so a strong hero could carry a weak lower page.
+4. **The first screen was the whole test.** The lower 70 percent of the page (where the flatness Colin named lives) was barely scored.
+5. **Photo resolution was never a score item.** An 800px photo shown at 800px, a 640px kitchen at 539px, and a soft hero crop all passed.
+6. **The builder supplied the critic's materials and then graded the fixes.** The direction, reference and "biggest gaps" all came from the same side.
+7. **Five looks diluted the work.** The set was scored as a set; the one look Colin later picked had the least time spent on it.
+
+## 6. Rules removed or changed, and why
+
+All of these are now stated in the new files. This table is the record of the conflict resolution.
+
+| Old rule | New rule | Why |
+|---|---|---|
+| One fixed one-photo skeleton | 8 directions A to H, chosen by scorecard (`02-design-directions.md`) | Different businesses have different customer jobs and photo supplies |
+| Five looks per business, 9.5 gate from a panel | One direction, optional second first-screen comp only; 100-point rubric, 85 pass (`08-critic-rubric.md`) | One finished page beats five half-finished ones; the score now covers content and mobile |
+| Hero must hold name, city, rating, call button, 23+ words | First screen holds what the shop sells, where it is, one primary action, and one proof point when real proof exists | No real proof, no fake proof; no word count target |
+| No scroll or 3D motion | Small motion toolkit allowed: hero settle, one section reveal, hover, gallery snap (`06-layout-composition.md`) | The rejected trials were bad motion, not motion |
+| Banned font list | Reason rule, shortlist and project ledger (`05-typography-colour.md`, `ledger.md`) | Bans were ignored and did not prevent the AI look |
+| Max 2 typefaces | 1 or 2 families; a third only with one named job | Legitimate identity devices were banned for no gain |
+| 3 colours only, no pure white or black | 4 to 7 role tokens; pure white allowed with a reason; tinted black preferred | The old rule was already broken by good pages |
+| No cards, icons, badges, rules, bento | Purpose test for every technique; purple gradients, fake metrics, pill buttons, vague copy stay banned | Banning techniques produced a different fixed look |
+| One phone mention per screen | One primary action per screen; phone may also appear in visit block and footer | Distinguishes focus from duplication |
+| Swipe-only gallery with no controls | Gallery pattern by photo count; visible controls and progress; thumbnails allowed | A gallery nobody can see has no job |
+| Preloader on every page | Preloader optional, only to cover hero decode, max 1.0s, once per session | Removes ceremony; keeps the trick where it pays |
+| Facts from Google listing only | Any authoritative source, logged with URL and date (`07-content-business.md`) | The listing is often incomplete; the owner's site and booking page are better for services |
+| Each photo used once per page | Gallery photos once; the hero photo may repeat once as a deliberate detail chip | A designed crop of the same photo is a legit device, not a second photo |
+| Crop 20 to 30 percent always | 20 to 30 percent is the batch default; a hero crop follows the subject and the frame, recorded in the page comment | The barber crop failed because the frame overruled the subject |
+| Taps 48px (old docs) vs 44px (Colin) | 44px floor, 48px default for primary buttons | Resolves the conflict at the safer default |
+| "Copy the look" of a reference | Adapt named principles from 3 or more references | Copying a look overwrites the shop's identity; adapting a principle keeps it |
+| 5 fresh critics, art director veto, 9.5 | One independent critic per pass, 100-point rubric, 2 passes minimum when gaps remain | Simpler, cheaper, and tied to the customer |
+
+## 7. What the new system must prove on the next page
+
+1. The hero photo shows the subject whole at 1440, 768 and 390.
+2. The page says what the shop sells, where it works, when it is open and what to do next, and every fact traces to a source.
+3. No three sections in a row use the same layout.
+4. Every photo is shown at or below its real pixels, and none is soft on a 2x phone.
+5. The page looks like this shop, not like the last shop with new colours.
+6. A technical pass and an independent score of 85+ are both recorded before Colin sees it.
