@@ -4,6 +4,8 @@ Second bank of award-level references for the trade demo pages, chosen by layout
 
 Checked at 1440x900 and 390x844 in headless Chromium on 2026-12-30. All 29 pass the 390 check (no sideways scroll) and sit under 25 MB after a full scroll.
 
+Re-checked 2026-12-31: 27 of 29 URLs answer HTTP 200 with matching titles. Licari Construction moved from https://lkbny.com/ to https://licariconstruction.com/ (old URL redirects; fixed below and in bank2.json). Interiors by Design and Warren & Mahoney answer 403 to automated requests behind a Cloudflare check; open them in a browser before use. One Page Love listing pages rate-limited bulk checks on 31 Dec 2026 (429 after the first 14), so the 82 saved screenshots in docs/references/ and docs/references-index.md remain the working record for those entries.
+
 Copy the layout, section order, photo position, type scale and accent use. Never copy a photo, logo, copy or paid font.
 
 ## Count per shape
@@ -56,7 +58,7 @@ Copy the layout, section order, photo position, type scale and accent use. Never
 | Zezula Renovation | https://zezula-renovation.com/ | New York | 0.5 MB | Cream field #F7F4EF, full-bleed kitchen photo at the top with a 79px Cormorant headline bottom-left; small framed photos per address, black chapter bands, a ruled stat row. 0.5 MB. |
 | NG Bespoke | https://ngbespoke.co.uk/ | Cheshire | 5.4 MB | Dark field #0F0F0E opening with a filmstrip of framed photos, then a white field of framed rooms and a six-step ruled list. Black and white alternation as the whole accent system. |
 | Woodvalley Projects | https://woodvalleyprojects.ca/ | Vancouver | 2.9 MB | Full-bleed hero with the headline top-left and two buttons; dark green bands for the price estimator and "What we build", then a grid of small project photos. The estimate band is a useful trade section. |
-| Licari Construction | https://lkbny.com/ | New York | 3.4 MB | Cream field with a black band at the top holding the mark, a framed photo with a white mat and shadow floating in a large cream field, ruled spec rows and black bands between chapters. One serif headline per band. |
+| Licari Construction | https://licariconstruction.com/ (was https://lkbny.com/ until 2026-12-31) | New York | 3.4 MB | Cream field with a black band at the top holding the mark, a framed photo with a white mat and shadow floating in a large cream field, ruled spec rows and black bands between chapters. One serif headline per band. |
 | Iceni Interiors | https://www.iceniinteriors.com/ | London | 0.9 MB | Deep navy field #0F1D2E with a 84px Cormorant headline and paired framed photos; white fields with ruled service rows (partitioning, ceilings, joinery) and one small ochre accent. The drywall reference. |
 
 ## Shape 4: type-led flat colour
