@@ -1,0 +1,132 @@
+name: wolfs-r4-fix
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wolfs-r4-fix.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch the c05 basement photo at original size
+        run: |
+          python3 - <<'PY'
+          import re, urllib.request, pathlib, hashlib
+          src = pathlib.Path('looks/wolfs-flooring/src/tools/photos.py').read_text()
+          base = 'https://lh3.googleusercontent.com/gps-cs-s/'
+          ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
+          m = re.search(r'"c05\.jpg": BASE \+ "([^"]+)"', src)
+          assert m
+          req = urllib.request.Request(base + m.group(1), headers={'User-Agent': ua})
+          data = urllib.request.urlopen(req, timeout=120).read()
+          out = pathlib.Path('/tmp/wolfs-raw'); out.mkdir(parents=True, exist_ok=True)
+          (out / 'c05.jpg').write_bytes(data)
+          print('c05', len(data), hashlib.sha256(data).hexdigest())
+          assert len(data) == 376501
+          assert hashlib.sha256(data).hexdigest() == '505fe7da8191055658650badb4e08977c00b4f978271d8ac53bbb5274ca225b8'
+          PY
+      - name: Install sharp
+        run: |
+          set -euo pipefail
+          npm init -y >/dev/null
+          npm install --no-audit --no-fund --no-package-lock sharp@0.35.6
+      - name: Export the basement photo at 1400, 780, 700 and 520 wide
+        run: |
+          set -euo pipefail
+          node tools/photo/photo.mjs /tmp/wolfs-raw/c05.jpg --out looks/wolfs-flooring/new/assets/img --name wolfs-floor-basement --focus 50,55 --crop 25 --widths 1400,780,700,520 --format webp --quality 78 --strength 0.8
+          echo "fcec9aec941abf828cc17ef75b76e8c73a78c9ea1c65bedb5500bfc19ebb3c41  looks/wolfs-flooring/new/assets/img/wolfs-floor-basement-1400.webp" | sha256sum -c -
+          echo "d150342866da5fc9c3ff8a6e3c7dd51851732937c3c2b07c158cfdaf1e02495c  looks/wolfs-flooring/new/assets/img/wolfs-floor-basement-780.webp" | sha256sum -c -
+          echo "58a54de45374edc5d00f0be82e7de52947bfe13d953f461072bfba5018923dd7  looks/wolfs-flooring/new/assets/img/wolfs-floor-basement-700.webp" | sha256sum -c -
+          echo "7b113992aecc4d6394ee3b79ee17dcf1138f5fe163c9adeb5f66dcdbc47c4ab5  looks/wolfs-flooring/new/assets/img/wolfs-floor-basement-520.webp" | sha256sum -c -
+          ls -la looks/wolfs-flooring/new/assets/img/wolfs-floor-basement-*.webp
+      - name: Update the basement srcset and the records
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          f = Path('looks/wolfs-flooring/new/index.html')
+          raw = f.read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == 'ddcad0f9cf7d279245c2e81c648a107cb5a259265a88e367cca632658b6fbf63', 'unexpected index.html base'
+          s = raw.decode('utf-8')
+          reps = [
+            ('  floor-basement c05 3999x3000, crop 3463x2598 at focus 50,55 (25 percent), outputs 1400, 700;',
+             '  floor-basement c05 3999x3000, crop 3463x2598 at focus 50,55 (25 percent), outputs 1400, 780, 700, 520;'),
+            ('<img src="assets/img/wolfs-floor-basement-700.webp" srcset="assets/img/wolfs-floor-basement-700.webp 700w, assets/img/wolfs-floor-basement-1400.webp 1400w" sizes="(max-width: 899px) calc(100vw - 72px), 46vw" width="1400" height="1050" alt="A large basement floor covered in big grey tiles, with fresh walls around it." loading="lazy" decoding="async">',
+             '<img src="assets/img/wolfs-floor-basement-700.webp" srcset="assets/img/wolfs-floor-basement-520.webp 520w, assets/img/wolfs-floor-basement-700.webp 700w, assets/img/wolfs-floor-basement-780.webp 780w, assets/img/wolfs-floor-basement-1400.webp 1400w" sizes="(max-width: 720px) calc(100vw - 36px), (max-width: 899px) calc(100vw - 72px), 46vw" width="1400" height="1050" alt="A large basement floor covered in big grey tiles, with fresh walls around it." loading="lazy" decoding="async">'),
+          ]
+          for a, b in reps:
+              assert s.count(a) == 1, a[:60]
+              s = s.replace(a, b)
+          f.write_bytes(s.encode('utf-8'))
+          out = hashlib.sha256(f.read_bytes()).hexdigest()
+          assert out == '44401316c9e80d3aae53105ebdc6217061b1188889649e1bc325899172c3544c', 'index.html output mismatch ' + out
+          assert f.stat().st_size == 22414
+          print('index.html updated', f.stat().st_size, 'bytes', out)
+
+          fa = Path('leads/wolfs-flooring-facts.md')
+          rawf = fa.read_bytes()
+          assert hashlib.sha256(rawf).hexdigest() == 'bed353d4a093b47db0982ec37dd2de1728d4bd49cf2f9114a86382c6c8795bb4', 'unexpected facts base'
+          t = rawf.decode('utf-8')
+          freps = [
+            ('22,271 bytes after the round 3 fix pass), ', '22,271 bytes after the round 3 fix pass; 22,414 bytes after the round 4 fix pass), '),
+            ('13 webp files (1,161,022 bytes after the fix pass)', '15 webp files (1,195,784 bytes after the round 4 fix pass)'),
+            ('| Floor row | c05 | 3999x3000 | 24/30 | 3463x2598, focus 50,55, 25% | 1400x1050 (61,068), 700x525 (19,084) | 570 / 428 / 692 / 339 |',
+             '| Floor row | c05 | 3999x3000 | 24/30 | 3463x2598, focus 50,55, 25% | 1400x1050 (61,068), 780x585 (22,898), 700x525 (19,084), 520x390 (11,864) | 570 / 428 / 692 / 339 |'),
+            ('- Every output is narrower than the crop\'s real pixels; no photo is upscaled at DPR 1 at any checked width (smallest ratio 700px file for 692px shown at 768). At DPR 2 the srcset serves the next size up.',
+             '- Every output is narrower than the crop\'s real pixels; no photo is upscaled at DPR 1 at any checked width (c05 round 4 fix pass: 520w and 780w exports added; smallest ratio 520px file for 394px slot at 430, 520px for 354px at 390 and 324px at 360, 700px for 696px at 768). At DPR 2 the srcset serves the next size up.'),
+          ]
+          for a, b in freps:
+              assert t.count(a) == 1, a[:70]
+              t = t.replace(a, b)
+          tail_anchor = '- No visual fault found in any live screenshot: kicker breaks cleanly with no orphan word, visit block clean with no gap, no overlap, no clipped heading, no broken image, no missing font.\n'
+          assert t.endswith(tail_anchor)
+          add = (
+            '\n### Fix pass 2026-12-31 (round 4)\n\n'
+            'One fault from Colin (his own check, not the panel) fixed: the basement floor photo (c05) was upscaled on phones at DPR 1. At 390 the browser picked a file that naturalWidth reported as 318x238 against 339x254 shown, and at 360 it reported 288x216 against 309x232 shown. The photo spans the full wrap width below 720px (100vw minus the 18px side padding on each side), but the `sizes` hint said `calc(100vw - 72px)`, so the browser under-counted the displayed width and the smallest export was 700w.\n\n'
+            '1. Exported two more widths from the same c05 source (3999x3000), same crop 3463x2598 at focus 50,55 (25 percent of area) and the same grade (strength 0.8, webp quality 78), with `tools/photo/photo.mjs`: 780x585 (22,898 bytes, sha256 `d150342866da5fc9c3ff8a6e3c7dd51851732937c3c2b07c158cfdaf1e02495c`) and 520x390 (11,864 bytes, sha256 `7b113992aecc4d6394ee3b79ee17dcf1138f5fe163c9adeb5f66dcdbc47c4ab5`). The existing 1400x1050 and 700x525 files regenerate byte for byte from the same command (sha256 `fcec9aec941abf828cc17ef75b76e8c73a78c9ea1c65bedb5500bfc19ebb3c41` and `58a54de45374edc5d00f0be82e7de52947bfe13d953f461072bfba5018923dd7`), so crop and grade are unchanged.\n'
+            '2. Basement srcset is now `520w, 700w, 780w, 1400w`; 700w stays for tablets and up. The `sizes` hint is now `(max-width: 720px) calc(100vw - 36px), (max-width: 899px) calc(100vw - 72px), 46vw`: below 720px it matches the photo width inside the side padding. No copy, layout, palette, fonts or other photo changed; page heights are unchanged.\n\n'
+            'Local QA round 4 2026-12-31 (chat preview host, 1440x900, 1024x768, 768x1024, 430x844, 390x844, 360x844):\n'
+            '- Basement floor photo, naturalWidth x naturalHeight against shown CSS width x height at DPR 1: 360 (520w file) 324x243 vs 309x231.75; 390 (520w) 354x265 vs 339x254.25; 430 (520w) 394x295 vs 379x284.25; 768 (700w) 696x522 vs 691.55x518.66; 1024 (520w) 471x353 vs 428.2x321.14; 1440 (700w) 662x496 vs 569.77x427.31. Natural width is at or above the shown width at every width.\n'
+            '- No sideways scroll at 360, 390, 430, 768, 1024 and 1440 (scrollWidth equals clientWidth at 345, 375, 415, 753, 1009 and 1425).\n'
+            '- 0 text nodes under 16px, 0 links or controls under 44px, all six images loaded and no image wider than its real file pixels at any of those widths.\n'
+            '- Page height unchanged: 5735 at 1440, 4417 at 1024, 5571 at 768, 5693 at 390, 5697 at 360.\n'
+          )
+          t = t + add
+          fa.write_text(t, encoding='utf-8')
+          print('facts updated', len(t))
+
+          le = Path('docs/system/ledger.md')
+          rawl = le.read_bytes()
+          assert hashlib.sha256(rawl).hexdigest() == 'fb9398b0049596138f78f2945693e09e8c8bdbbe62e12c3571d632c8d9d1c2e2', 'unexpected ledger base'
+          u = rawl.decode('utf-8')
+          a = ' Facts ledger: leads/wolfs-flooring-facts.md. |'
+          assert u.count(a) == 1
+          b = (' Round 4 fix 2026-12-31 (Colin check, basement floor photo on phones): added 520w and 780w exports of c05 from the same crop (3463x2598, focus 50,55, 25%) and grade (strength 0.8, webp quality 78); 1400w and 700w regenerate byte for byte; basement srcset is 520w, 700w, 780w, 1400w with 700w kept for tablets and up; phone sizes hint is calc(100vw - 36px) instead of calc(100vw - 72px), matching the photo width inside the 18px side padding; no copy, layout, palette, fonts or other photo changed. Local QA round 4: basement naturalWidth vs shown 324x243 vs 309x231.75 at 360, 354x265 vs 339x254.25 at 390, 394x295 vs 379x284.25 at 430, 696x522 vs 691.55x518.66 at 768 (700w), 471x353 vs 428.2x321.14 at 1024, 662x496 vs 569.77x427.31 at 1440; no sideways scroll, 0 text under 16px, 0 taps under 44px, no image upscaled at 360, 390, 430, 768, 1024 and 1440; page heights unchanged. Live QA round 4 recorded below after the live check.' + a)
+          u = u.replace(a, b)
+          le.write_text(u, encoding='utf-8')
+          print('ledger updated', len(u))
+          PY
+      - name: Commit the fix pass
+        run: |
+          set -euo pipefail
+          rm -f package.json package-lock.json
+          rm .github/workflows/wolfs-r4-fix.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add looks/wolfs-flooring/new/index.html looks/wolfs-flooring/new/assets/img/wolfs-floor-basement-520.webp looks/wolfs-flooring/new/assets/img/wolfs-floor-basement-780.webp leads/wolfs-flooring-facts.md docs/system/ledger.md
+          git add -u .github/workflows/wolfs-r4-fix.yml
+          git status --porcelain
+          git commit -m 'Wolfs Flooring round 4: add 520w and 780w basement photo exports, fix phone sizes hint'
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
