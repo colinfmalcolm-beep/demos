@@ -70,7 +70,7 @@ h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
 .btn:hover{background:var(--blue-deep)}
 .quiet{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:600;line-height:1.2;color:inherit;text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:2px;text-underline-offset:5px;transition:text-decoration-color .25s ease}
 .quiet:hover{text-decoration-color:var(--ink)}
-.btn-line{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;padding:0 18px;background:transparent;color:var(--blue);font-family:var(--body);font-weight:600;font-size:15px;line-height:1.1;letter-spacing:.01em;text-decoration:none;border:2px solid var(--blue);border-radius:0;white-space:nowrap;transition:background-color .25s ease,color .25s ease}
+.btn-line{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;padding:0 18px;background:transparent;color:var(--blue);font-family:var(--body);font-weight:600;font-size:16px;line-height:1.1;letter-spacing:.01em;text-decoration:none;border:2px solid var(--blue);border-radius:0;white-space:nowrap;transition:background-color .25s ease,color .25s ease}
 .btn-line:hover{background:var(--blue);color:var(--white)}
 .label{font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.3;color:var(--muted-paper);margin-bottom:14px}
 h2{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:.005em;font-size:clamp(40px,4.4vw,64px)}
@@ -133,7 +133,7 @@ h1 span{display:block}
 .shot-a{grid-column:1;grid-row:1}
 .shot-b{grid-column:2;grid-row:1}
 
-/* 4. Reviews: blue quotation band, Kristin Markoff review left, Google link right, first lines share one baseline, equal top and bottom padding */
+/* 4. Reviews: blue quotation band, label and heading left, Google link on the heading row right at 681 and wider, quote one column below, one stack at 680 and under */
 .reviews{background:var(--blue);color:var(--white);padding:56px 0}
 .rev-grid{display:block}
 .reviews .label{color:#D6E4EC}
@@ -144,6 +144,14 @@ h1 span{display:block}
 .google{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .google-link{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:600;line-height:1.3;color:var(--white);text-decoration:underline;text-decoration-color:#9CC7E2;text-decoration-thickness:2px;text-underline-offset:5px;transition:text-decoration-color .25s ease}
 .google-link:hover{text-decoration-color:var(--white)}
+@media (min-width:681px){
+  .rev-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;align-items:end}
+  .reviews .label{grid-column:1;grid-row:1}
+  .reviews h2{grid-column:1;grid-row:2;margin-bottom:24px}
+  .quotes{display:contents}
+  .google{grid-column:2;grid-row:2;justify-self:end;padding-bottom:4px}
+  .quotes figure{grid-column:1 / -1;grid-row:3;max-width:820px}
+}
 
 /* 5. Visit: shop interior, address, large phone, hours and booking on pale blue */
 .visit{background:var(--pale);color:var(--ink);padding:clamp(72px,9vw,128px) 0}
@@ -169,7 +177,7 @@ footer{background:var(--ink);color:var(--white);padding:clamp(40px,5vw,64px) 0 c
 footer p{font-size:16px;line-height:1.5;color:var(--muted-dark);margin-bottom:6px}
 footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--white);text-decoration:underline;text-decoration-color:#9CC7E2;text-decoration-thickness:2px;text-underline-offset:5px}
 footer a:hover{text-decoration-color:var(--white)}
-.foot-line a{display:inline;min-height:0;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.foot-line a{display:inline-flex;align-items:center;min-height:44px}
 
 @media (min-width:1001px) and (max-width:1280px){
   .visit-grid{grid-template-columns:clamp(260px,calc(100vw * .6365 - 376px),350px) minmax(0,1fr) auto;column-gap:24px}
@@ -264,7 +272,7 @@ footer a:hover{text-decoration-color:var(--white)}
       </header>
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="kicker">Barber shop on Silvercreek Parkway</p>
+          <p class="kicker">Barber shop in Guelph</p>
           <h1 id="hero-h"><span>Paradise</span><span>Barbershop</span></h1>
           <p class="lead">Skin fades, beard trims, hot shaves and kids cuts on Silvercreek Parkway in Guelph.</p>
           <div class="actions">
