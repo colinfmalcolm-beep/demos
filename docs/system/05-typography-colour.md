@@ -1,6 +1,15 @@
 # Type and colour system
 
-Type and colour are chosen from the shop's evidence (sign, lettering, interior, vehicle, product, photos, owner's existing brand) and from the job the page has to do. They are not chosen because a pairing reads "luxurious" or because a face has not been used yet.
+Type and colour are chosen from the shop's evidence (sign, lettering, interior, vehicle, product, photos, owner's existing brand) and from the job the page has to do. They are not chosen because a pairing reads "luxurious", because a face or palette was used on the last page, or because it has not been used yet.
+
+Two failures this file must stop: type without character (a safe geometric sans or serif with nothing to say about this shop), and the same palette and type pairing repeating across businesses. The ledger check is in `ledger.md`; the fixed and business-specific split is in `12-quality-standard.md`.
+
+## 0. Type must have character
+
+- Pick a display face with a visible point of view that comes from the shop's world: sign painter, condensed trade, slab, editorial serif, wide grotesque, hand lettering. If the display face could be swapped for the default sans and nothing is lost, it is not a choice.
+- The body face is the quiet partner. It must stay readable at 16 to 19px for older customers.
+- "Banned fonts" rule: Inter, Inter Tight, Roboto, Arial, DM Sans, Playfair, Fraunces, Cormorant and Instrument are banned as a default choice. They are allowed only when the shop's existing brand uses that face (logo, sign, published brand) and the ledger records the reason. Do not use them because the last shop used them or because a template ships them.
+- Do not reuse the same display and body pairing on two shops in the same trade and region. Check `ledger.md` before locking.
 
 ## 1. Type roles and scale
 
@@ -39,7 +48,7 @@ Answer these in the ledger entry:
 6. Does the body face stay readable at 16 to 18px for older customers?
 7. Is this pairing already on a shop in the same trade and region (check `ledger.md`)?
 
-Pairings to avoid unless the evidence demands them: big serif display on cream with a single muted accent and small-caps labels (the most common AI look in this repo); heavy condensed caps on black with neon orange; the same geometric sans for every shop; mono labels on every section. These are not banned. They need a reason from the shop itself.
+Pairings to avoid unless the evidence demands them: big serif display on cream with a single muted accent and small-caps labels (the most common AI look in this repo); heavy condensed caps on black with neon orange; the same geometric sans for every shop; mono labels on every section; a default white page with one bright accent and no other idea (the current look-set default). These are not banned. They need a reason from the shop itself.
 
 ## 3. Type shortlist
 
@@ -59,7 +68,14 @@ Font loading rules: self-host woff2 only, only the weights used, subset to Latin
 
 ## 4. Colour system
 
-Every page defines 5 to 7 roles. Not all are always used.
+Every page defines 5 to 7 roles. Not all are always used. The palette must come from this shop and must not repeat the last shop's palette with a new hex.
+
+The palette check before locking:
+
+1. The ground, ink and accent each trace to a named source in the shop's evidence.
+2. Compare with the last 10 rows of `ledger.md`: same palette family, same ground and accent pair, or same one-accent-on-white pattern on a shop in the same trade? Change it or write the reason.
+3. The accent appears on the primary action and at most two small marks; on the first screen it does not appear three or more times.
+4. If the photos are almost colourless, take a material palette from the shop's world (warm near-black, paper, oxblood, forest, brass, clay, slate, mint, rust, ochre, teal) and choose one accent. Do not default to black plus cream plus gold unless the shop itself is brass, oak and dark wood.
 
 | Role | Job | Example source |
 |---|---|---|

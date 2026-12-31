@@ -75,22 +75,25 @@ Status for each shop: **R** = required when the fact exists, **O** = optional, *
 
 ## 4. How to present each information type
 
-Presentation is part of the content decision, not a styling afterthought. For each information type, pick a presentation that suits this shop's material and does not repeat the block above or below. Rules for composing the block are in `06-layout-composition.md` section 2; the default dumps to avoid are in `06-layout-composition.md` section 3. Rotate presentations between shops in the same trade (check `ledger.md`).
+Presentation is part of the content decision, not a styling afterthought. The full presentation library is `13-presentation-library.md`: 2 to 5 composed options for services, portfolio, reviews, hours, contact, about, FAQ, location, process, prices and trust, each with when to choose it.
 
-| Information | Presentations that work (pick one per page) | Never the default (`06` section 3) |
+For each content type, pick one option from the library, write the reason in one line in the page composition plan (`02-design-directions.md` section 5), and rotate the choice between shops in the same trade (check `ledger.md`).
+
+| Content type | Options in the library | Never the default (`06` section 3) |
 |---|---|---|
-| Services | Editorial service menu (display-type names or a tall label column, one plain sentence each, prices if real); ruled table rows; image-led pairs when photos prove each service; one wide photo band per service | D7 "Our Services" card grid, D4 icon-and-text rows |
-| Projects and work | One large photograph per job with the name on or beside the edge; asymmetric feature plus tiles; filmstrip or contact sheet with visible progress; wide photo band with two scope lines | D2 identical portfolio cards |
-| Reviews | 1 to 2 large editorial quotations (22 to 28px) with varied placement (one set on a colour band, one narrow in a margin); reviewer name and source; rating line once | Three identical testimonial boxes, star walls |
-| Opening hours | Compact ruled schedule inside the visit/contact section; day ranges with right-aligned times; closed days shown; one summary line in the footer | A separate full hours section, or the same schedule repeated (D9) |
-| Contact and visit | One composed closing section (split with map or directions, phone as display type, address plus schedule grid); one clear primary action | Repeated full contact blocks, repeated CTA strips (D9, D5) |
-| About | 2 to 4 sourced facts (years, family, training, town) with one real photo and the owner's words where available; an editorial story column | Quality, professionalism and customer satisfaction claims; "Why Choose Us" (D6) |
-| FAQ | Clean accordion or plain stacked questions only when customers really ask them (from reviews, listing, owner); 3 to 6 | An FAQ added to lengthen the page or fill a thin page |
-| Process | Ruled numbered rows only when order matters (a real sequence); otherwise prose or a two-column statement | Decorative 01/02/03 (D3), icon process rows (D4) |
-| Prices and menu | Real menu list or ruled price table; if no prices exist, say what a quote includes | Price cards, fake "from" numbers |
-| Trust signals | One line or one small band where doubt occurs (rating once, real credentials, years) | Badge rows, repeated ratings, fake metrics |
+| Services menu | Editorial ruled menu; indexed list with one lead photo; image-led pairs or bands; ruled rows on a colour band | Three service cards (B2), icon rows (B5), "Our Services" grid |
+| Portfolio and work | Feature plus tiles; one job per screen; filmstrip; before and after pairs; contact sheet with filter | Identical portfolio cards, alternating image-text rows (B7) |
+| Reviews | One large pull quote on a colour band; quotes in a narrow margin column; review inside the story; rating line plus one quote | Three testimonial boxes (B3), star walls |
+| Opening hours | Ruled schedule inside the visit section; opening-status line plus schedule; horizontal day strip | A separate hours section; the same schedule twice |
+| Contact and visit | Split with map or directions; presentation with the phone as display type; closing composition with the shop mark; address and schedule grid | Repeated contact block, floating CTA strip (B12) |
+| About | Owner story column with a real photo; fact strip plus one sentence; owner note inside the work | "About" boilerplate (B11), "Why Choose Us" (B8) |
+| FAQ | Plain stacked questions with rules; accessible accordion; questions inside the visit block | An FAQ added to lengthen or fill a thin page |
+| Location and area | Address block with directions; static map panel or diagram; service-area sentence or ruled row | A live map that adds weight or fails without JS |
+| Process | Ruled numbered rows; plain prose statement; step band with one real photo | Decorative 01/02/03 (B4), icon process rows (B5) |
+| Prices and menu | Ruled price table or real menu list; what a quote includes; one real offer line | Price cards, fake "from" numbers |
+| Trust signals | One plain line in the hero; ruled fact row; proof beside the doubt | Badge rows, repeated ratings, fake metrics |
 
-A card group, accordion, list or numbered sequence is allowed when it is the best presentation for that content and the page composition plan justifies it (`02-design-directions.md` section 5). It is never the default.
+A pattern from the default list is allowed only when the business's content and the chosen reference call for it and the build plan states a one-line reason at the top. It is never the default.
 
 ## 5. Priority by customer need
 
@@ -100,17 +103,22 @@ Classify the shop before deciding order and emphasis.
 |---|---|---|---|---|
 | Urgent problem | Plumber, electrician, locksmith, garage door, water damage, HVAC failure | Phone button, service list, area served, hours or response time, rating | What happens when you call, real reviews, FAQ (emergency fee, timing) | Long gallery, history |
 | Considered project | Renovator, painter, roofer, landscaper, flooring, kitchen and bath | Photos of finished work, services, real reviews, area, call or quote action | Process, what a quote includes, FAQs, credentials | Menu, walk-in hours emphasis |
-| Walk-in or experience | Barber, salon, nails, cafe, bakery, gym, tattoo | Photos of the place and work, hours, location, booking or call, menu or price list if real | Services list, reviews, practical notes (parking, walk-ins) | Long history, complex process |
+| Walk-in or experience | Barber, salon, nails, cafe, bakery, gym, tattoo | Photos of the place and work, hours, location, booking or call, menu or price list if real | Services list, reviews, practical notes (parking, walk-ins) | Long history, long process |
 | Specialist or custom | Tattoo artist, tailor, custom furniture, bespoke builder | Portfolio by style or service, how to book or commission, starting price if real, area | Process, aftercare or care, reviews | Generic service cards |
 
 ## 6. Writing the copy
 
-- Plain, concrete, specific. Name the street, the town, the trade, the service, the number, the outcome.
-- Use the owner's words where you have them (a quote from the owner is better than a rewritten slogan, with permission).
-- Banned words and phrases unless a source literally says them or they name something real: best, premier, quality, passion, luxury, state-of-the-art, top-notch, unmatched, ultimate, one-stop, "with care", "we pride ourselves", "your satisfaction is our priority", "look no further", "unlock", "elevate", "seamless", "tailored solutions".
-- No exclamation marks in page copy. No em dashes or en dashes. No emoji.
+- **The owner's voice.** Write the way the owner talks on the phone, not the way a brochure or an AI assistant writes. Use the owner's own words on any point where you have them (with permission). If the owner is plain and direct, be plain and direct. If the owner is warm, be warm. Do not add a voice the shop does not have.
+- **Real facts only.** Every number, name, year, price, qualification and claim traces to a ledger row. No invented reviews, prices, qualifications or claims. No research provenance shown to visitors: no "verified from Google on 31 Dec", no "source:", no ledger IDs on the page. Those live in the facts file and the HTML comment only.
+- **Specific, not generic.** Name the street, the town, the trade, the service, the number, the outcome. If a sentence could be said by any shop in the trade, rewrite it or cut it.
+- **No generic praise.** No "we are committed to", "customer satisfaction is our top priority", "we take pride in our work", "quality craftsmanship", "attention to detail" unless the sentence names the concrete thing done.
+- **No filler paragraphs.** Every paragraph carries a fact, a reason or an action. A section with nothing to say is cut, not padded.
+- **No sentences that describe the block below them.** No "Here is what we do", "Below you will find", "Read on to see", "In this section", "Let us walk you through". The content starts; the reader does not need a signpost.
+- **Banned words and phrases** unless a source literally says them or they name something real: best, premier, quality, passion, luxury, state-of-the-art, top-notch, unmatched, ultimate, one-stop, "with care", "we pride ourselves", "your satisfaction is our priority", "look no further", "unlock", "elevate", "seamless", "tailored solutions".
+- **No exclamation marks in page copy. No em dashes or en dashes. No emoji.** Use a period, a comma, a colon or a plain hyphen.
 - Headings are specific too: "What we do" is acceptable when the list is specific; "Crafted with passion" is not.
 - Buttons: verb plus what happens. Quiet secondary links are text with an underline, not a second filled block.
+- Reviews: verbatim, or trimmed with "..." only. Never merged, smoothed, summarised as a quote or invented. Reviewer name as shown on the source.
 - Alt text describes the image factually for someone who cannot see it: "A curly top with a high skin fade, seen from the side", not "gallery image 1" and not "best barber in Guelph".
 - Numbers: write them the way the source does. Phone as shown. Hours with a.m. / p.m. or the 24-hour form the customers use.
 
