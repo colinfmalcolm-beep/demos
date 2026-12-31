@@ -120,10 +120,10 @@ Photo plan:
 | # | Section and job | Facts (ledger IDs) | Composition name and how it is built | Presentation type (07 section 4) | Dump justification (J, or none) | Relationship to section above | Transition out | Ground | Density |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | First screen: what this is, threading, rating, call or text | F1, F2, F4, F5, F7 | Teal poster: kicker, one-line Rozha One headline, copy and marigold button left, arch-top bridal portrait right; stacked on phones | Hero pattern 5 + framed photo window (pattern 4) | none | start | Ground change teal to shell | #0E3B3D | Content-sized first-screen moment (about 800px at 1440) |
-| 2 | Services: all seven services, one menu, no prices | F2, F7, F8 | Seven-service menu: label and h2 on shell; one ruled grid of all seven services in two balanced columns (four left, three right plus the closing line "Reviews praise the threading."), names in the same Rozha One size, "With Sunita Ji." under head and body massage | Editorial seven-service menu, ruled grid | none (not a card grid) | Ground change and type jump from hero | Ground change shell to maroon | #F7F0E3 | Half-screen block (about 760px at 1440) |
+| 2 | Services: all seven services, one menu, no prices | F2, F7, F8 | Seven-service menu: label and h2 on shell; one ruled grid of all seven services in two balanced columns (four left, three right); the closing line "Reviews praise the threading." sits under the menu as plain body text at 17px; names in the same Rozha One size, "With Sunita Ji." under head and body massage | Editorial seven-service menu, ruled grid | none (not a card grid) | Ground change and type jump from hero | Ground change shell to maroon | #F7F0E3 | Half-screen block (about 800px at 1440) |
 | 3 | Work: real bridal and facial photos | F7, photo plan | Centered triptych: label and h2 over three equal 4:5 photos; on phones the lead spans two columns and the other two sit as tiles | Gallery, three-up triptych | none | Ground change; photos continue the hero photo-window motif | Ground change maroon to shell | #7A2233 | Half-screen block (about 790px at 1440) |
 | 4 | Review: one real Google review | F10 | Editorial quote: "One review" label and the Google link on one row, then a large Rozha One quote and byline, band ends under the byline; no top rule | One large editorial quotation | none | Ground change | Ground change shell to teal | #F7F0E3 | Compact band (about 420px at 1440) |
-| 5 | Visit: phone, address, directions and hours | F3, F4, F6, F12 | Phone-as-display split: label, h2, large marigold tel link, address and directions on the left; ruled hours schedule on the right; stacked on phones and tablets | Visit with phone as display type and ruled schedule | none | Ground change; teal returns from the hero | Ground change teal to ink | #0E3B3D | Compact half-screen (about 480px desktop) |
+| 5 | Visit: phone, address, directions and hours | F3, F4, F6, F12 | Phone-as-display split: label, h2, large marigold tel link, address and directions on the left; ruled hours schedule on the right, its bottom aligned with the directions line so both columns end together; stacked on phones and tablets | Visit with phone as display type and ruled schedule | none | Ground change; teal returns from the hero | Ground change teal to ink | #0E3B3D | Compact half-screen (about 590px desktop) |
 | 6 | Footer: identity, address, tel link and compact hours | F1, F3, F4, F6 | Three-column identity strip on ink: name, town and address; call or text label with tel link; three compact hours lines | Footer summary | none | Ground change; closes the page | end | #14201D | Compact band (about 260px desktop) |
 
 - Rhythm strip (composition / ground, in order): poster hero / teal; seven-service ruled menu / shell; centered triptych / maroon; editorial quote with label row / shell; phone-display visit split / teal; three-column footer / ink.
@@ -145,7 +145,7 @@ Photo plan:
 
 ## 7. Round 2 fixes (2026-12-31)
 
-Six faults from Colin's review, fixed and checked live. Nothing else changed.
+Six faults from Colin's review, fixed and checked live. Nothing else changed. Two parts of this record are superseded by section 8: the services closing line now sits under the menu as plain text (not inside the grid), and the Visit hours column is bottom-aligned with the address and directions at 1440 and 1024.
 
 - Services: one ruled menu of seven services in two balanced columns. All seven names use the same Rozha One size (41.76px at 1440, 30px at 1024 and 768, 31.2px at 390). Filler lines are removed. Only "With Sunita Ji." stays, under head and body massage. The closing line "Reviews praise the threading." fills the last cell in the right column, so both columns end on the same line at 1440, 1024 and 768. "Call or text to book." is removed from services. At 390 the menu is one column.
 - Work: the photo caption "Bridal hair, a pinned style and a facial treatment." is removed. The heading carries the band.
@@ -181,3 +181,40 @@ Live check:
 - Hero unchanged at 390: photo ends at 833 inside the 844 fold. Phone link boxes unchanged: hero 343x54 at 390, visit 266x64, footer 133x44.
 - Page weight: 284,840 B raw (278.2 KiB), 272,878 B over the network (266.5 KiB).
 - Page commit: f726e3c8d1de5c2fe8ecc335483e5bf00236d555.
+
+## 8. Round 3 fixes (2026-12-31)
+
+Two faults from Colin's review, fixed and checked live. Nothing else changed: palette, type, arch, photos, review band and footer stay as in round 2.
+
+- Services: the closing line "Reviews praise the threading." is removed from the menu grid and sits under it as plain left-aligned body text (17px, ink, 14px top margin, no rule). The grid now holds the seven service names only: four in the left column (ends on Facial) and three in the right column (ends on Bridal makeup). At 390 it stays one column of seven ruled rows, with the line under the last row.
+- Visit: the HOURS block is bottom-aligned with the left column (the directions link), so the address and directions on the left and the hours on the right end on the same line at 1440 and 1024. The big marigold phone number keeps its size at every width (66px type, 416x66 box at 1440 and 768; 53.25px type, 336x64 box at 1024; 42.12px type, 266x64 box at 390). At 768 and 390 the stacked layout is unchanged.
+
+Live section heights after round 3:
+
+| Viewport | Hero | Services | Work | Review | Visit | Footer | Total |
+|---|---|---|---|---|---|---|---|
+| 1440x900 | 815 | 802 | 793 | 420 | 589 | 217 | 3635 |
+| 1024x768 | 652 | 662 | 653 | 336 | 503 | 208 | 3015 |
+| 768x1024 | 548 | 630 | 505 | 295 | 635 | 298 | 2911 |
+| 390x844 | 857 | 752 | 898 | 442 | 607 | 382 | 3939 |
+
+Services columns (live):
+- 1440: band 815 to 1617. Menu 1134 to 1470. Left column ends at 1469 (Facial), right column ends at 1392 (Bridal makeup). Closing line 1484 to 1509 (17px, no borders).
+- 1024: band 652 to 1315. Menu 907 to 1194. Left column ends at 1193 (Facial), right column ends at 1128 (Bridal makeup). Closing line 1208 to 1233.
+- 768: band 548 to 1178. Menu 757 to 1076. Left column ends at 1075 (Facial), right column ends at 1010 (Bridal makeup). Closing line 1090 to 1114. "Head and body massage" wraps to two lines, so row 1 is 124px high.
+- 390: band 857 to 1610. One column, menu 1052 to 1513. Row ends: eyebrow threading 1115, threading 1177, waxing 1238, facial 1300, head and body massage 1389, makeup 1450, bridal makeup 1512. Closing line 1527 to 1552.
+
+Visit columns (live):
+- 1440: band 2829 to 3418. Left column (visit copy) 2933 to 3314; hours 3153 to 3314. Both end at 3314. Phone box 416x66, top 3126. 104px under the content to the band edge.
+- 1024: band 2303 to 2806. Left column 2385 to 2724; hours 2564 to 2724. Both end at 2724. Phone box 336x64, top 2538. 82px under the content.
+- 768: band 1978 to 2612, stacked. Copy 2042 to 2360 (directions end at 2360), hours 2388 to 2548. Phone box 416x66.
+- 390: band 2950 to 3557, stacked. Copy 3006 to 3315 (directions end at 3315), hours 3343 to 3499. Phone box 266x64.
+
+Live check:
+- Passed at 1440x900, 1024x768, 768x1024 and 390x844, first screen and full page. Live HTML sha256 03601383493ae8339d76b61eaf7462087b60eafc8f8d228219561e8cbad16d22 equals the repo file.
+- 0 console errors, 0 failed requests, 0 scripts, 7 requests on one host (document, 2 fonts, 4 images).
+- No visible text under 16px. All tap areas at least 44px high and 44px wide on desktop (108px minimum width at 390). Rating 4.9 once, 72 once, Nicole Chen once, "Call or text to book." twice (hero proof and Visit heading). "Reviews praise the threading." once, outside the menu.
+- No en or em dashes; hyphens only in the phone number. No prices, no caption, no filler lines, no emoji, no sideways scroll.
+- First screen at 390 unchanged: photo ends at 833 inside the 844 fold. All four sections, headings and CTA visible in the first screen at all four viewports.
+- Page weight: 284,840 B raw (278.2 KiB), 272,881 B over the network (266.5 KiB).
+- Page commit: 0ad95a9b6e5660dc3955b1378cc7148f468cd0ae.
