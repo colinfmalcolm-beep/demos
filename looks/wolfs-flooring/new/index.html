@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wolfs Flooring and Renovations | Flooring, tile and bathrooms in Waterloo</title>
+<meta name="description" content="Wolfs Flooring and Renovations installs flooring and tile and renovates bathrooms in Waterloo. Call (519) 572-7517 to ask for a quote.">
+<meta name="theme-color" content="#F2ECDF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231E2427'/%3E%3Cpath d='M10 18l8 30 14-24 14 24 8-30' fill='none' stroke='%23F2ECDF' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<!--
+  Wolfs Flooring and Renovations, 589 Beechwood Dr, Waterloo, ON N2T 2K9, (519) 572-7517.
+  Facts record: leads/wolfs-flooring-facts.md (research read 2026-12-29 from the Google Maps listing,
+  place ID ChIJA_FMPc73K4gRJ2jG7kKjPgQ; page written 2026-12-31). Facts on this page:
+  F1 name, F2 category, F3 address, F4 phone, F5 rating 5.0 from 33 Google reviews (hero only),
+  F6 hours (Monday to Saturday open 24 hours, Sunday closed), F7 services (flooring installation,
+  basement floor leveling, tile work, bathroom renovations, baseboard installation, floor refinishing),
+  F8 reviews (Sheri-Lynn, Erin L, Jeff McGee, verbatim and trimmed with ...), F9 Google listing link (reviews).
+  No email, no website (the listed site returns a Wix domain error), no prices, free estimate, warranty,
+  licence, insurance, years in business, staff count or service area are claimed.
+  Photos: all from the business's own Google listing uploads, read 2026-12-29. Original pixel sizes and crops:
+  hero c02 3000x3999, crop 2598x3463 at focus 50,42 (25 percent of area removed), outputs 1400 and 800 wide;
+  floor-travertine c04 4000x2252, crop 3464x1950 at focus 50,58 (25 percent), outputs 1900, 1100, 700;
+  floor-basement c05 3999x3000, crop 3463x2598 at focus 50,55 (25 percent), outputs 1400, 700;
+  shower-herringbone c00 3024x4032, crop 2619x3492 at focus 45,45 (25 percent), outputs 1100, 700;
+  backsplash c09 4000x2252, crop 3464x1950 at focus 50,50 (25 percent), outputs 1400, 700;
+  shower-hex c07 1080x1080, crop 935x935 at focus 50,50 (25 percent), outputs 700, 480.
+  Each photo is used once and is never wider than its real pixels. One grade: starters/photo-grade.mjs, strength 0.8.
+  Fonts: Bricolage Grotesque variable (wght 200 to 800; 700 and 800 used) and Hanken Grotesk variable
+  (wght 100 to 900; 400, 500, 600 and 700 used), latin variable woff2, both OFL. Licence files sit beside the woff2 files.
+  Palette: paper #F2ECDF from the white and cream tile in c02; sand #E6DCC8 from the travertine floor in c04;
+  ink #1D1A16 from the black hex mosaic and grout in c02; slate #1E2427 from the grey tile floor in c05;
+  accent #3D7885 from the cool grey tile floor in c05 and the shadowed tile in c00; on-accent #FFF9EF.
+  Direction: F asymmetric / architectural with A editorial supporting. No JavaScript, no animation, no gradients.
+  Reference screenshots: docs/references/wolfs-{vetta,clayworks,marvell}-{1440,390}-2026-12-31.jpg.
+-->
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("assets/fonts/bricolage-grotesque.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("assets/fonts/hanken-grotesk.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  --paper:#F2ECDF;
+  --sand:#E6DCC8;
+  --ink:#1D1A16;
+  --muted:#5D5448;
+  --line:rgba(29,26,22,.16);
+  --slate:#1E2427;
+  --foot:#14191B;
+  --pl:#F5F0E6;
+  --pl-muted:#C9C1B3;
+  --pl-line:rgba(245,240,230,.26);
+  --acc:#3D7885;
+  --acc-hover:#336673;
+  --onacc:#FFF9EF;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Hanken Grotesk",system-ui,sans-serif;
+  --pad:clamp(18px,4vw,40px);
+  --wrap:1240px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+p,blockquote{text-wrap:pretty}
+.wrap{width:min(var(--wrap),100% - 2 * var(--pad));margin-inline:auto}
+:focus-visible{outline:4px solid var(--acc);outline-offset:4px}
+.dark :focus-visible,.foot :focus-visible{outline-color:var(--pl)}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+section[id]{scroll-margin-top:16px}
+.kicker{display:flex;align-items:center;gap:12px;margin:0 0 20px;font-size:16px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;line-height:1.3}
+.kicker::before{content:"";width:12px;height:12px;background:var(--ink);flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 26px;background:var(--acc);color:var(--onacc);font-family:var(--body);font-weight:700;font-size:18px;line-height:1.15;letter-spacing:.005em;text-align:center;text-decoration:none;border:0;border-radius:0;cursor:pointer;transition:background-color .2s ease}
+.btn:hover{background:var(--acc-hover)}
+.textlink{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:17px;line-height:1.2;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.26em}
+
+/* Top bar */
+.top{padding:0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.brand{display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;line-height:1;text-decoration:none}
+.brand b{font-family:var(--display);font-weight:800;font-size:25px;letter-spacing:.02em;text-transform:uppercase}
+.brand span{font-family:var(--body);font-weight:600;font-size:16px;line-height:1.2;margin-top:4px}
+.nav{display:none}
+.tel{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600;line-height:1.2;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.24em;white-space:nowrap}
+@media (min-width:980px){
+  .nav{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
+  .nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font-size:16px;font-weight:600;line-height:1.2;text-decoration:none}
+  .nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.24em}
+}
+
+/* 1. Hero: asymmetric split, type on paper left, tall shower-floor photo right over a stepped ink block */
+.hero{background:var(--paper);padding:clamp(18px,2.6vw,34px) 0 clamp(52px,6.4vw,88px) max(var(--pad),calc((100% - var(--wrap)) / 2));overflow:hidden}
+.hero .wrap{width:auto;margin:0;display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);column-gap:clamp(32px,4vw,62px);align-items:center}
+.hero .kicker::before{background:var(--acc)}
+.hero h1{font-size:clamp(38px,11vw,88px);font-weight:800;line-height:.9;letter-spacing:-.02em;margin:0 0 clamp(20px,2.2vw,30px);white-space:nowrap}
+.lead{font-size:clamp(19px,1.7vw,22px);line-height:1.45;font-weight:500;margin:0 0 18px;max-width:30ch}
+.proof{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;line-height:1.4;margin:0 0 26px}
+.proof::before{content:"";width:10px;height:10px;background:var(--ink);flex:none}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.hero-media{position:relative;margin:0;z-index:0}
+.hero-media img{position:relative;z-index:1;width:100%;height:auto}
+.hero-media::before{content:"";position:absolute;z-index:0;left:clamp(-28px,-2vw,-14px);bottom:clamp(-28px,-2vw,-14px);width:62%;height:46%;background:var(--ink)}
+@media (min-width:900px){
+  .hero h1{font-size:clamp(50px,6.2vw,88px)}
+}
+@media (max-width:899px){
+  .hero{padding-right:var(--pad)}
+  .hero .wrap{grid-template-columns:1fr;row-gap:clamp(30px,5vw,44px)}
+}
+
+/* 2. Floors: wide travertine band, then heading and lead beside the basement band */
+.floor{background:var(--sand);padding:clamp(40px,5vw,68px) 0 clamp(64px,8vw,112px)}
+.floor-band{margin:0 0 clamp(36px,4.6vw,64px)}
+.floor-band img{width:100%;height:auto}
+.floor-row{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end}
+.floor-row h2{font-size:clamp(34px,4.2vw,58px);line-height:.98;letter-spacing:-.015em;margin:0 0 20px}
+.floor-row p{font-size:clamp(18px,1.5vw,21px);line-height:1.5;margin:0;max-width:38ch}
+.floor-row figure{margin:0}
+.floor-row img{width:100%;height:auto}
+@media (max-width:820px){
+  .floor-row{grid-template-columns:1fr;gap:28px}
+  .floor-row h2{margin-bottom:14px}
+}
+
+/* 3. Tile: staggered triptych on slate */
+.tile{background:var(--slate);color:var(--pl);padding:clamp(64px,8vw,112px) 0}
+.tile-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:end;margin:0 0 clamp(36px,4.4vw,60px)}
+.tile h2{font-size:clamp(34px,4.4vw,60px);line-height:.98;letter-spacing:-.015em}
+.tile-lead{font-size:clamp(18px,1.5vw,21px);line-height:1.5;margin:0;max-width:36ch}
+.tile-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(16px,2.4vw,30px);align-items:start}
+.tile-grid figure{margin:0}
+.tile-grid img{width:100%;height:auto}
+.tile-right{display:flex;flex-direction:column;gap:clamp(14px,2vw,24px)}
+.tile-right figure:last-child{width:76%;margin-left:auto}
+@media (max-width:720px){
+  .tile-head{grid-template-columns:1fr;gap:16px}
+  .tile-grid{grid-template-columns:1fr;gap:16px}
+  .tile-right{gap:16px}
+  .tile-right figure:last-child{width:64%}
+}
+
+/* 4. More services: ruled three-row ledger on paper */
+.services{background:var(--paper);padding:clamp(64px,8vw,112px) 0}
+.services h2{font-size:clamp(34px,4.2vw,58px);line-height:.98;letter-spacing:-.015em;margin:0 0 clamp(28px,3.6vw,48px);max-width:21ch}
+.svc{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.svc li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(18px,3.5vw,64px);align-items:baseline;padding:clamp(22px,2.6vw,34px) 0;border-bottom:1px solid var(--line)}
+.svc h3{display:flex;align-items:baseline;gap:14px;font-size:clamp(28px,3vw,40px);line-height:1.02;letter-spacing:-.01em;font-weight:700}
+.svc h3::before{content:"";width:11px;height:11px;background:var(--ink);flex:none;transform:translateY(-2px)}
+.svc p{margin:0;font-size:18px;line-height:1.55;max-width:46ch}
+@media (max-width:820px){
+  .svc li{grid-template-columns:1fr;gap:8px}
+  .svc h3::before{transform:translateY(-1px)}
+}
+
+/* 5. Reviews: one large quotation and two short ones on sand */
+.reviews{background:var(--sand);padding:clamp(64px,8vw,112px) 0}
+.rev-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 24px;margin:0 0 clamp(28px,3.4vw,46px)}
+.rev-head h2{font-size:clamp(34px,4.2vw,54px);line-height:.98;letter-spacing:-.015em}
+.rev-link{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600;line-height:1.2;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.24em}
+.rev-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:start}
+.rev-main blockquote{margin:0;font-size:clamp(22px,2.1vw,30px);line-height:1.36;font-weight:500;letter-spacing:-.005em;text-wrap:pretty}
+.by{margin:18px 0 0;font-size:16px;font-weight:600;line-height:1.4;letter-spacing:.02em}
+.rev-side .item{padding:24px 0;border-top:1px solid var(--line)}
+.rev-side .item:first-child{padding-top:0;border-top:0}
+.rev-side .item:last-child{padding-bottom:0}
+.rev-side blockquote{margin:0;font-size:19px;line-height:1.5;font-weight:500}
+.rev-side .by{margin:10px 0 0}
+@media (max-width:820px){
+  .rev-grid{grid-template-columns:1fr;gap:30px}
+  .rev-side .item:first-child{border-top:1px solid var(--line);padding-top:24px}
+}
+
+/* 6. Visit: call for a quote, address and hours on slate */
+.visit{background:var(--slate);color:var(--pl);padding:clamp(64px,8vw,104px) 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,96px);align-items:start}
+.visit .kicker{color:var(--pl-muted)}
+.visit .kicker::before{background:var(--acc)}
+.visit h2{font-size:clamp(36px,4.8vw,66px);line-height:.95;letter-spacing:-.015em;margin:0 0 20px}
+.visit-copy p{font-size:clamp(18px,1.5vw,21px);line-height:1.5;margin:0 0 28px;max-width:28ch}
+.visit .textlink{color:var(--pl)}
+.visit-info address{font-family:var(--display);font-weight:700;font-size:clamp(26px,2.6vw,34px);line-height:1.12;font-style:normal;letter-spacing:-.005em;margin:0 0 30px}
+.hours-label{font-size:16px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;line-height:1.3;margin:0 0 10px;color:var(--pl-muted)}
+.hours{margin:0;border-top:1px solid var(--pl-line)}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--pl-line)}
+.hours dt,.hours dd{margin:0;font-size:17px;line-height:1.4}
+.hours dd{font-weight:600;text-align:right}
+@media (max-width:820px){
+  .visit .wrap{grid-template-columns:1fr;gap:36px}
+}
+
+/* Footer */
+.foot{background:var(--foot);color:var(--pl);padding:clamp(36px,4vw,52px) 0}
+.foot .wrap{display:grid;grid-template-columns:1.1fr .95fr .95fr;gap:clamp(24px,4vw,56px);align-items:start}
+.foot .brand b{font-size:22px}
+.foot .brand span{color:var(--pl-muted);margin-top:2px}
+.foot p{margin:10px 0 0;font-size:16px;line-height:1.5}
+.foot .f-muted{color:var(--pl-muted)}
+.foot address{font-style:normal;font-size:16px;line-height:1.55}
+.foot .f-tel{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600;line-height:1.2;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.24em}
+.foot .f-muted + .f-tel{margin-top:2px}
+@media (max-width:820px){
+  .foot .wrap{grid-template-columns:1fr;gap:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+</style>
+</head>
+<body id="top">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Wolfs Flooring and Renovations, back to top"><b>Wolfs</b><span>Flooring and Renovations</span></a>
+    <nav class="nav" aria-label="Page sections">
+      <a href="#work">Floors</a>
+      <a href="#tile">Tile</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="tel" href="tel:+15195727517">Call (519) 572-7517</a>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="kicker">Flooring and renovations, Waterloo</p>
+        <h1 id="hero-h">Floors, tile<br>and bathrooms.</h1>
+        <p class="lead">Wolfs Flooring and Renovations is a flooring contractor in Waterloo. Call to ask for a quote.</p>
+        <p class="proof">5.0 from 33 Google reviews</p>
+        <div class="actions">
+          <a class="btn" href="tel:+15195727517">Call (519) 572-7517</a>
+          <a class="textlink" href="#work">See the work</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="assets/img/wolfs-hero-800.webp" srcset="assets/img/wolfs-hero-800.webp 800w, assets/img/wolfs-hero-1400.webp 1400w" sizes="(max-width: 899px) calc(100vw - 48px), 43vw" width="1400" height="1866" alt="A shower floor laid in black, grey and white hexagonal mosaic tile, with white subway tile walls and a tiled bench." fetchpriority="high" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section class="floor" id="work" aria-labelledby="floor-h">
+    <div class="wrap">
+      <figure class="floor-band">
+        <img src="assets/img/wolfs-floor-travertine-1100.webp" srcset="assets/img/wolfs-floor-travertine-700.webp 700w, assets/img/wolfs-floor-travertine-1100.webp 1100w, assets/img/wolfs-floor-travertine-1900.webp 1900w" sizes="(max-width: 720px) calc(100vw - 48px), (max-width: 1279px) calc(100vw - 80px), 1240px" width="1900" height="1070" alt="A room with a new floor in large travertine-look tiles, seen from the doorway beside a window." loading="lazy" decoding="async">
+      </figure>
+      <div class="floor-row">
+        <div>
+          <h2 id="floor-h">Floors for one room or a whole storey.</h2>
+          <p>Wolfs installs luxury vinyl, hardwood and tile floors, and also does basement floor leveling.</p>
+        </div>
+        <figure>
+          <img src="assets/img/wolfs-floor-basement-700.webp" srcset="assets/img/wolfs-floor-basement-700.webp 700w, assets/img/wolfs-floor-basement-1400.webp 1400w" sizes="(max-width: 899px) calc(100vw - 72px), 46vw" width="1400" height="1050" alt="A large basement floor covered in big grey tiles, with fresh walls around it." loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="tile dark" id="tile" aria-labelledby="tile-h">
+    <div class="wrap">
+      <div class="tile-head">
+        <h2 id="tile-h">Showers, walls and backsplashes.</h2>
+        <p class="tile-lead">Tile work covers shower walls and floors, kitchen backsplashes and tile-to-hardwood transitions.</p>
+      </div>
+      <div class="tile-grid">
+        <figure>
+          <img src="assets/img/wolfs-shower-herringbone-700.webp" srcset="assets/img/wolfs-shower-herringbone-700.webp 700w, assets/img/wolfs-shower-herringbone-1100.webp 1100w" sizes="(max-width: 720px) calc(100vw - 48px), 46vw" width="1100" height="1467" alt="Herringbone tile on the walls of a shower and tub, with a hexagonal mosaic floor." loading="lazy" decoding="async">
+        </figure>
+        <div class="tile-right">
+          <figure>
+            <img src="assets/img/wolfs-backsplash-700.webp" srcset="assets/img/wolfs-backsplash-700.webp 700w, assets/img/wolfs-backsplash-1400.webp 1400w" sizes="(max-width: 720px) calc(100vw - 48px), 46vw" width="1400" height="788" alt="A kitchen sink under white cabinets, with a herringbone tile backsplash behind it." loading="lazy" decoding="async">
+          </figure>
+          <figure>
+            <img src="assets/img/wolfs-shower-hex-480.webp" srcset="assets/img/wolfs-shower-hex-480.webp 480w, assets/img/wolfs-shower-hex-700.webp 700w" sizes="(max-width: 720px) 64vw, 35vw" width="700" height="700" alt="Small white mosaic tiles around a square shower drain." loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <h2 id="services-h">Bathrooms, baseboards and refinishing.</h2>
+      <ul class="svc">
+        <li>
+          <h3>Bathroom renovations</h3>
+          <p>Bathroom renovations, with tiled showers and tiled floors.</p>
+        </li>
+        <li>
+          <h3>Baseboard installation</h3>
+          <p>New baseboards installed with the flooring.</p>
+        </li>
+        <li>
+          <h3>Floor refinishing</h3>
+          <p>Refinishing for existing floors.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="reviews-h">
+    <div class="wrap">
+      <div class="rev-head">
+        <h2 id="reviews-h">From Google reviews.</h2>
+        <a class="rev-link" href="https://www.google.com/maps/place/?q=place_id:ChIJA_FMPc73K4gRJ2jG7kKjPgQ">Read the reviews on Google</a>
+      </div>
+      <div class="rev-grid">
+        <div class="rev-main">
+          <blockquote>I hired Wolfs Flooring to install luxury vinyl throughout my entire 2nd storey as well as install all new baseboards. Alex was very quick to respond and stop by for a quote. The quote was very comparable with my other but I was more inclined to have Wolfs do the install because Alex took the time to explain options and gave money saving suggestions that looked better in the end.</blockquote>
+          <p class="by">Sheri-Lynn, Google review</p>
+        </div>
+        <div class="rev-side">
+          <div class="item">
+            <blockquote>Vuk and his team did a great job on our floors.</blockquote>
+            <p class="by">Erin L, Google review</p>
+          </div>
+          <div class="item">
+            <blockquote>The guys did a great job with the installation of our backsplash.</blockquote>
+            <p class="by">Jeff McGee, Google review</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit dark" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="visit-copy">
+        <p class="kicker">Contact</p>
+        <h2 id="visit-h">Call to ask for a quote.</h2>
+        <p>Call to ask for a quote on flooring, tile or a bathroom.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+15195727517">Call (519) 572-7517</a>
+          <a class="textlink" href="https://www.google.com/maps/dir/?api=1&amp;destination=589%20Beechwood%20Dr%2C%20Waterloo%2C%20ON%20N2T%202K9">Directions to 589 Beechwood Dr</a>
+        </div>
+      </div>
+      <div class="visit-info">
+        <address>589 Beechwood Dr<br>Waterloo, ON N2T 2K9</address>
+        <p class="hours-label">Hours</p>
+        <dl class="hours">
+          <div><dt>Monday to Saturday</dt><dd>Open 24 hours</dd></div>
+          <div><dt>Sunday</dt><dd>Closed</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p class="brand"><b>Wolfs</b><span>Flooring and Renovations</span></p>
+      <p class="f-muted">Flooring, tile and bathroom renovations in Waterloo.</p>
+    </div>
+    <div>
+      <address>589 Beechwood Dr<br>Waterloo, ON N2T 2K9</address>
+      <p><a class="f-tel" href="tel:+15195727517">(519) 572-7517</a></p>
+    </div>
+    <div>
+      <p>Open 24 hours, Monday to Saturday. Closed Sunday.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
