@@ -1,8 +1,8 @@
 # Prompt library
 
-Eleven prompts, one per job. Each prompt works alone: paste the prompt text and fill the `<...>` inputs. Every prompt repeats the hard rules that matter for its job, so you do not have to attach the whole system. Where a file is named, paste the relevant part or give the agent the path.
+Thirteen prompts, one per job. Each prompt works alone: paste the prompt text and fill the `<...>` inputs. Every prompt repeats the hard rules that matter for its job, so you do not have to attach the whole system. Where a file is named, paste the relevant part or give the agent the path.
 
-Hard rules for every prompt: no fabricated facts, reviews, prices, ratings, hours, services or claims; no stock photos or AI images as the shop's work; no upscaling; no emoji; no em dashes or en dashes in page copy; no purple gradients, fake metrics, pill buttons, vague hero copy or captions used as labels; body text 16px or more; tap targets 44px or more; plain English with numbers; never score your own build.
+Hard rules for every prompt: no fabricated facts, reviews, prices, ratings, hours, services or claims; no stock photos or AI images as the shop's work; no upscaling; no emoji; no em dashes or en dashes in page copy; no purple gradients, fake metrics, pill buttons, vague hero copy or captions used as labels; body text 16px or more; tap targets 44px or more; plain English with numbers; never score your own build. Every section is art-directed: no default information dump without a written justification, and the whole page must pass the scroll test before deploy.
 
 ## 1. Business research
 
@@ -70,11 +70,11 @@ Output:
 
 ## 3. Design direction
 
-**Use when:** photos are scored and facts are known; choosing the page composition.
+**Use when:** photos are scored and facts are known; choosing the page composition family.
 **Inputs:** design brief facts (trade, town, customer, conversion goal, proof, photo supply), the ledger's last 10 rows, the scorecard rules from `02-design-directions.md`.
 
 ```text
-You are choosing the composition for a one-page site for <business>, a <trade> in <town>.
+You are choosing the design direction for a one-page site for <business>, a <trade> in <town>.
 
 Inputs:
 - Customer's job in one sentence: <...>
@@ -91,12 +91,12 @@ Task:
 2. Apply the hard gates: hero photo gate (no 24+/30 photo means no big photo hero), content gate, conversion gate, photo variety gate.
 3. Choose ONE primary direction from A editorial/photo-led, B portfolio-led, C service-led, D experience-led, E typographic/brand-led, F asymmetric/architectural, G modern minimalist, H traditional/established. Add at most one supporting mode.
 4. Choose one core hero pattern from the 10 patterns in 06-layout-composition.md. Check it against the ledger: not used on the last page, not used on the same trade in the same town.
-5. State the evidence for the choice in 3 sentences. Name the anti-goal. Name the section order (4 to 7 sections) with each section's job and layout shape, and confirm no three consecutive sections share a shape.
+5. State the evidence for the choice in 3 sentences. Name the anti-goal. Name the section order (4 to 7 sections) with each section's job and the facts it uses. Do not design the individual section compositions here; the page composition plan does that (prompt 6).
 6. State what is deliberately left out and why.
 
 Rules: fit first, variety second. Never choose a direction only because it has not been used. Never choose five looks. Do not propose colour or fonts here beyond a one-line clue from the evidence.
 
-Output: the Design brief block from 02-design-directions.md, plus a short "why not the other two strongest directions" note.
+Output: the Design brief block from 02-design-directions.md section 6, plus a short "why not the other two strongest directions" note.
 ```
 
 ## 4. Reference analysis
@@ -113,54 +113,84 @@ Candidate references (open each URL yourself at 1440x900 and 390x844 before writ
 For each reference that opens and matches:
 - Name, URL, date opened, status (or "could not open").
 - Categories: industry, layout, typography, photography, navigation, interaction, aesthetic.
-- What is good: 2 concrete sentences about what the page actually does (type size and placement, photo position and crop, spacing, navigation, colour use).
-- Principle to adapt on our page: one sentence specific enough to verify in the build (for example "headline overlaps the photo by one line height" or "facts bar at the foot of the hero holds rating, hours and call").
+- What is good: 2 concrete sentences about what the page actually does (type size and placement, photo position and crop, spacing, navigation, colour use; and how the lower sections avoid generic blocks).
+- Principle to adapt on our page: one sentence specific enough to verify in the build (for example "headline overlaps the photo by one line height" or "facts bar at the foot of the hero holds rating, hours and call" or "services as a ruled menu, not cards").
 - What NOT to take: logo, photos, copy, paid fonts, colour scheme.
 - Where it shows up: the exact section of our page.
 
 Rules:
 - Never invent a reference or describe a site you did not open. If a URL fails or blocks, say so and drop it.
-- Choose 3 to 5 references that do different jobs: composition, type or photography, trade/customer situation or aesthetic. Include at least one from the same trade or customer situation.
+- Choose 3 to 5 references that do different jobs: composition, type or photography, trade/customer situation or aesthetic. Include at least one from the same trade or customer situation and at least one with a strong editorial lower page.
 - Do not pick three references that share one look. Do not pick a reference just because it won an award.
 - Save a one-line note for docs/references-index.md.
 
 Output: the Reference note block (03-reference-library.md section 8) for each reference, then one paragraph naming the single most important principle to carry into the build.
 ```
 
-## 5. Design plan
+## 5. Content plan and copy deck
 
-**Use when:** facts, photos, direction, references and type/colour are chosen; before coding.
+**Use when:** facts, photos, direction, references and type/colour are chosen; before laying out the page.
 **Inputs:** facts ledger, photo score summary, design brief, reference notes, type/colour block.
 
 ```text
-You are writing the build plan for a one-page site for <business>, a <trade> in <town>. Do not write HTML yet.
+You are writing the content plan and copy deck for a one-page site for <business>, a <trade> in <town>. Do not choose layouts or write HTML yet; the page composition plan does the art direction next.
 
 Inputs: <paste facts ledger, photo plan, design brief, reference notes, type and colour block>.
 
 Produce:
-1. Section plan (4 to 8 sections). For each: number, name, job in one sentence, layout shape (from the block library), ground colour, photos used (file and crop), facts used (ledger IDs), approximate height in phone screens, and the primary/quiet actions.
-2. Rhythm strip: one line listing each section's shape and ground in order, with a check that no three consecutive sections share a shape or ground.
-3. First screen at 1440x900: exact grid, photo position, headline (real text, final wording), supporting line, proof point (real or none), action labels, nav.
-4. First screen at 390x844: exact crop, stack order, headline size range, action position, what is visible before scrolling.
-5. Mobile reflow notes for each section.
-6. Content gate: confirmed sections, N/A sections with reasons, and any missing facts that would break the plan. If a missing fact breaks a section, say what you will do instead (drop the section, change direction, or ask the owner).
-7. Motion plan: only moves from the toolkit (hero settle, one section reveal, hover/focus, gallery snap, optional preloader), or none.
-8. Copy deck: every headline, service line, button label, review excerpt (from the ledger, verbatim), hours, address, phone, area line, footer. No lorem, no placeholders, no vague claims.
+1. Section list (4 to 8 sections) including the first screen. For each: number, name, job in one sentence, the facts it uses (ledger IDs), the primary and quiet actions, and what proof it carries (real or none).
+2. Content gate: confirmed sections, N/A sections with reasons, and any missing facts that would break a section. If a missing fact breaks a section, say what you will do instead (drop the section, change direction, or ask the owner).
+3. Copy deck: every headline, service line, button label, review excerpt (from the ledger, verbatim), hours, address, phone, area line, about facts, footer. No lorem, no placeholders, no vague claims.
+4. Presentation notes per information type: for services, projects, reviews, hours, contact, about, FAQ, process, prices and trust, name the content each must carry and the presentation options that fit it (07-content-business.md section 4). Do not pick the composition; the page composition plan does that.
+5. Motion needs: any move the content actually needs, or none.
 
-Rules: plain concrete English; no em dashes or en dashes; no exclamation marks; no emoji; every fact cites its ledger ID; body 16px+, taps 44px+; one primary action per screen. Do not add a section that has no fact behind it.
+Rules: plain concrete English; no em dashes or en dashes; no exclamation marks; no emoji; every fact cites its ledger ID; one primary action per screen. Do not add a section that has no fact behind it.
 
-Output: the Layout plan block from 06-layout-composition.md followed by the copy deck.
+Output: the section list, content gate, copy deck and presentation notes, ready for the page composition plan.
 ```
 
-## 6. Build
+## 6. Page composition plan
 
-**Use when:** the plan and copy deck are approved; building the page.
-**Inputs:** design plan, copy deck, asset paths (fonts, processed images), shared parts the page will use.
+**Use when:** the content plan, direction, references, photos and type/colour are chosen; before coding.
+**Inputs:** content plan and copy deck, design brief, type and colour block, photo plan, the rules in `06-layout-composition.md` sections 2 to 4 and `07-content-business.md` section 4, the last 5 rows of `ledger.md`.
 
 ```text
-Build the one-page site for <business> at <path> from the plan below. Follow the plan; if something in the plan cannot work, stop and say why instead of silently changing the composition.
+You are art-directing the whole page for <business>, a <trade> in <town>, before any HTML is written. Direction: <A to H and supporting mode>. Type: <...>. Photos: <...>. The page must not look impressive only above the fold; every section must keep the same quality to the footer.
 
-Plan: <paste section plan, first screens, copy deck, motion plan>.
+Inputs: <paste content plan, copy deck, design brief, reference notes, type and colour block, photo plan>.
+
+Plan the entire page from top to bottom. For every section, including the first screen, fill one row of the template in docs/system/02-design-directions.md section 5:
+- Section number and job in one sentence.
+- Facts used (ledger IDs) and the exact copy.
+- Composition name and how it is built: image placement and size, text position, type size or weight, alignment, ground, proportion, density. Every section gets its own name; two sections cannot share one.
+- Presentation type (07-content-business.md section 4): services, projects, reviews, hours, contact, about, FAQ, process, prices, trust.
+- If the composition uses any pattern from the default dump list D1 to D10 (06-layout-composition.md section 3), write the justification J: why this pattern is the best presentation for this content and what makes it composed for this shop. No justification, no pattern.
+- Relationship to the section above and below, and the transition device at each seam (06 section 4): shared edge, ground change, image bleed or overlap, rule or numeral carry-over, type scale jump, whitespace shift.
+- Ground, and density: full-screen moment, half-screen block or compact band.
+
+Then check and report:
+1. Rhythm strip: composition and ground for every section in order. No two consecutive sections share a composition or ground. No composition or ground appears more than twice. At least three different compositions below the first screen.
+2. Default dump check: list any D1 to D10 pattern with its justification, or "none".
+3. Narrative check: beginning (first screen and one proof or story block), middle (alternating image-led and type-led blocks), end (visit/contact conclusion with one primary action and hours integrated once).
+4. Repeated information: confirm each fact appears once; only the primary action and the shop name and town may repeat.
+5. First screen at 1440 and at 390, with a composition distinct from the section below it.
+6. Mobile reflow for every section.
+7. What is deliberately left out.
+
+Rules: the composition comes from the content, not from a template. Do not plan bullet-list dumps, repeated three-column cards, icon-and-text rows, decorative 01/02/03, repeated heading-paragraph-button blocks, generic "Why Choose Us" or "Our Services" grids, repeated contact blocks, or identical sections with a new ground colour unless a written justification passes the test above. Do not make every section enormous or minimal; density follows the information. Do not add a section that has no fact behind it.
+
+Output: the completed Page composition plan block from 02-design-directions.md section 5, the rhythm check, and the list of any sections you cut.
+```
+
+## 7. Build
+
+**Use when:** the page composition plan and copy deck are locked; building the page.
+**Inputs:** page composition plan, copy deck, asset paths (fonts, processed images), shared parts the page will use.
+
+```text
+Build the one-page site for <business> at <path> from the plan below. Follow the plan; if something in the plan cannot work, stop and say why instead of silently changing the composition or replacing a section with a default block.
+
+Plan: <paste page composition plan, copy deck, motion plan>.
 Assets: fonts <paths>; images <paths with real pixel sizes and crops>; shared parts to reuse <starters pieces or none>.
 
 Requirements:
@@ -170,26 +200,27 @@ Requirements:
 - Type: the chosen faces via local @font-face with font-display swap; body 16px minimum; the scale from the plan; responsive with clamp and tested at 390 and 1440.
 - Colour: the role tokens from the plan; one accent; contrast 4.5:1 body, 3:1 large/UI, 7:1 display over photos.
 - Buttons: square corners (no pill), 44px minimum tap (48px preferred), one filled primary action per screen, quiet links as underlined text.
+- Every section is built to its named composition in the plan, with the planned transition out. Do not add a list, card grid, icon row, numbered step or new section that is not in the plan. No section may sit in the page unchanged from a template.
 - Motion: only from the toolkit, with prefers-reduced-motion removing every movement. Nothing gated by JavaScript; the page reads fully with JS off.
 - The top-of-file comment: facts source and ledger IDs, photo files with crop boxes and grade strength, font files, accent source.
 - Do not copy any other page's layout, code section order or design tokens; use the shared parts only for buttons, focus ring, call bar and photo grade.
 
-After building, report: file path, the section list as built, any deviation from the plan and why, and a list of every fact ID placed on the page.
+After building, report: file path, the section list as built against the plan, any deviation from the plan and why, and a list of every fact ID placed on the page.
 ```
 
-## 7. Desktop refine
+## 8. Desktop refine
 
 **Use when:** the first full build is done.
-**Inputs:** the page or URL, full-page screenshots at 1440x900 and 768x1024, the design plan and reference notes.
+**Inputs:** the page or URL, full-page screenshots at 1440x900 and 768x1024, the page composition plan and reference notes.
 
 ```text
 You are refining the desktop rendering of <business> at 1440x900 and 768x1024. Look at the full-page screenshots (taken after scrolling so lazy images load) and the first-screen crops. Open the page and scroll it. Do not trust the code; judge the pixels.
 
-Screenshots: <paths or attach>. Plan: <direction, hero pattern, references with principles>.
+Screenshots: <paths or attach>. Plan: <page composition plan, references with principles>.
 
 Find and fix, in this order:
 1. First screen: headline size and line breaks with the real text; type and photo interaction (share an edge or overlap; no two disconnected halves); subject not covered; proof point present if real; action clear.
-2. Full page rhythm: any three sections in a row with the same shape or ground; any empty band, stretched frame or box with a blank area; any section with no job.
+2. Whole page against the plan: every section keeps its named composition; any empty band, stretched frame, box with a blank area or section with no job; no two consecutive sections share a composition or ground; any pattern from the dump list (06-layout-composition.md section 3) has a justification; seams and transitions read as planned; the ending closes the page.
 3. Type: hierarchy, display line breaks, orphan words, measure (45 to 75 characters), labels at 16px+, consistent sizes.
 4. Spacing and alignment: one consistent outer margin, grid alignment, section spacing 64 to 120px desktop, column widths, footer completeness.
 5. Images: sharpness at display size, crops, grade consistency, no image wider than its real pixels.
@@ -199,7 +230,7 @@ Find and fix, in this order:
 For each change report: problem, where (section and selector), exact change, and what it fixes. After editing, take fresh screenshots at 1440 and 768 and list what visibly changed. Do not change facts, add sections without facts, or add new effects.
 ```
 
-## 8. Mobile refine
+## 9. Mobile refine
 
 **Use when:** desktop is stable; designing the phone page.
 **Inputs:** page or URL, full-page screenshots at 390x844 and 360x780 plus first-screen crops, the plan's mobile reflow notes.
@@ -207,7 +238,7 @@ For each change report: problem, where (section and selector), exact change, and
 ```text
 You are refining the phone rendering of <business> at 390x844 and 360x780. The phone page is a first-class design, not a shrink of desktop.
 
-Screenshots: <paths or attach>. Plan: <first screen at 390, mobile reflow notes>.
+Screenshots: <paths or attach>. Plan: <first screen at 390, mobile reflow notes, page composition plan>.
 
 Check and fix, in this order:
 1. First screen: is the hero composed for a tall frame (subject complete, no cut haircut/face/product, clutter cropped out)? Is the headline size right with the real text (no single-word orphan unless intended)? Are the action and one proof point visible before scrolling? Is the order what the customer needs first?
@@ -215,32 +246,36 @@ Check and fix, in this order:
 3. Text: body 16px minimum; no clipped words, no horizontal overflow; long numbers and emails wrap or scale; labels 16px.
 4. Flow: actions reachable; no fixed bar covering footer or buttons; gallery reachable by thumb with visible progress or next control; sticky call bar only if it helps and does not cover content.
 5. Images: tall crops, width/height set, no empty bands, sharp at 390.
-6. Navigation: simple, 44px taps, nothing essential hidden behind hover.
+6. Whole page at 390: each section keeps its own composition in the reflow; the phone page is not a stack of identical blocks; the ending still closes the page.
+7. Navigation: simple, 44px taps, nothing essential hidden behind hover.
 
 Report each change as: problem, where, exact change, verify (what to look at on the next 390 screenshot). After editing, take fresh screenshots at 390 and 360 and confirm: no sideways scroll, subject complete in the hero, all key facts reachable within two screens.
 ```
 
-## 9. Independent critic
+## 10. Independent critic
 
 **Use when:** after desktop and mobile refinement; the gate before Colin sees the page.
-**Inputs:** live URL, screenshots at 1440, 768, 390 (full page and first screens), facts ledger, design plan (direction, references, customer, conversion goal). No builder notes or scores.
+**Inputs:** live URL, screenshots at 1440, 768, 390 (full page and first screens), facts ledger, design plan (direction, references, customer, conversion goal, page composition plan with justifications). No builder notes or scores.
 
 ```text
 You are an independent critic for a one-page site for <business>, a <trade> in <town>. You did not build it. You see only the rendered page, its screenshots, the facts ledger and the design plan. Do not read the builder's notes.
 
-Open the live URL <URL> and scroll it top to bottom at 1440x900, 768x1024 and 390x844. View the screenshots: <paths>. Test the primary actions (phone, booking, directions, gallery controls).
+Open the live URL <URL> and scroll it top to bottom at 1440x900, 768x1024 and 390x844. View the screenshots: <paths>. Test the primary actions (phone, booking, directions, gallery controls). You judge the whole page, not the first screen alone.
 
 Score with the 100-point rubric, no automatic cap for a legitimate design choice, no bonus for minimalism or complexity:
-1 Visual identity and originality (15; min 11): identity from this shop's evidence, original composition, cohesion.
-2 Layout and composition (15; min 11): first screen, type/photo interaction, section rhythm, alignment, space.
-3 Typography (12; min 8): face fit, hierarchy, legibility, measure, line breaks, responsive sizes.
-4 Photography (15; min 11): hero choice and crops at 3 widths, technical quality at display size, consistency, gallery use.
-5 Business fit (10; min 7): looks like this trade and shop, owner would recognise it, customer expectations, personality.
-6 Conversion and usability (10; min 7): primary action, phone/booking/directions, navigation and controls, no friction.
-7 Content and trust (12; min 9): services clear, hours/area/location/contact complete, real proof used well, copy specific.
-8 Mobile (11; min 8): mobile hero, readability and taps, mobile flow.
+1 Visual identity and originality (14; min 10): identity from this shop's evidence, original composition, cohesion from hero to footer.
+2 Layout and composition (13; min 9): first screen, type/photo interaction, alignment, spacing, columns, space, each block composed for its content.
+3 Typography (10; min 7): face fit, hierarchy, legibility, measure, line breaks, responsive sizes.
+4 Photography (12; min 8): hero choice and crops at 3 widths, technical quality at display size, consistency, supporting photos and gallery use.
+5 Business fit (9; min 6): looks like this trade and shop, owner would recognise it, customer expectations, personality.
+6 Conversion and usability (9; min 6): primary action, phone/booking/directions, navigation and controls, no friction.
+7 Content and trust (11; min 8): services clear, hours/area/location/contact complete, real proof used well, copy specific.
+8 Mobile (10; min 7): mobile hero, readability and taps, mobile flow.
+9 Whole-page composition and lower-page quality (12; min 9): every section has a named composition of its own, chosen for its content; no two consecutive sections share a composition or ground; no composition or ground more than twice; no default dump (06-layout-composition.md section 3) without a written justification; justified patterns are composed for their content; at most one card group; at most two list-style sections, never consecutive; no block shape in more than two sections; deliberate seams and flow; the ending is a visit/contact conclusion with one clear primary action, hours integrated once, no repeated contact block; identity carried through; density suits the business.
 
-Critical defects (automatic fail): fabricated or unsourced fact; stock/AI/upscaled/misrepresented photo; broken or missing primary action on phone; body under 16px, body contrast under 4.5:1, sideways scroll, content hidden behind a fixed element; hero subject cut at a key width; content gated behind JavaScript or a preloader over 1.2s or motion that ignores reduced motion; a gallery of 3+ photos where only the first is reachable.
+Category 9 scores 0 and the page fails if: any two consecutive sections share a composition or ground; a composition or ground appears more than twice; a section's main content is a D1 to D10 dump with no written justification in the plan; or the final contact section repeats an earlier contact block in full. Compare every section with the plan and the dump list.
+
+Critical defects (automatic fail): fabricated or unsourced fact; stock/AI/upscaled/misrepresented photo; broken or missing primary action on phone; body under 16px, body contrast under 4.5:1, sideways scroll, content hidden behind a fixed element; hero subject cut at a key width; content gated behind JavaScript or a preloader over 1.2s or motion that ignores reduced motion; a gallery of 3+ photos where only the first is reachable; a category 9 automatic-fail condition.
 
 Pass = 85+ total, every category at or above its minimum, zero critical defects.
 
@@ -255,10 +290,10 @@ How to verify: what to open, at which width, and what you should see.
 Also state the strongest thing to keep, and any blocked items that need new facts or photos. Verdict and category reasons first; numeric scores must have a reason. If you did not open a viewport, say so and mark the report invalid.
 ```
 
-## 10. Correction
+## 11. Correction
 
 **Use when:** a critic report is in hand.
-**Inputs:** critic report, the page, the facts ledger, the design plan.
+**Inputs:** critic report, the page, the facts ledger, the design plan and page composition plan.
 
 ```text
 You are applying the critic report for <business>. Here is the report: <paste>. Here are the page files: <paths>. Facts ledger: <paste>. Plan: <paste>.
@@ -266,15 +301,15 @@ You are applying the critic report for <business>. Here is the report: <paste>. 
 Do this:
 1. Sort issues: critical first, then major, then minor. Critical and major must all be fixed or reported as blocked.
 2. For each issue, fix it in the page, then write: issue ID, what changed (file/section/property/copy), and how you verified it (screenshot at which width, measurement, or check).
-3. Fix by rubric order: critical defects, visual identity, layout, photography, typography, content and trust, conversion, mobile. If a fix would remove a real business fact or add an unsupported claim, do not do it; mark the issue blocked and explain.
-4. Do not hide a gap from the next critic. Do not change facts to make copy cleaner. Do not add effects or sections that are not in the plan.
-5. After all fixes, retake full-page screenshots at 1440, 768 and 390, re-run the technical checks in docs/system/09-technical-qa.md for touched rows, and summarise what improved.
+3. Fix by rubric order: critical defects, whole-page composition (category 9), visual identity, layout, photography, typography, content and trust, conversion, mobile. If a fix would remove a real business fact or add an unsupported claim, do not do it; mark the issue blocked and explain.
+4. If a fix changes a section's composition, update the page composition plan row and re-check the rhythm: no two consecutive sections share a composition or ground, no composition or ground more than twice, no unjustified dump. Do not hide a gap from the next critic. Do not change facts to make copy cleaner. Do not add effects or sections that are not in the plan.
+5. After all fixes, retake full-page screenshots at 1440, 768 and 390, re-run the technical checks in docs/system/09-technical-qa.md for touched rows and the scroll test S1 to S8 at 390 and 1440, and summarise what improved.
 6. If an issue is blocked (photo quality, missing fact from the owner, direction trade-off), write one line for Colin: what is blocked, why, and what is needed.
 
 Output: the change list, the blocked list, and the list of fresh screenshots.
 ```
 
-## 11. Final technical audit
+## 12. Final technical audit
 
 **Use when:** before deploy and again on the live URL.
 **Inputs:** live URL (or local path), facts ledger, screenshots at 1440, 768, 390, page source.
@@ -283,7 +318,8 @@ Output: the change list, the blocked list, and the list of fresh screenshots.
 Run the technical QA checklist from docs/system/09-technical-qa.md on <URL> at 1440x900, 768x1024, 390x844 and 360x780. This is pass/fail and separate from the design score.
 
 Check every group and report each row result with evidence:
-- Layout: sideways scroll, first screen fits, hero subject complete, section rhythm, text overflow, fixed elements not covering content, zoom, no-JS reading.
+- Layout: sideways scroll, first screen fits, hero subject complete, full-page render, text overflow, fixed elements not covering content, zoom, no-JS reading.
+- Whole-page scroll test: run S1 to S9 at 390 and 1440 on the finished page; report each row pass or fail with evidence; every row must pass before deploy.
 - Actions: phone (tel:+), email (mailto:), booking, directions, internal anchors, external links, gallery controls (all photos reachable, 44px, keyboard), forms, no href="#".
 - Text: computed body 16px+, contrast ratios (4.5:1 body, 3:1 large/UI, 7:1 display over photo), measure and line breaks, text over photos, focus visible, heading order, alt text, no em/en dashes, no emoji, no exclamation marks, no unsupported claims.
 - Images: all load, naturalWidth >= rendered CSS width at 1440 and 390, sharpness, crops, one grade, width/height attributes, lazy loading, photos match the facts ledger and are the shop's own work.
@@ -293,4 +329,31 @@ Check every group and report each row result with evidence:
 - Deploy: self-contained folder, relative links, no hotlinks, CI green, live URL matches local (cache buster), real-phone test, no live overwrite, records updated.
 
 For every failure: ID, what failed, measured value or evidence, exact fix, and the re-test command or step. Do not report a row as pass unless you checked it. End with: PASS, or FAIL with the blocking IDs.
+```
+
+## 13. Final scroll test
+
+**Use when:** the page is built and refined, before deploy (hard gate), and again on the live URL.
+**Inputs:** finished page or live URL, full-page screenshots at 1440x900 and 390x844 (after scrolling so lazy images load), the page composition plan, the dump list from `06-layout-composition.md` section 3, the facts ledger.
+
+```text
+You are running the final scroll test on <URL> for <business>. This is a hard gate before deploy; it is separate from the 100-point score. Rules: docs/system/06-layout-composition.md sections 2 to 4; checks: docs/system/09-technical-qa.md section 3.
+
+Open the page at 1440x900 and at 390x844. Scroll the whole page at each width so every image loads, then read it top to bottom as a first-time visitor. Use the full-page screenshots <paths> and the page composition plan: <paste>.
+
+Check S1 to S8 at both widths and report each as pass or fail with evidence:
+S1 Default dumps: compare every section with D1 to D10. Any unjustified dump is a fail.
+S2 Lists: count list-style sections. More than two, or two consecutive, or a default services or about list, is a fail.
+S3 Cards: count groups of 3+ identical cards. More than one justified group, a card group in two sections, or a block shape in more than two sections is a fail.
+S4 Distinct compositions: every section has its own named composition; no two consecutive sections share a composition or ground; none appears more than twice. Any breach is a fail.
+S5 Repeated information: every fact once, except the primary action and the shop name and town; rating once; no full contact block twice. Any repeat is a fail.
+S6 Identity: same type roles, colour roles, accent logic and grade from first screen to footer. A new face, accent or treatment below the first screen is a fail.
+S7 Flow: every section has a stated relationship to the one above and below; a transition device at every seam. A missing seam or a section with no relationship is a fail.
+S8 Ending: the last section is the visit/contact conclusion with one primary action and hours integrated once, ending with the shop identity. A generic closing band or repeated contact block is a fail.
+
+Answer in one line each: does the bottom look like a generic AI-generated landing page; are there too many lists; are there repetitive cards; does every section have a distinct composition; is information unnecessarily repeated; does the page keep its identity throughout; is the flow natural; is the contact section a deliberate conclusion?
+
+For each failure give: S-ID, width, section, what is wrong, the rule broken, and the redesign (which section composition changes, or which block is cut). Do not pass a row you did not check.
+
+Verdict: PASS only if S1 to S8 pass at 390 and 1440. Otherwise FAIL with the failing IDs and the redesign list. S9: after any redesign, repeat the test on fresh full-page screenshots at both widths.
 ```
