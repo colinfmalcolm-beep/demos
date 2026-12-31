@@ -1,0 +1,39 @@
+name: oz-new-assets
+on:
+  push:
+    paths:
+      - 'tools/oz-new/build-assets.mjs'
+      - '.github/workflows/oz-new-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build fonts and licences
+        run: node tools/oz-new/build-assets.mjs
+      - name: Check assets are present
+        run: |
+          ls -la looks/oz-floors/new/assets/fonts
+          test -s looks/oz-floors/new/assets/fonts/darker-grotesque-latin-wght.woff2
+          test -s looks/oz-floors/new/assets/fonts/radio-canada-latin-wght.woff2
+          test -s looks/oz-floors/new/assets/fonts/OFL-DarkerGrotesque.txt
+          test -s looks/oz-floors/new/assets/fonts/OFL-RadioCanada.txt
+      - name: Commit assets
+        run: |
+          git config user.name 'oz-bot'
+          git config user.email 'oz-bot@users.noreply.github.com'
+          git add -A -f looks/oz-floors/new/assets
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m 'Add OZ FLOORS new page fonts and licences'
+            git pull --rebase --autostash origin main
+            git push
+          fi
