@@ -12,7 +12,7 @@ Identity kept from the look Colin picked (Pearl Tiling): off-white paper field #
 Photo pass (30 Dec 2026), 17 full-size files from the listing (14 distinct: p07=p00, p08=p01, p14=p06). PASS: p01/p08, the finished wood deck with black spindles and wood railing, sharp, daylight, no clutter, no watermark. That is the one pass, so the page carries one photo, once (the deck, existing crops w3-deck-crop). FAIL: p15 kitchen, watermark; p02 and p05, real-estate staged shots at 1600x1200 with decor signs; p03, floor at a torn-up particle board threshold; p10, floor detail with the doorway clipped, no room; p04, living room, sofa blocks the floor and a dark stair post fills the left foreground; p06, masking tape and plastic sheeting, paint not finished; p00, basement walls and trim unfinished, filler on the floor; p09, mattress and box spring in the room; p11, gate and fence with bare dirt and debris in the foreground; p13, fence, weathered old section in frame, bare dirt at the base, cars beyond; p12, tile floor at a frame edge with cropped bar stools and a yellow wall that pulls the eye off the floor; p16, hallway with a portable AC unit in the foreground. Listing shows 340 photos; only these 17 were captured at full size.
 Facts, listing checked 30 Dec 2026: White Wall Renovation Group, 125 Raymond St, Guelph, ON N1H 3S6 (located in Terrace Towers), (519) 731-6242, 5.0 from 19 Google reviews, general contractor. Hours Monday to Friday 9 a.m. to 5 p.m., Saturday and Sunday closed. Services from the listing categories and his own description: flooring, tile, painting, decks, fencing. Reviews quoted word for word from the listing: Mohammed Alhadi (full), Farzad Shahhosseini (first two sentences, the listing cuts the rest), Lily Nguyen (first two sentences, the listing cuts the rest). Display line: White Wall, the business name on the listing and in the reviews. The first names (Waheed, Abdul) stay only inside the review quotes, because the reviews name both and the owner is not confirmed.
 Fonts: Fraunces 600/700 (display), Instrument Sans 400/600 (body), DM Mono 400 (labels), all new local woff2 files; Figtree 400/600 only for the striped W logo (kept from look 2). None of these is on royal-city (Saira Condensed, Raleway), york (Bodoni Moda, Figtree as page type), am-building (Archivo Black, Karla) or jj-painting. Colours: paper #F3F1EC, ink #14181C, green #176B5B, soft ink #5B646D for small meta only.
-Order: first screen (name, city, scope line, rating once, one Call button, address and hours), photo bands, What he does, Reviews, plain green band with the phone as a tap link, footer legal name only. Round 3 (30 Dec 2026): display line is White Wall (not a first name), service list is unnumbered, two hairlines only (under the header and above the phone band), the rest separated by space. -->
+Order: first screen (name, city, scope line, rating once, one Call button, address and hours), photo bands, What he does, Reviews, plain green band with the phone as a tap link, footer legal name only. Round 3 (30 Dec 2026): display line is White Wall (not a first name), service list is unnumbered, two hairlines only (under the header and above the phone band), the rest separated by space. Round 4 (31 Dec 2026): top bar reads White Wall only, the legal name stays in the footer; the second hairline above the phone band is removed, so the only rule is under the header and space separates the green band; What he does is now five trades with one short line each, from the listing categories and his own photos and reviews: flooring (living-room floors and hardwood), tile (tile floors and kitchen backsplash), painting (interior painting, tape and plastic sheeting), decks (wood deck with wood railing and black metal spindles), fences and gates (wood fences and gates). No new services, prices or years. -->
 <style>
 @font-face{font-family:"Fraunces";src:url("assets/fonts/fraunces-600-700.woff2") format("woff2");font-weight:600 700;font-style:normal;font-display:swap}
 @font-face{font-family:"Instrument Sans";src:url("assets/fonts/instrument-sans-400-600.woff2") format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
@@ -44,7 +44,6 @@ ul{list-style:none}
 .mark{background:repeating-linear-gradient(90deg,var(--green) 0 45%,transparent 45% 100%);background-size:.043em 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
 }
 .brand .word{font-family:var(--mono);font-size:16px;line-height:1.3;letter-spacing:.14em;text-transform:uppercase}
-.brand .short{display:none}
 .top .loc{font-family:var(--mono);font-size:16px;line-height:1.3;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
 .top .loc .s{display:none}
 
@@ -63,13 +62,15 @@ h1{font-family:var(--d);font-weight:700;font-size:clamp(64px,16.1vw,232px);line-
 .photo{width:min(100% - 2*var(--pad),1240px);margin:clamp(40px,5.4vw,84px) auto 0}
 .photo img{width:100%;height:auto;background:#E7E3DA}
 
-/* what he does: ruled rows, the look 2 move */
+/* what he does: trade name and one concrete line each, space between rows */
 .svcs{padding-block:clamp(44px,6vw,92px) 0}
-.svcs ul{margin-top:clamp(16px,2vw,28px);display:grid;gap:clamp(6px,1vw,14px)}
-.svcs b{display:block;font-family:var(--d);font-weight:600;font-size:clamp(28px,3.7vw,52px);line-height:1.1;letter-spacing:-.01em}
+.svcs ul{margin-top:clamp(16px,2vw,28px);display:grid;gap:clamp(14px,1.8vw,26px)}
+.svcs li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:baseline;gap:6px clamp(16px,3vw,56px)}
+.svcs b{display:block;font-family:var(--d);font-weight:600;font-size:clamp(28px,3.4vw,48px);line-height:1.08;letter-spacing:-.01em}
+.svcs span{font-size:18px;line-height:1.45;color:var(--soft)}
 
 /* reviews: the customers' words, hairline per entry */
-.revs{padding-block:clamp(56px,7.4vw,116px) 0}
+.revs{padding-block:clamp(56px,7.4vw,116px) clamp(72px,9.8vw,144px)}
 .revs ul{margin-top:clamp(16px,2vw,28px);display:grid;gap:clamp(30px,3.8vw,56px)}
 .revs li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(8px,3vw,56px);align-items:start}
 .by{display:grid;gap:4px;padding-top:6px}
@@ -79,9 +80,7 @@ h1{font-family:var(--d);font-weight:700;font-size:clamp(64px,16.1vw,232px);line-
 .revs blockquote::before{content:"\201C"}
 .revs blockquote::after{content:"\201D"}
 
-/* second hairline: above the phone band; space separates everything else */
-.bandtop{border-top:1px solid var(--line);margin-top:clamp(52px,7vw,104px);padding-top:clamp(20px,2.8vw,40px)}
-/* the phone as a tap link in a plain band */
+/* the phone as a tap link in a plain band; the green fill is the edge */
 .callband{background:var(--green);color:var(--bg)}
 .callband .w{padding-block:clamp(40px,5.6vw,84px);display:grid;gap:clamp(6px,1vw,14px);justify-items:start}
 .callband .lbl{color:var(--bg)}
@@ -91,14 +90,13 @@ h1{font-family:var(--d);font-weight:700;font-size:clamp(64px,16.1vw,232px);line-
 footer .w{padding-block:18px;font-size:16px}
 
 @media (max-width:860px){
-.brand .long{display:none}
-.brand .short{display:inline}
 .revs li{grid-template-columns:1fr;gap:10px}
 .by{padding-top:0}
 }
 @media (max-width:620px){
 .top .loc .l{display:none}
 .top .loc .s{display:inline}
+.svcs li{grid-template-columns:1fr;gap:2px}
 .facts .w{flex-direction:column}
 h1{font-size:clamp(72px,29vw,148px);line-height:.84}
 }
@@ -106,7 +104,7 @@ h1{font-size:clamp(72px,29vw,148px);line-height:.84}
 </head>
 <body id="top">
 <header class="top w">
-<a class="brand" href="#top"><span class="mark" aria-hidden="true">W</span><span class="word"><span class="long">White Wall Renovation Group</span><span class="short">White Wall</span></span></a>
+<a class="brand" href="#top"><span class="mark" aria-hidden="true">W</span><span class="word">White Wall</span></a>
 <span class="loc"><span class="l">Guelph, Ontario</span><span class="s">Guelph, ON</span></span>
 </header>
 <main>
@@ -128,11 +126,11 @@ h1{font-size:clamp(72px,29vw,148px);line-height:.84}
 <section class="svcs w" aria-labelledby="svcs-h">
 <p class="lbl" id="svcs-h">What he does</p>
 <ul>
-<li><b>Flooring</b></li>
-<li><b>Tile</b></li>
-<li><b>Painting</b></li>
-<li><b>Decks</b></li>
-<li><b>Fences and gates</b></li>
+<li><b>Flooring</b><span>Living-room floors and hardwood.</span></li>
+<li><b>Tile</b><span>Tile floors and kitchen backsplash.</span></li>
+<li><b>Painting</b><span>Interior painting, with tape and plastic down.</span></li>
+<li><b>Decks</b><span>Wood decks with wood railing and black metal spindles.</span></li>
+<li><b>Fences and gates</b><span>Wood fences and gates.</span></li>
 </ul>
 </section>
 <section class="revs w" aria-labelledby="revs-h">
@@ -143,14 +141,12 @@ h1{font-size:clamp(72px,29vw,148px);line-height:.84}
 <li><p class="by"><b>Lily Nguyen</b><span>Google review</span></p><blockquote>We&rsquo;ve been putting off getting hardwood for a while now but luckily this year finally, we were referred to Abdul &amp; his team by a friend of mine. We are so satisfied with the work that they did.</blockquote></li>
 </ul>
 </section>
-<div class="bandtop">
 <section class="callband" aria-label="Phone">
 <div class="w">
 <p class="lbl">Call</p>
 <a class="phone tel" href="tel:+15197316242">(519) 731-6242</a>
 </div>
 </section>
-</div>
 </main>
 <footer>
 <div class="w"><span>White Wall Renovation Group</span></div>
