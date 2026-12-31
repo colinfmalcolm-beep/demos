@@ -1,0 +1,40 @@
+name: paradise-new-assets
+on:
+  push:
+    paths:
+      - 'tools/paradise-new/build-assets.mjs'
+      - '.github/workflows/paradise-new-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install sharp
+        run: npm install --prefix tools/paradise-new sharp@0.35.6 --no-audit --no-fund
+      - name: Build assets
+        run: node tools/paradise-new/build-assets.mjs
+      - name: Check assets are present
+        run: |
+          ls -la looks/paradise-barbershop/new/assets/img
+          ls -la looks/paradise-barbershop/new/assets/fonts
+          test -s looks/paradise-barbershop/new/assets/img/hero-lead-936.webp
+          test -s looks/paradise-barbershop/new/assets/fonts/big-shoulders-display-latin.woff2
+      - name: Commit assets
+        run: |
+          git config user.name 'paradise-bot'
+          git config user.email 'paradise-bot@users.noreply.github.com'
+          git add -A -f looks/paradise-barbershop/new/assets
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m 'Add Paradise Barbershop new page assets (fonts and photos)'
+            git pull --rebase --autostash origin main
+            git push
+          fi
