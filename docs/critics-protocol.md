@@ -1,5 +1,7 @@
 # Critics protocol
 
+> Superseded 31 Dec 2026 by `docs/system/08-critic-rubric.md` (independent critic, 100-point rubric, 85 pass mark, required criticism format) and `docs/system/09-technical-qa.md` (technical checks). Read `docs/system/README.md` first. This file is kept as history.
+
 How a set of looks is judged before Colin sees it. The critics are not the builder. They score only what they can see, and they say what they think before they say how much.
 
 ## 1. Different model

@@ -1,5 +1,7 @@
 # Look brief
 
+> Superseded 31 Dec 2026 by `docs/system/01-workflow.md`, `docs/system/02-design-directions.md` and `docs/system/07-content-business.md`. New pages use one design brief and one direction, not a five-look set. Read `docs/system/README.md` first. This file is kept as history.
+
 Every look brief from now on follows this shape. A set is five looks for one business. Write each brief before the page is built, and keep it in step with the page.
 
 ## Rules for every brief

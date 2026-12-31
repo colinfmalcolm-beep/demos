@@ -1,5 +1,7 @@
 # Starters
 
+> Rules note, 31 Dec 2026: the current rules live in `docs/system/` (start with `docs/system/README.md`). The shared parts here still work where they fit. Where this file's rules conflict with `docs/system/`, `docs/system/` wins. In particular: body text 16px or more; tap targets 44px or more (48px default for primary buttons); square action buttons (no pills); no purple gradients; facts come from any authoritative source with a URL and date, not the Google listing only; and a phone number may also appear in the visit block and footer.
+
 Shared parts only. Nothing here decides how a page looks.
 
 A demo page still picks its own art direction. The display face, the body face, the palette, the first screen idea and the layout come from the look's own design and its reference. The starters hold the parts that should be the same on every page so we do not re-decide them each time:

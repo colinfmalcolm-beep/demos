@@ -1,5 +1,7 @@
 # Design sources
 
+> Superseded 31 Dec 2026 by `docs/system/03-reference-library.md` (categorised references, verified gallery sources, 3-reference minimum) and `docs/system/02-design-directions.md`. Read `docs/system/README.md` first. This file is kept as history; the gallery URLs and the live sites already in `docs/references-index.md` remain valid.
+
 Where a look's design may come from, and the rules that go with it. This is the list the repo and this chat already use. Every look names its source in the HTML comment at the top of the page, in the set's `styles.md`, and in `docs/references-index.md`.
 
 ## Galleries
