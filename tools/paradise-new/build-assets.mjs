@@ -3,7 +3,8 @@
 // build chat has no git push credentials. It downloads the shop's own photos
 // from the Booksy gallery and the two open licence fonts, applies the one page
 // grade from starters/photo-grade.mjs at strength 1.0, crops as recorded in the
-// page comment, and writes WebP files. Nothing is upscaled.
+// page comment, and writes WebP files. Nothing is upscaled, and every export is
+// at least twice the largest CSS width it is shown at.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -30,26 +31,27 @@ function grade(input, { strength = 1 } = {}) {
 
 const CDN = "https://d2zdpiztbgorvt.cloudfront.net/region1/ca/17895/inspiration/";
 const SRC = {
+  b02: CDN + "a3c6c0a0bf294c0999c4748197c5cc-paradise-barbershop-inspiration-60597364a7b1483faee333e63a398a-booksy.jpeg",
   b06: CDN + "11016be378974003b7a2f6591bc6dc-paradise-barbershop-inspiration-8ee8a095db3c4962b56ebfe8f2321c-booksy.jpeg",
-  b11: CDN + "e8a67c0d2f25492c8c951b268fe625-paradise-barbershop-inspiration-60bd419e41984f1784da5cd959cf19-booksy.jpeg",
-  b13: CDN + "026cd727c7ad4e84954d8b617350d7-paradise-barbershop-inspiration-1dceb1d5154c4fc4b2b84baccee294-booksy.jpeg",
-  b16: CDN + "9c6857c60655473cb6a285225328e0-paradise-barbershop-inspiration-570de96f23b641d2b2f7f0c2528db5-booksy.jpeg",
+  b15: CDN + "6da35c5fd596466e8265c7b8ab4b71-paradise-barbershop-inspiration-b1598f920bc348039d237912b7f511-booksy.jpeg",
   b18: CDN + "7fd3efcf60354c429f0eba0ab5e990-paradise-barbershop-inspiration-745fde78f99d493494ed3d0cc5834b-booksy.jpeg",
   b20: CDN + "37bfbb1c559149d19066ec14c95eaf-paradise-barbershop-inspiration-76f49cb6d6934868845c9fb6f34e62-booksy.jpeg",
   b24: CDN + "7602c914298f4d149bd8f85c6bb8ec-paradise-barbershop-inspiration-df0a28a0fed541828ef4260cb256e1-booksy.jpeg",
-  b26: CDN + "9463d640b6234db084040d9f17bb35-paradise-barbershop-inspiration-4e817fe399b744f596b7e52b695547-booksy.jpeg",
+  b25: CDN + "d0644007a8c644a9b6ac1a34aa7ad6-paradise-barbershop-inspiration-c610bad2918e403d9a9168d92b9707-booksy.jpeg",
 };
 
-// name, source key, source size, crop {left, top, width, height}, exports [width, quality]
+// name, source key, source size, crop {left, top, width, height}, export width, quality
+// Largest CSS boxes: hero lead 410 (needs 820), hero tiles 198 (396),
+// work curly top 570 (1140), work kid curly 412 (824), work side part 301 (602),
+// storefront 531 (1062). Phone boxes: work photos 343 (686), storefront 343 (686).
 const JOBS = [
-  ["hero-lead", "b06", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, [[468, 78], [936, 78]]],
-  ["hero-tile-fade", "b18", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, [[480, 78]]],
-  ["hero-tile-kid", "b20", [1440, 1440], { left: 144, top: 0, width: 1152, height: 1440 }, [[480, 78]]],
-  ["work-curly", "b26", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, [[600, 78], [1000, 78]]],
-  ["work-fade-beard", "b11", [2340, 2340], { left: 292, top: 0, width: 1755, height: 2340 }, [[520, 78], [820, 78]]],
-  ["work-long-curly", "b16", [1866, 1866], { left: 186, top: 0, width: 1493, height: 1866 }, [[520, 78], [820, 78]]],
-  ["work-side-part", "b13", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, [[520, 78], [820, 78]]],
-  ["storefront", "b24", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, [[640, 76], [1000, 72]]],
+  ["hero-lead", "b06", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, 936, 78],
+  ["hero-tile-fade", "b18", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, 480, 78],
+  ["hero-tile-kid", "b20", [1440, 1440], { left: 144, top: 0, width: 1152, height: 1440 }, 480, 78],
+  ["work-curly-top", "b15", [1536, 1536], { left: 154, top: 0, width: 1228, height: 1536 }, 1180, 78],
+  ["work-kid-curly", "b25", [1079, 1079], { left: 108, top: 0, width: 863, height: 1079 }, 850, 78],
+  ["work-side-part", "b02", [879, 879], { left: 0, top: 0, width: 703, height: 879 }, 700, 78],
+  ["storefront", "b24", [2340, 2340], { left: 480, top: 380, width: 1145, height: 1431 }, 1140, 76],
 ];
 
 const FONTS = [
@@ -66,6 +68,7 @@ async function get(url, dest) {
 }
 
 async function main() {
+  fs.rmSync(OUT_IMG, { recursive: true, force: true });
   fs.mkdirSync(OUT_IMG, { recursive: true });
   fs.mkdirSync(OUT_FONT, { recursive: true });
   fs.mkdirSync(TMP, { recursive: true });
@@ -80,7 +83,7 @@ async function main() {
   }
 
   const report = [];
-  for (const [name, key, expect, crop, exports] of JOBS) {
+  for (const [name, key, expect, crop, w, q] of JOBS) {
     const s = sources[key];
     if (s.w !== expect[0] || s.h !== expect[1]) {
       throw new Error(`${key} expected ${expect.join("x")} but got ${s.w}x${s.h}`);
@@ -88,19 +91,17 @@ async function main() {
     if (crop.left + crop.width > s.w || crop.top + crop.height > s.h) {
       throw new Error(`${name} crop is larger than the source; refusing to upscale`);
     }
+    if (w > crop.width) throw new Error(`${name} export ${w} is wider than crop ${crop.width}`);
+    const h = Math.round((w * crop.height) / crop.width);
     const upright = await sharp(s.file).autoOrient().toBuffer();
-    for (const [w, q] of exports) {
-      const h = Math.round((w * crop.height) / crop.width);
-      if (w > crop.width) throw new Error(`${name} export ${w} is wider than crop ${crop.width}`);
-      const dst = path.join(OUT_IMG, `${name}-${w}.webp`);
-      await grade(upright, { strength: 1 })
-        .extract({ left: crop.left, top: crop.top, width: crop.width, height: crop.height })
-        .resize({ width: w, height: h, fit: "fill" })
-        .webp({ quality: q, effort: 6 })
-        .toFile(dst);
-      const kb = Math.round(fs.statSync(dst).size / 1024);
-      report.push({ file: `${name}-${w}.webp`, out: `${w}x${h}`, kb });
-    }
+    const dst = path.join(OUT_IMG, `${name}-${w}.webp`);
+    await grade(upright, { strength: 1 })
+      .extract({ left: crop.left, top: crop.top, width: crop.width, height: crop.height })
+      .resize({ width: w, height: h, fit: "fill" })
+      .webp({ quality: q, effort: 6 })
+      .toFile(dst);
+    const kb = Math.round(fs.statSync(dst).size / 1024);
+    report.push({ file: `${name}-${w}.webp`, out: `${w}x${h}`, kb });
   }
 
   for (const [url, name] of FONTS) {

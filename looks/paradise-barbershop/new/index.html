@@ -13,19 +13,19 @@
   Facts ledger: leads/paradise-barbershop-facts.md (read 2026-12-31).
   Facts on this page: F1 name, F2 category, F3 address, F4 phone, F5 rating 4.9 from 377 Google reviews,
   F6 hours, F7 services and prices (Booksy), F8 booking link (Booksy), F10 review Kristin Markoff,
-  F11 review Vanessa Abrahams, F13 barbers (Booksy), F14 amenities (Booksy), F15 photos (Booksy gallery).
+  F13 barbers (Booksy), F14 amenities (Booksy), F15 photos (Booksy gallery).
   Photo source: Paradise Barbershop Booksy gallery, 26 work photos, opened 2026-12-31.
-  One grade for all photos: starters/photo-grade.mjs, strength 1.0, WebP quality 78 (storefront 76 and 72).
+  One grade for all photos: starters/photo-grade.mjs, strength 1.0, WebP quality 78 (storefront 76).
   Asset pipeline: tools/paradise-new/build-assets.mjs, run by .github/workflows/paradise-new-assets.yml.
-  Hero lead: b06, 2340x2340 source, crop 1872x2340 at left 234 top 0 (4:5), exports 936x1170 and 468x585.
+  Each photo is exported at or above twice its largest shown CSS width, and no image is upscaled.
+  Hero lead: b06, 2340x2340 source, crop 1872x2340 at left 234 top 0 (4:5), export 936x1170.
   Hero tile fade: b18, 2340x2340, crop 1872x2340 at left 234 top 0, export 480x600.
   Hero tile kid: b20, 1440x1440, crop 1152x1440 at left 144 top 0, export 480x600.
-  Work curly: b26, 2340x2340, crop 1872x2340 at left 234 top 0, exports 1000x1250 and 600x750.
-  Work fade beard: b11, 2340x2340, crop 1755x2340 at left 292 top 0, exports 820x1093 and 520x693.
-  Work long curly: b16, 1866x1866, crop 1493x1866 at left 186 top 0, exports 820x1025 and 520x650.
-  Work side part: b13, 2340x2340, crop 1872x2340 at left 234 top 0, exports 820x1025 and 520x650.
-  Storefront: b24, 2340x2340, crop 1872x2340 at left 234 top 0, exports 1000x1250 and 640x800.
-  No image is shown wider than its source crop.
+  Work curly top: b15, 1536x1536, crop 1228x1536 at left 154 top 0, export 1180x1476.
+  Work kid curly: b25, 1079x1079, crop 863x1079 at left 108 top 0, export 850x1063.
+  Work side part: b02, 879x879, crop 703x879 at left 0 top 0, export 700x875.
+  Storefront: b24, 2340x2340, tight crop on the Paradise front and sign, 1145x1431 at left 480 top 380, export 1140x1425.
+  No srcset: one file per photo so the pixel size is the real size.
   Fonts: Big Shoulders Display (display, variable 400 to 900, latin subset), Public Sans (body, variable 400 to 700).
   Font licence files sit beside the woff2 files.
   Accent: #2E668C, sampled from the PARADISE letters on the shop sign in photo b24.
@@ -106,36 +106,34 @@ h1 span{display:block}
 .rows{list-style:none;padding:0;display:grid;gap:clamp(6px,.85vw,12px)}
 .rows li{display:grid;grid-template-columns:minmax(0,1fr) 92px minmax(64px,auto);gap:12px;align-items:baseline}
 .svc{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(28px,2.9vw,44px);line-height:.95;letter-spacing:.01em}
-.time{font-size:16px;color:var(--muted-dark);text-align:right;white-space:nowrap}
+.time{font-size:16px;color:#CDD6DD;text-align:right;white-space:nowrap}
 .price{font-family:var(--display);font-weight:700;font-size:clamp(26px,2.5vw,38px);line-height:1;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 
-/* 3. Work: cascade contact sheet on paper, stepping down across the grid */
+/* 3. Work: three whole cuts on a shared bottom line, stepping down left to right, with the count and link at the top right */
 .work{background:var(--paper);padding:clamp(72px,9vw,128px) 0 0;position:relative;z-index:2}
 .work h2{max-width:14ch;margin-bottom:clamp(28px,4vw,52px)}
-.sheet{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:clamp(12px,1.4vw,20px);align-items:start}
+.sheet{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1.12fr) minmax(0,0.82fr);column-gap:clamp(12px,1.6vw,24px);align-items:end}
 .shot{overflow:hidden;background:#D9D3C8;aspect-ratio:4/5}
 .shot img{width:100%;height:100%;object-fit:cover}
-.shot-b{margin-top:clamp(40px,4.4vw,64px)}
-.shot-c{margin-top:clamp(80px,8.8vw,128px)}
-.shot-d{margin-top:clamp(120px,13.2vw,192px)}
-.sheet-note{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 28px;margin-top:clamp(16px,2vw,24px)}
-.sheet-note p{font-size:18px;line-height:1.45;color:var(--muted-paper);max-width:34ch}
+.shot-a{grid-column:1;grid-row:1}
+.shot-b{grid-column:2;grid-row:1}
+.shot-c{grid-column:3;grid-row:1}
+.sheet-note{grid-column:3;grid-row:1;align-self:start;justify-self:start;display:block}
+.sheet-note p{font-size:18px;line-height:1.45;color:var(--muted-paper);max-width:22ch;margin-bottom:8px}
 .sheet-note strong{color:var(--ink);font-weight:700}
 
-/* 4. Reviews: blue quotation band, large quote left, short quote in the right margin */
+/* 4. Reviews: blue quotation band, one review told whole at reading size */
 .reviews{background:var(--blue);color:var(--white);padding:clamp(72px,9vw,128px) 0 clamp(72px,9vw,120px)}
-.rev-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,0.8fr);gap:clamp(32px,5vw,80px);align-items:start}
+.rev-grid{display:block}
 .reviews .label{color:#D6E4EC}
 .reviews h2{color:var(--white);max-width:13ch;margin-bottom:clamp(24px,3vw,40px)}
-.quote-main blockquote{font-size:clamp(22px,2.15vw,30px);line-height:1.38;letter-spacing:-.005em;max-width:24em;color:var(--white)}
-.quote-main figcaption{margin-top:16px;font-size:16px;font-weight:600;letter-spacing:.04em;color:#D6E4EC}
-.quote-side{padding-top:clamp(8px,2.4vw,36px)}
-.quote-side blockquote{font-size:clamp(19px,1.5vw,21px);line-height:1.5;color:var(--white);max-width:26em}
-.quote-side figcaption{margin-top:14px;font-size:16px;font-weight:600;letter-spacing:.04em;color:#D6E4EC}
+.quote-main{max-width:920px}
+.quote-main blockquote{font-size:clamp(23px,2.35vw,34px);line-height:1.36;letter-spacing:-.005em;max-width:23em;color:var(--white)}
+.quote-main figcaption{margin-top:18px;font-size:16px;font-weight:600;letter-spacing:.04em;color:#D6E4EC}
 
 /* 5. Visit: storefront window, address, large phone, hours and booking on pale blue */
 .visit{background:var(--pale);color:var(--ink);padding:clamp(72px,9vw,128px) 0}
-.visit-grid{display:grid;grid-template-columns:minmax(0,0.88fr) minmax(0,1.12fr);gap:clamp(28px,4.5vw,72px);align-items:start}
+.visit-grid{display:grid;grid-template-columns:minmax(0,0.84fr) minmax(0,1.16fr);gap:clamp(28px,4.5vw,72px);align-items:start}
 .visit-photo{overflow:hidden;background:#C9D6DC;aspect-ratio:4/5}
 .visit-photo img{width:100%;height:100%;object-fit:cover}
 .visit h2{max-width:12ch;margin-bottom:18px}
@@ -164,14 +162,12 @@ footer a:hover{text-decoration-color:var(--white)}
   .lead{max-width:40ch}
   .menu-grid{grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,40px)}
   .menu h2{max-width:16ch}
-  .sheet{grid-template-columns:1.4fr 1fr 1fr}
-  .shot-a{grid-column:1/2;grid-row:1/3}
-  .shot-b{grid-column:2/4;grid-row:1;margin-top:0}
-  .shot-c{grid-column:2/3;grid-row:2;margin-top:0}
-  .shot-d{grid-column:3/4;grid-row:2;margin-top:0}
-  .sheet-note{grid-column:1/2;grid-row:2;align-self:end;display:block;margin-top:0}
-  .sheet-note p{margin-bottom:4px}
-  .rev-grid{grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,40px)}
+  .sheet{grid-template-columns:minmax(0,1.55fr) minmax(0,1.12fr) minmax(0,0.82fr);grid-template-rows:auto auto}
+  .sheet-note{grid-column:1/-1;grid-row:1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 28px;margin-bottom:20px}
+  .sheet-note p{margin-bottom:0;max-width:34ch}
+  .shot-a{grid-column:1;grid-row:2}
+  .shot-b{grid-column:2;grid-row:2}
+  .shot-c{grid-column:3;grid-row:2}
   .visit-grid{grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:clamp(24px,3.6vw,40px)}
   .foot-grid{grid-template-columns:1fr 1fr}
   .foot-grid > div:first-child{grid-column:1/3}
@@ -194,22 +190,20 @@ footer a:hover{text-decoration-color:var(--white)}
   .hero-tiles img{height:auto;aspect-ratio:4/5}
   .menu{padding:56px 0 60px}
   .menu-note{font-size:17px;max-width:34ch}
-  .rows li{grid-template-columns:minmax(0,1fr) 66px minmax(50px,auto);gap:8px}
-  .svc{font-size:clamp(25px,7.2vw,32px)}
-  .time{font-size:16px}
-  .price{font-size:26px}
+  .rows{gap:14px}
+  .rows li{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:12px;row-gap:2px;align-items:center}
+  .svc{grid-column:1;grid-row:1/3;font-size:clamp(22px,6.4vw,28px);line-height:1;white-space:nowrap}
+  .time{grid-column:2;grid-row:1;font-size:16px;line-height:1.15}
+  .price{grid-column:2;grid-row:2;font-size:26px}
   .work{padding:56px 0 0}
-  .sheet{grid-template-columns:1fr 1fr;gap:12px}
-  .shot-b,.shot-c,.shot-d{margin-top:0}
-  .shot-a{grid-column:1/3;grid-row:auto}
-  .shot-b{grid-column:1/2;grid-row:auto}
-  .shot-c{grid-column:2/3;grid-row:auto}
-  .shot-d{grid-column:1/2;grid-row:auto}
-  .sheet-note{grid-column:2/3;grid-row:auto;align-self:end;display:block;padding-bottom:4px}
+  .sheet{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;row-gap:12px}
+  .sheet-note{grid-column:1;grid-row:1;display:block;margin-bottom:6px}
+  .shot-a{grid-column:1;grid-row:2}
+  .shot-b{grid-column:1;grid-row:3}
+  .shot-c{grid-column:1;grid-row:4}
   .sheet-note p{font-size:16px}
   .reviews{padding:56px 0 60px}
   .quote-main blockquote{font-size:22px}
-  .quote-side{padding-top:0}
   .visit{padding:56px 0 60px}
   .visit-grid{grid-template-columns:minmax(0,1fr);gap:24px}
   .addr{font-size:18px}
@@ -251,7 +245,7 @@ footer a:hover{text-decoration-color:var(--white)}
         </div>
         <div class="hero-photos">
           <figure class="hero-lead">
-            <img src="assets/img/hero-lead-936.webp" srcset="assets/img/hero-lead-468.webp 468w, assets/img/hero-lead-936.webp 936w" sizes="(min-width:681px) 520px, calc(100vw - 32px)" width="936" height="1170" alt="A young man with a curly top and a clean skin fade, seen in profile under a black barber cape." fetchpriority="high" decoding="async">
+            <img src="assets/img/hero-lead-936.webp" width="936" height="1170" alt="A young man with a curly top and a clean skin fade, seen in profile under a black barber cape." fetchpriority="high" decoding="async">
           </figure>
           <div class="hero-tiles">
             <img src="assets/img/hero-tile-fade-480.webp" width="480" height="600" alt="A side profile of a short beard and a skin fade, finished in the chair." loading="lazy" decoding="async">
@@ -287,7 +281,7 @@ footer a:hover{text-decoration-color:var(--white)}
             <li><span class="svc">Skin Fade Beard Trim</span><span class="time">45 min</span><span class="price">$40</span></li>
             <li><span class="svc">Beard Shave</span><span class="time">25 min</span><span class="price">$20</span></li>
             <li><span class="svc">Straight Razor Shave</span><span class="time">30 min</span><span class="price">$40</span></li>
-            <li><span class="svc">Hot Shave Head And Beard With Razor-sharp</span><span class="time">45 min</span><span class="price">$45</span></li>
+            <li><span class="svc">Hot Shave Head And Beard</span><span class="time">45 min</span><span class="price">$45</span></li>
           </ul>
         </div>
       </div>
@@ -297,22 +291,19 @@ footer a:hover{text-decoration-color:var(--white)}
   <section class="work" id="work" aria-labelledby="work-h">
     <div class="wrap">
       <p class="label">The work</p>
-      <h2 id="work-h">Four cuts from the Booksy gallery.</h2>
+      <h2 id="work-h">Three cuts from the Booksy gallery.</h2>
       <div class="sheet">
         <figure class="shot shot-a">
-          <img src="assets/img/work-curly-1000.webp" srcset="assets/img/work-curly-600.webp 600w, assets/img/work-curly-1000.webp 1000w" sizes="(min-width:1001px) 700px, (min-width:681px) 42vw, calc(100vw - 32px)" width="1000" height="1250" alt="A kid with a curly top and a skin fade, seen in profile." loading="lazy" decoding="async">
+          <img src="assets/img/work-curly-top-1180.webp" width="1180" height="1476" alt="A young man with a curly top, a hard part and a skin fade, seen in profile in the chair." loading="lazy" decoding="async">
         </figure>
         <figure class="shot shot-b">
-          <img src="assets/img/work-fade-beard-820.webp" srcset="assets/img/work-fade-beard-520.webp 520w, assets/img/work-fade-beard-820.webp 820w" sizes="(min-width:1001px) 320px, (min-width:681px) 46vw, 46vw" width="820" height="1093" alt="A young man with a curly top, a skin fade and a shaped beard, looking down." loading="lazy" decoding="async">
+          <img src="assets/img/work-kid-curly-850.webp" width="850" height="1063" alt="A kid with a curly top, a hard part and a skin fade, seen in profile against a white wall." loading="lazy" decoding="async">
         </figure>
         <figure class="shot shot-c">
-          <img src="assets/img/work-long-curly-820.webp" srcset="assets/img/work-long-curly-520.webp 520w, assets/img/work-long-curly-820.webp 820w" sizes="(min-width:1001px) 320px, (min-width:681px) 30vw, 46vw" width="820" height="1025" alt="A man with long curly hair and a skin fade above the ear, seen from the side." loading="lazy" decoding="async">
-        </figure>
-        <figure class="shot shot-d">
-          <img src="assets/img/work-side-part-820.webp" srcset="assets/img/work-side-part-520.webp 520w, assets/img/work-side-part-820.webp 820w" sizes="(min-width:1001px) 320px, (min-width:681px) 30vw, 46vw" width="820" height="1025" alt="A side part with a clean fade at the temple, seen from the side with glasses." loading="lazy" decoding="async">
+          <img src="assets/img/work-side-part-700.webp" width="700" height="875" alt="A classic side part with a clean skin fade around the ear, seen from the side." loading="lazy" decoding="async">
         </figure>
         <div class="sheet-note">
-          <p><strong>26</strong> photos on Booksy. Four of them here.</p>
+          <p><strong>26</strong> photos on Booksy. Three of them here.</p>
           <a class="quiet" href="https://booksy.com/en-ca/17895_paradise-barbershop_barbershop_974036_guelph" target="_blank" rel="noopener">See all 26 on Booksy</a>
         </div>
       </div>
@@ -321,17 +312,11 @@ footer a:hover{text-decoration-color:var(--white)}
 
   <section class="reviews" id="reviews" aria-labelledby="reviews-h">
     <div class="wrap rev-grid">
-      <div>
-        <p class="label">Reviews</p>
-        <h2 id="reviews-h">From the chair to Google.</h2>
-        <figure class="quote-main">
-          <blockquote>We have tried a few different barbershops in Guelph for my 6 year old son. Went last minute to Paradise to get my son a fade for his school pictures the next day. Ermias did an amazing job, took time, was patient and treated my son like a grown man not a kid.</blockquote>
-          <figcaption>Kristin Markoff, Google review</figcaption>
-        </figure>
-      </div>
-      <figure class="quote-side">
-        <blockquote>Ermias cuts my son&rsquo;s hair regularly and I am very pleased with his work! My son leaves looking like a superstar every time! ... Totally recommend!</blockquote>
-        <figcaption>Vanessa Abrahams, Google review</figcaption>
+      <p class="label">Reviews</p>
+      <h2 id="reviews-h">From the chair to Google.</h2>
+      <figure class="quote-main">
+        <blockquote>We have tried a few different barbershops in Guelph for my 6 year old son. Went last minute to Paradise to get my son a fade for his school pictures the next day. Ermias did an amazing job, took time, was patient and treated my son like a grown man not a kid.</blockquote>
+        <figcaption>Kristin Markoff, Google review</figcaption>
       </figure>
     </div>
   </section>
@@ -339,7 +324,7 @@ footer a:hover{text-decoration-color:var(--white)}
   <section class="visit" id="visit" aria-labelledby="visit-h">
     <div class="wrap visit-grid">
       <figure class="visit-photo">
-        <img src="assets/img/storefront-1000.webp" srcset="assets/img/storefront-640.webp 640w, assets/img/storefront-1000.webp 1000w" sizes="(min-width:1001px) 580px, (min-width:681px) 44vw, calc(100vw - 32px)" width="1000" height="1250" alt="The Paradise Barbershop storefront on Silvercreek Parkway, with the blue and orange sign above the windows." loading="lazy" decoding="async">
+        <img src="assets/img/storefront-1140.webp" width="1140" height="1425" alt="The Paradise Barbershop storefront on Silvercreek Parkway, with the blue and orange sign above the windows." loading="lazy" decoding="async">
       </figure>
       <div class="visit-copy">
         <p class="label">Visit</p>
