@@ -11,7 +11,7 @@
 <!--
   Paradise Barbershop, 105 Silvercreek Pkwy N, Unit 102, Guelph, ON N1H 8M1.
   Facts ledger: leads/paradise-barbershop-facts.md (read 2026-12-31).
-  Facts on this page: F1 name, F2 category, F3 address, F4 phone, F5 rating 4.9 from 377 Google reviews (hero and reviews),
+  Facts on this page: F1 name, F2 category, F3 address, F4 phone, F5 Google rating and review count (hero proof only),
   F6 hours, F7 services and prices (Booksy), F8 booking link (Booksy), F10 review Kristin Markoff.
   F11 review Vanessa Abrahams is left off: same story as F10, one review used whole.
   Photo source: Paradise Barbershop Booksy gallery, 26 work photos, opened 2026-12-31.
@@ -70,7 +70,7 @@ h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
 .btn:hover{background:var(--blue-deep)}
 .quiet{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:600;line-height:1.2;color:inherit;text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:2px;text-underline-offset:5px;transition:text-decoration-color .25s ease}
 .quiet:hover{text-decoration-color:var(--ink)}
-.btn-line{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;background:transparent;color:var(--blue);font-family:var(--body);font-weight:600;font-size:17px;line-height:1.1;letter-spacing:.01em;text-decoration:none;border:2px solid var(--blue);border-radius:0;white-space:nowrap;transition:background-color .25s ease,color .25s ease}
+.btn-line{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;padding:0 18px;background:transparent;color:var(--blue);font-family:var(--body);font-weight:600;font-size:15px;line-height:1.1;letter-spacing:.01em;text-decoration:none;border:2px solid var(--blue);border-radius:0;white-space:nowrap;transition:background-color .25s ease,color .25s ease}
 .btn-line:hover{background:var(--blue);color:var(--white)}
 .label{font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.3;color:var(--muted-paper);margin-bottom:14px}
 h2{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:.005em;font-size:clamp(40px,4.4vw,64px)}
@@ -133,7 +133,7 @@ h1 span{display:block}
 .shot-a{grid-column:1;grid-row:1}
 .shot-b{grid-column:2;grid-row:1}
 
-/* 4. Reviews: blue quotation band, Kristin Markoff review left, rating and Google link right, first lines share one baseline, equal top and bottom padding */
+/* 4. Reviews: blue quotation band, Kristin Markoff review left, Google link right, first lines share one baseline, equal top and bottom padding */
 .reviews{background:var(--blue);color:var(--white);padding:56px 0}
 .rev-grid{display:block}
 .reviews .label{color:#D6E4EC}
@@ -142,22 +142,21 @@ h1 span{display:block}
 .quotes blockquote{font-size:clamp(22px,2.05vw,30px);line-height:1.36;letter-spacing:-.005em;color:var(--white)}
 .quotes figcaption{margin-top:18px;font-size:16px;font-weight:600;letter-spacing:.04em;color:#D6E4EC}
 .google{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-.google-rating{font-family:var(--display);font-weight:800;font-size:clamp(38px,3.8vw,56px);line-height:.95;letter-spacing:.005em;color:var(--white)}
 .google-link{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:600;line-height:1.3;color:var(--white);text-decoration:underline;text-decoration-color:#9CC7E2;text-decoration-thickness:2px;text-underline-offset:5px;transition:text-decoration-color .25s ease}
 .google-link:hover{text-decoration-color:var(--white)}
 
 /* 5. Visit: shop interior, address, large phone, hours and booking on pale blue */
 .visit{background:var(--pale);color:var(--ink);padding:clamp(72px,9vw,128px) 0}
-.visit-grid{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);column-gap:clamp(28px,4.5vw,72px);row-gap:24px;align-items:start}
+.visit-grid{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr) auto;column-gap:clamp(28px,4.5vw,72px);row-gap:24px;align-items:start}
 .visit-photo{grid-column:1;grid-row:1;overflow:hidden;background:#C9D6DC;aspect-ratio:1/1;width:100%;max-width:350px}
 .visit-photo img{width:100%;height:100%;object-fit:cover}
-.visit-copy{grid-column:2;grid-row:1 / span 2}
+.visit-copy{grid-column:2;grid-row:1}
 .visit h2{margin-bottom:18px}
 .addr{font-size:20px;line-height:1.5;font-weight:500;margin-bottom:6px}
 .bigphone{display:inline-flex;align-items:center;min-height:48px;font-family:var(--display);font-weight:800;font-size:clamp(40px,5vw,76px);line-height:1;letter-spacing:.01em;color:var(--ink);text-decoration:none;margin:4px 0 20px}
 .bigphone:hover{text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:3px;text-underline-offset:6px}
 .visit .actions{margin-bottom:28px}
-.hours{grid-column:1;grid-row:2;margin-bottom:0}
+.hours{grid-column:3;grid-row:1;margin-bottom:0}
 .sched{display:grid;gap:2px;max-width:440px}
 .sched div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:5px 0}
 .sched dt,.sched dd{font-size:18px;font-weight:500}
@@ -170,7 +169,14 @@ footer{background:var(--ink);color:var(--white);padding:clamp(40px,5vw,64px) 0 c
 footer p{font-size:16px;line-height:1.5;color:var(--muted-dark);margin-bottom:6px}
 footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--white);text-decoration:underline;text-decoration-color:#9CC7E2;text-decoration-thickness:2px;text-underline-offset:5px}
 footer a:hover{text-decoration-color:var(--white)}
+.foot-line a{display:inline;min-height:0;text-decoration-thickness:1.5px;text-underline-offset:3px}
 
+@media (min-width:1001px) and (max-width:1280px){
+  .visit-grid{grid-template-columns:clamp(260px,calc(100vw * .6365 - 376px),350px) minmax(0,1fr) auto;column-gap:24px}
+  .visit .actions{gap:10px 16px}
+  .sched div{column-gap:10px}
+  .sched dt,.sched dd{font-size:17px}
+}
 @media (max-width:1000px){
   .hero{padding-bottom:clamp(24px,4vh,48px)}
   .hero-grid{grid-template-columns:minmax(0,1fr);gap:24px;align-items:start;padding-top:16px}
@@ -185,6 +191,8 @@ footer a:hover{text-decoration-color:var(--white)}
   .sheet{justify-content:start}
   .visit-grid{grid-template-columns:minmax(0,300px) minmax(0,1fr);column-gap:clamp(24px,3.6vw,40px);row-gap:24px}
   .visit-photo{max-width:300px}
+  .visit-copy{grid-column:2;grid-row:1 / span 2}
+  .hours{grid-column:1;grid-row:2}
 }
 @media (min-width:681px) and (max-width:1000px){
   .sched div{column-gap:10px}
@@ -202,7 +210,6 @@ footer a:hover{text-decoration-color:var(--white)}
   .lead{font-size:17px;margin-bottom:16px}
   .actions{gap:8px 20px;margin-bottom:12px}
   .btn,.btn-line{min-height:52px;padding:0 20px;font-size:16.5px}
-  .btn-line{width:100%}
   .quiet{font-size:16.5px}
   .hero-photos{grid-template-columns:minmax(0,1fr);gap:12px}
   .hero-tiles{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:12px}
@@ -263,10 +270,10 @@ footer a:hover{text-decoration-color:var(--white)}
           <div class="actions">
             <a class="btn" href="https://booksy.com/en-ca/17895_paradise-barbershop_barbershop_974036_guelph" target="_blank" rel="noopener">Book on Booksy</a>
             <a class="quiet" href="tel:+16477077571">Call (647) 707-7571</a>
-            <a class="btn-line" href="#reviews">Read reviews</a>
           </div>
           <p class="proof"><strong>4.9</strong> from 377 Google reviews. Open 7 days.</p>
-          <p class="prices">Haircuts from $30. Skin fade $35.</p>
+          <p class="prices">Haircuts from $25. Skin fade $35.</p>
+          <a class="btn-line" href="#reviews">Read reviews</a>
         </div>
         <div class="hero-photos">
           <figure class="hero-lead">
@@ -337,7 +344,6 @@ footer a:hover{text-decoration-color:var(--white)}
           <figcaption>Kristin Markoff</figcaption>
         </figure>
         <div class="google">
-          <p class="google-rating">4.9 from 377 Google reviews</p>
           <a class="google-link" href="https://www.google.com/maps/place/Paradise+Barbershop/data=!4m7!3m6!1s0x882b917f7e5cca91:0x8bc99c4ed77bb1b4!8m2!3d43.5389769!4d-80.2776533!16s%2Fg%2F11svj822xz" target="_blank" rel="noopener">Read all reviews on Google</a>
         </div>
       </div>
@@ -375,6 +381,7 @@ footer a:hover{text-decoration-color:var(--white)}
     <div>
       <p class="foot-name">Paradise Barbershop</p>
       <p>Barber shop in Guelph, Ontario</p>
+      <p class="foot-line">105 Silvercreek Pkwy N, Unit 102, Guelph · <a href="tel:+16477077571">(647) 707-7571</a> · Mon to Sat 9 a.m. to 9 p.m., Sun 11 a.m. to 7 p.m.</p>
     </div>
     <div class="foot-links">
       <a href="https://booksy.com/en-ca/17895_paradise-barbershop_barbershop_974036_guelph" target="_blank" rel="noopener">Book on Booksy</a>
