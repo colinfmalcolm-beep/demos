@@ -156,7 +156,32 @@ All of these are now stated in the new files. This table is the record of the co
 
 1. The hero photo shows the subject whole at 1440, 768 and 390.
 2. The page says what the shop sells, where it works, when it is open and what to do next, and every fact traces to a source.
-3. No three sections in a row use the same layout.
+3. Every section has its own named composition; no two consecutive sections share a composition or ground; no composition or ground appears more than twice; no unjustified default information dump.
 4. Every photo is shown at or below its real pixels, and none is soft on a 2x phone.
 5. The page looks like this shop, not like the last shop with new colours.
-6. A technical pass and an independent score of 85+ are both recorded before Colin sees it.
+6. A technical pass and an independent score of 85+ (with every category at or above its minimum) are both recorded before Colin sees it.
+7. The bottom half passes the scroll test S1 to S8 at 390 and 1440 (`09-technical-qa.md` section 3) and does not read as a generic landing page.
+
+## 8. Added 31 December 2026: whole-page art direction
+
+Colin's requirement: a page must not be impressive only above the fold. Every section below the first screen is art-directed as part of one composition. The rules live in `06-layout-composition.md` sections 2 to 4; the plan is in `02-design-directions.md` section 5; the check is the scroll test in `09-technical-qa.md` section 3; the score row is category 9 in `08-critic-rubric.md`.
+
+Rules added:
+
+- The page composition plan (template in `02-design-directions.md` section 5) is written before type, colour and code. Every section, including the first screen, has a named composition chosen for its content, with its facts, presentation type, justification for any default pattern, relationship to the sections above and below, transition out, ground and density.
+- Default information dumps D1 to D10 (`06-layout-composition.md` section 3) are not banned, but are never a default. Each one needs a written justification in the plan. The list: stacked bullet lists as a section's content; repeated three-column card layouts; decorative 01/02/03 numbering; icon-and-text feature rows; repeated heading-paragraph-button blocks; generic "Why Choose Us"; generic "Our Services" card grids; unnecessary feature lists; repeated contact information; identical sections with a different ground colour.
+- Every section is art-directed: vary image placement, text position, proportions, typography, ground, image size, alignment, whitespace and density. Seams between sections carry a deliberate transition device. The last section is the visit/contact conclusion.
+- The scroll test (S1 to S8 in `09-technical-qa.md` section 3) runs on the finished page at 390 and 1440 as a hard gate before deploy. It passes only when all rows pass at both widths and the critic scored category 9 at 9/12 or more.
+- The rubric has a ninth category, Whole-page composition and lower-page quality, 12 points, minimum 9. The other eight maxima and minima were rebalanced to keep 100 points: visual identity 14 (min 10), layout 13 (min 9), typography 10 (min 7), photography 12 (min 8), business fit 9 (min 6), conversion 9 (min 6), content and trust 11 (min 8), mobile 10 (min 7). Pass stays 85.
+- The workflow has 21 stages: Stage 9 is the page composition plan and Stage 18 is the scroll test, a hard gate before deploy. The prompt library has 13 prompts, adding "Page composition plan" and "Final scroll test".
+- `07-content-business.md` now has a presentation menu for each information type (services, projects, reviews, hours, contact, about, FAQ, process, prices, trust). The old layout plan template in `06` moved to `02` section 5, one plan for the whole page.
+
+Rules dropped or changed:
+
+| Old rule | New rule | Why |
+|---|---|---|
+| No three consecutive sections may share the same layout shape or ground (`06`, `08`, `09` L4, `01` Stage 9, `11`, `10`) | Every section has a named composition of its own; no two consecutive sections share a composition or ground; no composition or ground appears more than twice | Three-in-a-row let five of six sections still read as the same kind of block, which is the flat lower page the audit found |
+| Cards, icons, numbered steps, rules allowed by purpose test (`00-audit` section 6) | Still allowed, but a pattern from D1 to D10 needs a written justification in the page composition plan; no repeated card group, at most two list-style sections, no repeat of a block shape in more than two sections | Purpose was not written down, so the default blocks came back |
+| One layout plan template in `06-layout-composition.md` section 5 | One page composition plan in `02-design-directions.md` section 5; `06` holds the section rules and block library | The plan must cover the whole page, not a list of section shapes beside a separate first-screen wireframe |
+| FAQ accordion allowed | Allowed only when customers really ask those questions; never to make the page longer | A thin page should be shorter or get real facts, not an FAQ |
+| "No automatic cap for a legitimate design choice" (`08` rule 2) | Kept. A justified, art-directed card group, list or numbered sequence is legitimate and is not capped; the same pattern without a justification is a default dump | Keeps the rule against banning techniques, adds the requirement to justify them |
