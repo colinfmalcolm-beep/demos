@@ -66,7 +66,7 @@ A hero must satisfy all of these:
 - If a strip or carousel is used, the next photo must be partly visible or there must be a visible next control, a counter, and keyboard arrow support. An invisible swipe-only gallery is banned: the Paradise template showed 1 of 4 photos and nothing else.
 - No captions used as labels under photos (banned). Alt text describes the photo for screen readers. If a photo needs a location or scope to be understood, write that into the section's copy instead.
 - Never show a photo wider than its real pixels. A 640px kitchen photo is a 300px tile at most, not a 539px feature.
-- Gallery images are lazy-loaded below the fold, with `width` and `height` set and `width`/`sizes` for the real display widths. Do not ship four 300 KB gallery files at 1920px for 1440px slots.
+- Gallery images are lazy-loaded below the fold, with `width` and `height` set and `srcset`/`sizes` for the real display widths. Do not ship four 300 KB gallery files at 1920px for 1440px slots.
 
 ## 5. Cropping and responsive crops
 
