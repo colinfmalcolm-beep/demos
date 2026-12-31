@@ -1,0 +1,47 @@
+name: blueprint-fix-pass
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/blueprint-fix-pass.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply Blueprint Painting panel fix pass and records
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, gzip, hashlib, json
+          from pathlib import Path
+          blob = Path(".github/bp-payload-1.txt").read_text().strip() + Path(".github/bp-payload-2.txt").read_text().strip()
+          payload = json.loads(gzip.decompress(base64.b64decode(blob)))
+          for name, item in payload["files"].items():
+              p = Path(item["path"])
+              raw = p.read_bytes()
+              assert hashlib.sha256(raw).hexdigest() == item["before_sha"], f"{name}: base changed"
+              if item["mode"] == "full":
+                  out = item["text"].encode("utf-8")
+              else:
+                  pre, suf = item["prefix_len"], item["suffix_len"]
+                  out = raw[:pre] + item["mid"].encode("utf-8") + (raw[len(raw) - suf:] if suf else b"")
+              assert hashlib.sha256(out).hexdigest() == item["after_sha"], f"{name}: output hash mismatch"
+              p.write_bytes(out)
+              print(item["path"], len(out), hashlib.sha256(out).hexdigest())
+          PY
+      - name: Commit fix pass and remove workflow and payload files
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add looks/blueprint-painting/new/index.html leads/blueprint-painting-facts.md docs/system/ledger.md
+          git rm -q .github/workflows/blueprint-fix-pass.yml .github/bp-payload-1.txt .github/bp-payload-2.txt
+          git commit -m 'Apply Blueprint Painting panel fix pass and update records'
+          git push origin HEAD:main
