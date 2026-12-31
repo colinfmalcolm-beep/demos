@@ -1,0 +1,20 @@
+name: ship-l2r4tmp
+on: [push]
+permissions:
+  contents: write
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch, verify, apply
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://envs.sh/sOoYia9v.xz" -o /tmp/p.tar.xz
+          echo "d3c7318fff8e5149684179407465e5ca70d58086d9f0ec7f2fc021971b9bd42d  /tmp/p.tar.xz" | sha256sum -c -
+          tar -xJf /tmp/p.tar.xz -C "$GITHUB_WORKSPACE"
+          git add looks/white-wall-renovation/look-2.html
+          git rm .github/workflows/ship-l2r4tmp.yml
+          git -c user.name=gallery-bot -c user.email=gallery-bot@users.noreply.github.com commit -m "White Wall look 2: top bar White Wall only, drop second rule, add service lines"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
