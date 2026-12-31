@@ -1,0 +1,143 @@
+# Facts and design record: Sona's Beauty Services (sonas-beauty)
+
+- Trade / category: Beauty salon
+- Town / service area: Guelph, Ontario (61 Castlebury Dr, Guelph, ON N1K 1X1)
+- Research date: 2026-12-31
+- Researcher: Freebuff (builder), for the new system page at looks/sonas-beauty/new/
+- Page built: looks/sonas-beauty/new/index.html
+
+## 1. Facts ledger
+
+Sources opened on 2026-12-31:
+- Google Maps listing: https://www.google.com/maps/place/?q=place_id:ChIJLwOqwuOFK4gRVsQYogNEK-Q (place ID ChIJLwOqwuOFK4gRVsQYogNEK-Q)
+- Google search result for "Sona's Beauty Services" Guelph, 2026-12-31: Instagram bio, hours snapshot ("Monday & Wednesday to Sunday 9:00 AM to 7:00 PM, closed Tuesdays") and review count 73 on the live snapshot
+- Instagram profile @sonasbeautyservices (bio text visible in the Google search result; the profile itself asks for login): "Licensed Beauty salon in Guelph, ON. Call or text 519-362-0655 to book your appointment!"
+- Birdeye mirror of Google reviews: saved page work/sonas/birdeye.html, opened 2026-12-31
+- Job brief from Colin, 2026-12-31 (business facts, service list, 72 reviews, hours rule)
+- Google Maps place photos and the business photo tab: 10 owner-profile photos, 10 place-gallery items and 1 review photo available logged out; 21 unique candidates scored below
+
+| ID | Fact | Value or exact quote | Source (URL or owner, date) | Status |
+|---|---|---|---|---|
+| F1 | Business name | Sona's Beauty Services | Google Maps listing; job brief, 2026-12-31 | verified |
+| F2 | Category | Beauty salon | Google Maps listing; Instagram bio, 2026-12-31 | verified |
+| F3 | Address | 61 Castlebury Dr, Guelph, ON N1K 1X1 | Google Maps listing; job brief, 2026-12-31 | verified |
+| F4 | Phone and booking | (519) 362-0655; call or text to book; tel:+15193620655 | Google Maps listing; Instagram bio; job brief, 2026-12-31 | verified |
+| F5 | Rating and count | 4.9 from 72 Google reviews | Job brief, 2026-12-31; Google search data 2026-11-05 shows 4.9, 72 reviews | verified, use 72 (see conflicts) |
+| F6 | Hours | Monday 9 a.m. to 7 p.m.; Tuesday closed; Wednesday to Sunday 9 a.m. to 7 p.m. | Google Maps listing; job brief, 2026-12-31 | verified (see conflicts) |
+| F7 | Services, no prices | Eyebrow threading, threading, waxing, facial, makeup, bridal makeup, head and body massage | Google Maps listing, reviews and job brief, 2026-12-31 | verified; no prices found or shown |
+| F8 | People | Owner Sona; Sunita Ji is named in a Google review for head and body massage | Job brief; Google review by Ritika Pandey (Birdeye mirror), 2026-12-31 | verified |
+| F9 | Website and online booking | None; the Instagram bio is the closest thing to a website; booking is by phone call or text | Job brief; Instagram bio, 2026-12-31 | verified; no website or booking URL on the page |
+| F10 | Review shown | Nicole Chen, Google review: "I go to Sona’s for eyebrow and upper lip threading. She’s wonderful and does an exceptional job. Her salon is clean and welcoming." | Birdeye mirror of Google reviews (review date Sep 20, 2026, 3 months ago), opened 2026-12-31 | verified verbatim, one review used |
+| F11 | Other Google reviews | Ritika Pandey on Sunita Ji and head and body massage; Valery C on brows and full-face threading; a May 2025 review on brows, waxing and threading | Google review snippets (Birdeye mirror and Google Maps), 2026-12-31 | verified, left off the page (one review only; the Ritika and Valery reviews carry emoji) |
+| F12 | Directions link | https://www.google.com/maps/dir/?api=1&destination=61%20Castlebury%20Dr%2C%20Guelph%2C%20ON%20N1K%201X1 | Google Maps directions format for F3, 2026-12-31 | verified |
+| F13 | Google listing link | https://www.google.com/maps/place/?q=place_id:ChIJLwOqwuOFK4gRVsQYogNEK-Q | Google Maps listing, 2026-12-31 | verified |
+
+Conflicts:
+- Hours: the job brief and the Google listing give Monday 9 a.m. to 7 p.m., Tuesday closed, Wednesday to Sunday 9 a.m. to 7 p.m. A directory copy (bookbeauty.ca listing snippet) says 9 a.m. to 1 p.m. and 2 p.m. to 7 p.m. Other directories differ (YellowPages and Birdeye show 9 a.m. to 8 p.m.). Chosen: the Google listing hours, as the brief directs. The directory copy is left off the page and this conflict is reported. Date: 2026-12-31.
+- Review count: the brief and the Google search review data say 4.9 from 72 reviews. The live Google Maps page opened on 2026-12-31 showed 4.9 (73) and a Google AI overview also said 73. Chosen: 72, per the brief. Date: 2026-12-31.
+- Name: older photos in the listing show a wall sign reading "Sona's Aesthetics Services" with an old price board. Chosen: Sona's Beauty Services, per the Google listing and brief; photos that show the old sign or price board are not used (no prices anywhere). Date: 2026-12-31.
+- Services: an old export at exports/sonas-beauty mentions hair styling, mehndi and nails as well. Left off the page; only the seven services named in the current brief are listed. The work photos do show bridal hair, which is real work from her own listing; the work deck names it as bridal hair. Date: 2026-12-31.
+
+Not found (left off the page): website URL, email address, online booking link, prices, years in business or founding date, staff list beyond Sona and Sunita Ji, parking or transit facts, accessibility facts, payment methods, walk-in policy, holiday hours.
+Photo limit: the listing photo count is shown as about 175 photos on the business photo tab, but the logged-out Google Maps view limits the gallery to 10 place items and the owner photo tab limits it to 10 photos; 21 unique candidates were available and scored.
+
+## 2. Photo scoring (10 criteria, 0 to 3 each, 30 total)
+
+Sources are Sona's Beauty Services Google listing, opened 2026-12-31. Real sizes are the original downloads. Scores are in the order: resolution, sharpness, light, composition, subject position, negative space, desktop crop, mobile crop, appeal, relevance.
+
+| File | Real size | Shows | Scores | Total | Role / decision |
+|---|---|---|---|---|---|
+| raw-owner6.jpg | 3024x4032 | Bridal low bun with small gold pins and a pink dupatta, seen in profile; racks of colourful thread spools on the wall behind | 3,3,2,2,3,2,3,3,3,2 | 26 | HERO. Passes hero gate (res 3, sharp 3, appeal 3, desktop 3, mobile 3); direction fit 4/5. Full bridal work, rich colour, arch-top portrait window. |
+| raw-g9.jpg (p11) | 3024x4032 | Bride in a teal embroidered suit, seen from the side, hair in a low bun with a gold pin | 3,3,2,2,2,2,2,3,3,2 | 25 | WORK LEAD. High resolution, sharp, strong teal and gold; tighter 4:5 crop removes the glass cabinet and most shop clutter. |
+| raw-owner4.jpg (c4) | 720x1280 | Side view of dark curls pinned half up with white flowers and a gold hair ornament; black outfit | 2,2,2,2,2,1,2,2,3,2 | 20 | WORK TILE. Support score (res 2, sharp 2), shows finished bridal hair; shown at max 360px CSS, export 720x900 (exactly 2x). |
+| raw-g6.jpg (p08) | 768x1024 | A facial treatment in the room: a person with a pink mask and white headband on a treatment bed, product shelf and steamer beside | 1,2,1,2,2,1,2,2,2,3 | 18 | WORK TILE. Only photo of a listed service and her treatment room. Recorded exception: long edge 1024 gives resolution band 1, but the source is 768px wide and is shown at max 360px CSS/343px phone (2.13x/2.24x, no upscaling), crisp at that size. |
+| raw-g1.jpg | 3024x4032 | Dark bridal curls pinned half up, seen from behind; white door, bright work lamp and chair | 3,3,2,1,2,1,2,2,3,2 | 21 | Left off. Bright lamp, door and cables clutter the frame; bridal hair already shown better by g9 and owner4. |
+| raw-owner9.jpg | 3024x4032 | Blonde curled hair from the side in the salon | 3,3,3,1,2,1,2,2,3,2 | 22 | Reject. Old "Sona's Aesthetics Services" wall sign and price board are visible (no-prices rule risk); wall clutter. |
+| raw-g5.jpg | 768x1024 | Bridal half-up curls with red and white flower pins in front of the salon sign | 1,2,2,1,2,1,2,2,3,2 | 18 | Reject. Old sign and price board visible; long edge below 1200; duplicates bridal hair. |
+| raw-g4.jpg | 3024x4032 | Bridal mehndi on both hands with a pink sash | 3,3,2,2,2,1,2,2,3,1 | 21 | Reject. Mehndi is not on the brief's service list and the pink sash with lettering sits at the centre. |
+| raw-cover_s0.jpg | 3024x4032 | Bridal braid with gold ornaments in a clothing and jewellery shop, iPad playing video | 3,2,1,0,1,0,1,1,2,1 | 12 | Reject. Crowded shop, tablet screen, subject unclear. |
+| raw-g10.jpg | 768x1024 | Bride's veil from behind in the salon | 1,2,2,1,1,1,1,2,2,1 | 14 | Reject. Veil rather than a service, old wall sign, small source. |
+| raw-n1_s0.jpg | 678x1072 | Gloved hands waxing a hand or arm | 1,1,2,1,1,1,1,2,1,2 | 13 | Reject. Soft at full size, weak composition, source too small for a 2x tile. |
+| raw-n2_s0.jpg (p01) | 2316x3088 | Customer review selfie: forehead and shaped brows at the lower edge, mostly ceiling and window | 3,2,1,0,1,0,1,1,2,2 | 13 | Reject. Review photo, not Sona's own; poor composition for the page. |
+| p09 | 3024x4032 | Long dark curls from behind in a blush gown, in a cluttered boutique with a tablet screen | 3,2,1,1,2,1,2,2,2,2 | 18 | Reject. Tablet screen, fabric counter and mirror clutter; off-brief styling. |
+| p10 | 720x1280 | Dark curls with a black bow from behind; shoe shelves and clothes rack | 2,2,2,1,2,1,2,2,2,2 | 18 | Reject. Clutter; duplicates the bridal hair work. |
+| raw-owner1.jpg | 720x1280 | Long black bridal braid with gold ornaments and a pink outfit | 2,2,2,1,2,1,2,2,2,2 | 18 | Reject. Background doorway and shop clutter; duplicates the braid/bun work. |
+| raw-owner2.jpg | 720x1280 | Dark curly half-up with a pink rose pin | 2,2,1,1,2,1,2,2,2,2 | 17 | Reject. Clothes rack and coloured cloth at the edge; total under 18. |
+| raw-owner3.jpg | 720x1280 | Wavy brown hair with white flowers, from behind | 2,2,2,1,2,1,2,2,2,2 | 18 | Reject. Shoe shelf and wall clutter; duplicates hair work. |
+| raw-owner5.jpg | 720x1280 | Long dark waves with a black bow, from behind | 2,2,1,1,2,1,2,2,2,2 | 17 | Reject. Shoe rack and closet background, dark; total under 18. |
+| raw-owner7.jpg | 720x1280 | Copper and rose gold waves | 2,2,2,1,2,1,2,2,2,1 | 17 | Reject. Instagram watermark over the hair; colour not part of the page palette; total under 18. |
+| raw-owner8.jpg | 720x1280 | Blonde curls in the salon, from behind | 2,2,2,1,2,1,2,2,2,2 | 18 | Reject. Certificate frames and door edge; duplicates owner9 hair colour. |
+| raw-owner10.jpg | 720x1280 | Dark treatment room with a person on a bed, letterboxed with black bars | 2,1,0,1,1,1,1,1,1,2 | 11 | Reject. Too dark, black bars, muddy. |
+
+Duplicates not scored twice: raw-n3_s0 equals raw-g4; raw-pc1_s0 equals raw-g1.
+
+Photo plan:
+- Hero: raw-owner6.jpg, 3024x4032, crop 3024x3780 at left 0 top 110 (4:5), export 860x1075 (71 KB), score 26/30, direction fit 4/5. Arch-top portrait window, shown at max 384px CSS wide on desktop, 343px on phone.
+- Work triptych (3): g9 (crop 2000x2500 at left 620 top 120, export 760x950, 67 KB), owner4 (crop 720x900 at left 0 top 280, export 720x900, 51 KB), g6 (crop 768x960 at left 0 top 40, export 760x950, 34 KB). All lazy-loaded, one file each, no srcset.
+- Grade: starters/photo-grade.mjs, one strength 0.9 on all four photos, WebP quality 78. Images total 223 KB.
+- No stock, no AI images, no upscaling, no photo used twice.
+
+## 3. Design brief (02-design-directions.md section 6)
+
+- Trade / town: Beauty salon, Guelph, Ontario.
+- Customer's job in one sentence: find a local salon for threading and brows, see Sona's real work, and call or text to book a time.
+- Main conversion goal: phone call or text to book (only real booking path).
+- Proof that exists: 4.9 from 72 Google reviews; one verbatim Google review naming Sona and threading; real photos of bridal work and a facial treatment from her own listing.
+- Photo supply: 2 photos scored 24+ (owner6 26, g9 25); 4 photos used; best photo role is the arch-top bridal portrait in the hero.
+- Scorecard (0 to 2, total out of 16): photos 2, variety 1, content 1, conversion 1, mindset 1, personality 1, trade 1, stand-apart 1 = 9/16.
+- Primary direction: E typographic / brand-led because the photo supply is thin for the lead service (no usable threading, waxing or makeup photo; only two strong photos), the listing photos carry clutter, and the type must carry the threading promise, rating and phone in five seconds. Supporting mode: D experience-led, with real work and room photos in the hero window and work triptych.
+- Anti-goal: this page must not look like a cream, serif and terracotta bridal template, a soft pastel spa, or a copy of the Paradise Barbershop split hero.
+- Core hero pattern: type-led flat teal poster, one-line display headline, kicker, proof, marigold call button, and one arch-top framed bridal portrait at the right; on phones the copy sits above the full-width arch portrait.
+- Section rhythm (ground and layout): 1 hero teal poster / 2 services shell two-tier menu / 3 work bridal maroon centered triptych / 4 review shell offset editorial quote / 5 visit teal phone-display split / 6 footer ink three-column identity strip.
+- Repetition check against the ledger: the previous new-system page (Paradise rebuild) is B portfolio-led with a split hero, so direction E, the teal/arch/maroon palette, Rozha One and the type-led poster hero are clear of it. The 31 Dec audit baseline included E pages (White Wall, Royal City, Mr Pro); this page keeps E but changes the composition to a one-line poster headline over an arch portrait window, with a threading-first service menu and bridal triptych, not a giant wordmark, a dark trade line or a photo window inside a word. Core hero pattern is new in the ledger.
+- References:
+  1. Belgrade Architecture, https://onepagelove.com/belgrade-architecture (saved screenshot docs/references/kam-belgrade-architecture-onepagelove.jpg, viewed 2026-12-31): took the giant display title as the whole first-screen statement, a small label row and the work photo as proof below it.
+  2. Haven Constructions, https://havenconstructions.com.au/ (library entry): took opening with type and plain trade/town labels, with photos lower down.
+  3. Solís Estudio, https://solisestudio.com/ (library entry): took the dark flat field, one type accent colour and a thin rule under the masthead.
+
+## 4. Locked direction
+
+- Reference transplanted: Belgrade Architecture (One Page Love, https://onepagelove.com/belgrade-architecture). Taken: the giant display title as the whole first-screen statement, a small label row and the work photo as proof below. Changed for Sona: the title is one line on a deep teal field and the proof photo is an arch-top bridal portrait.
+- Palette:
+  - Shell #F7F0E3 (services and review ground; warm light from the white walls in her photos)
+  - Ink #14201D (text on shell, footer ground)
+  - Deep teal #0E3B3D (hero and visit ground; from the teal bridal suit in g9)
+  - Bridal maroon #7A2233 (work ground; from the bridal reds in her photos)
+  - Marigold #EDB12B (accent: primary call button, labels on dark, review rule; from gold jewellery and the yellow and marigold thread spools)
+  - Ivory #FBF5E9 (text on dark)
+  - Muted tints: #4E5C58 on shell, #BBD0CC on teal, #F2DCD2 on maroon; lines rgba(20,32,29,.18) and rgba(251,245,233,.22).
+- Fonts: display Rozha One 400 (Devanagari and Latin display face by Indian Type Foundry; not used anywhere in the repo before this page); body Funnel Sans 400 to 700 variable (not used anywhere in the repo before this page). Both open licence (OFL), latin subsets self-hosted. No separate label face; labels are Funnel Sans 600.
+- Shape rules: 0px corners on every button, field, rule and photo; one arch-top portrait window for the hero only (50% / 32% elliptical top, square base); no pill buttons, no shadows, no gradients.
+- Hero headline: "Threading and brows." with "Threading" in ivory and "and brows." in marigold. Kicker "Beauty salon in Guelph". Lead "Waxing, facials, massage, makeup and bridal makeup in Guelph." Proof "4.9 from 72 Google reviews. Call or text to book." Button "Call or text (519) 362-0655". Quiet link "See services".
+- Motion: one hero photo settle (scale 1.06 to 1, 1200ms), removed with prefers-reduced-motion. No preloader, no JavaScript.
+
+## 5. Page composition plan: Sona's Beauty Services
+
+- Direction / hero pattern: E type-led flat teal poster with one arch-top bridal portrait window (hero patterns 5 + 4).
+- First screen 1440: header on teal; kicker; one-line h1 across the wrap; row with lead, proof and marigold call button at left and the 384px arch portrait at right, aligned on the same row; call or text booking and 4.9 from 72 Google reviews visible without scrolling.
+- First screen 390: brand header; kicker; two-line h1 (Threading / and brows.); lead; proof; full-width call button; arch portrait directly under the copy, visible in the first screen.
+
+| # | Section and job | Facts (ledger IDs) | Composition name and how it is built | Presentation type (07 section 4) | Dump justification (J, or none) | Relationship to section above | Transition out | Ground | Density |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | First screen: what this is, threading, rating, call or text | F1, F2, F4, F5, F7 | Teal poster: kicker, one-line Rozha One headline, copy and marigold button left, arch-top bridal portrait right; stacked on phones | Hero pattern 5 + framed photo window (pattern 4) | none | start | Ground change teal to shell | #0E3B3D | Content-sized first-screen moment (about 800px at 1440) |
+| 2 | Services: all seven services, threading first, no prices | F2, F7, F8 | Two-tier menu: label and h2 on shell; left two large ruled threading blocks plus a note, right a narrow ruled list of five more services separated by a vertical rule | Editorial service menu, threading lead | none (not a card grid) | Ground change and type jump from hero | Ground change shell to maroon | #F7F0E3 | Half-screen block (about 700px desktop) |
+| 3 | Work: real bridal and facial photos | F7, photo plan | Centered triptych: two-part heading (h2 left, deck right) over three equal 4:5 photos; on phones the lead spans two columns and the other two sit as tiles | Gallery, three-up triptych | none | Ground change; photos continue the hero photo-window motif | Ground change maroon to shell | #7A2233 | Half-screen block (about 760px desktop) |
+| 4 | Review: one real Google review | F10 | Editorial quote: narrow left rail with label and Google link, right large Rozha One quote with a marigold top rule and byline; stacked label, quote, byline, link on phones | One large editorial quotation | none | Ground change; marigold rule ties to the accent | Ground change shell to teal | #F7F0E3 | Compact band (about 380px desktop) |
+| 5 | Visit: phone, address, directions and hours | F3, F4, F6, F12 | Phone-as-display split: label, h2, large marigold tel link, address and directions on the left; ruled hours schedule on the right; stacked on phones and tablets | Visit with phone as display type and ruled schedule | none | Ground change; teal returns from the hero | Ground change teal to ink | #0E3B3D | Compact half-screen (about 480px desktop) |
+| 6 | Footer: identity, address, tel link and compact hours | F1, F3, F4, F6 | Three-column identity strip on ink: name, town and address; call or text label with tel link; three compact hours lines | Footer summary | none | Ground change; closes the page | end | #14201D | Compact band (about 260px desktop) |
+
+- Rhythm strip (composition / ground, in order): poster hero / teal; two-tier service menu / shell; centered triptych / maroon; offset editorial quote / shell; phone-display visit split / teal; three-column footer / ink.
+- Repetition check: consecutive repeats none; ground counts teal 2, shell 2, maroon 1, ink 1; composition counts none more than once.
+- Narrative check: beginning hero and threading-first services answer what, where, proof and how to book; middle work photos and one review prove the work; end visit with phone as the action and footer close the page.
+- Mobile reflow per section: hero stacks copy then full-width arch portrait; services stacks threading blocks then the ruled list; work shows the lead photo full width and two tiles under it; review stacks label, quote, byline, link; visit stacks phone, address, directions, hours; footer stacks identity, phone, hours.
+- Motion used: one hero photo settle only.
+- Deliberately left out: prices, extra services from the old export (hair styling, mehndi, nails), website and online booking link (none exist), Instagram link (not a booking path), map embed (no scripts or iframes), FAQ, stock photos and the customer review photo.
+
+## 6. Copy and hard-rule check
+
+- No prices anywhere; no "from $" line.
+- One review verbatim with name (Nicole Chen); no invented quotes.
+- Rating and review count appear once: "4.9 from 72 Google reviews." in the hero only.
+- No dashes or en or em dashes in page text; the only hyphen in visible copy is inside the phone number (519) 362-0655. No emoji, no exclamation marks in visible copy, no pill buttons, no purple.
+- Body text 16px or larger; every visible label, footer line and caption is 16px or larger.
+- Primary action and shop name and town may repeat; phone appears as the hero button, the visit display link and the footer tel link; address and hours appear once in the visit and once in the footer summary.
