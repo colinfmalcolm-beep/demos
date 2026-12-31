@@ -1,6 +1,6 @@
 # Master workflow, start to finish
 
-One page for one local shop. 20 stages. Each stage says what it produces, what is checked, and what must be true before the next stage starts. Time boxes are targets for one builder with an AI assistant; they are not deadlines.
+One page for one local shop. 21 stages. Each stage says what it produces, what is checked, and what must be true before the next stage starts. Time boxes are targets for one builder with an AI assistant; they are not deadlines.
 
 ## Who does what
 
@@ -14,6 +14,7 @@ One page for one local shop. 20 stages. Each stage says what it produces, what i
 ## Efficiency rules
 
 - Never build more than one full page. If two directions are genuinely close after the scorecard, build first screens only for both, pick one, delete the other.
+- Plan the whole page before building. Do not add a section that has no row in the page composition plan.
 - Never do a stage twice unless its input changed. A photo swap reopens photo score and hero crop only, not research.
 - Reuse the shared parts in `starters/` (buttons, focus ring, call bar, photo grade, CI, screenshot tool). Reuse references from the library when they fit. Do not re-decide shared parts.
 - Write facts once in the ledger, then copy them from the ledger to the page.
@@ -101,15 +102,15 @@ One page for one local shop. 20 stages. Each stage says what it produces, what i
 
 **Time box:** 20 minutes. **Files:** `05-typography-colour.md`, `ledger.md`.
 
-## Stage 9. Wireframe and layout plan
+## Stage 9. Content plan and page composition plan
 
-**Produce:** a section-by-section plan: each section's job, layout block, content, and height in screens; the first screen at 390 and 1440; the gallery pattern; the section rhythm strip (colour and shape of each section in order); the mobile reflow order.
+**Produce:** first the content plan and copy deck (section list with each section's job and facts, confirmed and N/A sections, exact copy). Then the page composition plan with the template in `02-design-directions.md` section 5: the first screen at 390 and 1440, then one row per section with its job, facts (ledger IDs), named composition, presentation type from `07-content-business.md` section 4, any default-pattern justification, relationship to the section above and below, transition out, ground and density. Add the mobile reflow order and the motion plan.
 
-**Check:** no three consecutive sections use the same layout. Every section has a job that is not "more words". The first screen carries what the shop sells, where it is, one primary action, and one proof point if real proof exists. The gallery pattern suits the number of good photos. All key facts are reachable within two phone screens of scroll.
+**Check:** every section after the first screen has a composition of its own, chosen for its content. No two consecutive sections share a composition or ground, and no composition or ground appears more than twice. Any pattern from the default dump list (`06-layout-composition.md` section 3) has a written justification and is composed for its content. The page has a beginning, middle and end; the last section is the visit/contact conclusion. Every section has a job that is not "more words". The first screen carries what the shop sells, where it is, one primary action, and one proof point if real proof exists. The gallery pattern suits the number of good photos. All key facts are reachable within two phone screens of scroll.
 
-**Gate:** the plan covers every confirmed fact that matters to the customer, and nothing is on the page without a reason.
+**Gate:** the plan covers every confirmed fact that matters to the customer, every section has a named composition, and the rhythm strip shows no repeated pattern that breaks the rules. Nothing is built that is not in the plan.
 
-**Time box:** 20 minutes. **Prompt:** design plan in `10-prompt-library.md`. **Files:** `06-layout-composition.md`.
+**Time box:** 25 minutes. **Prompts:** "Content plan and copy deck" and "Page composition plan" in `10-prompt-library.md`. **Files:** `02-design-directions.md`, `06-layout-composition.md`.
 
 ## Stage 10. Build
 
@@ -135,7 +136,7 @@ One page for one local shop. 20 stages. Each stage says what it produces, what i
 
 **Produce:** screenshots at 1440x900 and 768x1024, full page, after scrolling lazy images. A fixed list from the critic pass, applied.
 
-**Check:** the first screen at 1440, hero composition, headline size and line breaks, photo and type interaction, section rhythm, column alignment, measure, spacing, footer. No horizontal scrollbar. No orphan words. Images sharp at their display size.
+**Check:** the first screen at 1440, hero composition, headline size and line breaks, photo and type interaction, column alignment, measure, spacing, footer. Then the whole page against the composition plan: each section keeps its named composition, seams and transitions read as planned, no unjustified default block. No horizontal scrollbar. No orphan words. Images sharp at their display size.
 
 **Gate:** the full desktop page has no unfinished section and no duplicated fact block.
 
@@ -145,7 +146,7 @@ One page for one local shop. 20 stages. Each stage says what it produces, what i
 
 **Produce:** screenshots at 390x844 and 360x780, full page. The mobile-specific composition: hero crop, type sizes, section order, call bar, tap targets.
 
-**Check:** the hero photo is composed for a tall frame (subject whole, no cut haircut), headline fits without a single word on its own line unless intended, taps 44px or more, body 16px or more, no sideways scroll, no covered buttons, gallery usable by thumb, phone number and address easy to find, nothing under 15px of horizontal padding.
+**Check:** the hero photo is composed for a tall frame (subject whole, no cut haircut), headline fits without a single word on its own line unless intended, taps 44px or more, body 16px or more, no sideways scroll, no covered buttons, gallery usable by thumb, phone number and address easy to find, nothing under 15px of horizontal padding. The 390 page is not a stack of identical blocks: each section keeps its composition in the reflow.
 
 **Gate:** the phone page could be shown to the owner as is. If the desktop page and phone page feel like two designs, fix the phone layout, not just the widths.
 
@@ -173,11 +174,11 @@ One page for one local shop. 20 stages. Each stage says what it produces, what i
 
 ## Stage 16. Independent criticism
 
-**Produce:** a critic report: 100-point rubric table with each category score and total, verdict (pass at 85+ and category minimums), then every issue in the required format: problem, where, why it lowers quality, exact fix, how to verify.
+**Produce:** a critic report: 100-point rubric table with each category score and total (including category 9, whole-page composition), verdict (pass at 85+ and category minimums), then every issue in the required format: problem, where, why it lowers quality, exact fix, how to verify.
 
-**Check:** the critic is not the builder, works from fresh screenshots at 1440, 768 and 390 plus the live URL, receives the facts ledger and the design plan, and does not see the builder's notes or scores. The critic must scroll the whole page and open the phone view. No automatic cap for a legitimate design choice; no bonus for minimalism or complexity.
+**Check:** the critic is not the builder, works from fresh screenshots at 1440, 768 and 390 plus the live URL, receives the facts ledger, the design plan and the page composition plan with its dump justifications, and does not see the builder's notes or scores. The critic must scroll the whole page and open the phone view. No automatic cap for a legitimate design choice; no bonus for minimalism or complexity.
 
-**Gate:** a pass needs 85/100 or more, plus Visual identity >= 11/15, Layout >= 11/15, Content and trust >= 9/12, Mobile >= 8/11, and zero critical defects. Anything else goes to Stage 17.
+**Gate:** a pass needs 85/100 or more, every category at or above its minimum (Visual identity >= 10/14, Layout >= 9/13, Typography >= 7/10, Photography >= 8/12, Business fit >= 6/9, Conversion and usability >= 6/9, Content and trust >= 8/11, Mobile >= 7/10, Whole-page composition >= 9/12), and zero critical defects. Anything else goes to Stage 17.
 
 **Time box:** 20 to 30 minutes. **Prompt:** independent critic in `10-prompt-library.md`. **Files:** `08-critic-rubric.md`.
 
@@ -185,33 +186,43 @@ One page for one local shop. 20 stages. Each stage says what it produces, what i
 
 **Produce:** the corrected page and a change list: each critic issue, what changed, the file or line, and the re-check result.
 
-**Check:** fix in rubric order (critical defects first, then visual identity, layout, photography, type, content, conversion, mobile). Do not trade a real business fact for a cleaner layout. Do not "fix" by hiding a missing fact. After fixes, retake all screenshots.
+**Check:** fix in rubric order (critical defects first, then whole-page composition, visual identity, layout, photography, type, content, conversion, mobile). Do not trade a real business fact for a cleaner layout. Do not "fix" by hiding a missing fact. After fixes, retake all screenshots.
 
 **Gate:** every critical and major issue is fixed or explicitly reported as blocked (with the cause: photo quality, missing facts, direction trade-off). Do not run an unlimited loop: three critic passes maximum, then report.
 
 **Time box:** 45 to 60 minutes. **Prompt:** correction in `10-prompt-library.md`.
 
-## Stage 18. Deploy
+## Stage 18. Scroll test (hard gate before deploy)
+
+**Produce:** the completed scroll test rows S1 to S8 from `09-technical-qa.md` section 3, run on the finished page at 1440 and 390, full page, after scrolling so lazy images load. For each failure: the section, the rule broken, and the redesign.
+
+**Check:** read the whole page top to bottom at each width as a first-time visitor. Compare every section with the page composition plan and the dump list in `06-layout-composition.md` section 3. Answer: does the bottom look like a generic AI-generated landing page, are there too many lists, are there repetitive cards, does every section have a distinct composition, is information repeated, does the page keep its identity, is the flow natural, is the contact section a deliberate conclusion.
+
+**Gate:** S1 to S8 pass at both 390 and 1440, and the critic scored category 9 at 9/12 or more. Any failure returns the page to the composition plan (Stage 9) or to corrections (Stage 17); rebuild and repeat the test on fresh screenshots at both widths. A redesign that changes a section's composition reopens Stage 16 for a fresh critic pass. Do not deploy while a row fails.
+
+**Time box:** 15 minutes. **Prompt:** "Final scroll test" in `10-prompt-library.md`. **Files:** `09-technical-qa.md`.
+
+## Stage 19. Deploy
 
 **Produce:** the export folder `exports/<slug>/` (or the instructed `looks/` path) self-contained: `index.html`, local CSS, JS, fonts, images, relative links only. Commit, push to main, wait for Pages.
 
-**Check:** no live page is overwritten without instruction. All asset paths are relative and lowercase. No external font or image hotlinks. `robots.txt` still blocks indexing. CI export checks pass for the changed export. The live URL is opened with `?v=<random>` at 1440, 768 and 390.
+**Check:** no live page is overwritten without instruction. All asset paths are relative and lowercase. No external font or image hotlinks. `robots.txt` still blocks indexing. CI export checks pass for the changed export. The Stage 18 scroll test is passed. The live URL is opened with `?v=<random>` at 1440, 768 and 390.
 
-**Gate:** the live URL matches the local build, CI is green for this export, no 404s in the network tab.
+**Gate:** the live URL matches the local build, CI is green for this export, no 404s in the network tab, and the scroll test is passed.
 
 **Time box:** 15 minutes. **Files:** `09-technical-qa.md`.
 
-## Stage 19. Final QA
+## Stage 20. Final QA
 
 **Produce:** the completed technical QA checklist (every row pass/fail with evidence), the critic report, the updated `ledger.md`, `docs/references-index.md` entry, and a one-line entry in the owner log if the page was shown.
 
-**Check:** run every row of `09-technical-qa.md` on the live URL. Re-read page copy for em dashes, en dashes, emoji, vague words and banned claims. Re-check each fact against the ledger.
+**Check:** run every row of `09-technical-qa.md` on the live URL, including the scroll test S1 to S8 at 390 and 1440 with a cache buster. Re-read page copy for em dashes, en dashes, emoji, vague words and banned claims. Re-check each fact against the ledger.
 
 **Gate:** every technical row passes or has a written exception, the critic score is a pass, and the ledger and references index are updated.
 
 **Time box:** 30 minutes. **Prompt:** final technical audit in `10-prompt-library.md`.
 
-## Stage 20. Presentation to the owner
+## Stage 21. Presentation to the owner
 
 **Produce:** a short presentation: the live link, the one idea on the page, the 3 things the owner should notice (not 10), what is real and sourced, and one clear next step.
 
