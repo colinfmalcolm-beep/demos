@@ -1,3 +1,5 @@
+> Superseded 31 Dec 2026 by `docs/system/01-workflow.md` (workflow), `docs/system/02-design-directions.md` (one direction instead of five looks) and `docs/system/08-critic-rubric.md` (100-point critic rubric). Read `docs/system/README.md` first. This file is kept as history; where it conflicts with `docs/system/`, the new files win.
+
 # How good AI-built websites are actually made (research 2026-12-26)
 
 Colin: "figure out what people who make good ai websites do, then copy them exactly."
