@@ -93,7 +93,7 @@ Ground and composition rhythm (no ground or composition more than twice, none co
 
 ## 5. Build and QA record
 
-Build: `looks/wolfs-flooring/new/index.html` (22,155 bytes at build; 22,310 bytes after the fix pass), `assets/img/` 13 webp files (1,161,022 bytes after the fix pass), `assets/fonts/` 2 woff2 (81,460 bytes) plus 2 OFL licence files. No other page touched.
+Build: `looks/wolfs-flooring/new/index.html` (22,155 bytes at build; 22,310 bytes after the round 2 fix pass; 22,271 bytes after the round 3 fix pass), `assets/img/` 13 webp files (1,161,022 bytes after the fix pass), `assets/fonts/` 2 woff2 (81,460 bytes) plus 2 OFL licence files. No other page touched.
 
 Local QA 2026-12-31 (served from the chat preview host, 1440x900, 1024x768, 768x1024, 390x844; fresh load per width):
 - 0 console errors, 0 failed requests, 0 page errors at all four widths.
@@ -145,3 +145,17 @@ Page commit `160e09c8fe78906caee7747842a9f6ced74d484f` (removed its own workflow
 - Phone first screen at 390x844: brand, top-bar tel link, kicker, h1 "Floors, tile and bathrooms.", lead, rating "5.0 from 33 Google reviews", Call button, See the work (t 409.3 to 453.3) and the hero photo top from y 489, all inside 844. 768x1024 shows all hero copy, buttons and hero photo top; 1024x768 shows the whole hero; 1440x900 shows the whole hero photo and buttons.
 - Loaded transfer at DPR 1: 553 KB at 1440, 394 KB at 1024, 349 KB at 768 and 349 KB at 390 (HTML, both woff2 fonts and the six selected webp files). Under 1 MB at every width.
 - No visual fault found in any live screenshot: tile triptych flush with no void, backsplash crop clean, services copy clean, review columns end together, no overlap, no clipped heading, no broken image, no missing font.
+
+### Fix pass 2026-12-31 (round 3)
+
+Two faults from the critic panel fixed; nothing else on the page changed, every fact kept, same direction, fonts and palette.
+
+1. Visit copy: deleted the paragraph "Call to ask for a quote on flooring, tile or a bathroom." from the contact block so it no longer repeats the h2 "Call to ask for a quote.". Kept the Contact kicker, the h2, the Call button, the Directions link, the address and the hours. Copy block 198.2 / 177.7 / 166 / 255.4 / 255.4px tall and section 447.5 / 386.8 / 551.6 / 641 / 641px tall at 1440, 1024, 768, 390 and 360.
+2. Hero kicker: added `.hero .kicker{text-wrap:balance}`. At 360 and 390 the kicker breaks as "FLOORING AND" / "RENOVATIONS, WATERLOO" (two lines, 41.6px tall); the same break holds from 350 to 440; at 460 and up it stays on one line (20.8px tall) at 460, 480, 560, 768, 1024 and 1440.
+
+Local QA round 3 2026-12-31 (chat preview host, 1440x900, 1024x768, 768x1024, 390x844, 360x844; fresh load per width; hero and visit screenshots viewed at 360, 390, 768, 1024 and 1440):
+- 0 console errors, 0 failed requests, 0 page errors at all five widths.
+- No sideways scroll: scrollWidth equals clientWidth at 1425, 1009, 753, 375 and 345.
+- 0 text nodes under 16px and 0 links or controls under 44px at all five widths.
+- All six images loaded, none upscaled at DPR 1 (same selected widths as round 2).
+- 390x844 and 360x844 first screens: brand, tel link, kicker (two lines), h1, lead, rating, Call button, See the work and hero photo top at 390; at 360 the Call button ends at y 453 and the hero photo starts at y 539, all inside 844.
