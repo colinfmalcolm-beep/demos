@@ -34,7 +34,6 @@ const SRC = {
   b02: CDN + "a3c6c0a0bf294c0999c4748197c5cc-paradise-barbershop-inspiration-60597364a7b1483faee333e63a398a-booksy.jpeg",
   b06: CDN + "11016be378974003b7a2f6591bc6dc-paradise-barbershop-inspiration-8ee8a095db3c4962b56ebfe8f2321c-booksy.jpeg",
   b18: CDN + "7fd3efcf60354c429f0eba0ab5e990-paradise-barbershop-inspiration-745fde78f99d493494ed3d0cc5834b-booksy.jpeg",
-  b20: CDN + "37bfbb1c559149d19066ec14c95eaf-paradise-barbershop-inspiration-76f49cb6d6934868845c9fb6f34e62-booksy.jpeg",
   b19: CDN + "b81633c9c9984ec0bb36f1d5e91757-paradise-barbershop-inspiration-e52814e0ee5041178a152da8a24563-booksy.jpeg",
   b25: CDN + "d0644007a8c644a9b6ac1a34aa7ad6-paradise-barbershop-inspiration-c610bad2918e403d9a9168d92b9707-booksy.jpeg",
 };
@@ -42,15 +41,19 @@ const SRC = {
 // name, source key, source size, crop {left, top, width, height}, export width, quality
 // Largest CSS boxes: hero lead 410 (needs 820), hero tiles 198 (396),
 // work side part 344 (688), work kid curly 344 (688), shop interior 350 (700).
-// Phone boxes: work photos 343 (686), interior 343 (686).
+// Phone boxes: hero tiles 166 (332), work photos 343 (686), interior 343 (686).
 const JOBS = [
   ["hero-lead", "b06", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, 936, 78],
   ["hero-tile-fade", "b18", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, 480, 78],
-  ["hero-tile-kid", "b20", [1440, 1440], { left: 144, top: 0, width: 1152, height: 1440 }, 480, 78],
+  // Hero tile shop: b19 710x710 interior, crop 520x650 at left 185 top 60 (4:5), tight on two chairs and the wall.
+  // Export 480x600, over 2x the 198x248 tile box.
+  ["hero-tile-shop", "b19", [710, 710], { left: 185, top: 60, width: 520, height: 650 }, 480, 78],
   ["work-kid-curly", "b25", [1079, 1079], { left: 108, top: 0, width: 863, height: 1079 }, 850, 78],
-  // Side part: crop only, no extension or blend. 4:5 from the 879 square: 688x860 at left 0 top 0.
-  // Ends at the collar, above the out-of-focus foreground at the source bottom. No resize: export 688x860.
-  ["work-side-part", "b02", [879, 879], { left: 0, top: 0, width: 688, height: 860 }, 688, 78],
+  // Side part: crop only, no extension or blend. 4:5 from the 879 square: 703x879 at left 0 top 0,
+  // the widest 4:5 crop that holds the whole head (hair x 6 to 693, top y 40, chin y 868),
+  // with margins of about 6 left, 10 right, 40 top and 11 bottom.
+  // No resize: export 703x879, shown at max 344px CSS wide (2x needs 688).
+  ["work-side-part", "b02", [879, 879], { left: 0, top: 0, width: 703, height: 879 }, 703, 78],
   ["interior", "b19", [710, 710], { left: 5, top: 0, width: 700, height: 700 }, 700, 78],
 ];
 
