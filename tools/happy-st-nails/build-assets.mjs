@@ -31,7 +31,7 @@ const SRC = {
 // name, source key, expected source px, focus [x,y], crop percent, widths, quality
 const JOBS = [
   ["hero-pink-orchid", "h02", [2048, 1536], [50, 50], 20, [1400, 760, 520], 80],
-  ["work-pink-ombre", "h09", [4032, 3024], [55, 45], 25, [1200, 760, 520], 80],
+  ["work-pink-ombre", "h09", [4032, 3024], [100, 45], 25, [1200, 760, 520], 80],
   ["work-line-art", "h06", [1190, 1711], [50, 45], 25, [860, 560, 420], 82],
   ["work-botanical", "h03", [1115, 1505], [55, 50], 25, [760, 560, 420], 82],
   ["work-marble", "h04", [3024, 4032], [0, 40], 25, [1000, 700, 480], 80],
@@ -44,6 +44,13 @@ const FONTS = [
   ["https://raw.githubusercontent.com/google/fonts/main/ofl/gloock/OFL.txt", "OFL-Gloock.txt", "321e28d45a430e017d9d1d6a47ef1fd261aad354723b014cf1933a765036c311"],
   ["https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/OFL.txt", "OFL-PlusJakartaSans.txt", "995c7199cab65954f545996326755daee7b63cc6b42b06c13da1f9502ab08a99"],
 ];
+
+// Crop boxes that must come out exactly as recorded in leads/happy-st-nails-facts.md.
+// work-pink-ombre is anchored to the source right edge (left 540, focus x 100) so the
+// outer nail of the right hand stays fully inside the frame.
+const EXPECTED_CROP = {
+  "work-pink-ombre": [540, 182, 3492, 2619],
+};
 
 const EXPECTED_IMAGES = JOBS.flatMap(([name, , , , , widths]) => widths.map((w) => `${name}-${w}.webp`)).sort();
 
@@ -76,6 +83,12 @@ async function main() {
     }
     if (r.crop.left < 0 || r.crop.top < 0 || r.crop.left + r.crop.width > r.real.width || r.crop.top + r.crop.height > r.real.height) {
       throw new Error(`${name} crop is larger than the source; refusing to upscale`);
+    }
+    if (EXPECTED_CROP[name]) {
+      const box = [r.crop.left, r.crop.top, r.crop.width, r.crop.height];
+      if (box.join(",") !== EXPECTED_CROP[name].join(",")) {
+        throw new Error(`${name} crop box changed: expected ${EXPECTED_CROP[name].join(",")} got ${box.join(",")}`);
+      }
     }
     for (const o of r.outputs) {
       if (o.width >= r.crop.width) throw new Error(`${name} export ${o.width} is not narrower than crop ${r.crop.width}`);
