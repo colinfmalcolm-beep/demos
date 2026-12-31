@@ -354,3 +354,13 @@ Style sheets and locked palettes: `looks/the-patch/styles.md`. Source comment at
 Screenshots are the gallery preview images for each award page, saved 30 Dec 2026.
 
 `docs/references/` holds the gallery screenshots. `references/` holds the backfilled business cards (sets 1 to 3 and shipped sites).
+
+## Single-direction page references (31 Dec 2026)
+
+Wolfs Flooring and Renovations, `looks/wolfs-flooring/new/index.html` (built 31 Dec 2026). Three live references opened at 1440 and 390 on 31 Dec 2026; screenshots kept in `docs/references/` as `wolfs-vetta-1440-2026-12-31.jpg`, `wolfs-vetta-390-2026-12-31.jpg`, `wolfs-clayworks-1440-2026-12-31.jpg`, `wolfs-clayworks-390-2026-12-31.jpg`, `wolfs-marvell-1440-2026-12-31.jpg`, `wolfs-marvell-390-2026-12-31.jpg` (local reference copies, the same way the OZ FLOORS new page keeps its reference shots).
+
+- [Vetta Design & Build](https://www.vettabuild.ca/): asymmetric split hero with a tall right-edge photo, ruled service ledger, square filled button and underline links. Taken: split hero, ledger rows, square button, photo bleeding over a stepped block. Not taken: serif luxury look, stock-house photo, their sideways scroll at 390.
+- [Clayworks](https://clay-works.com/): quiet warm ground, full-bleed material bands, plain labels. Taken: full-width floor band opening a chapter, uncrowded gallery tiles, plain text labels. Not taken: cookie modal, product labels, tiny caption type.
+- [Marvell Tile & Stone](https://www.marvellco.com.au/): gridded trade reference, photos overlapping display type. Taken: square edges, photo over a solid architectural block, one tall tile setting the gallery height with a square at its foot. Not taken: white-on-light contrast, one-screen site, scroll animation.
+
+Sources recorded in `leads/wolfs-flooring-facts.md` section 3. The five-look set in `looks/wolfs-flooring/` keeps its own references in `references/wolfs-flooring.md`.
