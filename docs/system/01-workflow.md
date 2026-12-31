@@ -1,0 +1,222 @@
+# Master workflow, start to finish
+
+One page for one local shop. 20 stages. Each stage says what it produces, what is checked, and what must be true before the next stage starts. Time boxes are targets for one builder with an AI assistant; they are not deadlines.
+
+## Who does what
+
+| Role | Who | Does | Never does |
+|---|---|---|---|
+| Builder | One chat or one agent | Research, photos, plan, build, refine, fix | Score its own page for the gate |
+| Critic | A fresh agent or a different model with no build history | Opens the rendered page, scores with the rubric, writes named fixes | Edits the page, sees the builder's notes or scores |
+| Owner | Colin | Approves the direction when there is a real fork, shows the page to the shop, records the reaction | Approves a page with unverified facts |
+| Shop owner | The business | Supplies photos, confirms facts, gives reactions | Nothing technical |
+
+## Efficiency rules
+
+- Never build more than one full page. If two directions are genuinely close after the scorecard, build first screens only for both, pick one, delete the other.
+- Never do a stage twice unless its input changed. A photo swap reopens photo score and hero crop only, not research.
+- Reuse the shared parts in `starters/` (buttons, focus ring, call bar, photo grade, CI, screenshot tool). Reuse references from the library when they fit. Do not re-decide shared parts.
+- Write facts once in the ledger, then copy them from the ledger to the page.
+- Time box research at 30 minutes. If a fact cannot be found in 10 minutes, mark it NOT FOUND and move on. The page can ship without it.
+- Stop polishing when the independent score is 85 or more and the latest pass gained under 2 points. Report what is left instead of circling.
+- No stage exists to make the builder feel finished. If a stage produces nothing the next stage uses, cut it for this shop.
+
+## Stage 1. Discovery and selection
+
+**Produce:** a one-line candidate card: shop name, trade, town, listing URL, photo count, why it is a good demo.
+
+**Check:** the shop has at least 3 usable photos at 1200px or wider, or 1 exceptional photo plus strong facts for a type-led direction. The shop is real, local enough for Colin to visit, and has a Google listing with a phone number.
+
+**Gate:** the candidate is worth 4 to 6 hours of work. Drop shops with only tiny or blurry photos (the flooring, drywall and plaster cases) and shops with no reachable photo source. Keep trades with strong photo supply: barber, salon, nails, tattoo, cafe, gym, and any trade where the listing has 20+ good photos.
+
+**Time box:** 15 minutes per candidate. **Files:** `02-design-directions.md` for photo-supply fit.
+
+## Stage 2. Business research
+
+**Produce:** `leads/<slug>-facts.md`, the facts ledger (template in `07-content-business.md`). Every row: fact, exact value or quote, source URL, date read, status (verified / not found / conflict).
+
+**Check:** name, trade/category, address, phone, rating and review count, hours, services and at least 3 real reviews if they exist. Services are checked against the shop's own site and booking page, not the listing alone. Photos are counted and their source is written down.
+
+**Gate:** the ledger has no invented row and no "assumed" row. Each confirmed fact has a source and a date. Conflicts are written down, not smoothed over.
+
+**Time box:** 30 minutes. **Prompt:** business research in `10-prompt-library.md`.
+
+## Stage 3. Competitor research
+
+**Produce:** 3 real competitors (same trade, same or nearby region) with URL, what their site leads with, and one thing customers clearly expect from the trade (for example: emergency phone, free estimate, menu, booking, before/after).
+
+**Check:** each competitor URL is opened, not remembered. Record what they do well and one gap the shop can fill with real facts.
+
+**Gate:** the design plan can name one trade expectation the page must meet and one thing the shop has that competitors do not show.
+
+**Time box:** 20 minutes. **Files:** `03-reference-library.md`.
+
+## Stage 4. Photo collection and assessment
+
+**Produce:** raw photos saved under `looks/<slug>/raw/` with a source note; a photo score sheet for every candidate (template in `04-photography.md`); a shortlist with roles: hero, support, gallery, reject, with reasons.
+
+**Check:** real pixel size of every photo, measured. Sharpness, light, clutter at edges, subject completeness, desktop and phone crop potential. No upscaling. No stock, no AI, no other shop's work.
+
+**Gate:** the hero scores at least 24 of 30 on the photo score, 4 of 5 on direction fit, and passes the hero crop test on the subject (full haircut, full face, full product, full room edge). If no photo passes, the direction changes to type-led (E) or service-led (C) and the photo plan is rewritten. Never force a failed photo into a hero.
+
+**Time box:** 45 minutes. **Prompt:** photo evaluation in `10-prompt-library.md`. **Tool:** `tools/photo`.
+
+## Stage 5. Content collection
+
+**Produce:** the section content in the ledger: services with one or two plain sentences each, prices only if real, 2 to 4 real reviews trimmed without changing words, hours, area served, contact and booking links, FAQs if real questions exist.
+
+**Check:** every number, name, year, price, qualification and claim has a source. Reviews are verbatim or trimmed with "..." and attributed as they appear on the source. Hours match the source date.
+
+**Gate:** every section in the plan has its facts available or is marked NOT AVAILABLE and will be left out. No placeholder text survives this stage.
+
+**Time box:** 30 minutes. **Files:** `07-content-business.md`.
+
+## Stage 6. Design strategy
+
+**Produce:** the design brief in the ledger: primary direction (A to H), one supporting mode at most, the customer's job in one sentence, the main conversion goal, the evidence for the direction, and the anti-goal (what this page must not look like).
+
+**Check:** fill the selection scorecard in `02-design-directions.md`. Read the last 3 entries in `ledger.md`. If the same direction was used on 2 shops in the same trade and region, pick a different direction or a clearly different composition.
+
+**Gate:** one direction is chosen and written down with its scorecard. No "we will see" and no five parallel looks.
+
+**Time box:** 15 minutes. **Prompt:** design direction in `10-prompt-library.md`.
+
+## Stage 7. Reference selection
+
+**Produce:** 3 to 5 real references in the design plan. Each: URL, date opened, direction/industry/type/photo category, what is good, the exact principle to adapt, and what NOT to take. Save a 1440 and 390 screenshot in `docs/references/<slug>-<name>-<date>.jpg`.
+
+**Check:** every URL opened today and answers. Each reference maps to a different job (for example: one for hero composition, one for type, one for the gallery or section rhythm). No reference is copied wholesale.
+
+**Gate:** at least 3 references opened and recorded, at least one from the same trade or customer situation, and the plan names the single page in the set that will use each principle.
+
+**Time box:** 25 minutes. **Prompt:** reference analysis in `10-prompt-library.md`. **Files:** `03-reference-library.md`.
+
+## Stage 8. Type and colour
+
+**Produce:** two faces (display and body) or one family, with weights, roles and fallback; the colour roles as hex values with contrast checks; the accent and its use rule; the source evidence for both (sign, photo, interior, product, owner's existing brand); the type scale for this page.
+
+**Check:** all body text 16px or more. Display line length and mobile size tested with the real headline. Body measure 45 to 75 characters. Contrast: 4.5:1 for body and small text, 3:1 for large text and UI, 7:1 for display text over photos. Accent comes from the shop, not a theme. No purple gradient. Fonts are licensed for self-hosting (licence file included).
+
+**Gate:** the choices are recorded in `ledger.md` with the reason. The display face is not a reflex choice from the last 3 shops in the same trade.
+
+**Time box:** 20 minutes. **Files:** `05-typography-colour.md`, `ledger.md`.
+
+## Stage 9. Wireframe and layout plan
+
+**Produce:** a section-by-section plan: each section's job, layout block, content, and height in screens; the first screen at 390 and 1440; the gallery pattern; the section rhythm strip (colour and shape of each section in order); the mobile reflow order.
+
+**Check:** no three consecutive sections use the same layout. Every section has a job that is not "more words". The first screen carries what the shop sells, where it is, one primary action, and one proof point if real proof exists. The gallery pattern suits the number of good photos. All key facts are reachable within two phone screens of scroll.
+
+**Gate:** the plan covers every confirmed fact that matters to the customer, and nothing is on the page without a reason.
+
+**Time box:** 20 minutes. **Prompt:** design plan in `10-prompt-library.md`. **Files:** `06-layout-composition.md`.
+
+## Stage 10. Build
+
+**Produce:** the page file at `looks/<slug>/index.html` (or the agreed path), with local fonts, local images, inline or local CSS, relative paths, width/height on every image, the page comment block (facts source, photos, fonts, colours), and a first pass on all sections.
+
+**Check:** the source comment records facts, photo files and crops, font files and the accent source. The page opens from a local server without console errors. Section shapes follow the plan.
+
+**Gate:** every section is present at 1440, content is real, no placeholder. The page works with JavaScript disabled for reading (no content gated by scripts).
+
+**Time box:** 2 to 4 hours. **Prompt:** build in `10-prompt-library.md`.
+
+## Stage 11. Interactions
+
+**Produce:** only the movement the page needs: hero photo settle, one section entrance, hover and focus states, gallery scroll or snap, mobile call bar if it does not cover content. All from the toolkit in `06-layout-composition.md`.
+
+**Check:** reduced motion removes movement. Keyboard focus is visible on every link and control. Nothing moves position on hover. No parallax, 3D, scroll-jacking, auto-carousel, looping decoration. A preloader, if used at all, is an overlay, under 1.0s, shown once per session, and never blocks a click.
+
+**Gate:** the page is fully usable with every script turned off; motion adds polish, not function.
+
+**Time box:** 30 minutes.
+
+## Stage 12. Desktop refinement
+
+**Produce:** screenshots at 1440x900 and 768x1024, full page, after scrolling lazy images. A fixed list from the critic pass, applied.
+
+**Check:** the first screen at 1440, hero composition, headline size and line breaks, photo and type interaction, section rhythm, column alignment, measure, spacing, footer. No horizontal scrollbar. No orphan words. Images sharp at their display size.
+
+**Gate:** the full desktop page has no unfinished section and no duplicated fact block.
+
+**Time box:** 40 minutes. **Prompt:** desktop refine in `10-prompt-library.md`. **Tool:** `tools/shot`.
+
+## Stage 13. Mobile refinement
+
+**Produce:** screenshots at 390x844 and 360x780, full page. The mobile-specific composition: hero crop, type sizes, section order, call bar, tap targets.
+
+**Check:** the hero photo is composed for a tall frame (subject whole, no cut haircut), headline fits without a single word on its own line unless intended, taps 44px or more, body 16px or more, no sideways scroll, no covered buttons, gallery usable by thumb, phone number and address easy to find, nothing under 15px of horizontal padding.
+
+**Gate:** the phone page could be shown to the owner as is. If the desktop page and phone page feel like two designs, fix the phone layout, not just the widths.
+
+**Time box:** 40 minutes. **Prompt:** mobile refine in `10-prompt-library.md`.
+
+## Stage 14. Accessibility
+
+**Produce:** a short a11y note in the page comment or report: contrast ratios checked, focus order, alt text, heading order, language, reduced motion, tap sizes.
+
+**Check:** run axe (tools/ci or browser extension). Fix every serious or critical issue. Every image has meaningful alt text or empty alt if decorative and redundant. One h1. Landmarks: header, nav, main, footer. Links say where they go (not "click here"). Phone link `tel:`, email `mailto:`. Booking/directions links open correctly. Focus ring visible on dark and light grounds.
+
+**Gate:** zero serious or critical axe issues; contrast and tap sizes pass with measured values, not by eye.
+
+**Time box:** 15 minutes. **Files:** `09-technical-qa.md`.
+
+## Stage 15. Performance
+
+**Produce:** measured numbers: transfer size, largest files, LCP, CLS, Lighthouse mobile performance if available, and a list of fixes applied.
+
+**Check:** budgets in `09-technical-qa.md`: first view under 600 KB, whole page under 1.5 MB (target 1.0 MB), hero under 250 KB, each gallery image under 300 KB and lazy-loaded, fonts only the weights used, width/height on every image, no layout shift.
+
+**Gate:** at least: no single image over 400 KB, no 4 large gallery images loading on first paint, hero preloaded or `fetchpriority="high"`, CLS under 0.1, Lighthouse performance 70+ on mobile (the CI floor is 50; the builder's floor is 70; below 70 needs a written reason).
+
+**Time box:** 15 minutes. **Tool:** `tools/ci/run.mjs --only <slug>` when the page is an export; DevTools otherwise.
+
+## Stage 16. Independent criticism
+
+**Produce:** a critic report: 100-point rubric table with each category score and total, verdict (pass at 85+ and category minimums), then every issue in the required format: problem, where, why it lowers quality, exact fix, how to verify.
+
+**Check:** the critic is not the builder, works from fresh screenshots at 1440, 768 and 390 plus the live URL, receives the facts ledger and the design plan, and does not see the builder's notes or scores. The critic must scroll the whole page and open the phone view. No automatic cap for a legitimate design choice; no bonus for minimalism or complexity.
+
+**Gate:** a pass needs 85/100 or more, plus Visual identity >= 11/15, Layout >= 11/15, Content and trust >= 9/12, Mobile >= 8/11, and zero critical defects. Anything else goes to Stage 17.
+
+**Time box:** 20 to 30 minutes. **Prompt:** independent critic in `10-prompt-library.md`. **Files:** `08-critic-rubric.md`.
+
+## Stage 17. Corrections
+
+**Produce:** the corrected page and a change list: each critic issue, what changed, the file or line, and the re-check result.
+
+**Check:** fix in rubric order (critical defects first, then visual identity, layout, photography, type, content, conversion, mobile). Do not trade a real business fact for a cleaner layout. Do not "fix" by hiding a missing fact. After fixes, retake all screenshots.
+
+**Gate:** every critical and major issue is fixed or explicitly reported as blocked (with the cause: photo quality, missing facts, direction trade-off). Do not run an unlimited loop: three critic passes maximum, then report.
+
+**Time box:** 45 to 60 minutes. **Prompt:** correction in `10-prompt-library.md`.
+
+## Stage 18. Deploy
+
+**Produce:** the export folder `exports/<slug>/` (or the instructed `looks/` path) self-contained: `index.html`, local CSS, JS, fonts, images, relative links only. Commit, push to main, wait for Pages.
+
+**Check:** no live page is overwritten without instruction. All asset paths are relative and lowercase. No external font or image hotlinks. `robots.txt` still blocks indexing. CI export checks pass for the changed export. The live URL is opened with `?v=<random>` at 1440, 768 and 390.
+
+**Gate:** the live URL matches the local build, CI is green for this export, no 404s in the network tab.
+
+**Time box:** 15 minutes. **Files:** `09-technical-qa.md`.
+
+## Stage 19. Final QA
+
+**Produce:** the completed technical QA checklist (every row pass/fail with evidence), the critic report, the updated `ledger.md`, `docs/references-index.md` entry, and a one-line entry in the owner log if the page was shown.
+
+**Check:** run every row of `09-technical-qa.md` on the live URL. Re-read page copy for em dashes, en dashes, emoji, vague words and banned claims. Re-check each fact against the ledger.
+
+**Gate:** every technical row passes or has a written exception, the critic score is a pass, and the ledger and references index are updated.
+
+**Time box:** 30 minutes. **Prompt:** final technical audit in `10-prompt-library.md`.
+
+## Stage 20. Presentation to the owner
+
+**Produce:** a short presentation: the live link, the one idea on the page, the 3 things the owner should notice (not 10), what is real and sourced, and one clear next step.
+
+**Check:** open the page on a phone, not a laptop. Show the first screen, the work, and how a customer calls or books. Say the price and what you need from the owner (photos, facts, booking link). Never promise anything the page does not say. Record the owner's reaction, which page they pointed at, and the next step the same day.
+
+**Gate:** the owner understands what the page does, what it costs and what happens next. One follow-up only, then stop.
+
+**Time box:** 20 minutes at the shop or on a call.
