@@ -103,7 +103,7 @@ Page composition plan (each section a different composition; grounds: honey twic
 1. Hero, honey field. Top bar inside hero: brand left, four anchor links right on desktop (hidden on phones to keep the first screen compact). Kicker, giant h1 OZ FLOORS, then a three-column fact row on desktop: lead left; rating, big tel link and Call button in the middle; hours right. On phones one column in this exact order: kicker, name, lead, rating, tel link, Call button, hours. All of it must sit inside 390x664 without scrolling.
 2. Work, paper field, asymmetric 7/5 split with the stair photo first in the DOM (left on desktop, above on phones) and text bottom-aligned at its right: kicker "The work", h2 "Curved oak stairs and oak floor.", one sentence F11. Photo used once.
 3. Floor types, espresso field. Kicker and h2 "Three floor types.", then three full-width board rows. Each row has one 8px seam (honey, washed, paper), the floor type name in huge Darker Grotesque on the left, plain description on the right. Names and descriptions exactly from F8 to F10. No numbers, no cards. At 720px and up the name and description sit side by side; below, stacked.
-4. Showroom, paper field, reversed asymmetric 5/1/5 split: text left (kicker "The showroom", h2 "Sample boards on the showroom wall.", copy from F7 and the rack wall), racks photo right and smaller than the stair. Photo used once. Stacks text then photo on phones.
+4. Showroom, paper field, reversed asymmetric 5/1/5 split: text left (kicker "The showroom", h2 "Sample boards on the showroom wall.", copy from F7 plus the helpful floor selection point in F13), racks photo right and smaller than the stair. Photo used once. Stacks text then photo on phones.
 5. Reviews, washed grey field. Two-column quote composition: Tom Kavassalis's review in large Darker Grotesque as the lead quote on the left; Melissa Ricci and James Goldstein in Radio Canada in a narrow right column, each with an 8px espresso bar above. Names plus "Google review"; no stars, no rating repeated. Google listing link once at the foot of the section, label "Read all reviews on Google".
 6. Visit, honey field. Kicker, h2 "Call Ozi, or come to the showroom.", then split: address, unit line, large tel link and Call plus Get directions buttons left; hours list (thick top and bottom bars, three day rows, holiday note) right. Phone and directions may repeat as primary actions. Google listing is not repeated here.
 7. Footer, espresso field. Identity, town (Mississauga, Ontario), phone tel link, one-line hours summary, Directions and Back to top. No address or category repeated.
@@ -114,7 +114,7 @@ Facts on the page and where they appear (S5 map):
 - F4 phone: hero tel link and Call button (primary action), Visit tel link and Call button, footer tel link.
 - F5 rating: hero only, once.
 - F6 hours: hero compact summary, Visit full days plus holiday note, footer one-line summary.
-- F7 Ozi: Showroom copy ("Ozi owns OZ FLOORS"); the heading names the sample boards on the showroom wall.
+- F7 Ozi: Showroom copy ("Ozi owns OZ FLOORS. Come in and he will help you pick."; the second sentence is supported by F13); the heading names the sample boards on the showroom wall.
 - F8 to F10: Floor types rows, each once. F11: Work section, once.
 - F12 to F14: Reviews, each once.
 - F15 Google listing: reviews link once. F16 directions: Visit button and footer link.
@@ -212,3 +212,13 @@ Live re-check after Pages deployed commit 6ff252d, cache buster on every URL, fr
 | Loaded transfer (bytes) | 298,503 | 216,095 | 298,503 | 151,491 |
 
 Loaded transfer at 390 is 151,491 bytes and at 1440 is 298,503 bytes. Files loaded: page 22,739 bytes, two woff2 fonts, stair (760w at 1440, 1024 and 768; 480w at 390) and racks (760w at 1440 and 768; 480w at 1024 and 390). Live first and full screenshots viewed at all four widths: work/shots/r2-live-{1440,1024,768,390}-{first,full}.jpg. Process note: the connected GitHub app hit a tool-argument size limit on the full page, so a temporary runner commit 2722508 rebuilt the page from round 1 commit 301241e, applied the four exact CSS edits, verified sha256 and removed the runner files in page commit 6ff252d; the final .github tree has no temporary files.
+
+### Round 3 copy fix (2026-12-31)
+
+One copy fault fixed; nothing else changed. Page commit 59293cd6d4cba3650dd358c349b5fc4baacba432; final page 22,734 bytes, sha256 e72aa32317130586898a4a196bd3a865bd18ef189302c1ed2acfc24dfbcf6b27.
+
+The Showroom body line changed from "Ozi owns OZ FLOORS. The sample boards sit on the rack wall." to "Ozi owns OZ FLOORS. Come in and he will help you pick." The first sentence stays. The second sentence removes the repeat of "sample boards" and "wall" from the heading ("Sample boards on the showroom wall."). It is supported by F13, Melissa Ricci's review line "Oz was very welcoming and helpful in the floor selection process." No new claim is added. Heading, photos, crops, layout, palette, type pair, reviews and footer stay as built.
+
+Paragraph CSS is unchanged: max-width 360px, 20px type on 30px lines. At 1440, 1024, 768 and 390 the paragraph is 2 lines and 60px tall; its width is 360px at 1440, 1024 and 768 and 339px at 390, identical to round 2. Showroom section heights are unchanged: 828.8px at 1440, 608.05px at 1024, 1125.34px at 768 and 716.17px at 390. Page heights stay 4771, 3786, 4843 and 4627.
+
+Live re-check after Pages deployed commit 59293cd, cache buster on every URL, fresh browser contexts at DPR 1: at 1440, 1024, 768 and 390 there were 0 console errors, 0 page errors, 0 failed requests, 0 HTTP 400+ responses, no sideways scroll, both fonts loaded, both photos loaded at their round 2 sizes and not upscaled, 0 text under 16px and 0 tap targets under 44px. The heading stays "Sample boards on the showroom wall." Screenshots of the Showroom section at 1440 and 390 were viewed: work/shots/r3-live-showroom-1440.jpg and work/shots/r3-live-showroom-390.jpg. Full-page screenshots work/shots/r3-live-{1440,1024,768,390}-full.jpg were saved. Process note: the connected GitHub app staged a one-file temporary workflow in commit c6c6cd46d088b85ccf8a196e0782205241310e56; it applied the one-line edit, checked sha256 and removed itself in page commit 59293cd; the .github tree has no temporary files.
