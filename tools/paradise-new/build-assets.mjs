@@ -41,15 +41,16 @@ const SRC = {
 
 // name, source key, source size, crop {left, top, width, height}, export width, quality
 // Largest CSS boxes: hero lead 410 (needs 820), hero tiles 198 (396),
-// work side part 350 (700), work kid curly 350 (700), shop interior 350 (700).
+// work side part 344 (688), work kid curly 344 (688), shop interior 350 (700).
 // Phone boxes: work photos 343 (686), interior 343 (686).
 const JOBS = [
   ["hero-lead", "b06", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, 936, 78],
   ["hero-tile-fade", "b18", [2340, 2340], { left: 234, top: 0, width: 1872, height: 2340 }, 480, 78],
   ["hero-tile-kid", "b20", [1440, 1440], { left: 144, top: 0, width: 1152, height: 1440 }, 480, 78],
   ["work-kid-curly", "b25", [1079, 1079], { left: 108, top: 0, width: 863, height: 1079 }, 850, 78],
-  // Side part: crop only, no extension or blend. 4:5 from the 879 square: 703x879 at left 0 top 0.
-  ["work-side-part", "b02", [879, 879], { left: 0, top: 0, width: 703, height: 879 }, 700, 78],
+  // Side part: crop only, no extension or blend. 4:5 from the 879 square: 688x860 at left 0 top 0.
+  // Ends at the collar, above the out-of-focus foreground at the source bottom. No resize: export 688x860.
+  ["work-side-part", "b02", [879, 879], { left: 0, top: 0, width: 688, height: 860 }, 688, 78],
   ["interior", "b19", [710, 710], { left: 5, top: 0, width: 700, height: 700 }, 700, 78],
 ];
 
