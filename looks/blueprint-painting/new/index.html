@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<!--
+  Blueprint Painting Co. (looks/blueprint-painting/new/index.html)
+  Direction: C service-led, F asymmetric/architectural supporting. Hero pattern: service-led split (pattern 10).
+  Facts: Google Maps listing for Blueprint Painting Co. Kitchener-Waterloo, read 2026-12-31 (see leads/blueprint-painting-facts.md).
+    Listing URL: https://www.google.com/maps/place/Blueprint+Painting+Co.+Kitchener-Waterloo/@43.4867418,-80.5617913,17z/data=!3m1!4b1!4m6!3m5!1s0x497648ba955cbcc7:0xb2b52b5282c96ad0!8m2!3d43.4867418!4d-80.5617913!16s%2Fg%2F11p76_x68q
+    Services list, free estimates, fully insured and service area: owner post on the listing, 27 Jul 2026.
+    Reviews: ssahler1, Jeremy Core and mackenzie wheeldon, trimmed with "..." on Google reviews.
+    Photos: six own listing photos (b03, b09, b06, b05, b07, b04), each used once, 25% crops, one grade strength 0.8.
+  Fonts: Zilla Slab 700 (display) and Atkinson Hyperlegible 400/700 (body), OFL 1.1, local in assets/fonts/.
+  Colour: paper #F7F1E4 and blue #174E83 and ink #1C2833 sampled from the listing photos b03 and b06/b09; sand #EDE4D3 from the painted walls in b06/b09.
+  Grade: tools/photo/photo.mjs with starters/photo-grade.mjs, strength 0.8 on every photo.
+-->
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blueprint Painting Co. | Painter in Waterloo, Ontario</title>
+<meta name="description" content="Interior and exterior painting in Waterloo from Blueprint Painting Co. Free estimates, fully insured. Serving Kitchener, Waterloo, Cambridge and Guelph.">
+<meta name="theme-color" content="#F7F1E4">
+<link rel="preload" href="./assets/fonts/zilla-slab-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/atkinson-hyperlegible-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/atkinson-hyperlegible-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Zilla Slab";src:url("./assets/fonts/zilla-slab-latin-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url("./assets/fonts/atkinson-hyperlegible-latin-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url("./assets/fonts/atkinson-hyperlegible-latin-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{
+  --paper:#F7F1E4; --sand:#EDE4D3; --ink:#1C2833; --blue:#174E83; --slate:#1C2833;
+  --lbody:#DCE7F1; --lmut:#C9DAEA; --muted:#4E5E69;
+  --rule:rgba(28,40,51,.24); --lrule:rgba(247,241,228,.3);
+  --display:"Zilla Slab",Georgia,"Times New Roman",serif;
+  --body:"Atkinson Hyperlegible","Helvetica Neue",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--body);-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.reviews :focus-visible,.foot :focus-visible{outline-color:var(--paper)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 36px}
+.kicker{display:flex;align-items:center;gap:10px;font:700 16px/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.kicker.light{color:var(--lmut)}
+.mark{display:inline-block;width:12px;height:12px;background:var(--blue);flex:0 0 12px}
+.mark.light{background:var(--paper)}
+
+/* top bar */
+.top{border-bottom:1px solid var(--rule);background:var(--paper)}
+.top-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:2px 16px;min-height:64px;padding-top:6px;padding-bottom:6px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font:700 21px/1 var(--display);text-decoration:none;letter-spacing:0}
+.tel{display:inline-flex;align-items:center;min-height:44px;font:700 18px/1 var(--body);text-decoration:none;white-space:nowrap}
+.tel:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+
+/* hero: work-order split */
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:56px;align-items:start;padding-top:58px;padding-bottom:76px}
+.hero-copy h1{font:700 clamp(44px,5.6vw,82px)/.98 var(--display);letter-spacing:-.005em;text-wrap:balance;margin:18px 0 22px}
+.lead{font-size:clamp(19px,1.55vw,22px);line-height:1.45;max-width:46ch;text-wrap:balance;margin-bottom:24px}
+.proof{display:flex;align-items:baseline;gap:8px;font:700 17px/1.3 var(--body);margin-bottom:26px}
+.proof strong{font:700 26px/1 var(--display)}
+.actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;background:var(--blue);color:var(--paper);font:700 19px/1.1 var(--body);text-decoration:none;border:1px solid var(--blue);border-radius:0;transition:background-color .2s ease,border-color .2s ease}
+.btn:hover{background:#103E6B;border-color:#103E6B}
+.quiet{display:inline-flex;align-items:center;min-height:44px;font:700 18px/1.2 var(--body);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.quiet:hover{text-decoration-thickness:3px}
+.docket{background:var(--blue);color:var(--paper);padding:34px 36px 30px}
+.docket-label{font:700 16px/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--lmut);margin-bottom:6px}
+.docket-row{padding:20px 0 22px;border-bottom:1px solid var(--lrule)}
+.docket-row h3{font:700 clamp(26px,2.5vw,32px)/1.08 var(--display);color:var(--paper);margin-bottom:8px}
+.docket-row p{font-size:17px;line-height:1.5;color:var(--lbody)}
+.docket-foot{padding-top:20px;font:700 17px/1.4 var(--body);color:var(--paper)}
+
+/* work: proof sheet with rules */
+.work{background:var(--sand);padding:76px 0 64px}
+.work h2{font:700 clamp(34px,4.2vw,56px)/1.02 var(--display);text-wrap:balance;margin-top:14px}
+.sheet{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:20px;row-gap:38px;align-items:start;margin-top:34px}
+.sheet figure{min-width:0;border-top:1px solid rgba(28,40,51,.55);padding-top:12px}
+.s7{grid-column:span 7}
+.s5{grid-column:span 5}
+.note{font-size:16px;line-height:1.5;color:var(--muted)}
+.work .note{margin-top:28px}
+
+/* reviews on blueprint blue */
+.reviews{background:var(--blue);color:var(--paper);padding:74px 0 72px}
+.reviews h2{font:700 clamp(34px,4vw,52px)/1.02 var(--display);color:var(--paper);margin:14px 0 38px;text-wrap:balance}
+.rev-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:start}
+.rev-lead{border-top:2px solid var(--paper);padding-top:22px}
+.rev-lead blockquote{font:700 clamp(24px,2.35vw,31px)/1.3 var(--display);color:var(--paper);text-wrap:pretty}
+.rev-lead figcaption{margin-top:18px}
+.rev-side figure{border-top:1px solid var(--lrule);padding:20px 0 22px}
+.rev-side figure:first-child{border-top:2px solid var(--paper);padding-top:22px}
+.rev-side blockquote{font-size:19px;line-height:1.5;color:var(--lbody)}
+.rev-side figcaption{margin-top:12px}
+.reviews figcaption{font:700 16px/1.3 var(--body);color:var(--lmut)}
+.rev-link{display:inline-flex;align-items:center;min-height:44px;margin-top:30px;font:700 18px/1.2 var(--body);color:var(--paper);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.rev-link:hover{text-decoration-thickness:3px}
+
+/* visit: estimate split */
+.visit{background:var(--paper);padding:78px 0 84px}
+.visit-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.visit h2{font:700 clamp(34px,4.2vw,56px)/1.02 var(--display);text-wrap:balance;margin:14px 0 16px}
+.phone{display:inline-flex;align-items:center;min-height:56px;font:700 clamp(32px,4.4vw,58px)/1.05 var(--display);color:var(--blue);text-decoration:none;letter-spacing:.005em}
+.phone:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
+.visit-area{margin:22px 0 12px;font-size:19px;line-height:1.5;max-width:34ch}
+.visit-addr{font-size:18px;line-height:1.5}
+.dir{display:inline-flex;align-items:center;min-height:44px;font:700 18px/1.2 var(--body);color:var(--blue);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.dir:hover{text-decoration-thickness:3px}
+.hours-h{font:700 16px/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.hrow{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);font-size:19px;line-height:1.4}
+.hours .note{margin-top:14px}
+
+/* footer */
+.foot{background:var(--slate);color:var(--lmut);padding:48px 0 42px}
+.foot-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr auto;gap:28px 32px;align-items:start}
+.foot-name{font:700 26px/1.1 var(--display);color:var(--paper)}
+.foot-sub{font-size:16px;line-height:1.5;margin-top:6px}
+.foot p{font-size:17px;line-height:1.55}
+.foot a{display:inline-flex;align-items:center;min-height:44px;color:var(--paper);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.foot a:hover{text-decoration-thickness:3px}
+
+@media (max-width:899px){
+  .hero-grid{grid-template-columns:1fr;gap:36px;padding-top:40px;padding-bottom:56px}
+  .hero-copy h1{font-size:clamp(44px,7.4vw,62px)}
+  .lead{max-width:36ch}
+  .docket{max-width:640px}
+  .rev-grid{grid-template-columns:1fr;gap:30px}
+  .visit-grid{grid-template-columns:1fr;gap:38px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:20px 32px}
+}
+@media (max-width:420px){
+  .brand{font-size:18px}
+  .tel{font-size:16px}
+  .top-in{gap:4px 6px}
+}
+@media (max-width:699px){
+  .wrap{padding:0 20px}
+  .hero-grid{padding-top:30px;padding-bottom:48px}
+  .hero-copy h1{margin:14px 0 18px}
+  .lead{max-width:32ch}
+  .actions{align-items:stretch;gap:8px}
+  .btn{width:100%}
+  .quiet{align-self:flex-start}
+  .docket{padding:26px 22px 24px}
+  .work{padding:56px 0 52px}
+  .sheet{grid-template-columns:1fr;row-gap:28px;margin-top:26px}
+  .s7,.s5{grid-column:1/-1}
+  .reviews{padding:56px 0 54px}
+  .visit{padding:56px 0 60px}
+  .hrow{padding:12px 0}
+  .foot{padding:40px 0 34px}
+  .foot-grid{grid-template-columns:1fr;gap:14px}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top">Blueprint Painting Co.</a>
+    <a class="tel" href="tel:+12263391977">(226) 339-1977</a>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker"><span class="mark" aria-hidden="true"></span>Painter, Waterloo</p>
+        <h1 id="hero-h">Blueprint Painting Co.</h1>
+        <p class="lead">Interior and exterior painting in Waterloo.</p>
+        <p class="proof"><strong>5.0</strong> from 28 Google reviews</p>
+        <div class="actions">
+          <a class="btn" href="tel:+12263391977">Call (226) 339-1977</a>
+          <a class="quiet" href="#work">See the work</a>
+        </div>
+      </div>
+      <div class="docket">
+        <h2 class="docket-label">Services</h2>
+        <div class="docket-row">
+          <h3>Exterior painting</h3>
+          <p>Siding, trim, windows, doors, garages, fascia and soffit, decks and railings.</p>
+        </div>
+        <div class="docket-row">
+          <h3>Interior painting</h3>
+          <p>Rooms, offices and garages.</p>
+        </div>
+        <p class="docket-foot">Free estimates. Fully insured.</p>
+      </div>
+    </div>
+  </section>
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <p class="kicker"><span class="mark" aria-hidden="true"></span>Recent work</p>
+      <h2 id="work-h">Rooms, siding and trim.</h2>
+      <div class="sheet">
+        <figure class="s7">
+          <img src="./assets/img/work-exterior-siding-760.webp" srcset="./assets/img/work-exterior-siding-520.webp 520w, ./assets/img/work-exterior-siding-760.webp 760w, ./assets/img/work-exterior-siding-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="White clapboard siding and dark fascia on a garden shed, with a flowering tree and lawn beside it." loading="lazy" decoding="async">
+        </figure>
+        <figure class="s5">
+          <img src="./assets/img/work-interior-hall-760.webp" srcset="./assets/img/work-interior-hall-520.webp 520w, ./assets/img/work-interior-hall-760.webp 760w, ./assets/img/work-interior-hall-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="Hallway with grey walls, a white ceiling, white stair spindles and a dark hardwood floor." loading="lazy" decoding="async">
+        </figure>
+        <figure class="s5">
+          <img src="./assets/img/work-interior-room-760.webp" srcset="./assets/img/work-interior-room-520.webp 520w, ./assets/img/work-interior-room-760.webp 760w, ./assets/img/work-interior-room-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="Empty room with beige walls, a window, a shop vacuum, a paint tray and a ladder." loading="lazy" decoding="async">
+        </figure>
+        <figure class="s7">
+          <img src="./assets/img/work-kitchen-masked-760.webp" srcset="./assets/img/work-kitchen-masked-520.webp 520w, ./assets/img/work-kitchen-masked-760.webp 760w, ./assets/img/work-kitchen-masked-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="Kitchen cabinets and an island masked with brown paper and plastic sheeting." loading="lazy" decoding="async">
+        </figure>
+        <figure class="s7">
+          <img src="./assets/img/work-kitchen-cabinets-760.webp" srcset="./assets/img/work-kitchen-cabinets-520.webp 520w, ./assets/img/work-kitchen-cabinets-760.webp 760w, ./assets/img/work-kitchen-cabinets-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="White kitchen cabinets, a grey countertop and a white subway tile backsplash." loading="lazy" decoding="async">
+        </figure>
+        <figure class="s5">
+          <img src="./assets/img/work-exterior-garden-room-760.webp" srcset="./assets/img/work-exterior-garden-room-520.webp 520w, ./assets/img/work-exterior-garden-room-760.webp 760w, ./assets/img/work-exterior-garden-room-1100.webp 1100w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="Teal painted wood siding and white window trim on a garden room beside a stone house." loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <p class="note">Photos from the company's Google listing.</p>
+    </div>
+  </section>
+  <section class="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <p class="kicker light"><span class="mark light" aria-hidden="true"></span>Reviews</p>
+      <h2 id="rev-h">What customers say.</h2>
+      <div class="rev-grid">
+        <figure class="rev-lead">
+          <blockquote>&ldquo;Nick and his team recently painted my interior garage, and they did an awesome job from start to finish. They were punctual, professional, and paid close attention to detail. The final coat looks smooth and even, with no streaks or missed ...&rdquo;</blockquote>
+          <figcaption>ssahler1 on Google</figcaption>
+        </figure>
+        <div class="rev-side">
+          <figure>
+            <blockquote>&ldquo;Job well done, Nick. Very happy with the turn out. Needed a professional looking office for my home business and you delivered.&rdquo;</blockquote>
+            <figcaption>Jeremy Core on Google</figcaption>
+          </figure>
+          <figure>
+            <blockquote>&ldquo;Nick and his partner painted the exterior of my home and did an amazing job ...&rdquo;</blockquote>
+            <figcaption>mackenzie wheeldon on Google</figcaption>
+          </figure>
+        </div>
+      </div>
+      <a class="rev-link" href="https://www.google.com/maps/place/Blueprint+Painting+Co.+Kitchener-Waterloo/@43.4867418,-80.5617913,17z/data=!3m1!4b1!4m6!3m5!1s0x497648ba955cbcc7:0xb2b52b5282c96ad0!8m2!3d43.4867418!4d-80.5617913!16s%2Fg%2F11p76_x68q">Read all reviews on Google</a>
+    </div>
+  </section>
+  <section class="visit" aria-labelledby="visit-h">
+    <div class="wrap visit-grid">
+      <div class="visit-main">
+        <p class="kicker"><span class="mark" aria-hidden="true"></span>Free estimate</p>
+        <h2 id="visit-h">Call for a free estimate.</h2>
+        <a class="phone" href="tel:+12263391977">(226) 339-1977</a>
+        <p class="visit-area">Serving Kitchener, Waterloo, Cambridge, Guelph and surrounding areas.</p>
+        <p class="visit-addr">327 Martindale Crescent, Waterloo, ON N2L 4M8</p>
+        <a class="dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=327%20Martindale%20Crescent%2C%20Waterloo%2C%20ON%20N2L%204M8">Directions</a>
+      </div>
+      <div class="hours">
+        <h3 class="hours-h">Hours</h3>
+        <div class="hrow"><span>Every day</span><span>7 a.m. to 5 p.m.</span></div>
+        <p class="note">Holiday hours can differ. Call ahead.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-name">Blueprint Painting Co.</p>
+      <p class="foot-sub">Painter in Waterloo, Ontario</p>
+    </div>
+    <div>
+      <p>327 Martindale Crescent<br>Waterloo, ON N2L 4M8</p>
+    </div>
+    <div>
+      <p><a href="tel:+12263391977">(226) 339-1977</a></p>
+      <p>Every day 7 a.m. to 5 p.m.</p>
+    </div>
+    <div>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
