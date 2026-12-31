@@ -19,8 +19,8 @@
   (tools/photo/photo.mjs keeps the source aspect; 20 to 30 percent of area removed):
   hero-pink-orchid h02 2048x1536, crop 1832x1374 at left 108 top 81 (20 percent), outputs 1400,
     760, 520 wide;
-  work-pink-ombre h09 4032x3024, crop 3492x2619 at left 297 top 182 (25 percent), outputs 1200,
-    760, 520 wide;
+  work-pink-ombre h09 4032x3024, crop 3492x2619 at left 540 top 182 (right edge anchored, 25
+    percent), outputs 1200, 760, 520 wide;
   work-line-art h06 1190x1711, crop 1031x1482 at left 80 top 103 (25 percent), outputs 860,
     560, 420 wide;
   work-botanical h03 1115x1505, crop 966x1303 at left 82 top 101 (25 percent), outputs 760,
@@ -65,6 +65,7 @@
 html{-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{margin:0;background:var(--shell);color:var(--pine);font-family:var(--body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+p{text-wrap:pretty}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3,p,ul,figure,blockquote{margin:0}
@@ -234,7 +235,7 @@ ul{padding:0;list-style:none}
 }
 </style>
 </head>
-<body>
+<body id="top">
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#top" aria-label="Happy ST Nails, top of page">Happy ST Nails</a>
@@ -249,7 +250,7 @@ ul{padding:0;list-style:none}
   </div>
 </header>
 
-<main id="top">
+<main>
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div class="hero-copy">
@@ -282,11 +283,11 @@ ul{padding:0;list-style:none}
       <ul class="menu">
         <li>
           <h3>Manicures</h3>
-          <p>A manicure with polish or nail art.</p>
+          <p>With polish or nail art.</p>
         </li>
         <li>
           <h3>Pedicures</h3>
-          <p>Pedicures, including shellac and deluxe options.</p>
+          <p>Including shellac and deluxe options.</p>
         </li>
         <li>
           <h3>Nail art</h3>
