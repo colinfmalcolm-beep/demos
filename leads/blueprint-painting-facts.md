@@ -141,3 +141,20 @@ Page commit `0a4192c4862ecf8e175fa030237a09e3e240d67c` (HTML SHA-256 `5f42671750
 - Page bands at 1440 / 1024 / 768 / 390: work 582 / 567 / 816 / 911, reviews 2528 / 2196 / 2100 / 2925, visit 3177 / 2854 / 2883 / 3943, footer 3668 / 3327 / 3510 / 4610; page height 3828 / 3488 / 3749 / 4951.
 - Loaded transfer at DPR 1 (navigation plus resources, HTTP-compressed from GitHub Pages): 332,428 bytes (324.6 KB) at 1440 and 1024; 252,620 bytes (246.7 KB) at 768 and 390. Under 1 MB at every width.
 - No visual fault found in any live screenshot: no overlap, no clipped heading, no sideways scroll, no broken image, no missing font.
+
+## 6. Panel fix pass BP1 (2026-12-31)
+
+Independent panel scored the live page 89/100 under the old rubric and sent it for a fix pass on the new 95 standard. Copy facts, photos, type pair and palette are unchanged.
+
+1. BP1-F1: added `p{text-wrap:pretty}` after the body rule and `.rev-side blockquote{text-wrap:pretty}`. At 390 the visit area line reads "Serving Kitchener, Waterloo," / "Cambridge, Guelph and" / "surrounding areas." The two quotes that end in "..." keep their closing two words and ellipsis together (`.nb{white-space:nowrap}` spans), so no line ends on a single word: zero single-token, punctuation-only or single-word last lines at 390, 700, 900 and 1024, and across the 281-width sweep from 320 to 1440. Review text is verbatim and untouched.
+2. BP1-F2: `.hours{align-self:end}`. At 1440, 1200, 1024 and 900 the hours note bottom sits level with the Directions link (hours bottom minus Directions bottom 0; the old gap was 204.4px at 1440, 193.8px at 1200, 186.3px at 1024 and 181.0px at 900). At 768 and 390 the hours block keeps its old place below Directions (hours bottom minus Directions bottom 162.78px and 158.78px, unchanged).
+3. BP1-F3: deleted the "Free estimate" visit kicker. The visit opens with "Call for a free estimate."
+4. BP1-F4: smooth scroll wrapped in `@media (prefers-reduced-motion:no-preference)`: computed scroll-behavior is smooth by default and auto under reduced motion.
+5a. h1 changed from the business name to "Painting, inside and out." The name stays in the top bar and the footer.
+5b. The 12px square kicker mark is replaced by a ruled label box (1px rule border, 2px blue bottom rule; paper on the blue band). All three kickers use it; `.mark` is removed.
+5c. At 699px and below the masked kitchen and finished kitchen photos sit 2-up in one row; the other four photos stay full width. The desktop proof-sheet rhythm is unchanged.
+5d. The reviews lead quote runs full width on the blue, the two short reviews form a ruled two-column strip under it (one column at 699px and below), and "Read all reviews on Google" sits on the heading row (under the heading at 390 and 375 where the row cannot fit).
+5e. Removed "Photos from the company's Google listing." from the page; provenance stays in the page comment and this record.
+5f. Quiet link is "See recent jobs" (was "See the work").
+
+Page base for this pass: commit 33f34034e098 (metadata commit). Local QA after the pass: 0 console errors, 0 failed requests, no sideways scroll from 320 to 1440, 0 text under 16px, 0 tap targets under 44px, both fonts loaded, 0 orphan faults (token or single-word) across the 281-width sweep, hours alignment as above, reduced motion scroll-behavior auto. Live QA is recorded in the handoff report for this pass.
