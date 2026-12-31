@@ -84,7 +84,10 @@ h1{font-family:var(--display);font-weight:400;font-size:clamp(54px,7.95vw,116px)
 h1 .h1-line{display:inline-block;white-space:nowrap}
 h1 .accent{color:var(--marigold)}
 .hero-row{display:grid;grid-template-columns:minmax(0,1fr) clamp(250px,29vw,384px);column-gap:clamp(28px,5vw,80px);align-items:center}
-@media (min-width:820px){.hero-row{align-items:start}}
+@media (min-width:681px){
+  .hero-row{align-items:start}
+  .svc-menu li:nth-child(5){grid-row:span 2}
+}
 .lead{font-size:clamp(18px,1.5vw,21px);line-height:1.5;max-width:38ch;margin-bottom:14px;color:var(--ivory)}
 .proof{font-size:17px;line-height:1.5;color:var(--muted-dark);margin-bottom:20px}
 .proof strong{color:var(--ivory);font-weight:700}
@@ -148,6 +151,7 @@ footer{background:var(--ink);color:var(--ivory);padding:clamp(40px,5vw,60px) 0 c
 .foot{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.7fr) minmax(0,.85fr);column-gap:clamp(28px,5vw,72px);row-gap:24px;align-items:start}
 .foot-name{font-family:var(--display);font-weight:400;font-size:clamp(28px,2.6vw,38px);line-height:1.05;color:var(--ivory);margin-bottom:8px}
 .foot p{font-size:16px;line-height:1.55;color:var(--muted-dark);margin-bottom:4px}
+.foot p.foot-name{font-size:clamp(28px,2.6vw,38px);line-height:1.05;color:var(--ivory);margin-bottom:8px}
 footer .foot-label{font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--marigold);margin-bottom:6px}
 .foot-tel{display:inline-flex;align-items:center;min-height:44px;font-size:20px;font-weight:600;line-height:1.2;color:var(--ivory);text-decoration:underline;text-decoration-color:var(--marigold);text-decoration-thickness:2px;text-underline-offset:5px;transition:text-decoration-color .25s ease}
 .foot-tel:hover{text-decoration-color:var(--ivory)}
@@ -320,9 +324,7 @@ footer .foot-label{font-size:16px;font-weight:600;letter-spacing:.12em;text-tran
     </div>
     <div>
       <p class="foot-label">Hours</p>
-      <p>Mon 9 a.m. to 7 p.m.</p>
-      <p>Tue closed</p>
-      <p>Wed to Sun 9 a.m. to 7 p.m.</p>
+      <p>Closed Tuesdays. Open 9 a.m. to 7 p.m. other days.</p>
     </div>
   </div>
 </footer>
