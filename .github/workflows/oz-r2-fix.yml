@@ -1,0 +1,25 @@
+name: oz-r2-fix
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/oz-r2-fix.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 .github/oz-r2-fix.py
+      - name: Commit repaired page and remove temporary files
+        run: |
+          rm .github/workflows/oz-r2-fix.yml .github/oz-r2-fix.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add looks/oz-floors/new/index.html
+          git add -u .github/workflows/oz-r2-fix.yml .github/oz-r2-fix.py
+          git commit -m 'OZ FLOORS round 2: fix four minor critic faults'
+          git push origin HEAD:main
