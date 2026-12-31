@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Happy ST Nails is a nail salon at 1398 Gordon St in Guelph, ON, for manicures, pedicures and nail art. Call (519) 822-9888 to book.">
+<title>Happy ST Nails | Nail salon in Guelph, ON</title>
+<link rel="icon" href="data:,">
+<!--
+  Happy ST Nails, Guelph, Ontario. New-system page, built 2026-12-31.
+  Facts: leads/happy-st-nails-facts.md, read from the Google Maps listing on 2026-12-31.
+  Facts on this page: F1 name, F2 category, F3 address, F4 phone, F5 rating 4.9 from 188 Google
+  reviews (shown once in the hero), F6 hours, F7 services (manicures, pedicures including shellac
+  and deluxe, nail art), F8 Selena Nelson review (trimmed with ...), F9 Kennedy McDougall review
+  (trimmed with ...), F10 Adie Bartlett review (trimmed with ...), F11 staff names Sunny and Tina,
+  F12 accessibility, F13 no website (booking by phone), F14 Google listing link.
+  No prices, email, years in business, walk-in policy or social links are claimed.
+  Photos: the salon's own Google listing uploads, read 2026-12-31. Real pixel sizes and crops
+  (tools/photo/photo.mjs keeps the source aspect; 20 to 30 percent of area removed):
+  hero-pink-orchid h02 2048x1536, crop 1832x1374 at left 108 top 81 (20 percent), outputs 1400,
+    760, 520 wide;
+  work-pink-ombre h09 4032x3024, crop 3492x2619 at left 297 top 182 (25 percent), outputs 1200,
+    760, 520 wide;
+  work-line-art h06 1190x1711, crop 1031x1482 at left 80 top 103 (25 percent), outputs 860,
+    560, 420 wide;
+  work-botanical h03 1115x1505, crop 966x1303 at left 82 top 101 (25 percent), outputs 760,
+    560, 420 wide;
+  work-marble h04 3024x4032, crop 2619x3492 at left 0 top 216 (25 percent), outputs 1000,
+    700, 480 wide;
+  visit-sign h00 2048x1536, crop 1832x1374 at left 108 top 81 (20 percent), outputs 1000,
+    700, 520 wide.
+  Each photo is used once and is never shown wider than its real pixels. One grade:
+  tools/photo/photo.mjs (starters/photo-grade.mjs), strength 0.8, webp, quality 80 to 82.
+  Fonts: Gloock 400 (gloock-latin.woff2) and Plus Jakarta Sans variable 200 to 800
+  (plus-jakarta-sans-latin-wght.woff2; 400 to 700 used), both OFL, licence files beside them.
+  Palette: shell #F8EAE3 and rose #F1D8D0 from the pink nails and warm salon light in h02 and h09;
+  cream #FCF5EB from the warm beige backdrop in h06; pine #143A2D from the green shop sign in h00;
+  yellow #EFD53A from the yellow lettering on the same sign.
+  Direction: A editorial, D experience-led supporting. Hero: framed photo on a field.
+  References and notes: leads/happy-st-nails-facts.md sections 3 and 4.
+  No JavaScript, no animation, no preloader.
+-->
+<style>
+@font-face{font-family:"Gloock";src:url("assets/fonts/gloock-latin.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Plus Jakarta Sans";src:url("assets/fonts/plus-jakarta-sans-latin-wght.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+:root{
+  --shell:#F8EAE3;
+  --cream:#FCF5EB;
+  --rose:#F1D8D0;
+  --pine:#143A2D;
+  --pine-deep:#0E2A21;
+  --muted:#4C6157;
+  --line:rgba(23,51,42,.2);
+  --on-dark:#FCF5EB;
+  --on-dark-muted:#C7D4C9;
+  --on-dark-line:rgba(252,245,235,.26);
+  --yellow:#EFD53A;
+  --on-yellow:#123126;
+  --display:"Gloock",Georgia,serif;
+  --body:"Plus Jakarta Sans",system-ui,sans-serif;
+  --pad:clamp(18px,4vw,40px);
+  --wrap:1240px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--shell);color:var(--pine);font-family:var(--body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,figure,blockquote{margin:0}
+ul{padding:0;list-style:none}
+.wrap{width:min(var(--wrap),100% - 2 * var(--pad));margin-inline:auto}
+:focus-visible{outline:3px solid var(--pine);outline-offset:3px}
+.work :focus-visible,.foot :focus-visible{outline-color:var(--cream)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--body);font-size:16px;font-weight:700;line-height:1.2;letter-spacing:.12em;text-transform:uppercase;color:var(--pine)}
+.kicker::before{content:"";flex:none;width:12px;height:12px;background:var(--yellow);border:1.5px solid var(--pine)}
+.h2{font-family:var(--display);font-weight:400;font-size:clamp(34px,4.3vw,56px);line-height:1.05;letter-spacing:-.01em;color:var(--pine);margin-top:14px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 24px;background:var(--yellow);color:var(--on-yellow);border:2px solid var(--pine);border-radius:0;font-family:var(--body);font-weight:700;font-size:18px;line-height:1.15;letter-spacing:.01em;text-align:center;text-decoration:none;transition:background-color .2s ease,color .2s ease,text-decoration-thickness .2s ease}
+.btn:hover{background:var(--pine);color:var(--cream);border-color:var(--pine)}
+.quiet{display:inline-flex;align-items:center;min-height:44px;font-family:var(--body);font-size:17px;font-weight:600;line-height:1.3;color:var(--pine);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.24em;transition:text-decoration-thickness .2s ease}
+.quiet:hover{text-decoration-thickness:3px}
+
+/* top bar */
+.top{background:var(--shell)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-family:var(--display);font-weight:400;font-size:27px;line-height:1;letter-spacing:.005em;color:var(--pine);text-decoration:none;white-space:nowrap}
+.top-right{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
+.nav{display:none}
+.top-tel{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600;line-height:1.2;color:var(--pine);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.22em;white-space:nowrap}
+.top-tel:hover{text-decoration-thickness:3px}
+
+/* hero */
+.hero{background:var(--shell);padding:clamp(8px,2vw,24px) 0 clamp(56px,7vw,92px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,6.3fr) minmax(0,5.7fr);gap:clamp(24px,4.5vw,56px);align-items:center}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(60px,8.6vw,124px);line-height:.96;letter-spacing:-.015em;color:var(--pine);margin-top:14px}
+.hero h1 span{display:block}
+.lead{font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:var(--pine);margin-top:16px;max-width:24ch}
+.rating{margin-top:14px;font-size:17px;line-height:1.4;color:var(--muted)}
+.rating strong{font-weight:700;color:var(--pine)}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:clamp(22px,2.6vw,28px)}
+.hero-photo{position:relative;width:min(100%,540px);justify-self:end;padding:0 14px 14px 0;margin:0}
+.hero-photo::before{content:"";position:absolute;right:0;bottom:0;width:58%;height:44%;background:var(--yellow)}
+.frame{position:relative;z-index:1;background:#FFF9F1;border:1px solid var(--pine);padding:10px}
+.frame img{width:100%;height:auto}
+
+/* services */
+.svc{background:var(--cream);padding:clamp(56px,7.5vw,100px) 0}
+.split-head{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:18px 48px;align-items:end;margin-bottom:clamp(24px,3.6vw,42px)}
+.side-note{font-size:17px;line-height:1.55;color:var(--muted);max-width:28ch;padding-bottom:6px}
+.menu{border-top:1px solid var(--line)}
+.menu li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 36px;align-items:baseline;padding:clamp(18px,2.4vw,28px) 0;border-bottom:1px solid var(--line)}
+.menu h3{font-family:var(--display);font-weight:400;font-size:clamp(28px,3.1vw,42px);line-height:1.08;color:var(--pine)}
+.menu p{font-size:18px;line-height:1.55;color:var(--muted);max-width:50ch}
+.call-note{margin-top:20px;font-size:17px;line-height:1.6;color:var(--pine)}
+.call-note a{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.22em;display:inline-block;padding:10px 0;min-height:44px;white-space:nowrap}
+.call-note a:hover{text-decoration-thickness:3px}
+
+/* work */
+.work{background:var(--pine);color:var(--on-dark);padding:clamp(60px,7.5vw,104px) 0}
+.work .kicker{color:var(--yellow)}
+.work .kicker::before{background:var(--yellow);border-color:var(--yellow)}
+.work .h2{color:var(--on-dark)}
+.work-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 32px;margin-bottom:clamp(26px,4.2vw,50px)}
+.src{font-size:16px;line-height:1.5;color:var(--on-dark-muted);max-width:28ch;padding-bottom:4px}
+.tray{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(18px,3vw,32px) clamp(16px,2vw,26px);align-items:start}
+.tray figure{margin:0}
+.tray img{width:100%;height:auto}
+.tray .ombre{grid-column:1/8}
+.tray .lineart{grid-column:9/13;margin-top:clamp(24px,4.4vw,60px)}
+.tray .botanical{grid-column:2/6;margin-top:clamp(4px,1vw,10px)}
+.tray .marble{grid-column:7/11;margin-top:clamp(24px,3.8vw,52px)}
+
+/* reviews */
+.rev{background:var(--rose);padding:clamp(56px,7.5vw,100px) 0}
+.rev-head{margin-bottom:clamp(22px,3.4vw,38px)}
+.rev-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4.4vw,56px);align-items:start}
+.rev-main{padding-top:22px;border-top:3px solid var(--pine)}
+.rev-main .q{font-size:clamp(21px,2.05vw,27px);font-weight:500;line-height:1.42;letter-spacing:-.005em;color:var(--pine)}
+.byline{margin-top:14px;font-size:16px;font-weight:600;line-height:1.4;color:var(--pine)}
+.rev-side{display:flex;flex-direction:column}
+.rev-side blockquote{padding:22px 0 0;border-top:1px solid var(--line);margin:0 0 24px}
+.rev-side blockquote:last-child{margin-bottom:0}
+.rev-side .q{font-size:17px;line-height:1.6;color:var(--pine)}
+.rev-link{display:inline-flex;align-items:center;min-height:44px;margin-top:26px;font-size:17px;font-weight:600;color:var(--pine);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.24em}
+.rev-link:hover{text-decoration-thickness:3px}
+
+/* visit */
+.visit{background:var(--shell);padding:clamp(56px,7.5vw,100px) 0}
+.visit-head{margin-bottom:clamp(24px,3.6vw,40px)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);grid-template-areas:"photo copy hours";gap:clamp(22px,3.4vw,44px);align-items:start}
+.visit-photo{grid-area:photo;margin:0}
+.visit-frame{background:#FFF9F1;border:1px solid var(--pine);padding:8px}
+.visit-frame img{width:100%;height:auto}
+.visit-copy{grid-area:copy}
+.addr{font-size:clamp(20px,1.9vw,24px);font-weight:600;line-height:1.35;letter-spacing:-.01em;color:var(--pine)}
+.visit-actions{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:18px}
+.acc{margin-top:20px;font-size:16px;line-height:1.5;color:var(--muted)}
+.hours-wrap{grid-area:hours}
+.hours-title{font-family:var(--body);font-size:16px;font-weight:700;line-height:1.2;letter-spacing:.12em;text-transform:uppercase;color:var(--pine)}
+.hours{width:100%;border-collapse:collapse;margin-top:10px}
+.hours th,.hours td{padding:12px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.35;color:var(--pine);vertical-align:baseline}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:1px solid var(--line)}
+.hours th{font-weight:600;text-align:left;padding-right:12px;white-space:nowrap}
+.hours td{text-align:right;white-space:nowrap}
+.hours-note{margin-top:14px;font-size:16px;line-height:1.5;color:var(--muted)}
+
+/* footer */
+.foot{background:var(--pine-deep);color:var(--on-dark);padding:38px 0 30px}
+.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:20px 40px}
+.foot-name{font-family:var(--display);font-weight:400;font-size:28px;line-height:1.1;color:var(--on-dark)}
+.foot-sub{margin-top:6px;font-size:16px;line-height:1.5;color:var(--on-dark-muted)}
+.foot-info{max-width:520px}
+.foot-line{font-size:16px;line-height:1.55;color:var(--on-dark-muted)}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:8px}
+.foot-links a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600;color:var(--on-dark);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.22em;white-space:nowrap}
+.foot-links a:hover{text-decoration-thickness:3px}
+
+/* breakpoints */
+@media (min-width:780px){
+  .nav{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
+  .nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font-size:16px;font-weight:600;line-height:1.2;color:var(--pine);text-decoration:none}
+  .nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.22em}
+}
+@media (max-width:1099px){
+  .visit-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"photo copy" "hours hours";gap:28px clamp(20px,4vw,44px)}
+  .hours-wrap{width:100%;max-width:560px}
+}
+@media (max-width:899px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-photo{justify-self:start}
+  .split-head{grid-template-columns:1fr;gap:14px}
+  .side-note{max-width:44ch;padding-bottom:0}
+  .tray{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}
+  .tray .ombre{grid-column:1/3}
+  .tray .lineart{grid-column:1/2;margin-top:0}
+  .tray .botanical{grid-column:2/3;margin-top:36px}
+  .tray .marble{grid-column:1/3;width:56%;justify-self:center;margin-top:4px}
+  .rev-grid{grid-template-columns:1fr}
+  .rev-side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+  .rev-side blockquote:last-child{margin-bottom:0}
+  .visit-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+@media (max-width:639px){
+  .visit-grid{grid-template-columns:1fr;grid-template-areas:"photo" "copy" "hours";gap:24px}
+  .hours-wrap{max-width:none}
+}
+@media (max-width:599px){
+  .top-in{min-height:66px}
+  .hero{padding-bottom:56px}
+  .hero-grid{gap:24px}
+  .hero .actions{flex-direction:column;align-items:stretch;gap:8px}
+  .btn{width:100%}
+  .quiet{justify-content:center}
+  .hero-photo{width:100%}
+  .menu li{grid-template-columns:1fr;gap:6px}
+  .menu p{font-size:17px}
+  .work-head{align-items:flex-start}
+  .tray{display:flex;flex-direction:column;gap:18px}
+  .tray .ombre{width:100%}
+  .tray .lineart{width:88%}
+  .tray .botanical{width:88%;align-self:flex-end;margin-top:0}
+  .tray .marble{width:82%;align-self:flex-start;margin-top:0}
+  .rev-side{grid-template-columns:1fr}
+  .visit-actions{flex-direction:column;align-items:stretch}
+  .visit-actions .quiet{justify-content:center}
+  .foot-in{flex-direction:column;gap:18px}
+}
+@media (max-width:479px){
+  .brand{font-size:21px}
+  .top-right{gap:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="Happy ST Nails, top of page">Happy ST Nails</a>
+    <div class="top-right">
+      <nav class="nav" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="top-tel" href="tel:+15198229888">(519) 822-9888</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Guelph, Ontario</p>
+        <h1 id="hero-title"><span>Happy ST</span><span>Nails</span></h1>
+        <p class="lead">A nail salon on Gordon Street.</p>
+        <p class="rating"><strong>4.9</strong> from 188 Google reviews</p>
+        <div class="actions">
+          <a class="btn" href="tel:+15198229888">Call (519) 822-9888</a>
+          <a class="quiet" href="#work">See the work</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <div class="frame">
+          <img src="assets/img/hero-pink-orchid-760.webp" srcset="assets/img/hero-pink-orchid-520.webp 520w, assets/img/hero-pink-orchid-760.webp 760w, assets/img/hero-pink-orchid-1400.webp 1400w" sizes="(max-width: 479px) calc(100vw - 50px), (max-width: 899px) 520px, (max-width: 1319px) 42vw, 504px" width="1400" height="1050" alt="Two hands with soft pink almond nails held in front of a purple orchid at the salon." fetchpriority="high" decoding="async">
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="svc" id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <div class="split-head">
+        <div>
+          <p class="kicker">Services</p>
+          <h2 class="h2" id="svc-title">Manicures, pedicures and nail art.</h2>
+        </div>
+        <p class="side-note">Sunny and Tina are the two names that come up in Google reviews.</p>
+      </div>
+      <ul class="menu">
+        <li>
+          <h3>Manicures</h3>
+          <p>A manicure with polish or nail art.</p>
+        </li>
+        <li>
+          <h3>Pedicures</h3>
+          <p>Pedicures, including shellac and deluxe options.</p>
+        </li>
+        <li>
+          <h3>Nail art</h3>
+          <p>Nail designs, like the sets in the gallery.</p>
+        </li>
+      </ul>
+      <p class="call-note">Call the salon for prices: <a href="tel:+15198229888">(519) 822-9888</a>.</p>
+    </div>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="work-head">
+        <div>
+          <p class="kicker">The work</p>
+          <h2 class="h2" id="work-title">Nail art from the chair.</h2>
+        </div>
+        <p class="src">Photos from the salon's Google listing.</p>
+      </div>
+      <div class="tray">
+        <figure class="ombre">
+          <img src="assets/img/work-pink-ombre-760.webp" srcset="assets/img/work-pink-ombre-520.webp 520w, assets/img/work-pink-ombre-760.webp 760w, assets/img/work-pink-ombre-1200.webp 1200w" sizes="(max-width: 599px) calc(100vw - 30px), (max-width: 899px) calc(100vw - 44px), 713px" width="1200" height="900" alt="Two hands with bright pink ombre nails and gold flakes." loading="lazy" decoding="async">
+        </figure>
+        <figure class="lineart">
+          <img src="assets/img/work-line-art-560.webp" srcset="assets/img/work-line-art-420.webp 420w, assets/img/work-line-art-560.webp 560w, assets/img/work-line-art-860.webp 860w" sizes="(max-width: 599px) calc(88vw - 24px), (max-width: 899px) calc(50vw - 26px), 400px" width="860" height="1236" alt="A hand with black line-art nails against a beige backdrop." loading="lazy" decoding="async">
+        </figure>
+        <figure class="botanical">
+          <img src="assets/img/work-botanical-560.webp" srcset="assets/img/work-botanical-420.webp 420w, assets/img/work-botanical-560.webp 560w, assets/img/work-botanical-760.webp 760w" sizes="(max-width: 599px) calc(88vw - 24px), (max-width: 899px) calc(50vw - 26px), 400px" width="760" height="1025" alt="A hand with green and white nail art beside a green mosaic table." loading="lazy" decoding="async">
+        </figure>
+        <figure class="marble">
+          <img src="assets/img/work-marble-700.webp" srcset="assets/img/work-marble-480.webp 480w, assets/img/work-marble-700.webp 700w, assets/img/work-marble-1000.webp 1000w" sizes="(max-width: 599px) calc(82vw - 18px), (max-width: 899px) 52vw, 400px" width="1000" height="1333" alt="A hand with milky pink and gold marble nails and a heart-shaped ring." loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="rev" id="reviews" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="rev-head">
+        <p class="kicker">Reviews</p>
+        <h2 class="h2" id="rev-title">In their words.</h2>
+      </div>
+      <div class="rev-grid">
+        <blockquote class="rev-main">
+          <p class="q">“This was my first time visiting the salon and I had a wonderful experience. Sunny was so kind and did an amazing job on my nails. The design was done so well. ...”</p>
+          <p class="byline">Selena Nelson, Google review</p>
+        </blockquote>
+        <div class="rev-side">
+          <blockquote>
+            <p class="q">“I’ve been coming to Tina for a bit over a year now ... She has amazing attention to detail and never lets me leave with anything less than perfect.”</p>
+            <p class="byline">Kennedy McDougall, Google review</p>
+          </blockquote>
+          <blockquote>
+            <p class="q">“I’ve been going to this salon for about two years and Sunny always does an incredible job on my nails. ...”</p>
+            <p class="byline">Adie Bartlett, Google review</p>
+          </blockquote>
+        </div>
+      </div>
+      <a class="rev-link" href="https://www.google.com/maps/place/Happy+ST+Nails/@43.5126426,-80.1972321,17z/data=!4m6!3m5!1s0x882b85afeab6b255:0xaf23201fb50ec23e!8m2!3d43.5126426!4d-80.1972321!16s%2Fg%2F11ldm981tp" target="_blank" rel="noopener">Read all reviews on Google</a>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="visit-head">
+        <p class="kicker">Visit</p>
+        <h2 class="h2" id="visit-title">Find the salon on Gordon Street.</h2>
+      </div>
+      <div class="visit-grid">
+        <figure class="visit-photo">
+          <div class="visit-frame">
+            <img src="assets/img/visit-sign-700.webp" srcset="assets/img/visit-sign-520.webp 520w, assets/img/visit-sign-700.webp 700w, assets/img/visit-sign-1000.webp 1000w" sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1099px) calc(50vw - 42px), 485px" width="1000" height="750" alt="Two hands with soft pink almond nails held in front of a ring light and the green Happy ST Nails shop sign." loading="lazy" decoding="async">
+          </div>
+        </figure>
+        <div class="visit-copy">
+          <p class="addr">1398 Gordon St<br>Guelph, ON N1L 1C8</p>
+          <div class="visit-actions">
+            <a class="btn" href="tel:+15198229888">Call (519) 822-9888</a>
+            <a class="quiet" href="https://www.google.com/maps/dir/?api=1&amp;destination=1398%20Gordon%20St%2C%20Guelph%2C%20ON%20N1L%201C8" target="_blank" rel="noopener">Directions</a>
+          </div>
+          <p class="acc">Wheelchair accessible entrance and parking lot.</p>
+        </div>
+        <div class="hours-wrap">
+          <h3 class="hours-title" id="hours-title">Hours</h3>
+          <table class="hours" aria-labelledby="hours-title">
+            <tbody>
+              <tr><th scope="row">Mon to Fri</th><td>9:30 a.m. to 7 p.m.</td></tr>
+              <tr><th scope="row">Sat and Sun</th><td>9:30 a.m. to 5 p.m.</td></tr>
+            </tbody>
+          </table>
+          <p class="hours-note">Holiday hours can differ. Call ahead.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-name">Happy ST Nails</p>
+      <p class="foot-sub">Nail salon in Guelph, Ontario</p>
+    </div>
+    <div class="foot-info">
+      <p class="foot-line">1398 Gordon St, Guelph, ON N1L 1C8</p>
+      <p class="foot-line">Mon to Fri 9:30 a.m. to 7 p.m. Sat and Sun 9:30 a.m. to 5 p.m.</p>
+      <div class="foot-links">
+        <a href="tel:+15198229888">(519) 822-9888</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
