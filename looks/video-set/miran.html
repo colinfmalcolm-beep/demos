@@ -33,11 +33,12 @@ ul{list-style:none}
 .loc{font-size:16px;line-height:1.4;color:var(--soft);white-space:nowrap}
 
 /* first screen: warm drifting light, big serif line, one call */
-.hero{position:relative;overflow:hidden;padding-top:clamp(24px,4.6vw,64px);padding-bottom:clamp(44px,7vw,104px)}
-.glow{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero{padding-top:clamp(24px,4.6vw,64px);padding-bottom:clamp(44px,7vw,104px)}
+.glow{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+header,main,footer{position:relative;z-index:1}
 .glow i{position:absolute;display:block;border-radius:50%;will-change:transform}
-.glow i:first-child{width:70vw;height:70vw;max-width:980px;max-height:980px;right:-16vw;top:-28vw;background:radial-gradient(circle at 50% 50%,rgba(207,160,99,.34),rgba(207,160,99,0) 64%);animation:driftA 26s ease-in-out infinite alternate}
-.glow i:last-child{width:64vw;height:64vw;max-width:900px;max-height:900px;left:-20vw;bottom:-34vw;background:radial-gradient(circle at 50% 50%,rgba(76,104,84,.5),rgba(44,59,49,0) 64%);animation:driftB 34s ease-in-out infinite alternate}
+.glow i:first-child{width:62vw;height:62vw;max-width:900px;max-height:900px;right:-10vw;top:-22vw;background:radial-gradient(circle at 50% 50%,rgba(207,160,99,.30),rgba(207,160,99,0) 62%);animation:driftA 26s ease-in-out infinite alternate}
+.glow i:last-child{width:62vw;height:62vw;max-width:900px;max-height:900px;left:-16vw;bottom:-26vw;background:radial-gradient(circle at 50% 50%,rgba(76,104,84,.44),rgba(44,59,49,0) 62%);animation:driftB 34s ease-in-out infinite alternate}
 @keyframes driftA{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-9vw,6vw,0) scale(1.12)}}
 @keyframes driftB{from{transform:translate3d(0,0,0) scale(1.05)}to{transform:translate3d(10vw,-7vw,0) scale(.94)}}
 .heroIn{position:relative;z-index:1}
@@ -130,8 +131,8 @@ footer .w{padding-block:22px;font-size:16px;color:var(--soft)}
 <span class="loc">Stoney Creek, Ontario</span>
 </header>
 <main>
-<section class="hero" aria-labelledby="h">
 <div class="glow" aria-hidden="true"><i></i><i></i></div>
+<section class="hero" aria-labelledby="h">
 <div class="w heroIn">
 <p class="lbl kick">Since 1965</p>
 <h1 id="h" class="tmr"><span>Floors, supplied</span><span>and installed.</span></h1>
