@@ -278,3 +278,15 @@ Live check:
 - Other sections unchanged: work 793/653/505/898, review 420/336/295/442, visit 589/503/635/607. Services 775/636/572/753 (shorter at the three wide widths because the menu no longer holds an empty half-row; 390 unchanged at 752.5). Footer 204.9/186.2/274.1/358.2 (shorter because the hours copy is one sentence).
 - Page weight: 285,049 B raw (HTML 20,555 + images 228,878 + fonts 35,616), 272,924 B over the network.
 - Page commit: 51eddb5b595022b9becdf4c8cda72e373ba24b13.
+
+## 11. Round 6 polish (2026-12-31)
+
+Critic gate passed at 94.5, with all five critics at 9.5 or above. One optional polish item fixed and checked live. Nothing else on the page changed: hero, type, palette, services grid, 768 alignment, photos, Visit, review band, footer name and footer labels stay as in round 5.
+
+- F1 footer hours line breaks: added non-breaking spaces inside both times and inside "other days." in the footer hours paragraph: `Closed Tuesdays. Open 9&nbsp;a.m. to 7&nbsp;p.m. other&nbsp;days.` Live line breaks: 1440 one line, "Closed Tuesdays. Open 9 a.m. to 7 p.m. other days."; 1024 two lines, "Closed Tuesdays. Open 9 a.m. to" and "7 p.m. other days."; 768 and 390 two lines, "Closed Tuesdays. Open 9 a.m. to 7 p.m." and "other days."; 1280 also two lines, "Closed Tuesdays. Open 9 a.m. to 7 p.m." and "other days."
+
+Live check (footer only):
+- Passed at 1440x900, 1024x768, 768x1024 and 390x844. Live HTML sha256 374018db4c8bc4186cabc7b3fb145492d4861584bbdf329e3157a010b6e3eed0 equals the repo file and the GitHub raw file.
+- Footer hours paragraph: 16px, rgb 187,208,204, height 24.8 at 1440 (one line) and 49.59 at 1024, 768 and 390 (two lines). Source has 3 non-breaking spaces (9&nbsp;a.m., 7&nbsp;p.m., other&nbsp;days.).
+- Unchanged: footer name 37.44px ivory at 1440 and 28px ivory at 1024, 768 and 390, one line (text 294.41px in 343px at 390); both labels 16px marigold (rgb 237,177,43); phone link 133.44x44; footer heights 204.89, 186.17, 274.09, 358.17; all section heights and document heights match round 5. 0 console errors, 0 failed requests, 0 scripts. No text under 16px. No en or em dashes; hyphens only in the phone number. Rating 4.9 once, 72 once, Nicole Chen once, "Call or text to book." twice, "Reviews praise the threading." once. No sideways scroll.
+- Page commit: ba5f2edde52bebc0a6a661138c09a9e34204cb5c.
