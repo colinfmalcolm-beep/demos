@@ -1,0 +1,93 @@
+name: meta-six-fix
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/meta-six-fix.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Add canonical, Open Graph, Twitter and LocalBusiness JSON-LD to the six pages
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, gzip, hashlib, json
+          from pathlib import Path
+          B64 = (
+              "H4sIAAAAAAACA+2ba3PbuBWG/wpG+6HdWckmAIIXT7rTxIk3nVycidOm03pnB1eJFUWoBGVFTfPfe0BStmRLjiVLWXV2M55I"
+              "Ii7n8ODwxUMQ/NwR+USPy6yoemMO/2dFv3PyucNNpctf3IB3TjqhoDxgoYwZEaHSqWRcxUoaaQgVJg0MD9IkjIyh3KSKqSih"
+              "IsRah8LwlLG40+3wQg5sCX09GemKo4KP9J8uO9VAj3RP2tyWlx0kbVHpooLj353FZ/hFeNn5EZoKbWypW1eYCUkU45iBPwkl"
+              "MdFhCp+KEB7zhEYiiYUmDKdacyZDhkNNdUwJuBViIiT0lxVOlxX0dVk8ybNiiEqdg03JC1tkkufgyaDUBg4NqmrsTo6PwcGs"
+              "MCOew5dRT2g9Pupn1WAijjJ7rPTIuuPc2qE7vhvK40JPj+E8wFZ94uPSjsH6DHq3/ZMqq3K9dObP5j2gd20P6NQeof82P3WJ"
+              "sgJ95PAFDHbReVHxMrNr+1fayTIbV5ktlqz8xXeV2RLxQiH9qf0x93nRBjKlHaE1Xp2VWiPtqmwEtV0XmUmez6C1m5RaHaEL"
+              "XV75qq+ySg50ocvuguunfCTKTPV17cNPE52PB0frAzUbL8dpqoXLKr22waTMl+rvfSghBn29F5PcOV2542zUP57actibj1fP"
+              "ZQrq9HAYBEcQj/H9vp1MM1UNljz0Lb/SaKCz/qBabhWwr7Xi+XKTjwMYKyRzPhaWlwo1ntcjr3g5RIY7mXFkC8RRHyroArmB"
+              "Vl00hUDBMZPbKZwzNKl8yvl2OZ8WSGjoSaOsWsycubZAWwjUiYT+lpxxk9GIl7Nfcl729S/tuK1rfVjDusq5Xy3YjbQgf2mC"
+              "VT4e56CeXmqOc/XDv5yXHKj2+bJA6LLz59q/T+DpCbqJoQNdGPEjW/YvO922YnOp+1ov7cTpVveuy30ImuLVonRdkStVaud8"
+              "3dqHW52/s67i+dN5pe68ivMnXT29aXzZgWkGveElWFA81+gUSiSEeqFRa+u1hekjq2ZNs7nW3a33XvdrRfa1zt8ulI9rp06t"
+              "ap18S16j8E1yt4dTOymqsjV0+vSy48u/tGde6VyPB7ZoO/kBExJRmuI0jq+jU+vj4lA8XhjbntsrZpd9b3CptE6AJBVQAhlU"
+              "uouxlplpc9M79s8mmG1W3MqL8/UtuzcNFJ+dm49aDxf6a0reWMiS2UJlf/DDRLu7Rz9qVaw6/mEAtu8ePoPp8s7BC15NyhWH"
+              "J40X82M/L/juY9NmdhCf+BlgoVDm1um2FDelTeEX//Hz/Nrq90vdh/x+z/0grbvGnt6udp3GZX3gbxzG21dlR8FNkb7K9LRO"
+              "cF9EkusSEKDqxiCrU/6ygL8nx40W/dj50u0MQIlmPVf1Cp7l7jbKRiRJo4QbHOgglQqrIJAsDIyMTRBorgwRMQ8JIVQHKkxC"
+              "ypRS1FDDBImlCZZQtsa3H196g+jiA3rrDQKq+U/keA4KCyTVoA2w2tsnx02D20xLSIopA2A1EVUpALbkSqrQqJATGqckSUxM"
+              "YyVICuQreByCh4GOSBQFkQEU3i/TLsdzU559cHA2ZthbPWcO+fnxunNeIUzTBP1kSwU/L6plcwCrQLwjDtEBWAV2HWvVfK0n"
+              "vLojkPwj4NQ8R3+EG4rvUUJIL02SBFUWCYjNIeHqJqO0A6ZZYW5BpAe6tL0xpGHPlnKQqf8HRP0wtWgAQ+8aDHLWVMifAuL5"
+              "yLYZ4dBA58onEtwVAXdYAzk3npRjoILmTH3awU1tk4OHDKU7GMAHwej+wrp3/PS6cuENrmDPZfHZA3Mua9fXULPRtceAJn6N"
+              "8OmjQRNkEkTSa+QOQHOlpO0AMrdP/d8AXH4NGNMTeg8wpovA2N1nJB7Jvfefxjfj3vAoXce9ONkUfO1/enDrbss7zCtSxQmX"
+              "igWBiFWQmHqpNlIhDTA3JALajIymnGuaQl2dcoWNwTSShAsi6ebLt6cvUlbPwLdRVyexxEqELCYhA8hOKUsjmaRGcRykLAXg"
+              "JqAiLKJEYgFNAxNFGnyUVAVC4P2i7nUEN6Xc83+gs9fn5+8vAHBfwtQ+tVZ1Uc5HWQFZUBPlVVbMcjTOOXgMM92bzDn445M+"
+              "35h8b6zV0Fu77Fc/XAWBro1BjEDec136iZOwmKHn/sJwHoM/ou8I7i46cLTO53zyaVLOFl2f83CIo+9RitMepkl0SBz8wCHc"
+              "AUHdWFqYPeAgRD4rexhH2xIvtNyCeGEcNiTe00l5pRWyfIhqn5GY5HkBMohAWovmOQDc6fCirlKf6yET7ebj8SCA3T5K32B9"
+              "dKSfFurUwtVeTqTv+tnEZcUNXC4i67Vq7IFWV0nM15h1SQG3BtfX7BUib6LHgivoGahZcxE9Glxva9AOmPXByf07ogbpvWua"
+              "yT4RdSWXLnmHg8NYcb2PPCnZkDzHvOQqc7oneCl06QZ2fJtBeawIwVQRyUKhAea44CoxQqSRCKiQOjBxwGTKU240i0wIVyQn"
+              "gpsYUxlgs8UWAvrixcotBEEqg1RJHLBEyhArngrDNGbGiBBLcMsoyQMscCoSJWPGSIKjJEqCOIhxGqv9MuiKWG5Ko+/aLtCz"
+              "6y6ASy+GfoGFK7/YCYG4alc6h5lySE4qd7M+ujGQrjLo118Dhi6y/EqXEmaMIXo3nM7Q2y76a5H5QtKdP/Zf8k1o/9CyKrMR"
+              "/BjYaqWzR+gZRMs/w/SfboZsiWRNplEYf49gpHoxi/EhkenGA7sDJlpn8/Z6R6656qU02o5YoeEWwIrjTZdon6IZaFTfr9rP"
+              "n1VLGJYZqny+QXrAbziTArl5OkGma10/aID+TZZrBIzi74qQyLkcoiYskDljfcho+9hhfBDofovo7h+JAYfWrdmuUKl9LNx+"
+              "RfS+wVLuS5S8wY8lYtBRUFEvojsg4vXatwM23vLq+O3uFHgUQBO8Z4CeFPfhM74Xn9MDwGcaxxviM+ged5DhfFLNbnMzNoDN"
+              "AJ1xGNEwxSEXRDER4ZQpGmqWBgIolslQq4DgkEmaiJDyEIiamFTrZHNuDl7QZ/T5Cm6mcRjgRIlQJgK4OYkkFzIW1AgwHKZE"
+              "hUmEWRIKoQwlqaaYxcDRgYg01eDffrl5MYibAvMFtP2DQ8/qxs22Van9ZoUP4A33W4wAS0s7bSDUcJnx/DG8vMbedYf13oTq"
+              "xvaUf6o/W8uAxVBS+yKsmsGM7RzIZxe+DPWkmaz93lqet0faVVvfKcyn7W4GGpFeEDF2iLsZHj6YO6CrO8ZuTxw+lrqXbLug"
+              "m2y1nhvEbGM8rh2dw1tup0hMCv+0vdCqffw+8nnQt7lqd3m6OwzXbgMtAeCcfxLvFWJSmkneJiRyY2sh++HWyz+Rn/oOhR5k"
+              "kHMQrEOm6O3H+YH8fDDh3ztmN8q1DrRXy9seWDvCIGwO1Fz4x1TPy2/A1q8Q/jvewTYJUF8vvjtg6xVauQOo3vhiOUycPoAt"
+              "tunBE2u86Xrv1ObG9ebPnW8ja2LiWOBIARuGkdKCMUEjwzmjAKcsiKMolBxgMTDExFT5/baxjplgnCfEGLnFUi95cfr8bAWy"
+              "hiEgK8WRTHUSKL/DgVG4QddCyYjgOIiwwDiBf2kUphoLSQlL0hTHRFIWhnt+W2w5jJtC60ffGp3NH/576HuvC3tVXzMeXudF"
+              "XVT5tZmaCjnMItaO3OIrXhvj61cst5sP3M3GBF/j2oeyqQq8u9KbpR23LCa9mOHYMyp3w5qLOfr3xFb6kHB1k4HcAcisMLf0"
+              "hoQvFR4gxjl3g2+++TZO4o3J1T/HLHKYSOGb1jkaNq8MIldvFfXpw+G+ps99bkEGwAzkT13AnNok1s3pHjKB7mDgHoiiO4/n"
+              "gW1muF+C9oCaMC0A0Go58NukHoCaO3n56wMir9IdwCbIqFfRHcDmSqXbAW5uf2X8voy7Djzv3WlA6AlLf+13uyjdCDy//A/y"
+              "ykjorEAAAA=="
+          )
+          payload = json.loads(gzip.decompress(base64.b64decode(B64)))
+          for slug, item in payload.items():
+              p = Path(f"looks/{slug}/new/index.html")
+              raw = p.read_bytes()
+              assert hashlib.sha256(raw).hexdigest() == item["before_sha"], f"{slug}: base changed"
+              s = raw.decode("utf-8")
+              a = item["anchor"]
+              assert s.count(a) == 1, f"{slug}: anchor count"
+              end = s.index(a) + len(a)
+              new = s[:end] + item["insert"] + s[end:]
+              out = new.encode("utf-8")
+              assert hashlib.sha256(out).hexdigest() == item["after_sha"], f"{slug}: output hash mismatch"
+              assert s.split("</head>", 1)[1] == new.split("</head>", 1)[1], f"{slug}: body changed"
+              p.write_bytes(out)
+              print(slug, len(out), hashlib.sha256(out).hexdigest())
+
+          PY
+      - name: Commit metadata and remove this workflow
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add looks/paradise-barbershop/new/index.html looks/happy-st-nails/new/index.html looks/wolfs-flooring/new/index.html looks/oz-floors/new/index.html looks/sonas-beauty/new/index.html looks/blueprint-painting/new/index.html
+          git rm -q .github/workflows/meta-six-fix.yml
+          git commit -m 'Add canonical, Open Graph, Twitter card and LocalBusiness JSON-LD to six pages'
+          git push origin HEAD:main
