@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>The Patch | Vintage clothing store in Guelph, Ontario</title>
+<!-- THE PATCH, TRIAL PAGE B (video tool set), 30 Dec 2026. Not one of the real looks. Kept apart from looks/the-patch/.
+Facts (Google listing checked 30 Dec 2026, plus the listing notes recorded 29 Dec 2026): The Patch, 31 Wyndham St N, Guelph, ON N1H 4E5, (226) 780-1488, 4.5 from 173 Google reviews, vintage clothing store, open 7 days: Monday to Wednesday 10 a.m. to 6 p.m., Thursday to Saturday 10 a.m. to 7 p.m., Sunday 11 a.m. to 6 p.m. (holiday note on the listing for 31 Dec: 11 a.m. to 4 p.m.; today's listing shows "Opens 11 a.m. Thu", which matches it). Sell offer: bring clothes in, 30% cash or 40% store credit, paid on the spot, no consignment. Since 1991. Second shop 135 Wyndham St N. The live listing came back in the limited view today: no full About tab and no photo gallery, so hours and offer come from the 29 Dec check recorded in references/the-patch.md; address, phone, rating, category and the quoted reviews were seen on the listing today. Reviews quoted from today's listing: Yaren (full), Lynn R (full, typos kept as written), prathana joshi (first two sentences, the rest has emoji). Photo: the rack, owner photo from the listing, crop 20%, the existing video-set/assets/img/l3-rack files (also used on looks/the-patch/look-3.html), once on this page.
+Tools used (details in tools.md): hero and rail layout from details.so "DICH Fashion" and Unsection "Standard Fleet Customer List Design"; the marquee band is a Spell UI "Marquee" section; scroll and 3D gesture from MotionSites "Vasari VHS" (one object turns in 3D on scroll to show its other face), here a hang tag that flips to the sell offer; fonts Clash Display and Satoshi from Fontshare (self-hosted woff2), both on Fonts In Use (Clash Display: No-Win Situation poster; Satoshi: Akademia CUT HOUSE and nine more) and a known Fontshare pair; palette tested in Coolors (https://coolors.co/1c1a17-f2eadb-c9472d-e3ae39-2a3a5c); no gradient background on this page, the paper field suits the shop. Supahero was browsed (hero library, no code to copy) and not used because Spell UI filled that slot. No sound: a tap sound does not belong on a clothing shop page. 21st.dev was skipped: its component registry returns 403 authentication required.
+Motion off: the tag stage is hidden and the offer shows as plain text; the marquee stands still as one line. -->
+<style>
+@font-face{font-family:"Clash Display";src:url("assets/fonts/clash-display-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Clash Display";src:url("assets/fonts/clash-display-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Satoshi";src:url("assets/fonts/satoshi-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Satoshi";src:url("assets/fonts/satoshi-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{--bg:#F2EADB;--ink:#1C1A17;--soft:#6B6257;--tomato:#C9472D;--mustard:#E3AE39;--indigo:#2A3A5C;--pad:clamp(20px,5vw,56px);--d:"Clash Display","Arial Black",sans-serif;--f:"Satoshi",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-weight:400;font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
+h1,h2,p,ul,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+.w{width:min(100% - 2*var(--pad),1240px);margin-inline:auto}
+.lbl{font-weight:700;font-size:16px;line-height:1.4;letter-spacing:.16em;text-transform:uppercase;color:var(--tomato)}
+.sh{font-family:var(--d);font-weight:700;font-size:clamp(32px,4.8vw,68px);line-height:1;letter-spacing:-.01em;margin-top:12px}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:4px 24px;min-height:72px;padding-block:14px}
+.brand{font-family:var(--d);font-weight:700;font-size:22px;letter-spacing:-.01em;line-height:1}
+.loc{font-size:16px;line-height:1.4;color:var(--soft);white-space:nowrap}
+
+/* first screen: big name left, the rack right */
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(20px,3.6vw,56px);align-items:end;padding-block:clamp(14px,2.6vw,36px) 0}
+.kick{margin-bottom:clamp(10px,1.6vw,18px)}
+h1{font-family:var(--d);font-weight:700;font-size:clamp(52px,8.4vw,118px);line-height:.9;letter-spacing:-.025em;margin-left:-.02em;white-space:nowrap}
+.lede{margin-top:clamp(14px,2vw,24px);font-family:var(--d);font-weight:600;font-size:clamp(22px,2.6vw,36px);line-height:1.14;letter-spacing:-.005em;max-width:16ch}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:clamp(20px,2.6vw,32px)}
+.rate{font-size:17px;line-height:1.4}
+.rate b{font-weight:700;color:var(--tomato)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;background:var(--tomato);color:#FFF7EC;font-weight:700;font-size:18px;white-space:nowrap;flex:none;transition:background .2s ease}
+.btn:hover{background:#A93A23}
+.hours{margin-top:clamp(16px,2.2vw,26px);font-size:16px;line-height:1.5;color:var(--soft);max-width:46ch}
+.shot img{width:100%;height:min(70vh,640px);object-fit:cover;object-position:50% 32%}
+
+/* marquee band: a Spell UI marquee, one line, CSS only */
+.strip{margin-top:clamp(34px,5vw,64px);background:var(--ink);color:var(--bg);overflow:hidden}
+.track{display:flex;align-items:center;width:max-content;animation:mq 30s linear infinite;will-change:transform}
+.track span{display:inline-flex;align-items:center;gap:clamp(18px,3vw,36px);padding:clamp(12px,1.6vw,20px) clamp(14px,2vw,26px);font-family:var(--d);font-weight:600;font-size:clamp(20px,2.4vw,32px);line-height:1;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.track i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--mustard);flex:none}
+@keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+/* sell: the hang tag turns in 3D as you scroll (the one gesture) */
+.sell{padding-top:clamp(56px,8vw,116px)}
+.shead{display:grid;gap:0}
+.tagstage{display:none}
+.js .tagstage{display:block;position:relative;height:260vh;margin-top:clamp(8px,1.6vw,20px)}
+.tagpin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:1400px;display:flex;justify-content:center;background:var(--bg)}
+.hang{transform-origin:50% 0;transform-style:preserve-3d;will-change:transform;display:flex;flex-direction:column;align-items:center;padding-top:0}
+.hang .string{display:block;width:2px;height:clamp(44px,13vh,120px);background:var(--ink);opacity:.55}
+.tag{position:relative;width:clamp(240px,30vw,400px);height:clamp(300px,50vh,470px);transform-style:preserve-3d}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:clamp(10px,1.6vw,18px);padding:clamp(24px,4vw,48px);clip-path:polygon(0 9%,9% 0,91% 0,100% 9%,100% 100%,0 100%);-webkit-backface-visibility:hidden;backface-visibility:hidden;box-shadow:0 22px 50px rgba(28,26,23,.22)}
+.face::before{content:"";position:absolute;top:clamp(14px,2.4vw,26px);left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2px rgba(28,26,23,.28)}
+.front{background:var(--bg);color:var(--ink);border:1px solid rgba(28,26,23,.16)}
+.back{background:var(--mustard);color:var(--ink);transform:rotateY(180deg)}
+.face .taglbl{font-weight:700;font-size:16px;line-height:1.4;letter-spacing:.16em;text-transform:uppercase}
+.front .taglbl{color:var(--tomato)}
+.face h3{margin:0;font-family:var(--d);font-weight:700;font-size:clamp(30px,3.6vw,50px);line-height:1.02;letter-spacing:-.01em}
+.face p{font-size:18px;line-height:1.45}
+.back .big{font-family:var(--d);font-weight:700;font-size:clamp(34px,4.2vw,58px);line-height:1;letter-spacing:-.01em}
+.back .note{font-size:18px;line-height:1.45}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px clamp(16px,4vw,48px);margin-top:clamp(20px,3vw,36px)}
+.offer p{font-family:var(--d);font-weight:600;font-size:clamp(22px,2.4vw,32px);line-height:1.16}
+.offer p + p{font-family:var(--f);font-weight:400;font-size:19px;line-height:1.5}
+.js .offer{display:none}
+
+/* reviews */
+.revs{padding-block:clamp(56px,8vw,116px) 0}
+.revs ul{display:grid;gap:clamp(26px,3.8vw,48px);margin-top:clamp(18px,2.6vw,32px);max-width:1000px}
+.revs li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px clamp(16px,4vw,56px);align-items:start}
+.by b{display:block;font-weight:700;font-size:17px;line-height:1.4}
+.by span{display:block;font-size:16px;line-height:1.4;color:var(--soft)}
+blockquote{font-family:var(--d);font-weight:600;font-size:clamp(22px,2.4vw,34px);line-height:1.22;letter-spacing:-.005em;text-wrap:pretty}
+blockquote::before{content:"\201C"}
+blockquote::after{content:"\201D"}
+
+/* visit */
+.visit{padding-block:clamp(56px,8vw,116px) 0}
+.visit .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px clamp(16px,5vw,80px);align-items:start}
+.visit address{font-family:var(--d);font-weight:600;font-size:clamp(24px,2.8vw,40px);line-height:1.14;font-style:normal;letter-spacing:-.005em}
+.visit p{margin-top:12px;font-size:18px;line-height:1.5;color:var(--soft)}
+
+/* the phone as a tap link in a plain band */
+.call{margin-top:clamp(56px,8vw,116px);background:var(--ink);color:var(--bg)}
+.call .w{padding-block:clamp(40px,5.4vw,80px);display:grid;gap:6px;justify-items:start}
+.call .lbl{color:var(--mustard)}
+.phone{display:inline-flex;align-items:center;min-height:44px;font-family:var(--d);font-weight:700;font-size:clamp(36px,6.4vw,92px);line-height:1.04;letter-spacing:-.015em;border-bottom:2px solid rgba(242,234,219,.4);padding-bottom:6px;transition:border-color .2s ease}
+.phone:hover{border-color:var(--bg)}
+footer .w{padding-block:22px;font-size:16px;color:var(--soft)}
+
+@media (max-width:900px){
+.hero{grid-template-columns:1fr;align-items:start}
+h1{font-size:clamp(52px,13.5vw,104px);line-height:.9}
+.shot{margin-top:clamp(18px,3vw,30px)}
+.shot img{height:min(46vh,380px);object-position:50% 38%}
+.revs li{grid-template-columns:1fr}
+.visit .in{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+.tag{width:min(78vw,300px);height:clamp(300px,44vh,380px)}
+.face{padding:24px 22px}
+.face h3{font-size:30px}
+.back .big{font-size:34px}
+.face p,.back .note{font-size:17px}
+.offer{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+.track{animation:none}
+.track .dup{display:none}
+}
+</style>
+<script>(function(){try{if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.documentElement.classList.add('js')}catch(e){}})()</script>
+</head>
+<body id="top">
+<header class="top w">
+<span class="brand">The Patch</span>
+<span class="loc">Guelph, Ontario</span>
+</header>
+<main>
+<section class="hero w" aria-labelledby="h">
+<div class="copy">
+<p class="lbl kick">Vintage buy, sell and trade since 1991</p>
+<h1 id="h">The Patch</h1>
+<p class="lede">Sell your clothes. Shop the racks.</p>
+<div class="row">
+<p class="rate"><b>4.5</b> from 173 Google reviews</p>
+<a class="btn" href="tel:+12267801488">Call (226) 780-1488</a>
+</div>
+<p class="hours">Open 7 days. Monday to Wednesday 10 a.m. to 6 p.m., Thursday to Saturday 10 a.m. to 7 p.m., Sunday 11 a.m. to 6 p.m.</p>
+</div>
+<figure class="shot">
+<img src="assets/img/l3-rack-1100.webp" srcset="assets/img/l3-rack-480.webp 480w, assets/img/l3-rack-760.webp 760w, assets/img/l3-rack-1100.webp 1100w" sizes="(max-width: 900px) 100vw, 46vw" width="1100" height="1659" alt="A rail of vintage shirts and jackets in plaid, denim and checks on wooden hangers." fetchpriority="high">
+</figure>
+</section>
+
+<div class="strip" aria-hidden="true">
+<div class="track">
+<span>Buy <i></i> Sell <i></i> Trade <i></i> Since 1991 <i></i> Guelph</span><span class="dup">Buy <i></i> Sell <i></i> Trade <i></i> Since 1991 <i></i> Guelph</span><span class="dup">Buy <i></i> Sell <i></i> Trade <i></i> Since 1991 <i></i> Guelph</span>
+</div>
+</div>
+
+<section class="sell" aria-labelledby="sell-h">
+<div class="w shead">
+<p class="lbl">Sell and trade</p>
+<h2 class="sh" id="sell-h">Bring your clothes to The Patch.</h2>
+</div>
+<div class="tagstage">
+<div class="tagpin">
+<div class="hang" id="hang">
+<span class="string"></span>
+<div class="tag">
+<div class="face front">
+<p class="taglbl">Sell</p>
+<h3>Sell your clothes.</h3>
+<p>Bring them to the shop.</p>
+</div>
+<div class="face back">
+<p class="big">30% cash</p>
+<p class="big">40% store credit</p>
+<p class="note">Paid on the spot. No consignment.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="w offer">
+<p>Sell your clothes. Bring them to the shop.</p>
+<p>30% cash or 40% store credit. Paid on the spot. No consignment.</p>
+</div>
+</section>
+
+<section class="revs" aria-labelledby="revs-h">
+<div class="w">
+<p class="lbl" id="revs-h">In their words</p>
+<ul>
+<li><p class="by"><b>Yaren</b><span>Google review</span></p><blockquote>Both of their locations have really cool pieces. I bought a bag and I love it! Staff was really nice too!</blockquote></li>
+<li><p class="by"><b>Lynn R</b><span>Google review</span></p><blockquote>I really enjoy this store. I stopped in on the regular bases. They always have something interesting in there</blockquote></li>
+<li><p class="by"><b>prathana joshi</b><span>Google review</span></p><blockquote>Probably one of my favourite thrift stores! I could specially make a trip to Guelph just to come here.</blockquote></li>
+</ul>
+</div>
+</section>
+
+<section class="visit" aria-labelledby="visit-h">
+<div class="w in">
+<div>
+<p class="lbl" id="visit-h">Visit</p>
+<address>31 Wyndham St N,<br>Guelph, ON N1H 4E5</address>
+</div>
+<p>Two shops on Wyndham St. Open 7 days. Call the shop for the second location at 135 Wyndham St N.</p>
+</div>
+</section>
+
+<section class="call" aria-label="Phone">
+<div class="w">
+<p class="lbl">Call the shop</p>
+<a class="phone" href="tel:+12267801488">(226) 780-1488</a>
+</div>
+</section>
+</main>
+<footer>
+<div class="w">The Patch</div>
+</footer>
+<script>
+(function(){
+  var mq=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)');
+  if(mq&&mq.matches)return;
+  var stage=document.querySelector('.tagstage'),hang=document.getElementById('hang');
+  if(!stage||!hang)return;
+  var top=0,span=1,target=0,cur=0,active=false,raf=0,sw=0;
+  function paint(){
+    var rz=(Math.sin((cur/360)*Math.PI*2)*2.2).toFixed(2);
+    hang.style.transform='rotateY('+cur.toFixed(2)+'deg) rotateZ('+rz+'deg)';
+  }
+  function loop(){
+    raf=requestAnimationFrame(function(){
+      cur+=(target-cur)*0.14;
+      if(Math.abs(target-cur)<0.04)cur=target;
+      paint();
+      if(cur===target){raf=0}else{loop()}
+    });
+  }
+  function onScroll(){
+    var p=(window.scrollY-top)/span;
+    p=p<0?0:p>1?1:p;
+    target=p*360;
+    if(active&&!raf)loop();
+  }
+  function measure(){
+    var r=stage.getBoundingClientRect();
+    top=r.top+window.scrollY;
+    span=Math.max(1,stage.offsetHeight-window.innerHeight);
+    onScroll();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',measure);
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){active=es[0].isIntersecting;if(active)onScroll()},{rootMargin:'160px 0px'}).observe(stage);
+  }else{active=true}
+  measure();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(measure);
+})();
+</script>
+</body>
+</html>
