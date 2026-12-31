@@ -22,6 +22,7 @@ When two rules disagree, the one higher on this list wins:
 - English, plain and concrete. Docs give instructions a builder can follow, with numbers.
 - Never overwrite a live page or export without a direct instruction. Audit work is read-only.
 - Every new site gets at least three real, opened references. Never invent a reference.
+- Every section is art-directed. The whole page, not only the first screen, must pass the scroll test before deploy (rules in `06-layout-composition.md`, scored in `08-critic-rubric.md`, tested in `09-technical-qa.md`).
 
 ## Files: what to read, and when
 
@@ -29,16 +30,16 @@ When two rules disagree, the one higher on this list wins:
 |---|---|---|
 | Start here, any new shop | `11-start-new-site.md` | The short runbook with the order of work and the file to open at each step |
 | Audit findings, why rules changed | `00-audit.md` | What the 7 live pages showed on 31 Dec 2026, what to keep, what was removed or changed, conflicts resolved |
-| Whole job, start to finish | `01-workflow.md` | The 20 stages: what each stage produces, checks, and the exit gate |
-| Pick the composition | `02-design-directions.md` | Directions A to H, the selection scorecard, anti-repetition rules |
+| Whole job, start to finish | `01-workflow.md` | The 21 stages: what each stage produces, checks, and the exit gate, including the scroll test gate before deploy |
+| Pick the composition | `02-design-directions.md` | Directions A to H, the selection scorecard, the page composition plan (one distinct composition per section), anti-repetition rules |
 | Pick references | `03-reference-library.md` | The reference rules, the categorised library, the verified gallery sources, trade starting points |
 | Choose and prepare photos | `04-photography.md` | The 10-criterion photo score, hero/gallery rules, crops, sizes, one grade |
 | Choose type and colour | `05-typography-colour.md` | Type roles, scale, responsive sizing, the type shortlist, colour method, pairings to avoid |
-| Plan layout and sections | `06-layout-composition.md` | Hero patterns, section blocks, rhythm, nav, footer, mobile composition, motion toolkit |
-| Gather business facts | `07-content-business.md` | The facts ledger, the section checklist, priorities by customer need, source rules |
-| Judge the page | `08-critic-rubric.md` | The independent critic, the 100-point rubric, the 85 pass mark, the required criticism format |
-| Check the build | `09-technical-qa.md` | Separate pass/fail checks: viewports, links, contrast, images, speed, taps, meta, deploy |
-| Ask the model to do a step | `10-prompt-library.md` | 11 standalone prompts, each with its inputs and output shape |
+| Plan layout and sections | `06-layout-composition.md` | First-screen patterns, section composition and rhythm, the default information dumps D1 to D10, transitions and ending, blocks, mobile, motion |
+| Gather business facts | `07-content-business.md` | The facts ledger, the section checklist, how to present each information type, priorities by customer need, source rules |
+| Judge the page | `08-critic-rubric.md` | The independent critic, the 100-point rubric (85 pass, category minimums, whole-page composition), failure conditions, the required criticism format |
+| Check the build | `09-technical-qa.md` | Separate pass/fail checks: viewports, the whole-page scroll test S1 to S9, links, contrast, images, speed, taps, deploy |
+| Ask the model to do a step | `10-prompt-library.md` | 13 standalone prompts, each with its inputs and output shape, including the page composition plan and the final scroll test |
 | Record choices across shops | `ledger.md` | The type, direction and colour ledger so two shops in one trade do not get the same page |
 
 Old files in this repo that are now pointers to the files above:
@@ -61,9 +62,9 @@ Still valid and not replaced: `references/bank2.md` and `references/bank2.json` 
 4. Pick ONE direction from A to H with the scorecard. Do not build five full pages.
 5. Pick three or more opened references. Write the principle to adapt from each.
 6. Pick type and colour from the shop's evidence. Record both in `ledger.md`.
-7. Wireframe the first screen at 390 and 1440, then the section rhythm. No three sections in a row with the same shape.
+7. Plan the whole page before building: first screen at 390 and 1440, then one distinct composition per section with its seams and transitions. No two consecutive sections share a composition or ground. No default information dump (`06-layout-composition.md` section 3).
 8. Build one page, desktop and mobile together, with motion from the small toolkit only.
-9. An independent critic scores the rendered page with the 100-point rubric. 85 passes. Fix in order.
+9. An independent critic scores the rendered page with the 100-point rubric. 85 passes, every category minimum is met, whole-page composition scores 9/12 or more. On the finished page run the scroll test S1 to S8 at 390 and 1440 before deploy.
 10. Run the technical checklist, deploy, check the live URL, then show the owner on a phone.
 
 ## Source of truth for facts

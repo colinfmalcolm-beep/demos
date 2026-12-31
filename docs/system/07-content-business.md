@@ -73,7 +73,26 @@ Status for each shop: **R** = required when the fact exists, **O** = optional, *
 | Call to action | One primary action per screen, repeated at the end | Labels say what happens: "Call (519) 555-0123", "Book a cut", "Get directions", "Ask for a quote". No "Learn more" if the destination is not clear. |
 | Footer | Name, town, address, phone, hours summary, key links | Not the name alone. |
 
-## 4. Priority by customer need
+## 4. How to present each information type
+
+Presentation is part of the content decision, not a styling afterthought. For each information type, pick a presentation that suits this shop's material and does not repeat the block above or below. Rules for composing the block are in `06-layout-composition.md` section 2; the default dumps to avoid are in `06-layout-composition.md` section 3. Rotate presentations between shops in the same trade (check `ledger.md`).
+
+| Information | Presentations that work (pick one per page) | Never the default (`06` section 3) |
+|---|---|---|
+| Services | Editorial service menu (display-type names or a tall label column, one plain sentence each, prices if real); ruled table rows; image-led pairs when photos prove each service; one wide photo band per service | D7 "Our Services" card grid, D4 icon-and-text rows |
+| Projects and work | One large photograph per job with the name on or beside the edge; asymmetric feature plus tiles; filmstrip or contact sheet with visible progress; wide photo band with two scope lines | D2 identical portfolio cards |
+| Reviews | 1 to 2 large editorial quotations (22 to 28px) with varied placement (one set on a colour band, one narrow in a margin); reviewer name and source; rating line once | Three identical testimonial boxes, star walls |
+| Opening hours | Compact ruled schedule inside the visit/contact section; day ranges with right-aligned times; closed days shown; one summary line in the footer | A separate full hours section, or the same schedule repeated (D9) |
+| Contact and visit | One composed closing section (split with map or directions, phone as display type, address plus schedule grid); one clear primary action | Repeated full contact blocks, repeated CTA strips (D9, D5) |
+| About | 2 to 4 sourced facts (years, family, training, town) with one real photo and the owner's words where available; an editorial story column | Quality, professionalism and customer satisfaction claims; "Why Choose Us" (D6) |
+| FAQ | Clean accordion or plain stacked questions only when customers really ask them (from reviews, listing, owner); 3 to 6 | An FAQ added to lengthen the page or fill a thin page |
+| Process | Ruled numbered rows only when order matters (a real sequence); otherwise prose or a two-column statement | Decorative 01/02/03 (D3), icon process rows (D4) |
+| Prices and menu | Real menu list or ruled price table; if no prices exist, say what a quote includes | Price cards, fake "from" numbers |
+| Trust signals | One line or one small band where doubt occurs (rating once, real credentials, years) | Badge rows, repeated ratings, fake metrics |
+
+A card group, accordion, list or numbered sequence is allowed when it is the best presentation for that content and the page composition plan justifies it (`02-design-directions.md` section 5). It is never the default.
+
+## 5. Priority by customer need
 
 Classify the shop before deciding order and emphasis.
 
@@ -84,7 +103,7 @@ Classify the shop before deciding order and emphasis.
 | Walk-in or experience | Barber, salon, nails, cafe, bakery, gym, tattoo | Photos of the place and work, hours, location, booking or call, menu or price list if real | Services list, reviews, practical notes (parking, walk-ins) | Long history, complex process |
 | Specialist or custom | Tattoo artist, tailor, custom furniture, bespoke builder | Portfolio by style or service, how to book or commission, starting price if real, area | Process, aftercare or care, reviews | Generic service cards |
 
-## 5. Writing the copy
+## 6. Writing the copy
 
 - Plain, concrete, specific. Name the street, the town, the trade, the service, the number, the outcome.
 - Use the owner's words where you have them (a quote from the owner is better than a rewritten slogan, with permission).
@@ -95,7 +114,7 @@ Classify the shop before deciding order and emphasis.
 - Alt text describes the image factually for someone who cannot see it: "A curly top with a high skin fade, seen from the side", not "gallery image 1" and not "best barber in Guelph".
 - Numbers: write them the way the source does. Phone as shown. Hours with a.m. / p.m. or the 24-hour form the customers use.
 
-## 6. Content gate before design is locked
+## 7. Content gate before design is locked
 
 Answer these in the ledger:
 
