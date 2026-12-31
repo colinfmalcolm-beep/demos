@@ -25,8 +25,8 @@ Sources opened on 2026-12-31:
 | F7 | Services and prices | Regular $30, 30 min; Skin Fade $35, 30 min; Skin Fade Beard Trim $40, 45 min; Kids Skin Fade Under 13 $25, 30 min; Senior Age 65+ $25, 25 min; Curly Hair Single Twist $40, 1 h 15 min; Beard Shave $20, 25 min; Straight Razor Shave $40, 30 min; Hot Shave Head And Beard With Razor-sharp $45, 45 min | Booksy services list, 2026-12-31 | verified |
 | F8 | Booking link | https://booksy.com/en-ca/17895_paradise-barbershop_barbershop_974036_guelph | Google Maps listing "Book online" link and Booksy page, 2026-12-31 | verified |
 | F9 | Website | http://paradisebarbershop.ca/ returns HTTP 410 | Google Maps listing link; direct request 2026-12-31 | NOT USABLE, left off the page |
-| F10 | Review Kristin Markoff | "We have tried a few different barbershops in Guelph for my 6 year old son. Went last minute to Paradise to get my son a fade for his school pictures the next day. Ermias did an amazing job, took time, was patient and treated my son like a grown man not a kid." (trimmed at the next sentence with ...) | Google review shown on Birdeye mirror of Google, 2026-12-31 | verified |
-| F11 | Review Vanessa Abrahams | "Ermias cuts my son's hair regularly and I am very pleased with his work! My son leaves looking like a superstar every time! ... Totally recommend!" | Google Maps listing review, 2026-12-31 | verified |
+| F10 | Review Kristin Markoff | "We have tried a few different barbershops in Guelph for my 6 year old son. Went last minute to Paradise to get my son a fade for his school pictures the next day. Ermias did an amazing job, took time, was patient and treated my son like a grown man not a kid." (trimmed at the next sentence with ...) | Google review shown on Birdeye mirror of Google, 2026-12-31 | verified, shown whole |
+| F11 | Review Vanessa Abrahams | "Ermias cuts my son's hair regularly and I am very pleased with his work! My son leaves looking like a superstar every time! ... Totally recommend!" | Google Maps listing review, 2026-12-31 | verified, not shown (same story as F10; one review used whole per the owner and customer brief of 2026-12-31) |
 | F12 | Review Dhruv Patel | Old checked copy about Zolton was not found again in live results on 2026-12-31; a different Dhruv Patel review appears on a third party site | Google Maps listing search, 2026-12-31 | NOT RE-VERIFIED, left off the page |
 | F13 | Barbers | Ermias Okbalidet, Hermon, Zoltan | Booksy staffers list, 2026-12-31 | verified |
 | F14 | Amenities | Parking space; credit cards accepted; accessible for people with disabilities; child-friendly; Wi-Fi | Booksy amenities list, 2026-12-31 | verified |
@@ -39,6 +39,7 @@ Conflicts:
 - Hours: the job brief gave Mon, Tue, Wed and Fri 11 a.m. to 9 p.m.; Thu 11 a.m. to 10 p.m.; Sat 9 a.m. to 9 p.m.; Sun 11 a.m. to 7 p.m. Google Maps listing on 2026-12-31 shows 9 a.m. to 9 p.m. Monday to Saturday and 11 a.m. to 7 p.m. Sunday. Booksy on 2026-12-31 shows 9:00 a.m. to 9:00 p.m. Monday to Saturday and 11:00 a.m. to 7:00 p.m. Sunday. Chosen: the Booksy and Google value, because the booking page wins for hours and both sources agree today. Date: 2026-12-31.
 - Rating count: the job brief gave 4.9 from 383 reviews. A Google Maps data capture dated 2026-11-05 says 4.9 from 380 reviews. The Google Maps listing result opened on 2026-12-31 shows 4.9 (377). Chosen: 4.9 from 377 Google reviews, the listing value read today. Date: 2026-12-31.
 - Website: Google and Booksy link http://paradisebarbershop.ca/, which returns HTTP 410. Left off the page. Date: 2026-12-31.
+- Menu name: Booksy lists "Hot Shave Head And Beard With Razor-sharp" ($45, 45 min). On the phone the tail "With Razor-sharp" is dropped so the name stays on one line; the page shows "Hot Shave Head And Beard", same service and price. Date: 2026-12-31.
 
 Not found (left off the page): prices outside Booksy; walk-in policy from an official source (only a third party says walk-ins are accepted, so no walk-in claim); years in business, licences or owner name; email address; parking detail beyond the Booksy amenity; a third verified Google review (Dhruv Patel not re-verified today).
 
@@ -48,13 +49,14 @@ Not found (left off the page): prices outside Booksy; walk-in policy from an off
 - Customer's job in one sentence: get a fresh fade, cut or beard trim near Silvercreek Parkway and book a chair or call the shop.
 - Main conversion goal: book online on Booksy; the phone number is the quiet second path and a large tap target in the visit block.
 - Proof that exists (rating, reviews, years, credentials): 4.9 from 377 Google reviews; 26 real work photos on Booksy; two verified Google reviews.
-- Photo supply: 8 photos scored 24+ of 30; best photo role: finished curly top with a skin fade, whole head in frame, clean background (b06, 28/30).
+- Photo supply: 7 photos used on the page. Hero and Visit: b06, b18, b20, b24. Work gallery (owner and customer brief, 2026-12-31): three whole finished cuts on clean backs with no mirror clutter, b15, b25, b02. Best photo role: finished curly top with a skin fade, whole head in frame (b06).
 - Scorecard (each 0 to 2, total out of 16): photos 2/2, variety 2/2, content 2/2, conversion 1/2, mindset 1/2, personality 2/2, trade 2/2, stand-apart 2/2 = 14/16.
-- Primary direction: B portfolio-led because the shop has many real work photos (26 on Booksy, 8 strong), customers pick a barber by the finished cut, and the photos are the best asset. D experience-led is the supporting mode: the storefront photo, the sign and the pale blue visit block carry the place.
+- Primary direction: B portfolio-led because the shop has many real work photos (26 on Booksy), customers pick a barber by the finished cut, and the photos are the best asset. D experience-led is the supporting mode: the storefront photo, the sign and the pale blue visit block carry the place.
 - Supporting mode: D experience-led (place photo and sign in the visit block only).
 - Anti-goal: this page must not look like the old dark full-bleed template with a giant cropped head, nor like a generic cream-serif barber page.
+- Goal change of 2026-12-31: the page must sell. The owner must recognise and trust his own shop in five seconds, and a customer must see the work and book or call on a phone without thinking. Design taste is a tool, not the target.
 - Core hero pattern: Portfolio first screen (06 section 1, pattern 9) as a split with a shared grid edge: type panel on paper at left, one lead cut plus two stacked cut tiles at right. Not the old full-bleed photo cover.
-- Section rhythm (colour and layout per section): paper hero, ink menu board, paper cascade gallery, accent blue quotation band, pale blue visit window, ink footer.
+- Section rhythm (colour and layout per section): paper hero, ink menu board, paper staircase gallery, accent blue quotation band, pale blue visit window, ink footer.
 - Repetition check against ledger: the old Paradise row used direction A, full-bleed photo with headline bottom-left, Sofia Sans Extra Condensed + Josefin Sans, #0E0C0A ground and #B37763 accent. The new page uses B + D, pattern 9, Big Shoulders Display + Public Sans, paper and ink grounds and #2E668C accent, so nothing repeats. The planned row suggested a photo cover; the choice moved to the portfolio first screen because a single cover photo is what failed before and the shop has enough strong cuts to show three at once. No other barber page sits in the last 10 rows. Big Shoulders Display is not in the ledger.
 - References (opened 2026-12-31): see section 5.
 - Type and colour: see section 3.
@@ -66,23 +68,24 @@ Not found (left off the page): prices outside Booksy; walk-in policy from an off
 - Third face: none.
 - Fallback stacks: display "Big Shoulders Display", "Impact", sans-serif; body "Public Sans", system-ui, sans-serif.
 - Scale at 390 and 1440: display h1 72px at 390 and 138px at 1440 (clamp 72px to 140px, with 18.5vw at phone); h2 40px at 390 and 63px at 1440; lead 17px at 390 and 20.9px at 1440; body 16.5 to 17px; label 16px. Footer and small print 16px.
+- Menu at 390: one line per service, name left at 25px, right column with time 16px light #CDD6DD above price 26px. Longest name "Kids Skin Fade Under 13" measures 260px inside a 280px name column. Only "Hot Shave Head And Beard With Razor-sharp" is shortened to "Hot Shave Head And Beard".
 - Headline test: "Paradise" / "Barbershop" sits on 2 lines at 390 (343px wide box, 120px tall) and 2 lines at 1440 (648px wide box, 229px tall).
-- Ground #F3EEE4 | surface #12161C (ink band) | ink #12161C | muted #4C5860 on paper, #A9B4BE on ink | line rgba(18,22,28,.18) and rgba(243,238,228,.2) | accent #2E668C | on-accent #F7F3EA. Visit ground #DFE9EE.
+- Ground #F3EEE4 | surface #12161C (ink band) | ink #12161C | muted #4C5860 on paper, #A9B4BE on ink | line rgba(18,22,28,.18) and rgba(243,238,228,.2) | accent #2E668C | on-accent #F7F3EA. Visit ground #DFE9EE. Time label #CDD6DD on ink.
 - Accent source: the PARADISE letters on the shop sign in photo b24, median sampled blue #2E668C.
 - Accent jobs: the filled Book on Booksy button, the quiet link underline, the focus ring, and the review band ground.
-- Contrast checks (computed): body ink on paper 15.7:1; muted #4C5860 on paper 6.3:1; muted #A9B4BE on ink 8.6:1; white #F7F3EA on accent #2E668C 5.6:1; pale label #D6E4EC on accent 4.8:1; ink on pale #DFE9EE 14.7:1; muted #4C5860 on pale #DFE9EE 5.9:1. No text sits over a photo.
+- Contrast checks (computed): body ink on paper 15.7:1; muted #4C5860 on paper 6.3:1; muted #A9B4BE on ink 8.6:1; white #F7F3EA on accent #2E668C 5.6:1; pale label #D6E4EC on accent 4.8:1; ink on pale #DFE9EE 14.7:1; muted #4C5860 on pale #DFE9EE 5.9:1; time #CDD6DD on ink 12.2:1. No text sits over a photo.
 - Why this is not the default cream-and-serif or black-and-neon look: the paper and ink come from the shop's black capes and white interior walls, the blue is sampled from its own sign, and the display face is condensed sign lettering, not a serif on cream.
 
 ## 4. Photo scores (04-photography.md)
 
-Source for all photos: Paradise Barbershop Booksy gallery, opened 2026-12-31. 26 photos, all score sheets below. Real pixel sizes measured on the downloaded originals. One grade for the page: starters/photo-grade.mjs, strength 1.0, WebP quality 78 (storefront 72 and 640w at 76 to keep the page under 1 MB). The same grade and crops are reproduced by tools/paradise-new/build-assets.mjs, run on GitHub by .github/workflows/paradise-new-assets.yml, and the files match the build byte for byte.
+Source for all photos: Paradise Barbershop Booksy gallery, opened 2026-12-31. 26 photos, all score sheets below. Real pixel sizes measured on the downloaded originals. One grade for the page: starters/photo-grade.mjs, strength 1.0, WebP quality 78 (storefront 76). The same grade and crops are reproduced by tools/paradise-new/build-assets.mjs, run on GitHub by .github/workflows/paradise-new-assets.yml.
 
-Score order: resolution, sharpness, light, composition, subject position, negative space, desktop crop, mobile crop, appeal, relevance = total /30. Kept only photos at 24 or more (4 of 5 and above).
+Score order: resolution, sharpness, light, composition, subject position, negative space, desktop crop, mobile crop, appeal, relevance = total /30. First pass kept only photos at 24 or more. Change of 2026-12-31 (owner and customer brief): the Work gallery must show three whole finished cuts with no mirror full of clutter and no half a head, so b15, b25 and b02 are used there and b26, b11, b16 and b13 are rejected for mirror clutter (people, clipper shelves, counter items). This overrides the first pass score order for the gallery only.
 
 | File | Real size (px) | Shows | Scores | Total | Role |
 |---|---|---|---|---|---|
 | b01 | 1868x1868 | kid with a fringe, busy room | 3,2,2,1,2,1,2,2,2,3 | 20 | reject (clutter, no clean space) |
-| b02 | 879x879 | side part, low resolution | 1,2,2,2,2,2,1,1,2,3 | 18 | reject (resolution) |
+| b02 | 879x879 | side part, clean wall, whole head | 1,2,2,2,2,2,1,1,2,3 | 18 | gallery (selected 2026-12-31: clean wall, whole cut, sharp; export 700x875) |
 | b03 | 2160x2160 | back of head, woman in shot | 3,2,2,1,2,1,2,2,2,3 | 20 | reject (clutter) |
 | b04 | 1080x1080 | cut in progress, face half hid | 1,2,2,1,1,1,1,2,2,3 | 16 | reject (composition, resolution) |
 | b05 | 2340x2340 | pylon sign with other shops | 3,3,3,2,1,2,2,2,2,2 | 22 | reject (subject small, other businesses) |
@@ -91,12 +94,12 @@ Score order: resolution, sharpness, light, composition, subject position, negati
 | b08 | 1080x1080 | close kid cut | 1,2,2,1,1,1,1,2,2,3 | 16 | reject (resolution, crop) |
 | b09 | 1868x1868 | carved neck design | 3,2,2,1,1,1,1,2,2,2 | 17 | reject (clutter, edge crop) |
 | b10 | 1868x1868 | back of curly fade | 3,2,2,1,2,1,2,2,2,3 | 20 | reject (back view, clutter) |
-| b11 | 2340x2340 | curly top, skin fade and shaped beard | 3,2,3,2,2,2,2,3,3,3 | 25 | gallery |
+| b11 | 2340x2340 | curly top, skin fade and shaped beard | 3,2,3,2,2,2,2,3,3,3 | 25 | reject 2026-12-31 (mirror shows room and clutter) |
 | b12 | 2340x2340 | back and side during styling | 3,2,2,1,1,1,2,2,2,3 | 19 | reject (hand, clutter) |
-| b13 | 2340x2340 | side part with glasses and temple fade | 3,3,3,2,2,1,2,2,3,3 | 24 | gallery |
+| b13 | 2340x2340 | side part with glasses and temple fade | 3,3,3,2,2,1,2,2,3,3 | 24 | reject 2026-12-31 (mirror shows a person and counter clutter) |
 | b14 | 2340x2340 | side profile, short crop and beard | 3,3,2,1,2,1,2,2,3,3 | 22 | reject (TV and clutter at edge) |
-| b15 | 1536x1536 | curly top fade, side view | 2,2,2,2,2,1,2,2,3,3 | 21 | reject (resolution, background) |
-| b16 | 1866x1866 | long curly hair with skin fade above the ear | 3,3,2,1,2,2,2,3,3,3 | 24 | gallery |
+| b15 | 1536x1536 | curly top, hard part and skin fade, side view, white room | 2,2,2,2,2,1,2,2,3,3 | 21 | gallery lead (selected 2026-12-31: whole cut, clean wall, no mirror; export 1180x1476) |
+| b16 | 1866x1866 | long curly hair with skin fade above the ear | 3,3,2,1,2,2,2,3,3,3 | 24 | reject 2026-12-31 (mirror shows a person and clipper shelf) |
 | b17 | 1926x1926 | back of head with fade and beard | 3,2,2,1,2,1,2,2,2,3 | 20 | reject (back view, clutter) |
 | b18 | 2340x2340 | side profile, short beard and skin fade, clean wall | 3,3,3,2,2,2,2,3,3,3 | 26 | hero tile (fade) |
 | b19 | 710x710 | shop interior | 0,1,2,1,1,1,0,0,2,3 | 11 | reject (under 800px long edge) |
@@ -104,21 +107,24 @@ Score order: resolution, sharpness, light, composition, subject position, negati
 | b21 | 1868x1868 | back of curly fade | 3,2,2,1,2,1,2,2,2,3 | 20 | reject (back view, clutter) |
 | b22 | 1868x1868 | close side of curly fade | 3,2,2,1,1,1,1,1,2,3 | 17 | reject (crop cuts the head) |
 | b23 | 1604x1604 | back of head | 2,2,2,1,2,1,2,2,2,3 | 19 | reject (back view, clutter) |
-| b24 | 2340x2340 | storefront with the Paradise sign | 3,3,3,2,3,2,2,2,2,3 | 25 | visit storefront |
-| b25 | 1079x1079 | kid curly top and fade, bright room | 1,2,3,2,2,2,1,2,3,3 | 21 | reject (resolution) |
-| b26 | 2340x2340 | kid curly top and skin fade, side view | 3,3,3,2,3,2,2,3,3,3 | 27 | gallery lead |
+| b24 | 2340x2340 | storefront with the Paradise sign | 3,3,3,2,3,2,2,2,2,3 | 25 | visit storefront (tight crop 2026-12-31: no Kahuna sign, no second window, no parking lines) |
+| b25 | 1079x1079 | kid curly top, hard part and fade, clean white wall | 1,2,3,2,2,2,1,2,3,3 | 21 | gallery (selected 2026-12-31: whole cut, clean wall, no mirror; export 850x1063) |
+| b26 | 2340x2340 | kid curly top and skin fade, side view | 3,3,3,2,3,2,2,3,3,3 | 27 | reject 2026-12-31 (mirror shows a person and counter clutter) |
 
 Hero gate: b06 scores 28/30, resolution 3, sharpness 3, appeal 3, desktop crop 2, mobile crop 3, direction fit 5/5. Passes.
 
-Planned crops (all in page comment):
-- Hero lead b06: 1872x2340 at left 234, top 0; exports 936x1170 and 468x585.
-- Hero tile b18: 1872x2340 at left 234, top 0; export 480x600.
-- Hero tile b20: 1152x1440 at left 144, top 0; export 480x600.
-- Gallery b26: 1872x2340 at left 234; exports 1000x1250, 600x750.
-- Gallery b11: 1755x2340 at left 292; exports 820x1093, 520x693.
-- Gallery b16: 1493x1866 at left 186; exports 820x1025, 520x650.
-- Gallery b13: 1872x2340 at left 234; exports 820x1025, 520x650.
-- Storefront b24: 1872x2340 at left 234; exports 1000x1250 and 640x800.
+Crops and exports (all in page comment; one file per photo, no srcset):
+- Hero lead b06: crop 1872x2340 at left 234, top 0; export 936x1170 (file 124 KB). Largest CSS box 410x512 at 1440, 343x429 at 390. Passes 2x.
+- Hero tile fade b18: crop 1872x2340 at left 234, top 0; export 480x600. Box 198x248 at 1440, 166x207 at 390. Passes 2x.
+- Hero tile kid b20: crop 1152x1440 at left 144, top 0; export 480x600. Box 198x248 at 1440, 166x207 at 390. Passes 2x.
+- Work curly top b15: crop 1228x1536 at left 154, top 0; export 1180x1476. Box 570x712 at 1440, 343x429 at 390. Passes 2x.
+- Work kid curly b25: crop 863x1079 at left 108, top 0; export 850x1063. Box 412x515 at 1440, 343x429 at 390. Passes 2x.
+- Work side part b02: crop 703x879 at left 0, top 0; export 700x875. Box 301x377 at 1440, 343x429 at 390. Passes 2x.
+- Storefront b24: tight crop 1145x1431 at left 480, top 380 (Paradise front and sign only); export 1140x1425. Box 531x664 at 1440, 343x429 at 390. Passes 2x.
+
+Resolution check run on the page at 1440 and 390 (naturalWidth from the real files, CSS box from getBoundingClientRect; one file per photo, so naturalWidth is the real pixel width):
+- 1440: hero lead 936 in 410 (2x needs 820); tiles 480 in 198 (396); work 1180 in 570 (1140); work 850 in 412 (824); work 700 in 301 (602); storefront 1140 in 531 (1062). All pass.
+- 390: hero lead 936 in 343 (686); tiles 480 in 166 (332); work 1180, 850, 700 in 343 (686); storefront 1140 in 343 (686). All pass.
 
 ## 5. References opened on 2026-12-31
 
@@ -135,27 +141,34 @@ Also opened: One Page Love barber tag page https://onepagelove.com/tag/barber (2
 
 - Direction / hero pattern: B portfolio-led with D supporting; pattern 9 portfolio first screen as a split with a shared grid edge.
 - First screen 1440: paper ground; top bar with brand and 4 nav anchors; 12-column page grid with 48px outer margin; left 55 percent type column (16px kicker, 138px Big Shoulders Display h1 on two lines, 21px lead, 54px accent Book on Booksy button with quiet Call link, 16px proof line); right 45 percent photo grid (4:5 lead cut at 410x512 plus two stacked 4:5 tiles at 198x248); hero fills 100svh and centers the two columns.
-- First screen 390: paper ground; top bar with brand only; stacked order: h1 at 72px, lead, two actions on one row, proof, then full width 4:5 lead photo (343x429) and two tiles 2-up (166x207 each). Lead photo ends at y 832 inside the 844 first screen.
+- First screen 390: paper ground; top bar with brand only; stacked order: h1 at 72px, lead, two actions on one row, proof, then full width 4:5 lead photo (343x429) and two tiles 2-up (166x207 each). Lead photo ends at y 808 inside the 844 first screen.
 
 | # | Section and job | Facts (ledger IDs) | Composition name and how it is built | Presentation type (07 section 4) | Dump justification (J, or none) | Relationship to section above | Transition out | Ground | Density |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | First screen: say what the shop is, where it is, one action and one proof; show three whole cuts | F1, F3, F4, F5, F6 (open 7 days), F7 | Portfolio split with a shared grid edge: type column left on paper, lead cut 4:5 plus two stacked tiles right, hairline under top bar | Trust (rating once), contact (call link), services (lead line) | none | start | Ground change paper to ink; the photo grid and type column sit on the same grid axis that the menu continues | Paper #F3EEE4 | Full-screen moment (100svh at 1440, 1079px at 390) |
-| 2 | Menu: show every service and the real price and time | F7 (nine services, Booksy prices and times) | Dark price board: heading and note in a 0.82fr column, menu in a 1.18fr column; two groups with 16px labels; each row is tall condensed name at left, right-aligned time and price; no borders | Services (editorial service menu, tall label column) | none (not a card grid; rows, no cards, no icons) | Opens from the paper hero as a dark band with the same grid axes | Type scale jump and whitespace shift: 44px menu names drop to a 16px ink label, then the page opens onto a wide paper photo field | Ink #12161C | Half-screen block plus list (compact rows) |
-| 3 | Work: prove range and quality with four whole cuts | F15 | Cascade contact sheet: four 4:5 photos stepping down across a 4-column grid (offset 0, 64, 128, 192px at 1440), small count note and link under the grid; 3-column grid at 681 to 1000; 2-column grid at phone with the lead full width | Projects and work (work grid with varied heights and visible note) | none (photo grid, no card chrome, no captions) | Paper ground returns after the dark menu; the cascade starts at the same left margin as the hero | Ground change paper to accent blue, with the section h2 sharing the same left grid edge on both sides | Paper #F3EEE4 | Full-screen moment |
-| 4 | Reviews: two real Google reviews, one large and one short | F10, F11 | Blue quotation band: h2 and large 30px quote in the left 1.45fr column, short 21px quote in the right 0.8fr margin column with its own byline; white on accent blue | Reviews (one large editorial quote plus one narrow margin quote, rating not repeated) | none | Full-width accent band answers the paper gallery with a colour ground; both sections align h2 and label at the same left edge | Shared edge: the quote left edge carries to the visit photo and heading; ground shifts blue to pale blue | Accent #2E668C | Half-screen block |
-| 5 | Visit: close the page with address, large phone, hours once, booking, directions and practical notes | F3, F4, F6, F8, F13, F14 | Storefront window: 4:5 storefront photo at left, right column holds label, h2, address, 76px display phone number, accent Book button and quiet Get directions link, two-row hours schedule, practical note and barber names | Contact and visit (storefront split with hours schedule inside the conclusion) | none (hours appear once as a compact schedule; footer carries one summary line) | Ground changes blue to pale blue; content sits on the shared left grid edge | Ground change pale blue to ink; the footer closes on the shop identity | Pale #DFE9EE | Full-screen moment (half-screen block at phone) |
+| 1 | First screen: say what the shop is, where it is, one action and one proof; show three whole cuts | F1, F3, F4, F5, F6 (open 7 days), F7 | Portfolio split with a shared grid edge: type column left on paper, lead cut 4:5 plus two stacked tiles right, hairline under top bar | Trust (rating once), contact (call link), services (lead line) | none | start | Ground change paper to ink; the photo grid and type column sit on the same grid axis that the menu continues | Paper #F3EEE4 | Full-screen moment (100svh at 1440, 1055px at 390) |
+| 2 | Menu: show every service and the real price and time | F7 (nine services, Booksy prices and times; one name shortened on the page, logged in section 1) | Dark price board: heading and note in a 0.82fr column, menu in a 1.18fr column; two groups with 16px labels; each row is tall condensed name at left, right-aligned time and price; no borders. On the phone each service is one line: name left, time 16px light above price 26px in a right column | Services (editorial service menu, tall label column) | none (not a card grid; rows, no cards, no icons) | Opens from the paper hero as a dark band with the same grid axes | Type scale jump and whitespace shift: 44px menu names drop to a 16px ink label, then the page opens onto a wide paper photo field | Ink #12161C | Half-screen block plus list (compact rows) |
+| 3 | Work: prove range and quality with three whole, clean finished cuts | F15 | Staircase triptych: three 4:5 photos on one shared bottom line, widths 1.55fr, 1.12fr and 0.82fr (570, 412, 301px at 1440), so the top edge steps down left to right; the count line and Booksy link sit in their own block at the top right, above the third photo. At 681 to 1000 the same triptych sits under a full-width note row. At phone the note is its own block above three full-width photos in series, no collage | Projects and work (work triptych with its own note block) | none (photo grid, no card chrome, no captions) | Paper ground returns after the dark menu; the triptych starts at the same left margin as the hero | Ground change paper to accent blue, with the section h2 sharing the same left grid edge on both sides | Paper #F3EEE4 | Full-screen moment |
+| 4 | Reviews: one strong Google review told whole, no repeated story | F10 | Blue quotation band: label, h2 and the Kristin Markoff review in one 34px measure (max 920px), byline under the quote; white on accent blue, right side left open | Reviews (one editorial quote, rating not repeated) | none | Full-width accent band answers the paper gallery with a colour ground; both sections align h2 and label at the same left edge | Shared edge: the quote left edge carries to the visit photo and heading; ground shifts blue to pale blue | Accent #2E668C | Half-screen block |
+| 5 | Visit: close the page with address, large phone, hours once, booking, directions and practical notes | F3, F4, F6, F8, F13, F14 | Storefront window: tight 4:5 crop of the Paradise front and sign at left (0.84fr), right column holds label, h2, address, 76px display phone number, accent Book button and quiet Get directions link, two-row hours schedule, practical note and barber names | Contact and visit (storefront split with hours schedule inside the conclusion) | none (hours appear once as a compact schedule; footer carries one summary line) | Ground changes blue to pale blue; content sits on the shared left grid edge | Ground change pale blue to ink; the footer closes on the shop identity | Pale #DFE9EE | Full-screen moment (half-screen block at phone) |
 | Footer | Confirm identity and details | F1, F2, F3, F4, F6, F8 | Three-column summary on ink: name and category, address and phone, hours summary line and two links; one top hairline | Footer | none | Dark ground closes the page under the pale visit block | end | Ink #12161C | Compact band |
 
-- Rhythm strip (composition / ground, in order): portfolio split / paper; dark price board / ink; cascade contact sheet / paper; blue quotation band / accent; storefront window / pale; footer summary / ink.
+- Rhythm strip (composition / ground, in order): portfolio split / paper; dark price board / ink; staircase triptych / paper; blue quotation band / accent; storefront window / pale; footer summary / ink.
 - Repetition check: consecutive repeats: none. Composition or ground used more than twice: none (paper twice, ink twice including footer, accent once, pale once).
-- Narrative check: beginning: first screen with three whole cuts, rating and booking; middle: dark menu board then paper contact sheet then blue review band; end: storefront visit conclusion with hours, large phone, one filled booking button, footer summary.
-- Mobile reflow per section: hero stacks type then full-width lead photo then two tiles 2-up; menu becomes one column with heading/note above the rows and name/time/price kept on one row grid; gallery becomes lead full width, two tiles 2-up, last tile plus count note in the fourth cell; reviews stack large quote then short quote; visit stacks storefront photo then copy, address, phone, actions, hours, notes; footer becomes one column.
+- Narrative check: beginning: first screen with three whole cuts, rating and booking; middle: dark menu board then paper triptych then blue review band; end: storefront visit conclusion with hours, large phone, one filled booking button, footer summary.
+- Mobile reflow per section: hero stacks type then full-width lead photo then two tiles 2-up; menu becomes one column with heading/note above the rows and one line per service; gallery shows the count note block first, then three full-width photos in series; reviews show one quote; visit stacks storefront photo then copy, address, phone, actions, hours, notes; footer becomes one column.
+- Selling test (brief of 2026-12-31: the page must sell; the owner trusts his own shop in five seconds and a customer sees the work and books or calls without thinking):
+  - First screen: customer. Real cuts, one obvious Book on Booksy button beside the phone number, rating, and the street and town, so a customer acts at once. Owner sees his name in sign lettering and his own work.
+  - Menu: customer. Nine real services at Booksy prices, so no one has to call to ask a price. Owner sees his own list.
+  - Work: customer. Three clean whole cuts on a white or grey wall, full width on a phone, so a customer can pick a style. Owner sees his work shown without clutter.
+  - Reviews: owner and customer. One review told whole about Ermias and a kid's fade; the customer reads proof of patience; the owner sees his barber named with respect.
+  - Visit: customer. Tight storefront crop a customer can recognise from the road, large tap phone number, Book on Booksy and directions, hours once. Owner sees his own sign and front, nothing of the neighbours.
+  - Footer: owner and customer. Name, town, address, phone, hours summary and links, so the page ends on the shop's identity.
 - Motion used: one hero settle (scale 1.06 to 1, 1200ms, cubic-bezier(0.16, 1, 0.3, 1)) on the lead photo only; hover colour changes on buttons and link underlines; prefers-reduced-motion removes the settle and transitions; no JavaScript.
-- Deliberately left out: website link (HTTP 410), third review (Dhruv Patel not re-verified today), walk-in claim (no official source), prices beyond Booksy, email, years in business, FAQ (no real questions sourced), sticky mobile call bar (not needed; hero and visit actions are close), preloader (hero is 124 KB).
+- Deliberately left out: website link (HTTP 410), third review (Dhruv Patel not re-verified today), Vanessa Abrahams review (same story as Kristin Markoff, one review used whole), b26, b11, b16 and b13 in the Work gallery (mirror clutter), walk-in claim (no official source), prices beyond Booksy, email, years in business, FAQ (no real questions sourced), sticky mobile call bar (not needed; hero and visit actions are close), preloader (hero is 124 KB).
 
 ## 7. Content gate (07 section 7)
 
-1. Confirmed sections: Identity and hero promise (first screen), Services with real prices (menu), Gallery (work), Reviews (two verified), Hours, Location, Contact, Booking (visit conclusion), Footer.
-2. N/A or left out: third review (not re-verified today), area served outside Guelph (not stated), FAQ (no sourced questions), process (not applicable for a barbershop visit beyond booking), email (not found), walk-in claim (no official source), website link (410).
-3. Direction still works with confirmed content: yes. B portfolio-led uses 8 strong photos, and D supporting uses the real storefront photo.
+1. Confirmed sections: Identity and hero promise (first screen), Services with real prices (menu), Gallery (work), Reviews (one used, two verified), Hours, Location, Contact, Booking (visit conclusion), Footer.
+2. N/A or left out: third review (not re-verified today), second review (same story), area served outside Guelph (not stated), FAQ (no sourced questions), process (not applicable for a barbershop visit beyond booking), email (not found), walk-in claim (no official source), website link (410).
+3. Direction still works with confirmed content: yes. B portfolio-led uses 7 photos, and D supporting uses the real storefront photo.
 4. One real proof point: 4.9 from 377 Google reviews, shown once on the first screen.
