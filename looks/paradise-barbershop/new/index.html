@@ -23,13 +23,13 @@
   Work curly top: b15, 1536x1536, crop 1228x1536 at left 154 top 0, export 1180x1476.
   Work kid curly: b25, 1079x1079, crop 863x1079 at left 108 top 0, export 850x1063.
   Work side part: b02, 879x879, crop 703x879 at left 0 top 0, export 700x875.
-  Visit interior: b19, 710x710 source, crop 700x700 at left 5 top 0, export 700x700, shown at max 350px CSS wide.
+  Visit interior: b19, 710x710 source, crop 700x700 at left 5 top 0, export interior-700.webp 700x700, shown at max 350px CSS wide.
   No srcset: one file per photo so the pixel size is the real size.
   Fonts: Big Shoulders Display (display, variable 400 to 900, latin subset), Public Sans (body, variable 400 to 700).
   Font licence files sit beside the woff2 files.
   Accent: #2E668C, sampled from the PARADISE letters on the shop sign in photo b24.
   Accent jobs: primary Book on Booksy button, quiet link underline, review band ground, focus ring.
-  Motion: one hero photo settle (scale 1.06 to 1, 1200ms), removed with prefers-reduced-motion. No JavaScript.
+  Motion: a short CSS preloader curtain on first load (wordmark rise, bar fill, then fade out at 1.4s) and one hero photo settle (scale 1.06 to 1, 1200ms); both removed with prefers-reduced-motion. No JavaScript.
 -->
 <style>
 @font-face{font-family:"Big Shoulders Display";src:url(assets/fonts/big-shoulders-display-latin.woff2) format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
@@ -70,8 +70,22 @@ h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
 .btn:hover{background:var(--blue-deep)}
 .quiet{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:600;line-height:1.2;color:inherit;text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:2px;text-underline-offset:5px;transition:text-decoration-color .25s ease}
 .quiet:hover{text-decoration-color:var(--ink)}
+.btn-line{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;background:transparent;color:var(--ink);font-family:var(--body);font-weight:600;font-size:17px;line-height:1.1;letter-spacing:.01em;text-decoration:none;border:2px solid var(--ink);border-radius:0;white-space:nowrap;transition:background-color .25s ease,color .25s ease}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
 .label{font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.3;color:var(--muted-paper);margin-bottom:14px}
 h2{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:.005em;font-size:clamp(40px,4.4vw,64px)}
+
+/* Preloader: ink curtain with the wordmark and a light blue bar, fades away on its own, no JavaScript */
+.preloader{position:fixed;inset:0;z-index:99;background:var(--ink);display:flex;align-items:center;justify-content:center;pointer-events:none;animation:pre-exit .5s cubic-bezier(.65,0,.35,1) .9s forwards}
+.pre-in{text-align:center;padding:0 24px;animation:pre-rise .55s cubic-bezier(.16,1,.3,1) both}
+.pre-name,.pre-sub{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.86;letter-spacing:.02em}
+.pre-name{font-size:clamp(56px,8.4vw,104px);color:var(--white)}
+.pre-sub{font-size:clamp(30px,4.6vw,56px);color:#8FBBD8}
+.pre-bar{display:block;width:min(240px,44vw);height:2px;background:rgba(247,243,234,.22);margin:24px auto 0;overflow:hidden}
+.pre-bar i{display:block;height:100%;background:#8FBBD8;transform-origin:left center;animation:pre-fill .85s cubic-bezier(.65,0,.35,1) both}
+@keyframes pre-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pre-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pre-exit{to{opacity:0;visibility:hidden}}
 
 /* 1. First screen: portfolio split, type on paper left, lead cut and two cut tiles right */
 .hero{background:var(--paper);min-height:100svh;display:flex;flex-direction:column;padding-bottom:clamp(24px,4vh,48px)}
@@ -172,7 +186,7 @@ footer a:hover{text-decoration-color:var(--white)}
   h1{font-size:clamp(64px,18.5vw,86px);margin-bottom:14px}
   .lead{font-size:17px;margin-bottom:16px}
   .actions{gap:8px 20px;margin-bottom:12px}
-  .btn{min-height:52px;padding:0 20px;font-size:16.5px}
+  .btn,.btn-line{min-height:52px;padding:0 20px;font-size:16.5px}
   .quiet{font-size:16.5px}
   .hero-photos{grid-template-columns:minmax(0,1fr);gap:12px}
   .hero-tiles{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:12px}
@@ -198,11 +212,20 @@ footer a:hover{text-decoration-color:var(--white)}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .hero-lead img{animation:none}
-  .btn,.quiet,footer a{transition:none}
+  .btn,.btn-line,.quiet,footer a{transition:none}
+  .preloader{animation:none;opacity:0;visibility:hidden}
+  .pre-in,.pre-bar i{animation:none}
 }
 </style>
 </head>
 <body>
+<div class="preloader" aria-hidden="true">
+  <div class="pre-in">
+    <p class="pre-name">Paradise</p>
+    <p class="pre-sub">Barbershop</p>
+    <span class="pre-bar"><i></i></span>
+  </div>
+</div>
 <main>
   <section class="hero" id="top" aria-labelledby="hero-h">
     <div class="wrap">
@@ -223,6 +246,7 @@ footer a:hover{text-decoration-color:var(--white)}
           <div class="actions">
             <a class="btn" href="https://booksy.com/en-ca/17895_paradise-barbershop_barbershop_974036_guelph" target="_blank" rel="noopener">Book on Booksy</a>
             <a class="quiet" href="tel:+16477077571">Call (647) 707-7571</a>
+            <a class="btn-line" href="#reviews">Read reviews</a>
           </div>
           <p class="proof"><strong>4.9</strong> from 377 Google reviews. Open 7 days.</p>
         </div>
