@@ -1,0 +1,90 @@
+name: blueprint-painting-assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/blueprint-painting/build-assets.mjs'
+      - '.github/workflows/blueprint-painting-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install sharp
+        run: npm install --no-save --no-package-lock sharp@0.35.6 --no-audit --no-fund
+      - name: Build assets
+        run: node tools/blueprint-painting/build-assets.mjs
+      - name: Check assets are present
+        run: |
+          ls -la looks/blueprint-painting/new/assets/img
+          ls -la looks/blueprint-painting/new/assets/fonts
+          test -s looks/blueprint-painting/new/assets/img/work-exterior-siding-1400.webp
+          test -s looks/blueprint-painting/new/assets/img/work-interior-hall-760.webp
+          test -s looks/blueprint-painting/new/assets/img/work-exterior-garden-room-1100.webp
+          test -s looks/blueprint-painting/new/assets/img/work-kitchen-cabinets-520.webp
+          test -s looks/blueprint-painting/new/assets/fonts/zilla-slab-latin-700.woff2
+          test -s looks/blueprint-painting/new/assets/fonts/atkinson-hyperlegible-latin-400.woff2
+          test -s looks/blueprint-painting/new/assets/fonts/atkinson-hyperlegible-latin-700.woff2
+          test -s looks/blueprint-painting/new/assets/fonts/OFL-ZillaSlab.txt
+          test -s looks/blueprint-painting/new/assets/fonts/OFL-AtkinsonHyperlegible.txt
+          test "$(ls looks/blueprint-painting/new/assets/img/*.webp | wc -l)" = "18"
+      - name: Add the Blueprint Painting row to the ledger and the references index note
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          row = '| 2026-12-31 | Blueprint Painting Co. (looks/blueprint-painting/new/) | Painter, Waterloo | C service-led, F asymmetric/architectural supporting | Service-led split: kicker, h1, lead, rating, Call button and See the work left on paper; blueprint-blue ruled service docket right with exterior and interior rows and a free estimates, fully insured line; copy stacks above the docket at 899px and below | Zilla Slab 700 | Atkinson Hyperlegible 400 and 700 | none (labels in Atkinson Hyperlegible 700 caps) | #F7F1E4 paper (hero and visit); #EDE4D3 sand (work); #174E83 blueprint blue (reviews); #1C2833 footer | #1C2833 on paper 13.32:1 and on sand 11.88:1; #F7F1E4 on blue 7.60:1; #DCE7F1 on blue 6.82:1; #C9DAEA on blue 5.99:1 and on footer 10.49:1 | #174E83 | Sky and white siding in listing photo b03, deepened to #174E83 for contrast; paper #F7F1E4 from the sunlit siding, sand #EDE4D3 from the painted walls in b06 and b09 | Built 2026-12-31 with the new system. Six own Google listing uploads (work-exterior-siding b03 23/30, work-interior-hall b09 24/30, work-interior-room b06 21/30, work-kitchen-masked b05 22/30, work-kitchen-cabinets b07 25/30, work-exterior-garden-room b04 23/30), each used once, 25 percent crops, one grade strength 0.8; 18 webp files 1,510,744 bytes, largest 276,466 bytes; no photo upscaled at DPR 1 (7-column photos fetch 760w at 1440 and 1024 and 520w at 768 and 390; 5-column photos fetch 520w at every width; 1400w and 1100w only on wider DPR 2 screens). Rating 5.0 from 28 Google reviews once; no prices, email, booking link or years; the website listed on Google is dead (404), so the phone, directions and the Google listing are the only routes. Sections: service-led split hero on paper; proof-sheet photo grid on sand (6 photos, 12 columns, alternating 7/5 spans, ruled figure tops, single column at 699px and below); reviews on blueprint blue (large Zilla Slab lead quote, two side quotes, rules); free-estimate visit split with large blue phone, address, Directions, area line and ruled hours; slate footer. Local QA 2026-12-31 at 1440, 1024, 768 and 390 plus an 18-width sweep from 320 to 1920: 0 console errors, 0 failed requests, no sideways scroll, 0 text under 16px, 0 taps under 44px, no image upscaled; loaded 334 KB at 1440 and 1024, 256 KB at 768 and 390 at DPR 1. Facts ledger: leads/blueprint-painting-facts.md. |'
+          sec = '\n'.join([
+              'Blueprint Painting Co., `looks/blueprint-painting/new/index.html` (built 31 Dec 2026). Four live references opened at 1440 and 390 on 31 Dec 2026; screenshots kept in `docs/references/` as `bp-albo-1440-2026-12-31.jpg`, `bp-albo-390-2026-12-31.jpg`, `bp-iceni-1440-2026-12-31.jpg`, `bp-iceni-390-2026-12-31.jpg`, `bp-clayworks-1440-2026-12-31.jpg`, `bp-clayworks-390-2026-12-31.jpg`, `bp-fitpainting-1440-2026-12-31.jpg`, `bp-fitpainting-390-2026-12-31.jpg` (local reference copies, the same practice as the Happy ST Nails and Wolfs Flooring new pages).',
+              '',
+              '- [ALBO Design Build](https://alboreno.com/): cream split first screen with a headline, a checklist and two filled buttons; ruled service rows with a tall label column and a photo grid further down. Taken: ruled service rows, a tall label column and one clear filled action. Not taken: two filled buttons in the first screen, stock 3D house renders, checkmark badge row, orange accent.',
+              '- [Iceni Interiors](https://iceniinteriors.com/): deep navy band carrying a serif headline with one accent sentence, a gold button and a photo; numbered project chapters with ruled facts. Taken: a dark blue chapter band to change pace, a slab heading that carries the page, ruled rows for facts. Not taken: gold, card-heavy project tiles, multiple filled buttons or stats walls.',
+              '- [Clayworks](https://clay-works.com/): quiet white editorial page, large finishes photo, plain captions naming material and place, flat swatch bands lower on the page. Taken: plain scope lines for photos and flat colour as a chapter marker. Not taken: the large landscape hero, cookie dialog, long page and tiny caption type.',
+              '- [FIT Painting](https://fitpainting.ca/): local Kitchener-Waterloo painter competitor with a navy header, an orange estimate bar, headline naming Kitchener, Waterloo, Cambridge and Guelph, interior and exterior services, paint colours preview and a team photo on a very long page. Taken: what customers expect from this trade (a clear interior and exterior split, a free-estimate action, the area named, colour chips). Not taken: orange, the stock team photo, badge walls, a 38,000px page depth and two filled buttons.',
+              '',
+              'Sources recorded in `leads/blueprint-painting-facts.md` section 3. The five-look sets in the repo keep their own references; this page is the single direction at `looks/blueprint-painting/new/`.',
+          ])
+          l = Path('docs/system/ledger.md')
+          s = l.read_text(encoding='utf-8')
+          if 'Blueprint Painting Co. (looks/blueprint-painting/new/)' not in s:
+              anchor = '| 2026-12-31 | Happy ST Nails (looks/happy-st-nails/new/) |'
+              if anchor in s:
+                  i = s.index(anchor); j = s.index('\n', i)
+                  s = s[:j] + '\n' + row + s[j:]
+              else:
+                  s = s.rstrip('\n') + '\n' + row + '\n'
+              l.write_text(s, encoding='utf-8')
+              print('ledger row added')
+          r = Path('docs/references-index.md')
+          t = r.read_text(encoding='utf-8')
+          if 'Blueprint Painting Co., `looks/blueprint-painting/new/index.html`' not in t:
+              src = 'Sources recorded in `leads/happy-st-nails-facts.md` section 3.'
+              if src in t:
+                  i = t.index(src); j = t.index('\n', i)
+                  t = t[:j+1] + '\n' + sec + t[j+1:]
+              else:
+                  t = t.rstrip('\n') + '\n\n' + sec
+              r.write_text(t, encoding='utf-8')
+              print('references note added')
+          PY
+      - name: Commit assets and docs
+        run: |
+          git config user.name 'blueprint-bot'
+          git config user.email 'blueprint-bot@users.noreply.github.com'
+          git add -A -f looks/blueprint-painting/new/assets
+          git add docs/system/ledger.md docs/references-index.md
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m "Add Blueprint Painting new page assets, ledger row and references note"
+            git pull --rebase --autostash origin main
+            git push
+          fi
