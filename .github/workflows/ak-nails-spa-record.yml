@@ -1,0 +1,52 @@
+name: ak-nails-spa-record
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/ak-nails-spa/record/READY'
+      - '.github/workflows/ak-nails-spa-record.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Assemble the facts record from its encoded parts
+        run: |
+          if [ ! -f tools/ak-nails-spa/record/READY ]; then
+            echo 'record not ready'
+            exit 0
+          fi
+          python3 - <<'PY'
+          import base64, gzip, hashlib
+          from pathlib import Path
+          parts = sorted(Path('tools/ak-nails-spa/record').glob('facts.b64.*'))
+          if len(parts) != 6:
+              raise SystemExit('expected 6 record parts, got ' + str(len(parts)))
+          data = gzip.decompress(base64.b64decode(''.join(p.read_text(encoding='ascii').strip() for p in parts)))
+          got = hashlib.sha256(data).hexdigest()
+          want = 'a8e66c601d6e3429e062ac565c7510b763e612d111d99616a9930c0f5947106c'
+          if got != want:
+              raise SystemExit('facts record sha256 mismatch: ' + got)
+          Path('leads').mkdir(exist_ok=True)
+          Path('leads/ak-nails-spa-facts.md').write_bytes(data)
+          print('facts record written', len(data), 'bytes', got[:16])
+          PY
+      - name: Commit the record and remove the parts
+        run: |
+          if [ ! -f leads/ak-nails-spa-facts.md ]; then
+            echo 'nothing to assemble'
+            exit 0
+          fi
+          git config user.name 'ak-nails-bot'
+          git config user.email 'ak-nails-bot@users.noreply.github.com'
+          git rm -r -q tools/ak-nails-spa/record
+          git add -f leads/ak-nails-spa-facts.md
+          git commit -m "Add A & K Nails Spa facts and QA record"
+          git pull --rebase --autostash origin main
+          git push
