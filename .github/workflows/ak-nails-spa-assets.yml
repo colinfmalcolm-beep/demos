@@ -1,0 +1,91 @@
+name: ak-nails-spa-assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/ak-nails-spa/build-assets.mjs'
+      - '.github/workflows/ak-nails-spa-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install sharp
+        run: npm install --no-save --no-package-lock sharp@0.35.6 --no-audit --no-fund
+      - name: Build A & K Nails Spa pilot assets
+        run: node tools/ak-nails-spa/build-assets.mjs
+      - name: Check assets are present
+        run: |
+          ls -la looks/ak-nails-spa/pilot/assets/img
+          ls -la looks/ak-nails-spa/pilot/assets/fonts
+          test -s looks/ak-nails-spa/pilot/assets/img/ak04-1080.webp
+          test -s looks/ak-nails-spa/pilot/assets/img/ak04-720.webp
+          test -s looks/ak-nails-spa/pilot/assets/img/ak04-480.webp
+          test -s looks/ak-nails-spa/pilot/assets/img/ak04-og.jpg
+          test -s looks/ak-nails-spa/pilot/assets/fonts/kalnia-latin-500-normal.woff2
+          test -s looks/ak-nails-spa/pilot/assets/fonts/onest-latin-400-normal.woff2
+          test -s looks/ak-nails-spa/pilot/assets/fonts/onest-latin-700-normal.woff2
+          test -s looks/ak-nails-spa/pilot/assets/fonts/LICENSE-kalnia
+          test -s looks/ak-nails-spa/pilot/assets/fonts/LICENSE-onest
+          test "$(ls looks/ak-nails-spa/pilot/assets/img/*.webp | wc -l)" = "16"
+          test "$(ls looks/ak-nails-spa/pilot/assets/img/*.jpg | wc -l)" = "1"
+      - name: Add the A & K Nails Spa row to the ledger and the references index note
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          row = '''| A & K Nails Spa (pilot, `looks/ak-nails-spa/pilot/`) | Nail salon, Kitchener | Kalnia 500 | Onest 400 and 700 | #131019 ink, #F2EEE6 paper, #B4A1F5 lilac (from polish in ak05/ak01) | B portfolio-led, D supporting | Ruled drawing-sheet grid hero (pattern 8): ink field with 12-column column rules; two-line name with lilac ampersand, lead, Call and rating left; 3:4 ak04 photo right crossing 88px into the paper ground | Paper filmstrip 2C: four prints at own aspect (746/420/420/236 CSS px at 420 high), four even scroll stops; phones reflow the four into a paper mosaic with controls hidden | Lilac service band with 2x2 ruled rows and the call at the end (1D) | Ink gallery grid with a lilac ampersand, paper filmstrip and lilac close | Spoke & Weal, Purely Nails Studio, Cafe Binocle, Détails Agencement; local The All G and L.A Nails (facts section 3) | Built at `looks/ak-nails-spa/pilot/` (31 Dec). Pilot 1 of 3; path `pilot/` per brief. Critic pass 1: 91/100 provisional (fail); pass 2: 96/100 provisional (pass, no critical failures, whole-page met); pass 3: 96/100 provisional (pass; equal score, stop rule applied, shipped as audited). Open minors: service-row phrasing echo; gallery controls render inert with JS off (prints still scroll natively). QA in `leads/ak-nails-spa-facts.md` section 10. Live at `https://colinfmalcolm-beep.github.io/demos/looks/ak-nails-spa/pilot/`. Pending owner approval. No price list, no booking link; hours conflict (Thu/Fri 7:30 listing vs 8 card/Yelp) flagged for owner |'''
+          sec = '''A & K Nails Spa, `looks/ak-nails-spa/pilot/index.html` (pilot page, built 31 Dec 2026). Four live references opened at 1440 and 390 on 31 Dec 2026; screenshots were taken and viewed in the build session and are not kept in `docs/references/` (the same practice as the Jcc Plumbing pilot). Two local competitors and two unusable local sites were checked the same day; sources are in `leads/ak-nails-spa-facts.md` section 3.
+
+          - [Spoke & Weal](https://spokeandweal.com/): multi-city hair salon; dark salon photo hero with one plain sentence, tracked caps labels, one top-right action that becomes BOOK on the phone. Taken: one plain lead sentence saying what the salon is, and one call action visible in the top bar at both widths. Not taken: warm brown palette, pill buttons, two filled actions, "book your chair" wording.
+          - [Purely Nails Studio](https://purelynailsnyc.com/): Brooklyn nail studio; soft serif and cream ground, hero with rating line and two buttons, then about, services, gallery, how we work and contact. Taken: the practical questions (services, what is included, price note, contact) sit next to the offer, and one visit block holds address, hours and directions. Not taken: soft serif on cream, pill buttons, star row, repeated review on the first screen, luxury wording, online booking (A & K has none).
+          - [Cafe Binocle](https://www.cafebinocle.com/): micro-roaster cafe, Montreal; one warm yellow ground with dark ink and a large characterful display voice carry a photo-light page. Taken: a flat ground colour and a big display face give a small shop a memorable identity without photos; shown in the lilac services band, the oversized Kalnia display and the ampersand marks. Not taken: yellow, rounded faces, exclamation marks, subscription prompt, language toggle.
+          - [Détails Agencement](https://details-agencement.com/): interior joinery, Dijon; top facts strip, huge type over a full-bleed interior photo, mixed-size project grid and hairline rules. Taken: rules belong to the grid that organises real facts and place facts belong in the composition; shown in the 12-column drawing-sheet hero grid and the ruled hours table. Not taken: yellow dot buttons, giant type over the photo, French copy, interior imagery.
+          - The All G Nails & Head Spa, [allgnailsspa.com](https://www.allgnailsspa.com/) (local Kitchener competitor, expectations only): "KW's premier destination for elevated wellness", model photo, Book Now and View Pricing, three star review cards. Taken: customers expect an easy call or booking route and visible proof. Not taken: claim words, stock-style photo, pills, star cards.
+          - L.A Nails, [lanailskitchener.com](https://lanailskitchener.com/) (local Kitchener competitor, expectations only): a holiday-hours pop-up blocks the page on load; "PREMIER NAIL SALON IN KITCHENER" serif caps, red and gold, numbered list. Taken: hours and holiday changes matter. Not taken: pop-up, red/gold luxury styling, "premier" wording, a booking button with no booking service.
+          - A&B Nail Salon (abnailkitchener.com) returned HTTP 503 maintenance and Huron Nail Salon (huronnailsalon.com) timed out on 2026-12-31; neither is used.
+
+          Sources recorded in `leads/ak-nails-spa-facts.md` section 3. The folder is `looks/ak-nails-spa/pilot/` (pilot 1 of 3 under the 31 Dec 2026 system).'''
+          l = Path('docs/system/ledger.md')
+          s = l.read_text(encoding='utf-8')
+          if 'A & K Nails Spa (pilot, `looks/ak-nails-spa/pilot/`)' not in s:
+              anchor = '\n\n## Checked and excluded'
+              if anchor in s:
+                  s = s.replace(anchor, '\n' + row + anchor, 1)
+              else:
+                  s = s.rstrip('\n') + '\n' + row + '\n'
+              l.write_text(s, encoding='utf-8')
+              print('ledger row added')
+          r = Path('docs/references-index.md')
+          t = r.read_text(encoding='utf-8')
+          if 'A & K Nails Spa, `looks/ak-nails-spa/pilot/index.html`' not in t:
+              anchor = 'Sources recorded in `leads/jcc-plumbing-facts.md` section 7.'
+              if anchor in t:
+                  i = t.index(anchor)
+                  j = t.index('\n', i) if '\n' in t[i:] else len(t)
+                  t = t[:j] + '\n\n' + sec + t[j:]
+              else:
+                  t = t.rstrip('\n') + '\n\n' + sec + '\n'
+              r.write_text(t, encoding='utf-8')
+              print('references note added')
+          PY
+      - name: Commit assets and docs
+        run: |
+          git config user.name 'ak-nails-bot'
+          git config user.email 'ak-nails-bot@users.noreply.github.com'
+          git add -A -f looks/ak-nails-spa/pilot/assets/img looks/ak-nails-spa/pilot/assets/fonts docs/system/ledger.md docs/references-index.md
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m "Add A & K Nails Spa pilot images, fonts, ledger row and references note"
+            git pull --rebase --autostash origin main
+            git push
+          fi
