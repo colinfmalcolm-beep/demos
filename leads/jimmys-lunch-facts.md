@@ -1,7 +1,7 @@
 # Jimmy's Lunch (jimmys-lunch) facts record
 
 Pilot 3 of 3, built 2027-01-01 under the 31 Dec 2026 system.
-Page: `looks/jimmys-lunch/pilot/` (preview only; nothing published, nothing in `exports/`).
+Page: `looks/jimmys-lunch/pilot/` (preview only; nothing published, nothing in `exports/`). Full-screen hero test variant: `looks/jimmys-lunch/hero-full/` (preview only; section 9).
 Listing checked: 2026-12-31. Sources: Google Maps / Google Business Profile listing for Jimmy's Lunch; listing photos; listing reviews; Google search; direct domain checks; repo ledger.
 
 ## 1. Business choice and evidence
@@ -391,4 +391,60 @@ No photo is ever shown wider than its chosen file; no upscaling anywhere. Source
 | Business name | Industry | Display font | Body font | Palette | Archetype | Hero composition | Gallery arrangement | Service presentation | Visual identity | Reference sites | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Jimmy's Lunch (new build, `looks/jimmys-lunch/pilot/`) | Breakfast and lunch counter, Kitchener | Alfa Slab One 400 | Libre Franklin variable | #F6EEDF paper, #B0271E diner red, #221B17 ink, #1D1815 charcoal (red fridge, black shirt, cream wall) | D experience-led, A editorial supporting | Photo cover with overlapping paper guest-check ticket: right-bleed cook photo, ticket with hours, rating, Directions | Room spread: left-bleed counter photo, margin copy, tall checkerboard inset with margin quote | Ruled editorial food menu, no prices, red band | Diner red band, Alfa Slab ticket, painted Come in sign close | Bernice Bakery, Delta Cafes, Cafe Binocle, Korner Kitchen, Mel's Diner | Pilot 3 of 3, built 2027-01-01. Facts `leads/jimmys-lunch-facts.md`. No website. QA pass, axe 0. Preview only, no export. |
+
+## 9. Full-screen hero check and variant (2027-01-01)
+
+Question: does any used photo qualify for a full-screen, edge-to-edge photo hero under Colin's rule (real width about 1600px or more, sharp, shows the trade, not dark or empty)? If yes, build the hero on a copy of the page. If no, change nothing.
+
+- Result: yes for Jimmy's Lunch. Photo j20 qualifies and is the strongest photo on the page. New variant built on a copy at `looks/jimmys-lunch/hero-full/`. The pilot at `looks/jimmys-lunch/pilot/` is untouched and stays live. The variant keeps the same palette, fonts, type scale, headline, body wording and every section below the hero; it is preview only, no export, noindex, no third party scripts.
+
+### Photos used on the page and real source pixels
+
+| Photo (variant file stem) | Source | Real source pixels | Shows | Full-screen gate |
+|---|---|---|---|---|
+| hero-cook-wide, hero-cook-tall (j20) | j20.jpg | 4032x3024 | Cook in black cap and shirt looks up from the flat-top; eggs, bacon, home fries, yellow egg wash, red glow, diamond steel back | **Qualifies**: 4032 px wide, sharp, shows the cook and the trade food; source crop 3492x2619 (wide) and 2420x3024 (tall) |
+| counter | p03.jpg | 4080x3064 | Counter, shelves and red fridge | Wide and sharp, but the page hero is already j20; not used for the hero |
+| tables | p01.jpg | 2160x3840 | Checkerboard table and room | Portrait source; 2160 px wide |
+| plate | p02.jpg | 3000x4000 | Breakfast plate | Portrait source; food close-up |
+| red-table | j02.jpg | 4032x3024 | Red table with a diner | Wide; used in S4 |
+| regulars | p00.jpg | 3648x2736 | Dining room with the red fridge, no guests | Wide; room shot |
+| open-sign | j13.jpg | 4032x3024 | Painted Come in sign | Wide; close |
+| og.jpg | derived from j20 | 1200x630 | Graded hero crop, top anchored | Metadata image only |
+
+All photos come from the business Google listing (2026-12-31). One grade, `starters/photo-grade.mjs`, strength 1. No stock, no AI, no upscaling. j20 was already the pilot hero photo; the variant uses j20 once as one `<picture>` with two art-directed crops (the browser loads one source only). No captions.
+
+### Variant changes
+
+- New folder `looks/jimmys-lunch/hero-full/`: `index.html` plus copied body assets (counter, tables, plate, red-table, regulars, open-sign, fonts, favicon, og.jpg). Old `hero-stove-*.webp` files are not in the variant.
+- Hero: pattern 1, photo cover, full-screen variant. `.hero` min-height is `calc(100vh - 44px)` with a `100svh` fallback; photo `object-fit: cover`, edge to edge. Copy block is bottom-right on desktop over a charcoal gradient scrim local to the copy (soft fade 54px top and 120px left, alpha .92 to .94) with a light bottom fade; portrait and phone use a 4:5 tall crop and a full-width bottom charcoal gradient (alpha .97 at the bottom, .95 at 44%, .90 at 53%, .62 at 58%, .22 at 62%, 0 at 68%). No flat grey veil, no black box.
+- Same type sizes, palette, display font, headline ("Jimmy's Lunch"), label, lead, rating line, Directions button and call link wording. Headline and call button sit over the photo and are readable on a phone.
+- New graded hero files (quality 78, strength 1):
+  - Wide crop box x540 y203 3492x2619 (25% by area, 4:3): `hero-cook-wide-2300.webp` 2300x1725, 320,306 B; `hero-cook-wide-1600.webp` 1600x1200, 174,836 B; `hero-cook-wide-900.webp` 900x675, 75,382 B.
+  - Tall crop box x1350 y0 2420x3024 (4:5): `hero-cook-tall-1000.webp` 1000x1250, 109,722 B; `hero-cook-tall-800.webp` 800x1000, 76,230 B; `hero-cook-tall-560.webp` 560x700, 44,962 B; `hero-cook-tall-400.webp` 400x500, 26,690 B.
+- `<picture>`: tall source media `(max-width: 640px), (max-width: 900px) and (orientation: portrait)`, sizes `(max-width: 640px) 660px, (max-width: 900px) and (orientation: portrait) 800px, 100vw`; wide source sizes `100vw`; fallback img `hero-cook-wide-1600.webp` 1600x1200, fetchpriority high, async decoding; alt text unchanged. At DPR 1 the browser picks `hero-cook-wide-1600.webp` at 1440, 1200 and 1024, and `hero-cook-tall-800.webp` at 768, 699, 390 and 375.
+- Metadata: canonical, og:url, og:image, twitter:image, JSON-LD url and image point to `https://colinfmalcolm-beep.github.io/demos/looks/jimmys-lunch/hero-full/` and the new hero file; facts, hours, rating, reviews and all other content unchanged.
+- Nothing below the hero changed: same sections, copy, ground colours, images, sizes and order.
+
+### Variant QA (cloud Chromium via Playwright, local server on port 3008, 2027-01-01)
+
+| Width | Scroll width / inner width | Text under 16px | Taps under 44px | h1 | Console / failed requests | Phone above fold (button and call link bottom) | Contrast label / h1 / lead / rating / call / button |
+|---|---|---|---|---|---|---|---|
+| 1440x900 | 1425 / 1440 | 0 | 0 | 1 | 0 / 0 | yes, 874 of 900 | 12.24 / 12.09 / 15.08 / 14.38 / 15.39 / 6.26 |
+| 1200x800 | 1185 / 1200 | 0 | 0 | 1 | 0 / 0 | yes, 777 of 800 | 12.28 / 12.24 / 13.03 / 14.22 / 15.39 / 6.26 |
+| 1024x768 | 1009 / 1024 | 0 | 0 | 1 | 0 / 0 | yes, 745 of 768 | 12.06 / 11.85 / 12.77 / 13.86 / 15.24 / 6.26 |
+| 768x1024 | 753 / 768 | 0 | 0 | 1 | 0 / 0 | yes, 994 of 1024 | 12.97 / 12.98 / 14.38 / 14.50 / 14.42 / 6.26 |
+| 699x900 | 684 / 699 | 0 | 0 | 1 | 0 / 0 | yes, 874 of 900 | 12.96 / 12.97 / 13.91 / 14.54 / 14.59 / 6.26 |
+| 390x844 | 375 / 390 | 0 | 0 | 1 | 0 / 0 | yes, 821 of 844 | 13.10 / 13.09 / 14.20 / 14.38 / 14.74 / 6.26 |
+| 375x667 | 360 / 375 | 0 | 0 | 1 | 0 / 0 | yes, 644 of 667 | 9.87 / 11.67 / 13.61 / 13.91 / 14.54 / 6.26 |
+
+- Contrast method: text set to transparent, viewport screenshot, tight per-line glyph rectangles scanned for the lightest background pixel under each line, WCAG contrast against the computed text color. Button is #FFF7EA on solid #B0271E red (6.26:1), not over the photo. All text on the photo is at least 9.87:1 (above 4.5:1 and above the 7:1 display target).
+- Hero fills the first screen: hero top 45px (top strip), hero bottom 901 at 1440x900, 801 at 1200x800, 769 at 1024x768, 1025 at 768x1024, 901 at 699x900, 845 at 390x844, 668 at 375x667, so one pixel past the fold by rounding. Hero photo at 1440 is shown 1425x856.
+- axe-core 4.10.2 run at all seven widths: 0 violations, 36 passes, color-contrast incomplete (text over image), covered by the measured contrast above.
+- Full page inspected at all seven widths: sections below the hero match the pilot section for section; all 7 images load after scroll; all have alt; no console errors; no failed requests. Top screens and full pages saved in the workspace `shots/` folder (not in the repo).
+- Weight (raw file bytes, DPR 1): first view 258,039 B = 252 KB at 1440 (HTML 33,139 + fonts 50,064 + hero 174,836), 159,433 B = 156 KB at 390 (hero 76,230). Whole page 699,551 B = 683 KB at 1440, 405,477 B = 396 KB at 390. Hero wide-1600 174,836 B (under 250 KB target); wide-2300 320,306 B (under 350 KB cap); tall-800 76,230 B. Under 1 MB at every width check; first view under 600 KB.
+- Photos at the checked widths: chosen hero file is at or above the shown CSS width at DPR 1: 1600 file shown 1425 CSS px at 1440; 800 file shown 640 CSS px wide at 390x844 and 498 CSS px at 375x667.
+
+### Verdict
+
+The full-screen photo hero is better on Jimmy's Lunch and becomes the winner variant. j20 is strong, sharp and wide, and it shows the trade: the cook in black cap and shirt, eggs, bacon and home fries on the flat-top. Edge to edge at full viewport height it makes the first screen feel like the diner itself and reads as more expensive than the pilot's right-bleed photo with paper ticket. The cook's face stays clear (the scrim sits behind the copy only, not over the face), the food stays visible on desktop and on phones, the copy is legible at every width (lowest 9.87:1), no text is crowded and the rest of the page is unchanged. The pilot stays untouched at `looks/jimmys-lunch/pilot/`; the winner variant is at `looks/jimmys-lunch/hero-full/`, pending owner approval.
 
