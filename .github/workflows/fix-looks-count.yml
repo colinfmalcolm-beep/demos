@@ -3,7 +3,6 @@ on:
   push:
     paths:
       - '.github/workflows/fix-looks-count.yml'
-  workflow_dispatch:
 
 jobs:
   fix:
@@ -14,17 +13,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fix count and remove this workflow
         run: |
-          python3 - <<'PY'
-import re
-p = 'index.html'
-s = open(p, encoding='utf-8').read()
-new = s.replace('Five-look sets <span class="count">(19)</span>', 'Five-look sets <span class="count">(24)</span>')
-open(p, 'w', encoding='utf-8').write(new)
-print('changed', new != s)
-PY
+          set -e
+          sed -i 's|Five-look sets <span class="count">(19)</span>|Five-look sets <span class="count">(24)</span>|' index.html
           git config user.name "Buffy"
           git config user.email "noreply@freebuff.com"
-          git rm .github/workflows/fix-looks-count.yml
+          git rm -q .github/workflows/fix-looks-count.yml
           git add index.html
           git commit -m "Fix five-look sets count on the index"
           git push
