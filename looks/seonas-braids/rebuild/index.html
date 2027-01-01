@@ -8,6 +8,7 @@
   Other references opened 2027-01-01: Braid-edByLee https://braidedbylee.com/ (Accra; full-screen photo hero, editorial rhythm), Etnia Braids https://etniabraids.com/ (Queens; close-up braid hero on a dark ground), Emma Blessed Hair Braiding https://emmabraids.com/ (Dallas; work-first layout, Marcellus and Jost), ZAG Hair Braiding https://zaghairbraiding.com/ (Lawrenceville; private-studio framing, work gallery), Braids Your Way https://braidsyourwayinc.com/ (Los Angeles; trade expectations check: services, gallery, booking).
   Palette and accent source: the shop's own material. Grounds and text are white #FFFFFF, plaster #F1EFEB, ink #161313 and footer #100D0D, from the white walls, grey tees and black hair in p03, p09 and p04 and the white p07 lettering; one accent, red, measured from the "Guelph Braider" lettering in p02 (#E71C41 median). #E71C41 fails 4.5:1 on ink (4.08:1), on plaster (3.94:1) and is only borderline on white (4.53:1), so text, buttons and the reviews band use a deeper shade of the same hue #B3162E (6.84:1 on white, 5.95:1 on plaster; white on it 6.84:1; hover #8C1023 9.49:1). Accent is the Call button, visit phone underline, kicker labels and marks on light grounds, the reviews band, the h1 underline (white text stays white on the photo) and the favicon. No accent text on dark grounds. Hairlines: 2 (under the hero top bar, above the footer). No JavaScript; reduced motion removes the hero settle and smooth scroll. Demo page: noindex, nofollow.
   Fix pass 4 2027-01-01 after the third critic pass scored the page 92/100 against the 95 gate: display face Anybody variable 500 to 800, replacing Familjen Grotesk (Familjen files and licence removed); the white statement band is removed and its verbatim quote "Her hands are gold." by Daberechi Felicia Ike is merged into the red In their words band with the three reviews used before (all four quotes kept); the services list is now a two-column editorial menu with large style names, no ruled rows and no prices; red #B3162E and the bottom-aligned work diptych stay.
+  Fourth critic pass tidy 2027-01-01 (fourth critic pass scored the page 96/100, pass): at 701 to 900px the footer grid gaps are shortened to 24px and the footer links use the same two-column layout as the phone footer; nothing else changed.
 -->
 <html lang="en-CA">
 <head>
@@ -210,7 +211,8 @@ a{color:inherit}
   .work-a,.work-b{grid-column:1/2}
   .work-b{width:78%;margin-left:auto;margin-top:0}
   .sv-row h3{grid-column:1/5}
-  .foot-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr;column-gap:24px;row-gap:24px}
+  .foot-links{grid-template-columns:auto auto;justify-content:start;column-gap:32px}
 }
 @media (max-width:700px){
   :root{--pad:20px}

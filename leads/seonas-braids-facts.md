@@ -458,3 +458,32 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 ### Publish record (third fix pass)
 
 - Publish commit `aa11ea5e216d835a9b289bce2f1631a53fb2c9e0`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Anybody 500 to 800 and Outfit variable loaded, Call above the fold at every width, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 556,305 bytes at 1440, 528,112 at 1200 and 1024, 602,119 at 768 and 699, 264,514 at 390 and 375; worst 602,119 at 768 and 699, under 1 MB. Live screenshots: `shots/fix2/seona-1440-full.png`, `shots/fix2/seona-390-full.png`.
+
+## 9. Fourth critic pass tidy 2027-01-01 (critic 96/100, pass)
+
+The fourth independent critic pass scored this page 96/100, a pass. This tidy changes only the phone footer gaps at 764px and changes no business fact, copy, colour, type, photo or phone number. The settled display-only no-shared-face rule and the 519 760 4835 vs 519 770 4835 phone conflict (still an owner item) are unchanged.
+
+### What changed
+
+- **Shorter footer gaps at 764px.** In the `max-width: 900px` block the footer grid gaps are set to 24px column and 24px row and `.foot-links` uses the same two-column layout as the phone footer. At 764px the footer grid height falls from 307px to 232px, the column gap falls from 40px to 24px, the row gap falls from 28px to 24px, and the four footer links sit in two columns with 44px tap height. Widths above 900px and at or below 700px are visually unchanged.
+
+### Local QA after the fourth critic pass tidy (Chromium, DPR 2, fresh context per width, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667, plus 764px for the footer measurement.
+
+| Width | scrollWidth = clientWidth | Call bottom / fold | small text / taps <44 | DPR 2 bytes | errors / failed / 4xx |
+|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 848 / 900 | 0 / 0 | 576,803 | 0 / 0 / 0 |
+| 1200 | 1185 = 1185 | 748 / 800 | 0 / 0 | 548,609 | 0 / 0 / 0 |
+| 1024 | 1009 = 1009 | 716 / 768 | 0 / 0 | 548,609 | 0 / 0 / 0 |
+| 768 | 753 = 753 | 972 / 1024 | 0 / 0 | 622,617 | 0 / 0 / 0 |
+| 699 | 684 = 684 | 870 / 900 | 0 / 0 | 622,617 | 0 / 0 / 0 |
+| 390 | 375 = 375 | 762 / 844 | 0 / 0 | 285,011 | 0 / 0 / 0 |
+| 375 | 360 = 360 | 585 / 667 | 0 / 0 | 285,011 | 0 / 0 / 0 |
+
+- At 764px: footer grid columns 330.5px + 330.5px, column gap 24px, row gap 24px, grid height 232px (was 307px with 40px / 28px gaps); Links column in two columns with Work, Styles, Reviews and Back to top each 44px tall. Fonts loaded: Anybody 500 to 800 and Outfit variable at every width; no banned face request. Images all loaded at or above 1x. Worst DPR 2 weight: 622,617 bytes at 768 and 699, under 1 MB. No fresh independent critic score after this pass.
+
+### Publish record (fourth critic pass tidy)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
+
