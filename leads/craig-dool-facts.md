@@ -397,5 +397,5 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667.
 
 ### Publish record (fourth critic pass tidy)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit `2efae9ac1ab2562fd53f857011e75be6dfa8e819`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Barlow 400/600/700 and Rubik italic 700 to 900 loaded, Call above the fold at every width (bottom 667/900, 595/800, 565/768, 379/1024, 445/900, 420/844, 420/667), captions under their own photo with 10px gap at 699, 390 and 375 (caption top 2472 after photo bottom 2462 at 699; 2363 after 2353 at 390), ruled strip at 1440 with all four captions top 2753 and bottom 2886 and strip width 1200, two-column strip at 768 (captions top 2535 and 2668, bottoms 2642 and 2797), all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 777,440 bytes at 1440, 731,748 at 1200, 648,410 at 1024, 447,981 at 768, 701,307 at 699, 475,300 at 390, 475,308 at 375; worst 777,440 at 1440, under 1 MB.
 

@@ -434,5 +434,5 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667.
 
 ### Publish record (fourth fix pass)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit `972bbe044807d10e2764e02d9c07de77f75296aa`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Rokkitt 600/700 and Hanken Grotesk 400/700 loaded, Call above the fold at every width (bottom 868/900, 775/800, 741/768, 931/1024, 844/900, 813/844, 662/667), header phone above the fold at every width (bottom 130/900, 130/800, 130/768, 261/1024, 293/900, 183/844, 178/667), snow block solid rgb(16,78,15) at 342px tall at 390 and 375 and 240px at 1440, logo plate at full content width at 390 (375px), 375 (360px) and 699 (684px) with no photo strip beside it, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 908,691 bytes at 1440, 908,664 at 1200, 817,456 at 1024, 797,056 at 768, 791,753 at 699, 364,992 at 390, 365,037 at 375; worst 908,691 at 1440, under 1 MB.
 

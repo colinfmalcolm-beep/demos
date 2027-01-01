@@ -485,5 +485,5 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667, plus 76
 
 ### Publish record (fourth critic pass tidy)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit `976631bad06fc69a2ab7dfa50a828781ca939082`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Anybody 500 to 800 and Outfit variable loaded, Call above the fold at every width (bottom 848/900, 748/800, 716/768, 972/1024, 870/900, 762/844, 585/667), footer at 764px: column gap 24px, row gap 24px, grid height 232px, Links in two columns with Work 44x44, Styles 44x44, Reviews 57x44 and Back to top 80x44, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 556,191 bytes at 1440, 527,991 at 1200, 527,973 at 1024, 602,142 at 768, 602,079 at 699, 264,281 at 390, 264,466 at 375; worst 602,142 at 768, under 1 MB.
 
