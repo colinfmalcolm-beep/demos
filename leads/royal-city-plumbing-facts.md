@@ -340,8 +340,24 @@ No photo passes the 24+/30 hero gate with 4+/5 direction fit for a full-screen e
 
 ### Publish record (fix pass)
 
-- PENDING-PUBLISH
+- Fix publish commit: `2f3bf12bad04e2a0ab449c2c6857d315552073b5` ("Fix Royal City Plumbing rebuild: shop water-blue palette, Nunito display face, contained van plate", github-actions[bot]; parent `1ffcf80c593683910cb595c4c12ed4d145862828`, the temporary workflow `.github/workflows/royal-city-plumbing-fix.yml`, removed in the publish commit; its parent is `7dcdf6b484991718b59fb7a489f35f7b3ac08684`).
+- Workflow run on `main` (triggered by the push of the workflow file, 2027-01-01T11:29Z): success. Payload `https://envs.sh/OcsxdbgD.gz` sha256 `5b2ad34075d36171404414d59de056f4e28cd5587e8eb4abde28ab2584ce9396`; manifest `https://envs.sh/Oqco0wUD.sha256` sha256 `a6e6d04c387cfbd218947c76d75db1a2b7c9946a3781d453656ea4a1d679b5be`; all 7 manifest files verified (index.html, favicon.svg, nunito-var.woff2, OFL-Nunito.txt, facts, ledger, _base ledger).
+- Publish commit changes: 8 files (index.html +91/-56; facts +60; ledger +2/-2; favicon.svg +1/-1; OFL-Nunito.txt added; nunito-var.woff2 added; hanken-grotesk-800.woff2 removed; temporary workflow removed). Main holds no Royal City workflow and no hanken-grotesk-800.woff2.
+- Page sha256 on live equals local: `fb851c7280d9f572cc46bfd48e29335b30b7a7c95eb01084abb0f39abe89b2c4` (37,429 bytes). The first live fetches after the publish still served the old page (old sha `60c93522...`, old hanken-800 font); the new page appeared about 60 seconds later (GitHub Pages build).
+- Live assets: nunito-var.woff2 200 font/woff2 39,128 bytes; OFL-Nunito.txt 200 text/plain 4,385 bytes; favicon.svg 200 image/svg+xml 195 bytes; hanken-grotesk-800.woff2 404; look-1.html to look-5.html 200.
 
 ### Live QA (fix pass)
 
-- PENDING-LIVE
+- Live QA, 2027-01-01, Chromium via cloud preview on the live URL with cache busters (fresh page per width); screenshots saved in the chat workspace `work/rcp-fix/live-<w>-top.jpg` and `live-<w>-full.jpg`, plus `live-390x664-top.jpg`; all viewed.
+- Widths 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844, 375x667: page HTTP 200; no sideways scroll (scrollWidth = clientWidth: 1425/1425, 1185/1185, 1009/1009, 753/753, 684/684, 375/375, 360/360); 0 text under 16px; 0 tap targets under 44px; 0 single-word last lines; all images loaded; 0 upscaled images; 0 images shown wider than their file.
+- Call action above the fold at every width: hero call button bottom 687/900 (1440), 653/800 (1200), 579/768 (1024), 397/1024 (768), 392/900 (699), 464/844 (390), 464/667 (375); header call button visible at every width; 390x664 first screen: call button 408 to 464 of 664, proof row 558 to 631, hero photo starts at 659 (just below the fold), scroll 375/375.
+- Console errors 0, page errors 0, failed requests 0, 4xx/5xx 0. Live requests at 1440: page, nunito-var.woff2, hanken-grotesk-400/600/700, logo.png, work-600.webp, van-1100.webp, family-500.webp, favicon.svg; all 200; no hanken-grotesk-800 request.
+- axe-core (wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa, best-practice) at 1440 and 390: 0 violations, 37 passes; incomplete only color-contrast on the 7 hero items over the radial tint, hand-checked at the tint end #DDEFFA: ink 13.98:1, soft 7.41:1, muted 4.91:1, accent 5.65:1.
+- Contrast on live (corrected runner; browser computed on 37 text and button pairs at 1440 and 375): minimum 5.28:1, none below 4.5:1. Button fills rgb(17, 97, 146) = #116192; big phone underline rgb(141, 212, 242) = #8DD4F2 on ink.
+- DPR 2 picks on live (fresh page per width): 1440 work-1200 1.15x, van-1900 1.06x, family-700 1.00x, logo 1.77x; 1200 work-1200 1.21x, van-1900 1.06x; 1024 work-1200 1.44x, van-1900 1.06x; 768 work-1200 1.15x, van-1600 1.16x, family-700 1.00x; 699 work-1200 1.15x, van-1600 1.27x, family-700 1.00x; 390 work-900 1.34x, van-700 1.04x, family-700 1.04x, logo 2.15x; 375 work-900 1.41x, van-700 1.09x, family-700 1.09x, logo 2.15x. 0 upscaled and 0 wider than file at every width.
+- DPR 1 picks on live: 1440 work-600 (1.15x), van-1100 (1.22x), family-500 (1.43x), logo (3.55x); 390 work-600 (1.79x), van-700 (2.09x), family-500 (1.49x), logo (4.3x).
+- Fonts on live: Hanken Grotesk 400, 600, 700 and Nunito variable loaded; h1 computed font-family starts with Nunito at weight 900; body Hanken Grotesk at 17.1 to 19px.
+- Metadata on live: title 57 chars; description 153 chars; robots noindex, nofollow; theme-color #F1F5F8; canonical; og:image absolute; twitter:card summary_large_image; one script (JSON-LD Plumber: 4 Raspberry Ln, Guelph ON N1E 7H6; +15198354721; info@royalcityplumbing.ca; Mon-Fri 08:00-17:00; areaServed Guelph and surrounding areas; aggregateRating 5.0 / 37). 1 h1, 5 h2; 0 dashes, 0 exclamation marks, 0 emoji, 0 banned words; 515 words in body innerText.
+- Reduced motion on live: scroll-behavior auto, transitions 0s.
+- Weight on live: 313,390 bytes at 1440 DPR 1 (HTML 37,429; fonts 78,968; logo 26,100; work-600 48,546; van-1100 96,598; family-500 25,554; favicon 195); worst case 546,056 bytes (work-1200 134,294; van-1900 231,706; family-700 37,364); both under 1 MB.
+- Not run live: Lighthouse, a real phone, 200 percent zoom. Not self-scored: no fresh independent critic pass after this fix.
