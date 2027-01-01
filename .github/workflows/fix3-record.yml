@@ -1,0 +1,44 @@
+name: fix3 record publish and live QA
+
+on:
+  push:
+    paths:
+      - .github/workflows/fix3-record.yml
+
+permissions:
+  contents: write
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Record publish shas and live QA
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/fix3r
+          cd /tmp/fix3r
+          curl -fsSL -o payload.tar.gz https://envs.sh/bNydPWHa.gz
+          echo "f765aec26e0782ad8a74c73fe4dfbc195af0d1cd30c4a06a3c484e26f471ed82  payload.tar.gz" | sha256sum -c -
+          curl -fsSL -o manifest.sha256 https://envs.sh/5oxyJQWJ.sha256
+          echo "5ea49487ec6eda515524e6f7df21b48a42e1e5b4d206c6301ef16b89391e6b1a  manifest.sha256" | sha256sum -c -
+          tar -xzf payload.tar.gz
+          sha256sum -c manifest.sha256
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "colinfmalcolm-beep"
+          git config user.email "colinfmalcolm-beep@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main origin/main
+          cp /tmp/fix3r/leads/tortuga-landscaping-facts.md leads/tortuga-landscaping-facts.md
+          cp /tmp/fix3r/leads/renew-renovation-facts.md leads/renew-renovation-facts.md
+          cp /tmp/fix3r/leads/seonas-braids-facts.md leads/seonas-braids-facts.md
+          cp /tmp/fix3r/leads/craig-dool-facts.md leads/craig-dool-facts.md
+          cp /tmp/fix3r/leads/royal-city-plumbing-facts.md leads/royal-city-plumbing-facts.md
+          cp /tmp/fix3r/docs/system/ledger.md docs/system/ledger.md
+          git rm -q .github/workflows/fix3-record.yml
+          git add leads/tortuga-landscaping-facts.md leads/renew-renovation-facts.md leads/seonas-braids-facts.md leads/craig-dool-facts.md leads/royal-city-plumbing-facts.md docs/system/ledger.md
+          git commit -q -m "Record third fix pass publish commits and live QA for the five rebuild pages"
+          git push origin main
+          git log --oneline -8
