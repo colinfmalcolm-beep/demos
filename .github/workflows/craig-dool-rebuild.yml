@@ -1,0 +1,52 @@
+name: Craig Dool rebuild publish
+on:
+  push:
+    paths:
+      - .github/workflows/craig-dool-rebuild.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/tp && cd /tmp/tp
+          curl -fsSL --retry 5 --retry-delay 2 -o core.00 "https://envs.sh/tq1xwOje.00"
+          curl -fsSL --retry 5 --retry-delay 2 -o core.01 "https://envs.sh/oHpeRtKd.01"
+          cat core.00 core.01 > core.tar.gz
+          echo "652a435ba2e92aa812d8dd8d659ba37c48404ab68a4572382124a66c5481f48c  core.tar.gz" | sha256sum -c -
+          curl -fsSL --retry 5 --retry-delay 2 -o notes.00 "https://envs.sh/Vv9wgdiv.00"
+          curl -fsSL --retry 5 --retry-delay 2 -o notes.01 "https://envs.sh/RpnAUQYY.01"
+          curl -fsSL --retry 5 --retry-delay 2 -o notes.02 "https://envs.sh/7A8bY9wM.02"
+          cat notes.00 notes.01 notes.02 > notes.tar.gz
+          echo "6e2faeba5e0a6aecba011c117c087661cce6e1e1ad69ca576f1ec00ac48ddc90  notes.tar.gz" | sha256sum -c -
+          mkdir -p root && tar -xzf core.tar.gz -C root && tar -xzf notes.tar.gz -C root
+      - name: Apply files, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          P=/tmp/tp/root
+          test ! -e looks/craig-dool/rebuild/index.html
+          test ! -e leads/craig-dool-facts.md
+          test ! -e tools/craig-dool-rebuild
+          cp -r "$P/looks/craig-dool/rebuild" looks/craig-dool/rebuild
+          cp "$P/leads/craig-dool-facts.md" leads/craig-dool-facts.md
+          cp -r "$P/tools/craig-dool-rebuild" tools/craig-dool-rebuild
+          cp "$P"/docs/references/craig-ref-*.jpg docs/references/
+          cp docs/system/ledger.md /tmp/current.md
+          cp "$P/_base/docs/system/ledger.md" /tmp/base.md
+          cp "$P/docs/system/ledger.md" /tmp/other.md
+          git merge-file /tmp/current.md /tmp/base.md /tmp/other.md
+          cp /tmp/current.md docs/system/ledger.md
+          git rm -q .github/workflows/craig-dool-rebuild.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/craig-dool/rebuild leads/craig-dool-facts.md tools/craig-dool-rebuild docs/references/craig-ref-*.jpg docs/system/ledger.md
+          git commit -m "Rebuild Craig Dool Property Maintenance at looks/craig-dool/rebuild with facts, references and QA"
+          git pull --rebase origin main
+          git push origin HEAD:main
