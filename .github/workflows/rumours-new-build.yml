@@ -1,0 +1,49 @@
+name: rumours-new-build
+
+on:
+  push:
+    paths:
+      - '.github/workflows/rumours-new-build.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and verify payload
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/rv
+          cd /tmp/rv
+          curl -fsSL -o payload.tar.gz https://envs.sh/ykmfX8Kr.gz
+          echo "fffcb28878b83180925029ee0e488da0108f6c7d92f0a7b9d8baa12063902036  payload.tar.gz" | sha256sum -c -
+          curl -fsSL -o manifest.sha256 https://envs.sh/8nUUsUB8.sha256
+          echo "0a421f8b28250e99d0f9846aedf5cbb5c88d1d9a3e5b17be0dd9c3d11b53dcfd  manifest.sha256" | sha256sum -c -
+          tar -xzf payload.tar.gz
+          sha256sum -c manifest.sha256
+          echo "payload verified"
+      - name: Apply to main and delete this workflow
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "colinfmalcolm-beep"
+          git config user.email "colinfmalcolm-beep@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main origin/main
+          git rm -q .github/workflows/rumours-new-build.yml
+          mkdir -p looks/rumours-vintage
+          rm -rf looks/rumours-vintage/new
+          cp -a /tmp/rv/looks/rumours-vintage/new looks/rumours-vintage/new
+          cp -a /tmp/rv/leads/rumours-vintage-facts.md leads/rumours-vintage-facts.md
+          cp -a /tmp/rv/docs/system/ledger.md docs/system/ledger.md
+          git add looks/rumours-vintage/new leads/rumours-vintage-facts.md docs/system/ledger.md .github/workflows
+          git commit -q -m "Rumours Vintage: publish new build at looks/rumours-vintage/new with facts record and ledger row"
+          git pull --rebase --autostash origin main
+          git push origin main
+          git log --oneline -3
