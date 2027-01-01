@@ -1,0 +1,33 @@
+name: fix3 renew header follow-up
+
+on:
+  push:
+    paths:
+      - .github/workflows/fix3-renew-header.yml
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply Renew header fix
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/renew-index.html https://envs.sh/PbPpJOlo.html
+          echo "98e01fa2e4bc7644fdef83e2c9febbe1068f842359300433591574746f6529a4  /tmp/renew-index.html" | sha256sum -c -
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "colinfmalcolm-beep"
+          git config user.email "colinfmalcolm-beep@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main origin/main
+          cp /tmp/renew-index.html looks/renew-renovation/rebuild/index.html
+          git rm -q .github/workflows/fix3-renew-header.yml
+          git add looks/renew-renovation/rebuild/index.html
+          git commit -q -m "Fix Renew Renovation rebuild: keep two-row header at 390 and 375 with section links under brand"
+          git push origin main
+          git log --oneline -3
