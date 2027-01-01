@@ -1,0 +1,245 @@
+<!doctype html>
+<!--
+  The Patch, downtown Guelph. One-page demo, built 2027-01-01.
+  Facts: leads/the-patch-facts.md (Google Maps place listing ChIJbZ-5HsKaK4gRc6AHEOgVIMI read 2027-01-01; thepatchsolutions.com; Instagram @thepatchguelph; localcanada; GuelphToday 2026-03-13).
+  Photos: Google Business Profile listing and thepatchsolutions.com, downloaded 2027-01-01 to looks/the-patch/raw/.
+    hero-window: g1 4032x2522, crop x0 y140 4032x2268 (16:9), outputs 2880/1920/1440/960/640 avif.
+    hero-window-mobile: g1 crop x500 y140 2240x2218 (1:1), outputs 900/600 avif, shown up to 640px.
+    sell-flatlay: site-image07 1440x1800, full (4:5), outputs 1040/1000/720/480 webp.
+    racks: g4 1536x2318, crop x100 y150 1336x2018, outputs 800/600/400 webp.
+    mannequins: mannequins.jpg 1330x1774, crop x60 y60 1210x1654, outputs 1140/840/600/420 webp.
+    tee: tee.jpg 1247x1247, crop x60 y60 1127x1127, outputs 700/500/340 webp.
+    inside: g2 2048x1368, crop x80 y60 1888x1258, outputs 1160/1000/720/480 webp.
+    og.jpg: g1 crop x0 y340 4032x2117 to 1200x630.
+  Grade: starters/photo-grade.mjs, strength 0.8 on every photo.
+  Fonts: Caprasimo 400 (display), Public Sans 400 and 600 (body and labels), OFL, self-hosted woff2.
+  Palette: logo olive #5F6A46 (The Patch Buyback label), deep ink #1E2318, paper #F3ECDC, cream #F6ECD6, marigold accent #F2B53C (window lights).
+  Bold idea: two doors, one street. The two Wyndham Street addresses (31 and 135) sit on one street line in the hero and return at the close.
+  No analytics. No external requests.
+-->
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Patch | Vintage buy, sell and trade, Guelph</title>
+<meta name="description" content="Vintage buy, sell and trade shop on Wyndham Street in downtown Guelph since 1991. Two locations at 31 and 135 Wyndham St N. Sell to us for cash or credit.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://colinfmalcolm-beep.github.io/demos/looks/the-patch/new/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Patch">
+<meta property="og:title" content="The Patch | Vintage buy, sell and trade, Guelph">
+<meta property="og:description" content="Two doors on Wyndham Street in downtown Guelph since 1991. Hand-picked vintage, and 30% cash or 40% store credit when you sell to us.">
+<meta property="og:url" content="https://colinfmalcolm-beep.github.io/demos/looks/the-patch/new/">
+<meta property="og:image" content="https://colinfmalcolm-beep.github.io/demos/looks/the-patch/new/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three dressed mannequins in the front window at The Patch on Wyndham Street in Guelph, with paper tree lights and a THRIFT BABES sign.">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Patch | Vintage buy, sell and trade, Guelph">
+<meta name="twitter:description" content="Two doors on Wyndham Street in downtown Guelph since 1991. Hand-picked vintage, and 30% cash or 40% store credit when you sell to us.">
+<meta name="twitter:image" content="https://colinfmalcolm-beep.github.io/demos/looks/the-patch/new/assets/img/og.jpg">
+<meta name="theme-color" content="#5F6A46">
+<link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./assets/fonts/caprasimo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "The Patch",
+  "description": "Vintage buy, sell and trade boutique in downtown Guelph since 1991. Second location at 135 Wyndham St N.",
+  "url": "https://colinfmalcolm-beep.github.io/demos/looks/the-patch/new/",
+  "image": "https://colinfmalcolm-beep.github.io/demos/looks/the-patch/new/assets/img/og.jpg",
+  "telephone": "+1-226-780-1488",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "31 Wyndham St N",
+    "addressLocality": "Guelph",
+    "addressRegion": "ON",
+    "postalCode": "N1H 4E5",
+    "addressCountry": "CA"
+  },
+  "sameAs": [
+    "https://www.instagram.com/thepatchguelph/"
+  ],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday"], "opens": "10:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday","Friday","Saturday"], "opens": "10:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "18:00" }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "173"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="bar">
+      <span class="lab">Guelph, Ontario</span>
+      <nav aria-label="Page sections">
+        <a href="#doors">The doors</a>
+        <a href="#sell">Sell to us</a>
+        <a href="#racks">The racks</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </div>
+    <p class="lab hero-kicker">Vintage buy, sell and trade</p>
+    <h1>The Patch</h1>
+    <div class="hero-row">
+      <p class="lead">Two doors on Wyndham Street. Hand-picked vintage, bought and sold in downtown Guelph since 1991.</p>
+      <div class="hero-act">
+        <a class="btn" href="tel:+12267801488">Call (226) 780-1488</a>
+        <p class="proof"><strong>4.5 from 173 Google reviews</strong><br>Open 7 days a week</p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="street">
+      <span class="num" aria-hidden="true">31</span>
+      <span class="streetlab">Wyndham St N</span>
+      <span class="num" aria-hidden="true">135</span>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <figure class="hero-photo">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/img/hero-window-mobile-600.avif 600w, ./assets/img/hero-window-mobile-900.avif 900w" sizes="100vw" type="image/avif">
+      <img src="./assets/img/hero-window-1440.avif" srcset="./assets/img/hero-window-640.avif 640w, ./assets/img/hero-window-960.avif 960w, ./assets/img/hero-window-1440.avif 1440w, ./assets/img/hero-window-1920.avif 1920w, ./assets/img/hero-window-2880.avif 2880w" sizes="100vw" width="1440" height="810" fetchpriority="high" decoding="async" alt="The front window at The Patch: three dressed mannequins in a denim jacket, a tube top and a lace dress, with white paper tree lights, a cane chair with a THRIFT BABES sign, a cactus and snake plants.">
+    </picture>
+  </figure>
+
+  <section class="doors" id="doors">
+    <div class="wrap">
+      <p class="lab">The two doors</p>
+      <h2>The original, and the one down the street.</h2>
+      <p class="lead2">The Patch opened at 31 Wyndham St N in 1991. A short walk away, 135 has the same vibe and the same prices.</p>
+      <div class="door-grid">
+        <article class="door">
+          <div class="door-num" aria-hidden="true">31</div>
+          <p class="door-street">Wyndham St N</p>
+          <p>The first shop. Used clothing that ranges from mall brands to vintage, picked by hand.</p>
+        </article>
+        <article class="door">
+          <div class="door-num" aria-hidden="true">135</div>
+          <p class="door-street">Wyndham St N</p>
+          <p>The second shop. A little more curated, and one of a kind.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sell" id="sell">
+    <div class="wrap sell-grid">
+      <figure class="sell-photo">
+        <img src="./assets/img/sell-flatlay-720.webp" srcset="./assets/img/sell-flatlay-480.webp 480w, ./assets/img/sell-flatlay-720.webp 720w, ./assets/img/sell-flatlay-1000.webp 1000w, ./assets/img/sell-flatlay-1040.webp 1040w" sizes="(max-width: 900px) 92vw, 510px" width="1440" height="1800" loading="lazy" decoding="async" alt="A flat lay on a whitewashed floor: denim jacket, brown trousers, a red printed tee, a blue cap, a checked shirt and a tan boot.">
+      </figure>
+      <div class="sell-copy">
+        <p class="lab accent-lab">Sell to us</p>
+        <h2>Clean out your closet. Get paid on the spot.</h2>
+        <p class="lead2">Bring your clothes in. We look through them and price them. No consignment and no waiting.</p>
+        <dl class="offer">
+          <div><dt>30%</dt><dd>cash</dd></div>
+          <div><dt>40%</dt><dd>store credit</dd></div>
+        </dl>
+        <p class="sell-text">Choose 30% cash or 40% store credit. We buy contemporary and vintage clothing, and you get paid the same day.</p>
+        <a class="btn accent-btn" href="https://www.calendly.com/thepatchguelph/15min">Book a Patch-Back</a>
+        <p class="small">Or bring your clothes to either shop and stop by anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="racks" id="racks">
+    <div class="wrap">
+      <p class="lab">On the racks</p>
+      <h2>Hand-picked, rack by rack.</h2>
+      <div class="mosaic">
+        <figure class="m-a">
+          <img src="./assets/img/mannequins-600.webp" srcset="./assets/img/mannequins-420.webp 420w, ./assets/img/mannequins-600.webp 600w, ./assets/img/mannequins-840.webp 840w, ./assets/img/mannequins-1140.webp 1140w" sizes="(max-width: 900px) 92vw, 580px" width="1210" height="1654" loading="lazy" decoding="async" alt="Three mannequins styled in a fur collar coat, a patterned blanket shirt and a paisley blouse with a black skirt, with boots at their feet.">
+        </figure>
+        <figure class="m-b">
+          <img src="./assets/img/inside-720.webp" srcset="./assets/img/inside-480.webp 480w, ./assets/img/inside-720.webp 720w, ./assets/img/inside-1000.webp 1000w, ./assets/img/inside-1160.webp 1160w" sizes="(max-width: 900px) 92vw, 580px" width="1888" height="1258" loading="lazy" decoding="async" alt="Inside a Patch shop: a person seated in a skirt beside racks of clothes, a dress form and a wall of framed pictures.">
+        </figure>
+        <figure class="m-c">
+          <img src="./assets/img/racks-600.webp" srcset="./assets/img/racks-400.webp 400w, ./assets/img/racks-600.webp 600w, ./assets/img/racks-800.webp 800w" sizes="(max-width: 900px) 44vw, 280px" width="1336" height="2018" loading="lazy" decoding="async" alt="Two rails of shirts and trousers in stripes, plaid, denim and checks on a white wall.">
+        </figure>
+        <figure class="m-d">
+          <img src="./assets/img/tee-500.webp" srcset="./assets/img/tee-340.webp 340w, ./assets/img/tee-500.webp 500w, ./assets/img/tee-700.webp 700w" sizes="(max-width: 900px) 44vw, 280px" width="1127" height="1127" loading="lazy" decoding="async" alt="A mannequin in a white graphic tee from 2004 and bright green trousers, with a black shoulder bag and a plaster head planter beside it.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="review" aria-label="Google review">
+    <div class="wrap">
+      <p class="lab">A Google review</p>
+      <blockquote>
+        <p>Both of their locations have really cool pieces.</p>
+      </blockquote>
+      <p class="by">Yaren, Google review</p>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <p class="lab accent-lab">Visit</p>
+      <h2>Come in at 31 or 135.</h2>
+      <div class="street street-close">
+        <span class="num" aria-hidden="true">31</span>
+        <span class="streetlab">Wyndham St N</span>
+        <span class="num" aria-hidden="true">135</span>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-col">
+          <h3><span class="h3-num">31</span> Wyndham St N</h3>
+          <p>Guelph, ON N1H 4E5</p>
+          <p class="phone"><a href="tel:+12267801488">(226) 780-1488</a></p>
+          <dl class="hours">
+            <div><dt>Mon to Wed</dt><dd>10 am to 6 pm</dd></div>
+            <div><dt>Thu to Sat</dt><dd>10 am to 7 pm</dd></div>
+            <div><dt>Sun</dt><dd>11 am to 6 pm</dd></div>
+          </dl>
+          <div class="acts">
+            <a class="btn accent-btn" href="tel:+12267801488">Call 31</a>
+            <a class="link-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=31+Wyndham+St+N,+Guelph,+ON+N1H+4E5">Directions</a>
+          </div>
+        </div>
+        <div class="visit-col">
+          <h3><span class="h3-num">135</span> Wyndham St N</h3>
+          <p>Guelph, ON</p>
+          <p class="phone"><a href="tel:+15198293755">(519) 829-3755</a></p>
+          <dl class="hours">
+            <div><dt>Mon to Fri</dt><dd>11 am to 6 pm</dd></div>
+            <div><dt>Sat</dt><dd>11 am to 7 pm</dd></div>
+            <div><dt>Sun</dt><dd>11 am to 6 pm</dd></div>
+          </dl>
+          <div class="acts">
+            <a class="btn accent-btn" href="tel:+15198293755">Call 135</a>
+            <a class="link-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=135+Wyndham+St+N,+Guelph,+ON">Directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-name">The Patch</p>
+    <p>Vintage buy, sell and trade in downtown Guelph since 1991.</p>
+    <p class="foot-links">
+      <a href="https://www.instagram.com/thepatchguelph/">Instagram @thepatchguelph</a> <span aria-hidden="true">/</span> <a href="#sell">Sell to us</a> <span aria-hidden="true">/</span> <a href="#top">Back to top</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
