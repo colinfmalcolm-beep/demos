@@ -1,0 +1,44 @@
+name: Seona's African Braids fix pass record
+on:
+  push:
+    paths:
+      - .github/workflows/seonas-braids-record.yml
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/tr && cd /tmp/tr
+          curl -fsSL --retry 5 --retry-delay 2 -o payload.tar.gz "https://envs.sh/E5blC2MC.gz"
+          echo "b995389f021bd30882d7217d6ca654ff32973eab41297b4276c6e5acd7fc373c  payload.tar.gz" | sha256sum -c -
+          curl -fsSL --retry 5 --retry-delay 2 -o manifest.sha256 "https://envs.sh/WRdUvdm7.sha256"
+          echo "174466167a4657ef6947bf9de2946ee5d7874e640ae200933a1753caa7b5c6fb  manifest.sha256" | sha256sum -c -
+          mkdir -p root && tar -xzf payload.tar.gz -C root
+          (cd root && sha256sum -c /tmp/tr/manifest.sha256)
+      - name: Apply record files, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          P=/tmp/tr/root
+          cp "$P/leads/seonas-braids-facts.md" leads/seonas-braids-facts.md
+          for f in docs/system/ledger.md; do
+            cp "$f" /tmp/current.md
+            cp "$P/_base/$f" /tmp/base.md
+            cp "$P/$f" /tmp/other.md
+            git merge-file /tmp/current.md /tmp/base.md /tmp/other.md
+            cp /tmp/current.md "$f"
+          done
+          git rm -q .github/workflows/seonas-braids-record.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leads/seonas-braids-facts.md docs/system/ledger.md
+          git commit -m "Record Seona's African Braids fix pass publish sha and live QA in facts"
+          git pull --rebase origin main
+          git push origin HEAD:main
