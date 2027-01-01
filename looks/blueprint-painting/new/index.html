@@ -6,7 +6,9 @@
     Listing URL: https://www.google.com/maps/place/Blueprint+Painting+Co.+Kitchener-Waterloo/@43.4867418,-80.5617913,17z/data=!3m1!4b1!4m6!3m5!1s0x497648ba955cbcc7:0xb2b52b5282c96ad0!8m2!3d43.4867418!4d-80.5617913!16s%2Fg%2F11p76_x68q
     Services list, free estimates, fully insured and service area: owner post on the listing, 27 Jul 2026.
     Reviews: ssahler1, Jeremy Core and mackenzie wheeldon, trimmed with "..." on Google reviews.
-    Photos: six own listing photos (b03, b09, b06, b05, b07, b04), each used once, 25% crops, one grade strength 0.8.
+    Photos: four own listing photos (b07, b03, b09, b04), each used once, 25% crops, one grade strength 0.8.
+    Photo cull 2027-01-01: dropped b05 (in-progress masked kitchen) and b06 (empty mid-job room);
+    order is finished white kitchen (s7), white-sided shed (s5), stairway hall (s5), teal garden room (s7).
   Fonts: Zilla Slab 700 (display) and Atkinson Hyperlegible 400/700 (body), OFL 1.1, local in assets/fonts/.
   Colour: paper #F7F1E4 and blue #174E83 and ink #1C2833 sampled from the listing photos b03 and b06/b09; sand #EDE4D3 from the painted walls in b06/b09.
   Grade: tools/photo/photo.mjs with starters/photo-grade.mjs, strength 0.8 on every photo.
@@ -203,7 +205,6 @@ a{color:inherit}
   .work{padding:56px 0 52px}
   .sheet{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;row-gap:28px;margin-top:26px}
   .s7,.s5{grid-column:1/-1}
-  .sheet .pair{grid-column:span 1}
   .rev-side{grid-template-columns:1fr;gap:20px}
   .reviews{padding:56px 0 54px}
   .visit{padding:56px 0 60px}
@@ -253,22 +254,16 @@ a{color:inherit}
       <h2 id="work-h">Rooms, siding and trim.</h2>
       <div class="sheet">
         <figure class="s7">
-          <img src="./assets/img/work-exterior-siding-760.webp" srcset="./assets/img/work-exterior-siding-520.webp 520w, ./assets/img/work-exterior-siding-760.webp 760w, ./assets/img/work-exterior-siding-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="White clapboard siding and dark fascia on a garden shed, with a flowering tree and lawn beside it." loading="lazy" decoding="async">
+          <img src="./assets/img/work-kitchen-cabinets-760.webp" srcset="./assets/img/work-kitchen-cabinets-520.webp 520w, ./assets/img/work-kitchen-cabinets-760.webp 760w, ./assets/img/work-kitchen-cabinets-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="White kitchen cabinets, a grey countertop and a white subway tile backsplash." loading="lazy" decoding="async">
+        </figure>
+        <figure class="s5">
+          <img src="./assets/img/work-exterior-siding-760.webp" srcset="./assets/img/work-exterior-siding-520.webp 520w, ./assets/img/work-exterior-siding-760.webp 760w, ./assets/img/work-exterior-siding-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="White clapboard siding and dark fascia on a garden shed, with a flowering tree and lawn beside it." loading="lazy" decoding="async">
         </figure>
         <figure class="s5">
           <img src="./assets/img/work-interior-hall-760.webp" srcset="./assets/img/work-interior-hall-520.webp 520w, ./assets/img/work-interior-hall-760.webp 760w, ./assets/img/work-interior-hall-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="Hallway with grey walls, a white ceiling, white stair spindles and a dark hardwood floor." loading="lazy" decoding="async">
         </figure>
-        <figure class="s5">
-          <img src="./assets/img/work-interior-room-760.webp" srcset="./assets/img/work-interior-room-520.webp 520w, ./assets/img/work-interior-room-760.webp 760w, ./assets/img/work-interior-room-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="Empty room with beige walls, a window, a shop vacuum, a paint tray and a ladder." loading="lazy" decoding="async">
-        </figure>
-        <figure class="s7 pair">
-          <img src="./assets/img/work-kitchen-masked-760.webp" srcset="./assets/img/work-kitchen-masked-520.webp 520w, ./assets/img/work-kitchen-masked-760.webp 760w, ./assets/img/work-kitchen-masked-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="Kitchen cabinets and an island masked with brown paper and plastic sheeting." loading="lazy" decoding="async">
-        </figure>
-        <figure class="s7 pair">
-          <img src="./assets/img/work-kitchen-cabinets-760.webp" srcset="./assets/img/work-kitchen-cabinets-520.webp 520w, ./assets/img/work-kitchen-cabinets-760.webp 760w, ./assets/img/work-kitchen-cabinets-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="White kitchen cabinets, a grey countertop and a white subway tile backsplash." loading="lazy" decoding="async">
-        </figure>
-        <figure class="s5">
-          <img src="./assets/img/work-exterior-garden-room-760.webp" srcset="./assets/img/work-exterior-garden-room-520.webp 520w, ./assets/img/work-exterior-garden-room-760.webp 760w, ./assets/img/work-exterior-garden-room-1100.webp 1100w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="Teal painted wood siding and white window trim on a garden room beside a stone house." loading="lazy" decoding="async">
+        <figure class="s7">
+          <img src="./assets/img/work-exterior-garden-room-760.webp" srcset="./assets/img/work-exterior-garden-room-520.webp 520w, ./assets/img/work-exterior-garden-room-760.webp 760w, ./assets/img/work-exterior-garden-room-1100.webp 1100w, ./assets/img/work-exterior-garden-room-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="Teal painted wood siding and white window trim on a garden room beside a stone house." loading="lazy" decoding="async">
         </figure>
       </div>
     </div>

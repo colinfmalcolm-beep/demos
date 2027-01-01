@@ -28,14 +28,14 @@ Why this business (pick rules checked 2026-12-31): Waterloo painter with a dead 
 | F14 | Website and booking | Website listed on Google is dead; no booking link or email found | Listing website button points to `blueprintprecisionpainting.ca/contact-us`, which redirects to `www.blueprintpainting.ca` and returns a 404 "SITE NOT FOUND" (checked 2026-12-31, not linked); no booking or email on the listing | not linked; phone, directions and the Google listing are the only routes |
 | F15 | Service area | Kitchener, Waterloo, Cambridge, Guelph and surrounding areas | Owner post on the listing, 27 Jul 2026: "Serving Kitchener, Waterloo, Cambridge, Guelph & surrounding areas." | visit area line |
 | F16 | Google listing and directions links | Maps place URL (above); directions `https://www.google.com/maps/dir/?api=1&destination=327%20Martindale%20Crescent%2C%20Waterloo%2C%20ON%20N2L%204M8` | Built from F1, F3 and the listing place URL | reviews link, visit Directions link |
-| F17 | Photos | 30 on the listing; 9 readable signed out; 6 used under `assets/img/`, each once | Listing photo viewer, read 2026-12-31; see section 2 | work grid (6 photos) |
+| F17 | Photos | 30 on the listing; 9 readable signed out; 4 used under `assets/img/`, each once; 2 dropped in the 2027-01-01 photo cull | Listing photo viewer, read 2026-12-31; raw copies rechecked 2027-01-01; see section 2 | work grid (4 photos) |
 | F18 | Prices and offers | No price list found | Listing has no prices; the owner post offers 15% off exterior painting for a limited time and is not shown on the page | not shown |
 
 Traceable wording notes:
 - "Painter, Waterloo" uses the listing category (F2) and the town in the address (F3).
 - "Interior and exterior painting in Waterloo." rests on the category (F2), the exterior list (F7) and the interior scope (F8).
 - "Call (226) 339-1977" is F4; "5.0 from 28 Google reviews" is F5.
-- "Rooms, siding and trim." names the visible subjects of the six used photos (interior rooms and hall, white siding, teal siding with white trim, masked kitchen, kitchen cabinets).
+- "Rooms, siding and trim." names the visible subjects of the four used photos (finished kitchen, grey hall, white siding, teal siding with white trim).
 - "Photos from the company's Google listing." is F17.
 - "Free estimates. Fully insured." is F9 and F10, in the owner's own words.
 - "Holiday hours can differ. Call ahead." rests on the listing's New Year's Eve and New Year's Day notice; no specific holiday hours are claimed.
@@ -44,23 +44,21 @@ Traceable wording notes:
 
 ## 2. Photo record and scores
 
-All nine readable photos are the company's own Google Maps listing uploads, downloaded at original size (`=s0`) on 2026-12-31 from the `lh3.googleusercontent.com/gps-cs-s/...` URLs read from the listing page. Raw copies are kept in `work/raw/blueprint-painting/b01.jpg` to `b09.jpg` (not committed). The other 21 of the 30 listing photos were not readable in the signed-out limited view. Scored out of 30 on real pixels, sharpness, whole subject, clutter and light. Used: six photos, each used once. Rejected: b01 (kitchen, 945x707, low resolution), b02 (kitchen with an island, floor clutter and a jacket, scope unclear), b08 (brick house from the lawn, no clear paint work shown). Unused readable photos: three.
+All nine readable photos are the company's own Google Maps listing uploads, downloaded at original size (`=s0`) on 2026-12-31 from the `lh3.googleusercontent.com/gps-cs-s/...` URLs read from the listing page. Raw copies are kept in `work/raw/blueprint-painting/b01.jpg` to `b09.jpg` (not committed). The other 21 of the 30 listing photos were not readable in the signed-out limited view. Scored out of 30 on real pixels, sharpness, whole subject, clutter and light. Used after the 2027-01-01 photo cull: four photos, each used once. Dropped in that cull: b05 (masked in-progress kitchen with brown paper and plastic sheeting; it shows the mess of a job, not the finish), b06 (empty mid-job room; the weakest of what remained at 21/30, with a shop vacuum, boxes, paint tray and ladder). Rejected earlier: b01 (kitchen, 945x707, low resolution), b02 (kitchen with an island, floor clutter and a jacket, scope unclear), b08 (brick house from the lawn, no clear paint work shown). Unused readable photos: five.
 
 | Use | Photo | Original px | Score | Crop and focus | Outputs (px, bytes) | Shown CSS width at 1440 / 1024 / 768 / 390 |
 |---|---|---|---|---|---|---|
-| Work row 1 left | b03 | 4000x3000 | 23/30 | 3464x2598, left 241 top 181, focus 45,45, 25% of area | 1400x1050 (276,466), 760x570 (88,934), 520x390 (42,636) | 673 / 538.3 / 388.9 / 335 |
-| Work row 1 right | b09 | 2000x1500 | 24/30 | 1732x1299, left 75 top 96, focus 28,48, 25% | 1400x1050 (143,110), 760x570 (54,288), 520x390 (28,580) | 475 / 378.8 / 272.1 / 335 |
-| Work row 2 left | b06 | 2048x1536 | 21/30 | 1774x1330, left 142 top 119, focus 52,58, 25% | 1400x1050 (84,542), 760x570 (29,490), 520x390 (14,960) | 475 / 378.8 / 272.1 / 335 |
-| Work row 2 right | b05 | 2048x1536 | 22/30 | 1774x1330, left 123 top 93, focus 45,45, 25% | 1400x1050 (118,282), 760x570 (44,888), 520x390 (25,408) | 673 / 538.3 / 388.9 / 335 |
-| Work row 3 left | b07 | 4000x3000 | 25/30 | 3464x2598, left 268 top 233, focus 50,58, 25% | 1400x1050 (81,872), 760x570 (30,846), 520x390 (16,816) | 673 / 538.3 / 388.9 / 335 |
-| Work row 3 right | b04 | 2048x1536 | 23/30 | 1774x1330, left 151 top 103, focus 55,50, 25% | 1100x825 (250,844), 760x570 (121,384), 520x390 (57,398) | 475 / 378.8 / 272.1 / 335 |
+| Work row 1 left (lead) | b07 | 4000x3000 | 25/30 | 3464x2598, left 268 top 233, focus 50,58, 25% of area | 1400x1050 (81,872), 760x570 (30,846), 520x390 (16,816) | 673 / 538.3 / 388.9 / 335 |
+| Work row 1 right | b03 | 4000x3000 | 23/30 | 3464x2598, left 241 top 181, focus 45,45, 25% | 1400x1050 (276,466), 760x570 (88,934), 520x390 (42,636) | 475 / 378.8 / 272.1 / 335 |
+| Work row 2 left | b09 | 2000x1500 | 24/30 | 1732x1299, left 75 top 96, focus 28,48, 25% | 1400x1050 (143,110), 760x570 (54,288), 520x390 (28,580) | 475 / 378.8 / 272.1 / 335 |
+| Work row 2 right | b04 | 2048x1536 | 23/30 | 1774x1330, left 151 top 103, focus 55,50, 25% | 1400x1050 (397,502), 1100x825 (250,844), 760x570 (121,384), 520x390 (57,398) | 673 / 538.3 / 388.9 / 335 |
 
-- One grade for every photo: `tools/photo/photo.mjs` (which uses `starters/photo-grade.mjs`), strength 0.8, webp, quality 78 for b03, b09, b06, b05 and b07 and quality 76 for b04. No per-photo grade tweak, no sharpening, no vignette.
-- Every output is narrower than its crop's real pixels; nothing is upscaled at DPR 1 at any checked width. Wider DPR 2 screens get the next size up from `srcset` (1400w for the 7-column photos; 1100w for b04).
-- `sizes` values were tuned and checked at 19 widths from 320 to 1920 (section 5). At 1440 and 1024 DPR 1 the browser fetches siding 760w, masked 760w and cabinets 760w for the 7-column boxes and hall 520w, room 520w and garden room 520w for the 5-column boxes; at 768 and 390 it fetches 520w for all six. Every chosen file's real pixels exceed the shown box: at 1440, 760 against 673 and 520 against 475; at 768, 520 against 388.9 and 272.1; at 390, 520 against 335.
-- Crops keep the work: b03 keeps the whole white-sided garden shed, the dark fascia, the flowering tree and lawn; b09 keeps the grey hall walls, white ceiling, white spindles and dark floor; b06 keeps the freshly painted room, window, vacuum, tray and ladder; b05 keeps the masked kitchen run, island and plastic sheeting; b07 keeps the refinished white cabinets, counters and tile; b04 keeps the teal wood siding, white trim and windows of the garden room.
-- Alt text describes what is visible in each frame, nothing more.
-- Rebuild: `tools/blueprint-painting/build-assets.mjs` regenerates all 18 webp files and the 3 woff2 fonts plus 2 OFL licence files from the listing URLs (b03, b04, b05, b06, b07, b09) and pinned Fontsource and google/fonts URLs; checked locally 2026-12-31: all 18 images and all 5 font and licence files reproduce identical bytes, and the crop boxes are asserted in the script. Run on GitHub Actions by `.github/workflows/blueprint-painting-assets.yml`.
+- One grade for every kept photo: `tools/photo/photo.mjs` (which uses `starters/photo-grade.mjs`), strength 0.8, webp, quality 78 for b07, b03 and b09 and quality 76 for b04. No per-photo grade tweak, no sharpening, no vignette. The b04 1400w file was added on 2027-01-01 from the same 1774x1330 crop, focus 55,50, quality 76 and strength 0.8; the other three b04 files reproduce identical bytes.
+- Every output is narrower than its crop's real pixels; nothing is upscaled at DPR 1 at any checked width, and the 1400w file covers b04 at DPR 2 now that it sits in a 7-column box. Wider DPR 2 screens get the next size up from `srcset` (1400w for all four photos).
+- `sizes` values match the box spans. At 1440 and 1024 DPR 1 the browser fetches cabinets 760w and garden room 760w for the 7-column boxes and siding 520w and hall 520w for the 5-column boxes; at 768 and 390 it fetches 520w or 760w depending on the browser's density choice, and all are above the shown box. Every chosen file's real pixels exceed the shown box: at 1440, 760 against 673 and 520 against 475; at 768, 520 or 760 against 388.9 and 272.1; at 390, 520 or 760 against 335.
+- Crops keep the work: b07 keeps the refinished white cabinets, counters and tile; b03 keeps the whole white-sided garden shed, the dark fascia, the flowering tree and lawn; b09 keeps the grey hall walls, white ceiling, white spindles and dark floor; b04 keeps the teal wood siding, white trim and windows of the garden room.
+- Alt text describes what is visible in each frame, nothing more. The order is finished white kitchen (7), white-sided shed (5), stairway hall (5), teal garden room (7).
+- Rebuild: `tools/blueprint-painting/build-assets.mjs` regenerates all 13 webp files and the 3 woff2 fonts plus 2 OFL licence files from the listing URLs (b03, b04, b07, b09) and pinned Fontsource and google/fonts URLs; checked locally 2027-01-01: all four kept photo sets reproduce identical bytes from the original downloads, the new b04 1400w file is generated by the same script, and the crop boxes are asserted in the script. Run on GitHub Actions by `.github/workflows/blueprint-painting-assets.yml`.
 
 ## 3. References studied (opened 2026-12-31)
 
@@ -95,7 +93,7 @@ Ground and composition rhythm (no ground or composition more than twice, none co
 | # | Ground | Composition | Copy and content |
 |---|---|---|---|
 | S1 | Paper | Service-led split: kicker, h1, lead, rating, Call button and See the work left; blueprint-blue ruled service docket right (SERVICES label, two rows, free estimates and fully insured line); stacks copy above docket at 899px and below | "Painter, Waterloo"; "Blueprint Painting Co."; "Interior and exterior painting in Waterloo."; "5.0 from 28 Google reviews"; "Call (226) 339-1977"; "See the work"; docket: "Exterior painting" / "Siding, trim, windows, doors, garages, fascia and soffit, decks and railings."; "Interior painting" / "Rooms, offices and garages."; "Free estimates. Fully insured." |
-| S2 | Sand | Proof sheet with rules: heading, then a 12-column photo grid with ruled figure tops, alternating 7/5, 5/7, 7/5 spans; single column at 699px and below | Kicker "Recent work"; h2 "Rooms, siding and trim."; six photos; note "Photos from the company's Google listing." |
+| S2 | Sand | Proof sheet with rules: heading, then a 12-column photo grid with ruled figure tops, 7/5 then 5/7 spans; single column at 699px and below | Kicker "Recent work"; h2 "Rooms, siding and trim."; four photos in order: finished white kitchen (7), white-sided shed (5), stairway hall (5), teal garden room (7) |
 | S3 | Blueprint blue | Reviews band: heading, one large Zilla Slab lead quote under a 2px rule left, two shorter Atkinson quotes with rules right; single column at 899px and below | h2 "What customers say."; ssahler1 lead; Jeremy Core and mackenzie wheeldon side quotes; "Read all reviews on Google" |
 | S4 | Paper | Free-estimate split: heading, big blue display phone, area line, address and Directions left; HOURS label, ruled hours row and holiday note right; single column at 899px and below | Kicker "Free estimate"; h2 "Call for a free estimate."; (226) 339-1977; "Serving Kitchener, Waterloo, Cambridge, Guelph and surrounding areas."; address; Directions; "Every day" / "7 a.m. to 5 p.m."; "Holiday hours can differ. Call ahead." |
 | Footer | Slate | Identity strip: wordmark and one-line identity left, address, phone tel link and hours summary, Back to top right (4 columns at 900px and up, 2 at 700 to 899px, 1 below 700px) | "Blueprint Painting Co."; "Painter in Waterloo, Ontario"; address; (226) 339-1977; "Every day 7 a.m. to 5 p.m."; Back to top |
@@ -107,7 +105,7 @@ Ground and composition rhythm (no ground or composition more than twice, none co
 
 ## 5. Build and QA record
 
-Build: `looks/blueprint-painting/new/index.html` (18,056 bytes), `assets/img/` 18 webp files (1,510,744 bytes, largest 276,466 bytes), `assets/fonts/` 3 woff2 (58,692 bytes) plus 2 OFL licence files (8,694 bytes). Page folder on disk: 1.52 MB with every srcset variant. No other page touched; Happy ST Nails left alone.
+Build after the 2027-01-01 photo cull: `looks/blueprint-painting/new/index.html` (20,197 bytes), `assets/img/` 13 webp files (1,590,676 bytes, largest 397,502 bytes), `assets/fonts/` 3 woff2 (58,692 bytes) plus 2 OFL licence files (8,694 bytes). Page folder on disk: 1.60 MB with every srcset variant. No other page touched; Happy ST Nails left alone.
 
 Local QA 2026-12-31 (served from the chat preview host, 1440x900, 1024x768, 768x1024, 390x844, plus 390x664; new page and document per width):
 - 0 console errors, 0 failed requests, 0 page errors at all five loads.

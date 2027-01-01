@@ -1,6 +1,6 @@
 // Builds the photo and font assets for looks/blueprint-painting/new/.
 // Run by .github/workflows/blueprint-painting-assets.yml on the runner (and
-// usable locally with sharp installed). Downloads the six chosen photos from
+// usable locally with sharp installed). Downloads the four chosen photos from
 // Blueprint Painting Co.'s own Google Maps listing, crops them with
 // tools/photo/photo.mjs (25 percent of area, one grade strength 0.8, webp),
 // and downloads the OFL fonts. Nothing is upscaled, and every export is
@@ -22,20 +22,16 @@ const G = "https://lh3.googleusercontent.com/gps-cs-s/";
 const SRC = {
   b03: G + "ALf8eb6xTDW0ZTsES01ZS8-PQ47y6f2W18Yw9C3nmk9l5NOhHdyBaV-RMf5dIa9SDuqZizFYlys1baY0Y5lLn15f7zH7zay7TIOPC3PA4JsNwow7FOdsGLWEPVvYY3dexhyKC4jX_-o=s0",
   b04: G + "ALf8eb6iOu0ytaRfwkxfqVUprx7vdgLwL5siQ2-PEXmLo556Q23yne6VZCjLvUHzcfgioy-Fw29sfmK4NogkWVX51JYJl-PW57L5gGojsAUS4Oz0AlcA9fPNlQokeB18QuEqoL5oSu_JBJbDo2Y=s0",
-  b05: G + "ALf8eb46e8RJQdYKMZTeoK1EBq9Ve4Q0AkKTgDi7jGSDZ_A_Y0eqN6cLt2vTPT3p0tG-Tx3-9RNNnON66VekXYRxmANjmN2qniltxKbl_Tr5ZCN7XgdzA15clwpi1ceh8hmUtBKjiU96FZ6LAhOP=s0",
-  b06: G + "ALf8eb581uof5e7emqqFeXFemtKyYW213aW-Ea795VvbeFt8lESS8Eyn_ECMbpu0BU0VqIrltkg41KgEAwQTLhuyxaRpVuH61bm5KA-tM3HvFxPJsa2bgPJj97RRH628nPqZFnFuuM-4jyAO4Ssp=s0",
   b07: G + "ALf8eb67kXWJLAuO-UyAT3VyH0c31dyoWhhMPFbarFkuv-Mvz267YpxDjgq4qf7ER8kV4lb9n95y6f3U4PIH2b6ew88OsRn-ZqlKxZ2fip_OygYEBfR-3FJmJyUQ4jtzxzYA55UT52uf=s0",
   b09: G + "ALf8eb5Cs2sO9r9riWO9hBBnWKKM5NMMlH-WD7k0WHY6QWGlUTWqNi7eFiIl2YZ5OvP_LTfEODFHwPjbQrzXxs-uTauenTc8muY9XlgfLjtichnk027-FHSqEpcnVhnxwzKYnjwFJc7u0w=s0",
 };
 
 // name, source key, expected source px, expected crop [left, top, width, height], focus [x,y], crop percent, widths, quality
 const JOBS = [
+  ["work-kitchen-cabinets", "b07", [4000, 3000], [268, 233, 3464, 2598], [50, 58], 25, [1400, 760, 520], 78],
   ["work-exterior-siding", "b03", [4000, 3000], [241, 181, 3464, 2598], [45, 45], 25, [1400, 760, 520], 78],
   ["work-interior-hall", "b09", [2000, 1500], [75, 96, 1732, 1299], [28, 48], 25, [1400, 760, 520], 78],
-  ["work-interior-room", "b06", [2048, 1536], [142, 119, 1774, 1330], [52, 58], 25, [1400, 760, 520], 78],
-  ["work-kitchen-masked", "b05", [2048, 1536], [123, 93, 1774, 1330], [45, 45], 25, [1400, 760, 520], 78],
-  ["work-exterior-garden-room", "b04", [2048, 1536], [151, 103, 1774, 1330], [55, 50], 25, [1100, 760, 520], 76],
-  ["work-kitchen-cabinets", "b07", [4000, 3000], [268, 233, 3464, 2598], [50, 58], 25, [1400, 760, 520], 78],
+  ["work-exterior-garden-room", "b04", [2048, 1536], [151, 103, 1774, 1330], [55, 50], 25, [1400, 1100, 760, 520], 76],
 ];
 
 const FONTS = [
