@@ -373,3 +373,36 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 - Live URL: https://colinfmalcolm-beep.github.io/demos/looks/tortuga-landscaping/rebuild/. Live check 2027-01-01: live `index.html` HTTP 200, sha256 `2716b39edb064abf749374de358778a343d753d4c6448e0bffe3b75d5bca01d4`, equals the committed file; all 23 asset files on the commit return 200 with sha256 matching the commit (including the new Sora, logo-1200, hero-lawn-3000 and lawn-mower-1400 files); deleted Epilogue files return 404.
 - Live browser QA (Playwright Chromium, fresh context per width, DPR 2, 2027-01-01) at 1440, 1200, 1024, 768, 699, 390, 375: page 200, 0 console errors, 0 failed requests, 0 4xx/5xx, all images loaded; Sora 600 to 700 and Hanken Grotesk 400/700 loaded; no sideways scroll; Call bottom 856/900, 756/800, 724/768, 980/1024, 872/900, 816/844, 639/667; live DPR 2 transfer 904,266 bytes at 1440 and 1200, 813,065 at 1024, 792,684 at 768, 787,390 at 699, 360,877 at 390 and 375; all under 1 MB.
 - Not done: no fresh independent critic pass after this second fix pass.
+
+
+## 8. Third fix pass 2027-01-01 (critic 90/100, 95 gate)
+
+The third independent critic pass scored this page 90/100. This pass changes only the three items listed for Tortuga and changes no business fact. Layout, copy wording, palette, logo plate and Hanken Grotesk body stay.
+
+### What changed
+
+- **Display face Rokkitt.** Removed `sora-latin-var.woff2` and `OFL-Sora.txt`; added `rokkitt-latin-var.woff2` and `OFL-Rokkitt.txt`. Rokkitt variable at weights 600 and 700 only: h1, h2, lawn snow heading and visit phone at 700; review lead quote and footer wordmark at 600. No banned face loads. Rokkitt is not loaded by any other page under `looks/` or `exports/` (checked before commit).
+- **Hero photo height.** `.hero-media` is 58 percent of the first screen at every tested width (522 of 900 at 1440, 464 of 800 at 1200, 445 of 768 at 1024, 594 of 1024 at 768, 522 of 900 at 699, 490 of 844 at 390, 387 of 667 at 375), with the solid `#104E0F` band below it carrying the h1, lead, proof, phone and Call button. The band text scale and margins were tightened to fit the remaining 42 percent: h1 clamp(40px,5.2vw,76px), band padding 20/22 and tighter lead, proof and Call gaps. The Call button stays above the fold at every width. No new photo and no wider crop. The known portrait-crop upscale at 768 DPR 2 (0.73x) and 699 DPR 2 (0.80x) stays, per the settled ruling; every other image at every width is at or above 1x.
+- **Snow band cut and folded into lawn.** The separate 472px dark snow band is removed. Snow removal now sits inside the lawn section as a compact row (`#snow`): kicker with green tick, heading "Cleared after snowfall.", the same body line "Snow removal in Guelph. Tortuga Landscaping clears snow after a snowfall." and the same "Call about snow removal" link. No empty band is left. The statement link and top nav link to `#snow` still work and land on the folded row.
+
+### Local QA after the third fix pass (Chromium, DPR 2, fresh context per width, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screenshots saved in `shots/fix2/tortuga-1440-full.png` and `shots/fix2/tortuga-390-full.png`.
+
+| Width | scrollWidth = clientWidth | hero photo % | Call bottom / fold | small text / taps <44 | DPR 2 bytes | errors / failed / 4xx |
+|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 58% (522) | 868 / 900 | 0 / 0 | 928,294 | 0 / 0 / 0 |
+| 1200 | 1185 = 1185 | 58% (464) | 775 / 800 | 0 / 0 | 928,294 | 0 / 0 / 0 |
+| 1024 | 1009 = 1009 | 58% (445) | 741 / 768 | 0 / 0 | 837,093 | 0 / 0 / 0 |
+| 768 | 753 = 753 | 58% (594) | 931 / 1024 | 0 / 0 | 816,712 | 0 / 0 / 0 |
+| 699 | 684 = 684 | 58% (522) | 844 / 900 | 0 / 0 | 811,418 | 0 / 0 / 0 |
+| 390 | 375 = 375 | 58% (490) | 813 / 844 | 0 / 0 | 384,905 | 0 / 0 / 0 |
+| 375 | 360 = 360 | 58% (387) | 662 / 667 | 0 / 0 | 384,905 | 0 / 0 / 0 |
+
+- Fonts loaded: Rokkitt 600 to 700 and Hanken Grotesk 400/700 at every width; no Sora, Epilogue, Inter, Roboto, Arial, DM Sans, Playfair, Fraunces, Cormorant or Instrument request.
+- Images: hero-lawn-3000 at 1440 DPR 2 (1.05x) and 1200 (1.27x), hero-lawn-2300 at 1024 (1.14x), lawn-mower-1400 at 1440 (1.07x), logo-1200 at 1440 (1.07x), all at or above 1x; only the ruled tablet portrait crop is below 1x (0.73x at 768, 0.80x at 699).
+- Worst DPR 2 weight: 928,294 bytes at 1440 and 1200, under 1 MB. No fresh independent critic score after this pass.
+
+### Publish record (third fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
