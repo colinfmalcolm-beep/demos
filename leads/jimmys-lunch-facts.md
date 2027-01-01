@@ -66,18 +66,18 @@ All photos are from the business's own Google listing (33 customer and owner-fea
 | File | Real px | What it shows | Score /30 | Decision |
 |---|---|---|---|---|
 | j20 | 4032x3024 | Cook in black cap and shirt looks up from the flat-top; eggs, bacon, hash browns, yellow egg wash, red glow, diamond steel back | 29 | **Hero** (score 24+, direction fit 5/5) |
-| j28 | 4032x3024 | Long table of regulars eating, posters, ceiling light, red table | 26 | S4 regulars photo |
+| p00 | 3648x2736 | Dining room with a red fridge, shelves of books, statuettes and model cars, red vinyl booth and chrome-edged tables; no guests | 23 | S4 regulars photo (guest-free room; j28 not used) |
 | p03 | 4080x3064 | Long counter, round stools, shelves, chalkboard, Betty Boop | 25 | S2 counter feature, bleeds left |
 | p02 | 3000x4000 | Plate: eggs, sausages, home fries, toast, coffee | 26 | S3 tall plate, bleeds right |
 | p01 | 2160x3840 | Checkerboard table, red chairs, counter behind | 25 | S2 tall inset |
 | j02 | 4032x3024 | Red table: ham and eggs, home fries, toast, orange juice, red chairs | 28 | S3 lower photo, crosses into S4 |
 | j13 | 4032x3024 | Painted sign: Come in, We're Open, warm lamp | 28 | S5 sign photo |
 
-Count scored 24 or more: 7. Strongest photo: j20, hero. Its natural role is the first screen, because the cook, the flat-top and the food are in one frame.
+Count scored 24 or more among the six other kept photos: 6. S4 uses p00 (23/30), the already-scored guest-free room with the red fridge: the j28 table-of-regulars photo (26) shows identifiable customers, two of them children, and the owner has not approved it. Strongest photo: j20, hero. Its natural role is the first screen, because the cook, the flat-top and the food are in one frame.
 
 ### Rejected (selection)
 
-- p00 room with red fridge (23): useful room context, weaker focal point. Red fridge sampled for the accent colour.
+- j28 long table of regulars (26): shows about ten customers, two of them children, faces clear enough to identify on a public page; not used because the owner has not approved it. Menu sheets with prices are visible on its table; not transcribed. Red fridge sampled from p00 for the accent colour.
 - j01 owner breakfast plate (23), j24 omelette (23): both good, close to p02; used p02 for its taller frame.
 - j31, j32 storefront with red and white striped awning: the fact source for the awning; rejected because a man's face fills the frame and the sign is clipped.
 - j30 window sign "OPEN 7 DAYS": contradicts listed hours.
@@ -94,9 +94,10 @@ Tool: `tools/photo/photo.mjs` (crop 25 percent of area, aspect kept, focus point
 | tables-*.webp | p01.jpg | 50,55 | x145 y283 | 1871x3326 | 25 | 640 (74 KB), 400 (42 KB) |
 | plate-*.webp | p02.jpg | 50,50 | x201 y268 | 2598x3464 | 25 | 900 (100 KB), 760 (77 KB), 560 (48 KB), 400 (28 KB) |
 | red-table-*.webp | j02.jpg | 50,50 | x270 y203 | 3492x2619 | 25 | 960 (43 KB), 760 (33 KB), 560 (23 KB), 400 (16 KB) |
-| regulars-*.webp | j28.jpg | 50,45 | x270 y182 | 3492x2619 | 25 | 1240 (80 KB), 1000 (62 KB), 760 (44 KB), 480 (24 KB) |
+| regulars-*.webp | p00.jpg | 50,50 | x245 y184 | 3159x2369 | 25 | 1240 (146 KB), 1000 (105 KB), 760 (69 KB), 480 (33 KB) |
 | open-sign-*.webp | j13.jpg | 50,50 | x270 y203 | 3492x2619 | 25 | 1100 (36 KB), 760 (22 KB), 500 (12 KB) |
 
+- S4 photo source changed from j28 to p00 after the five-critic panel: p00 was already scored 23/30, is cropped to the same 4:3 frame and exported at the same widths, and has no guests. j28 is not used on the page.
 - `og.jpg`: 1200x630, 91 KB, from the graded hero crop, top-anchored so the cook's face and the griddle stay whole.
 - Every photo is used once and has no caption. Alt text describes each photo.
 - Shown size against real pixels is in section 8 (QA).
@@ -130,7 +131,7 @@ Contrast (computed): ink on paper 14.7:1; ink-soft on paper 8.4:1; red on paper 
 - Customer type: walk-in. Trades and office workers at lunch, regulars of 25 years, families, people looking for a cheap hot breakfast before 1 PM.
 - Main conversion goal: get the door. Directions as the primary action, phone tap as the second, hours and cash only stated where a phone reader checks them.
 - Existing brand evidence: no logo or website. Real equity is in the room and the lettering: painted "Come in, We're Open" sign, red and white striped awning, red tables, red fridge, checkerboard, chrome stools, Alfa-slab style poster lettering on the walls.
-- Photo supply: 7 photos scored 24 or more (37 on the listing). Kinds: cook at the flat-top (hero), counter, tables, two breakfast plates, red table with a diner, full table of regulars, window sign. Strongest photo j20, natural role the first screen. Gap: no clean shopfront shot without a face in it, so the awning is a sentence, not a photo.
+- Photo supply: 6 photos scored 24 or more, plus p00 (23) for the regulars room (37 on the listing). Kinds: cook at the flat-top (hero), counter, tables, two breakfast plates, red table with a diner, window sign, and the guest-free dining room with the red fridge (p00). The j28 table-of-regulars photo (26) is left off: it shows identifiable customers, two of them children, and the owner has not approved it. Strongest photo j20, natural role the first screen. Gap: no clean shopfront shot without a face in it, so the awning is a sentence, not a photo.
 - Strongest services and the proof for each: eggs and omelets (review and photos), home fries, bacon and sausage (photos, review), coffee with top ups (two reviews), toast and beans (photos, listing topics), BLT (listing topic). No prices exist.
 - Local competition leads with: brand-splash heroes, generic welcome copy, icon service cards (Korner Kitchen), washed-out food photos, keyword titles and broken mobile width (Mel's Diner). Our opening: one extraordinary real photo of the cook, a guest-check ticket with hours, rating and Directions, the real room, and a working 390 layout.
 - Personality (one line, from evidence): loud, warm, old-school, unpretentious; a red vinyl booth of a website.
@@ -139,7 +140,7 @@ Contrast (computed): ink on paper 14.7:1; ink-soft on paper 8.4:1; red on paper 
 
 ### Direction choice
 
-- **Chosen: D experience-led primary, A editorial supporting.** Gates: hero photo j20 scores 29/30 with direction fit 5/5; walk-in experience business (cafe / lunch counter); 7 strong photos of the room, food and people. D makes the visitor feel the room before arriving. A supports the middle: ticket overlay, big pull quotes, editorial menu.
+- **Chosen: D experience-led primary, A editorial supporting.** Gates: hero photo j20 scores 29/30 with direction fit 5/5; walk-in experience business (cafe / lunch counter); 6 photos scored 24 or more plus the guest-free room photo p00 (23). D makes the visitor feel the room before arriving. A supports the middle: ticket overlay, big pull quotes, editorial menu.
 - Rejected A primary: the page sells the room and the ritual more than the food alone; A would flatten the people section.
 - Rejected B portfolio-led: not finished works or jobs; the room and the plate are one place, and a grid would make the photos small.
 - Rejected C service-led: the shop publishes no menu, prices, booking or delivery; a service layout would be empty or invented.
@@ -166,18 +167,18 @@ Contrast (computed): ink on paper 14.7:1; ink-soft on paper 8.4:1; red on paper 
 |---|---|---|
 | Small square before each kicker | Plain uppercase 16px label, no mark or square | The room already has enough pattern; a repeated square is a template tell |
 | Business name in the top bar and again as the h1 | Top strip carries hours (and phone on desktop), never the name; the name appears once as h1 in the ticket, and once as the footer wordmark | A visitor on a phone needs the hours, not the name twice |
-| One big review plus two small reviews | Reviews are woven: one quote in the room (margin), one in the food story (below the menu), and in S4 one large quote with a single supporting quote in a different treatment | Each quote proves the section it sits in; no review wall |
-| Identical photo boxes at phone width | Every photo has its own phone shape: full-bleed 4:3 hero, full-bleed counter, 58vw tall checkerboard, 78vw right-bleed plate, 86vw red table crossing into the dark band, full-bleed regulars, full-bleed sign | The photos are the design; equal boxes make them wallpaper |
+| One big review plus two small reviews | Reviews are woven: one quote in the room (margin), one in the food story (under the plate), and in S4 one large quote alone on the charcoal band with a plain reviews link | Each quote proves the section it sits in; no review wall |
+| Identical photo boxes at phone width | Every photo has its own phone shape: full-bleed 4:3 hero, full-bleed counter, 58vw tall checkerboard, 78vw right-bleed plate, 86vw red table crossing into the dark band, full-bleed dining-room photo (p00), full-bleed sign | The photos are the design; equal boxes make them wallpaper |
 | "Photos from the company's Google listing" line | No provenance line on the page; sources live in this file and the page comment | Visitors do not need research notes |
-| Two-column close with hours parked on the right | S5 closes with big "Come in." and the sign photo, then a full-width three-cell hours strip, then a three-cell door docket (address, good to know, Directions and phone) | Hours are what a phone reader checks; they get a full-width strip, not a side column |
+| Two-column close with hours parked on the right | S5 closes with big "Come in." and the sign photo, then a full-width three-cell hours strip, then two ruled door cells (The door, Good to know) and a full-width action row with Directions and phone | Hours are what a phone reader checks; they get a full-width strip, not a side column |
 
 ### Design brief
 
 - Trade / town: breakfast and lunch counter, Kitchener, Ontario.
 - Customer's job in one sentence: eat a hot diner breakfast before 1 PM on a weekday and find the door without a website.
 - Main conversion goal: Directions; second, tap to call.
-- Proof that exists: 4.5 from 383 Google reviews; four verbatim reviews; 37 listing photos; cash only; three and a half hour weekday window.
-- Photo supply: 7 scored 24+; hero j20 (cook at the flat-top).
+- Proof that exists: 4.5 from 383 Google reviews; verbatim reviews (three quoted on the page: Em Pea, SubaruBOY, Daniel "Spanish" Molina); 37 listing photos; cash only; three and a half hour weekday window.
+- Photo supply: 6 scored 24 or more, plus p00 (23) for the S4 room; hero j20 (cook at the flat-top).
 - Primary direction: D experience-led, because the room and the cook are what customers buy and the photos are strong. Supporting mode: A editorial (ticket, pull quotes, ruled menu).
 - Anti-goal: not a template diner site, not a chain page, not a cream-serif editorial page.
 - Core hero pattern: photo cover with an overlapping paper guest-check ticket.
@@ -202,26 +203,25 @@ No line describes the block below it. No dashes, no exclamation marks, no emoji,
 | S1 rating | 4.5 from 383 Google reviews | F7 |
 | S1 actions | Directions / or call (519) 743-4945 | F3, F4 |
 | S2 label, h2 | The room / One room, one long counter. | F12, p03 |
-| S2 paragraph 1 | Chrome stools line the counter. Behind it are the shelves, the posters and the flat-top. Marilyn and Elvis watch from the walls. | F12; p03, j20, j28, j05, j06 |
+| S2 paragraph 1 | Chrome stools line the counter. Behind it are the shelves, the posters and the flat-top. Marilyn and Elvis watch from the walls. | F12; p03, j20, j05, j06 |
 | S2 paragraph 2 | Red tables, chrome-edged chairs and a checkerboard floor fill the rest of the room. | F12; p00, p01, j02 |
 | S2 quote | "Its small and cozy, with neat decor. The food is cheap and tasty and they have very sweet staff. Waitress was so attentive and we never had to ask for refills of coffee (we got three top ups). ..." Em Pea, Google review | F15, verbatim trim |
 | S3 label, h2 | Breakfast and lunch / Eggs, omelets, home fries. | F2, F9 |
-| S3 lead | Eggs, omelets, home fries, bacon, sausage, toast, beans and coffee. No menu or prices are published online. | F9 |
+| S3 lead | No menu or prices are published online. | F9 |
 | Menu row 1 | Eggs and omelets / Eggs, or an omelet with ham in it. | F9, SubaruBOY review |
 | Menu row 2 | Home fries / Home fries, bacon and sausage with eggs. | F9, p02, j02, SubaruBOY |
 | Menu row 3 | Toast and beans / Toast with breakfast, and beans on the side. | F9, listing topics, j01 |
 | Menu row 4 | Coffee / Fresh coffee, and the cups get topped up. | F9, SubaruBOY, Em Pea |
 | Menu row 5 | BLT / A BLT for lunch. | F9, listing topic |
 | S3 quote | "I had an egg omelet with ham in it, home fries a side of bacon fresh coffee. ... Bring cash they don't do credit cards or debit cards" SubaruBOY, Google review | F15, verbatim trim |
-| S4 label, h2 | The regulars / A room full of regulars. | F14, F15, j28 |
+| S4 label, h2 | The regulars / A room full of regulars. | F14, F15, p00 |
 | S4 big quote | "I've been going there for 25 years and it's for sure one of the most popular places to eat breakfast." Daniel "Spanish" Molina, Google review | F15, verbatim trim |
-| S4 small quote | "It's got that old-school neighbourhood-diner feeling that you just don't find much anymore." Cathy Clarridge, Google review | F15, verbatim trim |
 | S4 link | Read the reviews on Google | F7 link |
-| S5 label, h2 | Visit / Come in. | j13 sign photo |
+| S5 h2 | Come in. | j13 sign photo |
 | S5 line | Walk in and take a seat. | F14 |
 | Hours strip | Mon to Fri 9:30 AM to 1 PM; Saturday Closed; Sunday Closed | F5 |
 | Door | 297 Victoria St N / Kitchener, ON N2H 5E2 / Look for the red-and-white striped awning on Victoria Street North. / Cash only. No debit or credit. / Holiday hours can differ. Call ahead. | F3, F13, F8, F6 |
-| Door actions | Directions / (519) 743-4945 | F3, F4 |
+| Close action row (under The door and Good to know) | Directions / (519) 743-4945 | F3, F4 |
 | Footer | Jimmy's Lunch / Breakfast and lunch counter, Kitchener, Ontario / 297 Victoria St N, Kitchener, ON N2H 5E2 / (519) 743-4945 / Google listing / Back to top | F1, F2, F3, F4 |
 
 Checks: no em dash or en dash in visible text; no exclamation mark in visible text; no emoji; no banned words ("cheap" appears only inside the verbatim Em Pea quote). No price, no invented year, no accessibility claim, no "best".
@@ -234,11 +234,11 @@ Presentation choices from `13-presentation-library.md`:
 
 - **11 Trust signals: A, one plain line in the hero.** "4.5 from 383 Google reviews" at 17px in the ticket, once on the page.
 - **2 Portfolio and work: B, one job per screen.** Two room views (counter, then checkerboard table) each get their own scale and edge instead of a grid of tiles.
-- **3 Reviews: C, review as part of the story** in S2 (room quote in the margin beside the tall table photo) and S3 (food quote under the ruled menu); **A, one large pull quote on a colour band** in S4 (Daniel "Spanish" Molina at 32px slab on charcoal, with one supporting quote in a different treatment and a link to the reviews). Different shapes in consecutive sections.
+- **3 Reviews: C, review as part of the story** in S2 (room quote in the margin beside the tall table photo) and S3 (food quote under the plate in the right column); **A, one large pull quote on a colour band** in S4 (Daniel "Spanish" Molina at 32px slab on charcoal, with a plain Google reviews line and no second quote). Different shapes in consecutive sections.
 - **1 Services menu: A, editorial ruled menu.** A tall display-type label column and one plain sentence per food, no prices because none are published.
 - **4 Opening hours: C, hours as a horizontal strip.** Three day cells (Mon to Fri, Saturday, Sunday) on one ruled strip across the full width. Chosen because the hours are short and regular.
-- **5 Contact and visit: C, closing composition with the shop mark.** The painted "Come in" sign and a huge "Come in." act as the shop mark above the action; the page ends with identity.
-- **8 Location and area: A, address block with a directions line.** Address, postal code, awning landmark and one Directions action in the door docket.
+- **5 Contact and visit: C, closing composition with the shop mark.** The painted "Come in" sign and a huge "Come in." act as the shop mark above the practical facts; the close ends on a full-width action row with Directions and the phone.
+- **8 Location and area: A, address block with a directions line.** Address, postal code and awning landmark in the first door cell; Directions and the phone sit in the full-width action row under the two door cells.
 
 ### Page composition plan: Jimmy's Lunch
 
@@ -251,17 +251,17 @@ Presentation choices from `13-presentation-library.md`:
 |---|---|---|---|---|---|---|---|---|
 | 1 | First screen: show the cook and the room, give hours, rating and the door | F1, F2, F3, F4, F5, F7, F12 | **Photo cover with overlapping paper ticket**: right-bleeding 4:3 photo; left paper ticket with red top rule and offset shadow; top strip above | 11 A rating line; Directions primary | Start | Ticket shadow on paper, right-bleed photo edge; next photo bleeds left | Paper with photo (right bleed) | Full screen |
 | 2 | The room: prove the diner interior | F12, F15 | **Room spread**: counter photo bleeds off the left edge (60vw) with label, h2 and two paragraphs in the right margin; below, tall checkerboard photo (300px) with the Em Pea quote in the right margin column | 2 B one view per beat; 3 C review inside the room story | Hero photo bleeds right; room photo bleeds left, same 4:3 crop language | Flat paper to flat red ground | Paper | Half screen + tall beat |
-| 3 | Food: what the kitchen serves, no invented prices | F8, F9, F15 | **Red menu band**: label, h2 and lead top left; ruled menu (display label column + one sentence) left; plate photo bleeds off the right edge (3:4) top right; SubaruBOY quote under the menu; red-table photo bottom left pulled down across the band edge | 1 A editorial ruled menu; 3 C review inside the food story | Paper to red flat ground; right-bleed photo becomes right-bleed plate | Lower photo crosses the red to charcoal edge into S4 | Diner red | Full + half + crossing photo |
-| 4 | The regulars: people, the 25-year regular, the old-school feeling | F7, F11, F14, F15 | **Dark dining-room spread**: label and h2 bottom-left against the regulars photo bleeding off the right edge; below, the large Daniel Molina quote in slab on the left (7fr), supporting Cathy Clarridge quote with rule and reviews link in the right column (4fr) | 3 A one large pull quote on a colour band | Red-table photo overlaps into the top-left charcoal; label sits low beside the photo | Charcoal to paper with a full-width sign photo | Charcoal | Half screen + quote band |
-| 5 | Visit: sign, hours, door, payment, action | F3, F4, F5, F6, F8, F13 | **Window-sign close**: huge "Come in." left on paper, sign photo bleeding right (46vw); full-width three-cell hours strip below; then a three-cell ruled door docket: address and awning, good-to-know notes, Directions and phone | 4 C horizontal hours strip; 5 C closing composition with the shop mark; 8 A address block with directions line | Charcoal to paper; "Come in." answers the painted sign | Paper to charcoal footer; footer summarises identity | Paper | Half screen + compact bands |
+| 3 | Food: what the kitchen serves, no invented prices | F8, F9, F15 | **Red menu band**: label, h2 and lead top left; ruled menu (display label column + one sentence) left; plate photo bleeds off the right edge (3:4) top right; SubaruBOY quote under the plate in the right column of the food grid (max-width 620); red-table photo stays bottom left, pulled down 120px across the band edge | 1 A editorial ruled menu; 3 C review inside the food story | Paper to red flat ground; right-bleed photo becomes right-bleed plate | Lower photo crosses the red to charcoal edge into S4 | Diner red | Full + half + crossing photo |
+| 4 | The regulars: people, the 25-year regular, the old-school feeling | F7, F11, F14, F15 | **Dark dining-room spread**: label and h2 bottom-left against the dining-room photo (p00, guest-free, red fridge) bleeding off the right edge; below, the 25-year Daniel Molina quote in slab as the only quote, followed by a plain Google reviews line | 3 A one large pull quote on a colour band | Red-table photo overlaps into the top-left charcoal; label sits low beside the photo | Charcoal to paper with a full-width sign photo | Charcoal | Half screen + quote band |
+| 5 | Visit: sign, hours, door, payment, action | F3, F4, F5, F6, F8, F13 | **Window-sign close**: huge "Come in." left on paper, sign photo bleeding right (46vw); full-width three-cell hours strip below; then two ruled cells (The door: address and awning; Good to know: cash only and holiday note) and a full-width action row beneath them with Directions and phone, so the close ends on the action | 4 C horizontal hours strip; 5 C closing composition with the shop mark; 8 A address block with directions line | Charcoal to paper; "Come in." answers the painted sign | Paper to charcoal footer; footer summarises identity | Paper | Half screen + compact bands |
 | 6 | Footer: identity and how to check the listing | F1, F2, F3, F4, F7 | **Footer summary grid**: wordmark and one line left, address and phone middle, Google listing and Back to top right | Footer summarises; no presentation repeated | Paper to charcoal | End | Charcoal | Compact band |
 
 - Rhythm strip (composition / ground, in order): photo cover + ticket / paper-photo; room spread / paper; red menu band / red; dark dining-room spread / charcoal; window-sign close / paper; footer summary grid / charcoal.
 - Repetition check: consecutive repeats none. Composition used more than twice: none. Ground used more than twice: none (paper twice as a section ground, S2 and S5; charcoal in S4 and the footer; red once).
-- Narrative check: beginning: cook, name, lead, rating, Directions; middle: room, then food, then regulars, each with its own photo and its own voice, reviews woven in; end: "Come in.", sign photo, full hours, door docket with Directions and phone, footer identity.
-- Mobile reflow per section: S1 photo, then ticket pulled up 84px; S2 counter full-bleed, copy, 58vw tall table photo, quote; S3 head, 78vw right-bleed plate, stacked ruled menu, quote, 86vw red table crossing into S4; S4 head, full-bleed regulars photo, big quote, small quote and link; S5 sign photo full-bleed first, then "Come in.", three-cell hours strip, stacked door docket; footer stacked with links in a row.
+- Narrative check: beginning: cook, name, lead, rating, Directions; middle: room, then food, then regulars, each with its own photo and its own voice, reviews woven in; end: "Come in.", sign photo, full hours, two door cells, action row with Directions and phone, footer identity.
+- Mobile reflow per section: S1 photo, then ticket pulled up 84px; S2 counter full-bleed, copy, 58vw tall table photo, quote; S3 head, 78vw right-bleed plate, stacked ruled menu, quote, 86vw red table crossing into S4; S4 head, full-bleed dining-room photo (p00), big quote and plain reviews link; S5 sign photo full-bleed first, then "Come in.", three-cell hours strip, stacked door cells and a full-width Directions button with the phone below; footer stacked with links in a row.
 - Motion used: none. Static page, no script, no transitions, no smooth scroll. Reduced motion is trivially safe.
-- Deliberately left out: online menu and prices (none published), booking or ordering (none exists), accessibility claim (sources conflict), founding year (unverified), Facebook link on the page (bot response on fresh check), parking or transit (not sourced), map embed (weight; Directions link instead), any photo showing a customer's face large enough to identify them from a storefront selfie.
+- Deliberately left out: online menu and prices (none published), booking or ordering (none exists), accessibility claim (sources conflict), founding year (unverified), Facebook link on the page (bot response on fresh check), parking or transit (not sourced), map embed (weight; Directions link instead), any photo that shows identifiable customers (the j28 table-of-regulars photo is not used; the S4 room photo p00 has no guests), a supporting review box in S4, and the "Visit" label in S5.
 
 ## 7. References (all opened live on 2027-01-01 in a cloud Chromium browser at 1440x900 and 390x844; screenshots in `looks/jimmys-lunch/pilot/notes/references/`, named `<slug>-1440.jpg` and `<slug>-390.jpg`)
 
