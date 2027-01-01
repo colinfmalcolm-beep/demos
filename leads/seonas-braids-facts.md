@@ -457,4 +457,4 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 
 ### Publish record (third fix pass)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit `aa11ea5e216d835a9b289bce2f1631a53fb2c9e0`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Anybody 500 to 800 and Outfit variable loaded, Call above the fold at every width, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 556,305 bytes at 1440, 528,112 at 1200 and 1024, 602,119 at 768 and 699, 264,514 at 390 and 375; worst 602,119 at 768 and 699, under 1 MB. Live screenshots: `shots/fix2/seona-1440-full.png`, `shots/fix2/seona-390-full.png`.

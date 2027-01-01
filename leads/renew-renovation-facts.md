@@ -306,4 +306,4 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 
 ### Publish record (third fix pass)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit `41062d534ee89d81d60c088c20c76cde8c522790`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Spectral 600/700 and Open Sans variable loaded, hero Call above the fold at every width (bottom 551/900, 520/800, 431/768, 418/1024, 418/900, 497/844, 497/667), header one row at 390 and 375, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 731,104 bytes at 1440, 671,690 at 1200, 813,122 at 1024, 788,628 at 768 and 699, 404,102 at 390, 349,552 at 375; worst 813,122 at 1024, under 1 MB. Live screenshots: `shots/fix2/renew-1440-full.png`, `shots/fix2/renew-390-full.png`.

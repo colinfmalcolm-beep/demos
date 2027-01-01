@@ -368,4 +368,4 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 
 ### Publish record (third fix pass)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit `a03a466adcee2537359a0e380f005a9c2576da86`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Barlow 400/600/700 and Rubik italic 700 to 900 loaded, Call above the fold at every width, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 777,556 bytes at 1440, 731,667 at 1200, 648,368 at 1024, 448,092 at 768, 701,227 at 699, 475,359 at 390 and 375; worst 777,556 at 1440, under 1 MB. Live screenshots: `shots/fix2/craig-1440-full.png`, `shots/fix2/craig-390-full.png`.

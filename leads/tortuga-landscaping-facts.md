@@ -405,4 +405,4 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 
 ### Publish record (third fix pass)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit `fee940c1d7128cb7811971f28ffa9401f72ab020`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Rokkitt 600/700 and Hanken Grotesk 400/700 loaded, Call above the fold at every width, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 908,474 bytes at 1440 and 1200, 817,273 at 1024, 796,892 at 768, 791,598 at 699, 365,085 at 390 and 375; worst 908,474 at 1440 and 1200, under 1 MB. Live screenshots: `shots/fix2/tortuga-1440-full.png`, `shots/fix2/tortuga-390-full.png`.
