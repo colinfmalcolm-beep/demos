@@ -1,0 +1,37 @@
+name: Jimmy's Lunch hero-full live record
+on:
+  push:
+    paths:
+      - .github/workflows/jimmys-lunch-hero-full-live.yml
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download record and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/jl2
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl2/live.tar.gz "https://envs.sh/UVAVRdfr.gz"
+          echo "444fc90220c3ca71353ec32233a8f42797cb5104c798169ad17c4e8fc9bc1d45  /tmp/jl2/live.tar.gz" | sha256sum -c -
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl2/manifest.sha256 "https://envs.sh/A2YLf7NJ.sha256"
+          echo "1f9841d28e5cb3c74ed2aeec3648d37058f16877c5dde6babaff0f707956d7ce  /tmp/jl2/manifest.sha256" | sha256sum -c -
+          mkdir -p /tmp/jl2/x
+          tar -xzf /tmp/jl2/live.tar.gz -C /tmp/jl2/x
+          (cd /tmp/jl2/x && sha256sum -c /tmp/jl2/manifest.sha256)
+      - name: Copy records, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          cp /tmp/jl2/x/docs/system/ledger.md docs/system/ledger.md
+          cp /tmp/jl2/x/leads/jimmys-lunch-facts.md leads/jimmys-lunch-facts.md
+          git rm -q .github/workflows/jimmys-lunch-hero-full-live.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/system/ledger.md leads/jimmys-lunch-facts.md
+          git commit -m "Record live URL and QA for Jimmy's Lunch full-screen hero variant"
+          git pull --rebase origin main
+          git push origin HEAD:main
