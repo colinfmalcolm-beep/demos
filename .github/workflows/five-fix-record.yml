@@ -1,0 +1,39 @@
+name: Record five rebuild pages second fix pass publish commits
+on:
+  push:
+    paths:
+      - .github/workflows/five-fix-record.yml
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/tf && cd /tmp/tf
+          curl -fsSL --retry 5 --retry-delay 2 -o payload.tar.gz "https://envs.sh/chKU3WIn.gz"
+          echo "a3442a0cc579a669f2f9446196d60f36cb220a02c9c33b01dbbc2870ab123644  payload.tar.gz" | sha256sum -c -
+          curl -fsSL --retry 5 --retry-delay 2 -o manifest.sha256 "https://envs.sh/8SdXbS63.sha256"
+          echo "2a84347e6dea071b073d16d55222c19b9c5c9c02aa4b1dd67069a449bf86d648  manifest.sha256" | sha256sum -c -
+          mkdir -p root && tar -xzf payload.tar.gz -C root
+          (cd root && sha256sum -c /tmp/tf/manifest.sha256)
+      - name: Copy facts and ledger, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          P=/tmp/tf/root
+          test -f "$P/leads/royal-city-plumbing-facts.md"
+          for f in tortuga-landscaping renew-renovation seonas-braids craig-dool royal-city-plumbing; do cp "$P/leads/$f-facts.md" "leads/$f-facts.md"; done
+          cp "$P/docs/system/ledger.md" docs/system/ledger.md
+          git rm -q .github/workflows/five-fix-record.yml
+          git add leads/tortuga-landscaping-facts.md leads/renew-renovation-facts.md leads/seonas-braids-facts.md leads/craig-dool-facts.md leads/royal-city-plumbing-facts.md docs/system/ledger.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Record second fix pass publish commits and live QA for the five rebuild pages"
+          git pull --rebase origin main
+          git push origin HEAD:main
