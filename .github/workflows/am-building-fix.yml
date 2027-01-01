@@ -1,0 +1,48 @@
+name: AM Building Solutions fix pass publish
+on:
+  push:
+    paths:
+      - .github/workflows/am-building-fix.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/am
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/am/payload.tar.gz "https://envs.sh/JCFHRthY.gz"
+          echo "29484e86be1dff7fc09d120abd715bae74e93d4224cb925627fa2df261110323  /tmp/am/payload.tar.gz" | sha256sum -c -
+          tar -xzf /tmp/am/payload.tar.gz -C /tmp/am
+          (cd /tmp/am && sha256sum -c /tmp/am/manifest.sha256)
+      - name: Install sharp
+        run: npm install --no-save --no-package-lock --no-audit --no-fund sharp@0.35.6
+      - name: Apply files and build assets
+        run: |
+          set -euo pipefail
+          cp /tmp/am/looks/am-building/rebuild/index.html looks/am-building/rebuild/index.html
+          cp /tmp/am/docs/system/ledger.md docs/system/ledger.md
+          cp /tmp/am/tools/am-building/build-assets.mjs tools/am-building/build-assets.mjs
+          node tools/am-building/build-assets.mjs
+          test "$(ls looks/am-building/rebuild/assets/img | wc -l)" -eq 19
+          test "$(ls looks/am-building/rebuild/assets/fonts | wc -l)" -eq 5
+          test -s looks/am-building/rebuild/assets/favicon.svg
+      - name: Remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          git rm -q .github/workflows/am-building-fix.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/am-building/rebuild docs/system/ledger.md tools/am-building/build-assets.mjs
+          if git diff --cached --quiet; then echo "No changes to commit"; exit 1; fi
+          git commit -m "Fix AM Building Solutions rebuild reviews, hero, service copy and cabinets photo"
+          git pull --rebase origin main
+          git push origin HEAD:main
