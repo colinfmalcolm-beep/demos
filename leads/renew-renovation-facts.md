@@ -270,4 +270,8 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 
 ### Publish record (second fix pass)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit: `ef05b1b35c1df1c9e3dd71809c4bcd7a737df1d6` ("Fix Renew Renovation rebuild: Archivo display replaces Fraunces, brass rules, h1 60px", github-actions[bot]; parent `25a6d15f49b37d6c826f41abeb76dfd14408c315`). 8 files changed: `looks/renew-renovation/rebuild/index.html`, `assets/fonts/README.txt`, added `archivo-latin-var.woff2` and `OFL-Archivo.txt`, deleted `fraunces-latin-var.woff2` and `OFL-Fraunces.txt`, `leads/renew-renovation-facts.md`, `docs/system/ledger.md`. No other path changed.
+- Payload: same six-part payload as Tortuga above (`work/five/pub/payload.tar.gz`, sha256 `8ff11daa00305e262c820d2688c764911becec9bac3f05e752858fd121a38d9a`).
+- Live URL: https://colinfmalcolm-beep.github.io/demos/looks/renew-renovation/rebuild/. Live check 2027-01-01: live `index.html` HTTP 200, sha256 `78ea73771b73fab8b8d3b44a314eb6a6025a2df871a8034c550031e11c6f8de3`, equals the committed file; all 24 asset files on the commit return 200 with sha256 matching the commit; deleted Fraunces font and licence return 404.
+- Live browser QA (Playwright Chromium, fresh context per width, DPR 2, 2027-01-01) at 1440, 1200, 1024, 768, 699, 390, 375: page 200, 0 console errors, 0 failed requests, 0 4xx/5xx, all images loaded; Archivo 600 to 700 and Open Sans loaded; no sideways scroll; Call bottom 550.7/900, 519.6/800, 431.3/768, 417.5/1024, 417.5/900, 528.5/844, 528.5/667; live DPR 2 transfer 719,660 bytes at 1440, 660,246 at 1200, 801,678 at 1024, 777,184 at 768 and 699, 392,658 at 390, 338,108 at 375; all under 1 MB.
+- Not done: no fresh independent critic pass after this second fix pass.

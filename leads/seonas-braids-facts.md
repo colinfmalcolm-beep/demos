@@ -421,4 +421,8 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 
 ### Publish record (second fix pass)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit: `413391e3903fe28878876498e7d06766cdb2b6ba` ("Fix Seona's African Braids rebuild: Familjen Grotesk display replaces Instrument Sans, work photos bottom-aligned", github-actions[bot]; parent `ef05b1b35c1df1c9e3dd71809c4bcd7a737df1d6`). 7 files changed: `looks/seonas-braids/rebuild/index.html`, added `familjen-grotesk-latin-var.woff2` and `OFL-FamiljenGrotesk.txt`, deleted `instrument-sans-latin.woff2` and `OFL-InstrumentSans.txt`, `leads/seonas-braids-facts.md`, `docs/system/ledger.md`. No other path changed.
+- Payload: same six-part payload as Tortuga above (`work/five/pub/payload.tar.gz`, sha256 `8ff11daa00305e262c820d2688c764911becec9bac3f05e752858fd121a38d9a`).
+- Live URL: https://colinfmalcolm-beep.github.io/demos/looks/seonas-braids/rebuild/. Live check 2027-01-01: live `index.html` HTTP 200, sha256 `af99e9d78ac851820854988c0ec310a557e620ab7350e5b5d6a31509e37fa562`, equals the committed file; all 29 asset files on the commit return 200 with sha256 matching the commit; deleted Instrument Sans font and licence return 404.
+- Live browser QA (Playwright Chromium, fresh context per width, DPR 2, 2027-01-01) at 1440, 1200, 1024, 768, 699, 390, 375: page 200, 0 console errors, 0 failed requests, 0 4xx/5xx, all images loaded; Familjen Grotesk 500 to 700 and Outfit loaded; no sideways scroll; Call bottom 848/900, 748/800, 716/768, 972/1024, 870/900, 762/844, 585/667; live DPR 2 transfer 551,334 bytes at 1440, 523,141 at 1200 and 1024, 597,148 at 768 and 699, 259,543 at 390 and 375; all under 1 MB.
+- Not done: no fresh independent critic pass after this second fix pass.

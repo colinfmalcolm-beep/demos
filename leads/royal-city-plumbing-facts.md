@@ -392,4 +392,8 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 
 ### Publish record (second fix pass)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit: `b6d6ba05ef1797be11110a6a96ea2ac1e552cdce` ("Fix Royal City Plumbing rebuild: tighter header logo crop at 180px wide", github-actions[bot]; parent `577800cf22fdc0b50436f33e71d21e8bce55d351`). 4 files changed: `looks/royal-city-plumbing/rebuild/index.html`, `assets/img/logo.png`, `leads/royal-city-plumbing-facts.md`, `docs/system/ledger.md`. No other path changed.
+- Payload: same six-part payload as Tortuga above (`work/five/pub/payload.tar.gz`, sha256 `8ff11daa00305e262c820d2688c764911becec9bac3f05e752858fd121a38d9a`).
+- Live URL: https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/rebuild/. Live check 2027-01-01: live `index.html` HTTP 200, sha256 `3afd3a753a8c7b05bf8887bdd2458a55d0647f59664a2b7e1e5b4dbfa5d13d5d`, equals the committed file; all 18 asset files on the commit return 200 with sha256 matching the commit; `assets/img/logo.png` is the 524x215 crop (20,088 bytes).
+- Live browser QA (Playwright Chromium, fresh context per width, DPR 2, 2027-01-01) at 1440, 1200, 1024, 768, 699, 390, 375: page 200, 0 console errors, 0 failed requests, 0 4xx/5xx, all images loaded; Nunito variable and Hanken Grotesk 400/600/700 loaded; no sideways scroll; header logo shown 180px wide at 1440/1200/1024, 150px at 768/699/390, 130px at 375; Call bottom 694.6/900, 661.2/800, 586.5/768, 404.8/1024, 399.1/900, 471.6/844, 463.7/667; live DPR 2 transfer 518,112 bytes at 1440, 1200 and 1024, 461,664 at 768 and 699, 286,456 at 390 and 375; all under 1 MB.
+- Not done: no fresh independent critic pass after this second fix pass.

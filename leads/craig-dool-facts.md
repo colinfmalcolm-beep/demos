@@ -334,4 +334,8 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 
 ### Publish record (second fix pass)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit: `577800cf22fdc0b50436f33e71d21e8bce55d351` ("Fix Craig Dool Property Maintenance rebuild: AVIF work photos under 1 MB at DPR 2, snow row name only, square corners", github-actions[bot]; parent `413391e3903fe28878876498e7d06766cdb2b6ba`). 31 files changed: `looks/craig-dool/rebuild/index.html`, 14 new `work-*.avif` files, 14 re-encoded `work-*.webp` files, `leads/craig-dool-facts.md`, `docs/system/ledger.md`. No other path changed.
+- Payload: same six-part payload as Tortuga above (`work/five/pub/payload.tar.gz`, sha256 `8ff11daa00305e262c820d2688c764911becec9bac3f05e752858fd121a38d9a`).
+- Live URL: https://colinfmalcolm-beep.github.io/demos/looks/craig-dool/rebuild/. Live check 2027-01-01: live `index.html` HTTP 200, sha256 `526bbe05be0dc6180ff329c27046dd9baf0163cdbc3b5e88799b626053750355`, equals the committed file; all 57 asset files on the commit return 200 with sha256 matching the commit (including all 14 AVIF files).
+- Live browser QA (Playwright Chromium, fresh context per width, DPR 2, 2027-01-01) at 1440, 1200, 1024, 768, 699, 390, 375: page 200, 0 console errors, 0 failed requests, 0 4xx/5xx, all images loaded; Barlow 400/600/700 and Rubik italic variable 700 to 900 loaded; no sideways scroll; Call bottom 666.9/900, 594.8/800, 565.3/768, 379.3/1024, 445.4/900, 419.5/844, 419.5/667; live DPR 2 transfer 936,431 bytes at 1440, 874,509 at 1200, 771,676 at 1024, 545,606 at 768, 869,292 at 699, 591,707 at 390 and 375; all under 1 MB (1440 and 699 reported).
+- Not done: no fresh independent critic pass after this second fix pass.
