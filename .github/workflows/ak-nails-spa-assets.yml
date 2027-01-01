@@ -22,7 +22,28 @@ jobs:
       - name: Install sharp
         run: npm install --no-save --no-package-lock sharp@0.35.6 --no-audit --no-fund
       - name: Build A & K Nails Spa pilot assets
-        run: node tools/ak-nails-spa/build-assets.mjs
+        run: |
+          set +e
+          node tools/ak-nails-spa/build-assets.mjs > /tmp/build.log 2>&1
+          rc=$?
+          cat /tmp/build.log
+          if [ $rc -ne 0 ]; then
+            {
+              echo "workflow_run=$GITHUB_RUN_ID"
+              echo "probe_ak04=$(curl -sS -o /tmp/probe.jpg -w '%{http_code} %{size_download}' -A 'Mozilla/5.0 ak-nails-spa-assets' 'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7dAnUrb1iR_n74II5MYqDAjMwlw_YwI36WDXhDdVzR3C-Tc3O65P3Xt4Zt6VqEFLVP5ugaN5Ze5DtWZr0kH_BD_3Eieo83OWeoBhO4MBM-v_o39XuBSQBuxkntta9v7TDNgXtY=s0' || true)"
+              echo "probe_font=$(curl -sS -o /tmp/probe.woff2 -w '%{http_code} %{size_download}' -A 'Mozilla/5.0' 'https://fonts.gstatic.com/s/kalnia/v6/11hqGpPCwUbbYwZZP0RBuDY62BQZhjvOytM_sLzi-TFWAW9QllxWEtY.woff2' || true)"
+              echo '--- build log ---'
+              cat /tmp/build.log
+            } > /tmp/failure.txt
+            git config user.name 'ak-nails-bot'
+            git config user.email 'ak-nails-bot@users.noreply.github.com'
+            cp /tmp/failure.txt tools/ak-nails-spa/build-failure.txt
+            git add -f tools/ak-nails-spa/build-failure.txt
+            git commit -m "Record A & K Nails Spa asset build failure"
+            git pull --rebase --autostash origin main || true
+            git push || true
+          fi
+          exit $rc
       - name: Check assets are present
         run: |
           ls -la looks/ak-nails-spa/pilot/assets/img
