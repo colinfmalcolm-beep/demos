@@ -2,11 +2,12 @@
 <!--
   Tortuga Landscaping rebuild: looks/tortuga-landscaping/rebuild/index.html
   Facts: leads/tortuga-landscaping-facts.md. Source: Google Maps listing for Tortuga Landscaping, read 2027-01-01 (place ID ChIJYbUmD1yBHWURiJpcYHY1uMU). F1 name, F2 category and town, F3 address, F4 phone, F5 rating 5.0 from 23 Google reviews, F6 hours, F7 lawn mowing, F8 snow removal, F9 to F11 reviews verbatim, F13 dead website not linked, F14 area Guelph, F15 maps links, F20 logo.
-  Photos: the shop's own Google listing uploads, saved at full size. C 4032x3024 hero: desktop crop 4032x2520 at left 0 top 160, phone crop 1397x3024 at left 300 top 0. A 4032x3024 lawn mowing section: crop 3825x2550 at left 103 top 280. B 1920x1080 snow removal section: crop 1440x1080 at left 480 top 0. D 8333x8333 logo plate: crop 5900x2100 at left 1200 top 3100. Grade: starters/photo-grade.mjs formula, strength 0.8 on every work photo; logo ungraded.
+  Photos: the shop's own Google listing uploads, saved at full size. C 4032x3024 hero: desktop crop 4032x2520 at left 0 top 160, phone crop 1397x3024 at left 300 top 0. A 4032x3024 lawn mowing section: crop 3825x2550 at left 103 top 280. D 8333x8333 logo plate: crop 5900x2100 at left 1200 top 3100. B 1920x1080 plow photo dropped in the fix pass (soft at shown size; unused). Grade: starters/photo-grade.mjs formula, strength 0.8 on every work photo; logo ungraded.
   Fonts: Epilogue 300 and 600, Hanken Grotesk 400 and 700 (self-hosted woff2, OFL 1.1, licence files in assets/fonts/).
-  Reference winner: Cedar Springs Landscapes, https://cedarsprings.net/ (Awwwards Honorable Mention, 20 Nov 2025), opened 2027-01-01 at 1440 and 390. What the winner does: a full-viewport photo cover with a huge light lowercase statement low-left, logo top-left and a direct action top-right on a hairline, then a clean white statement, featured work chapters with plain facts, process, property care and a contact close. Taken exact: palette white #FFFFFF, ink #212123, body #333333, mist #D0D0D0, accent blue #1578F7; display face Epilogue 300 (88px, line-height 90px on desktop); hero composition full-viewport edge-to-edge photo with the headline low-left and the direct action on the top line; section order hero, statement, one chapter per service, proof, phone-first close; button shape rectangular with square corners (reference 3 to 4px radius, build 0px), accent blue fill, bold label, one filled action per screen. Not taken: words, photos, logo, Elementor code, Akzidenz-Grotesk Next Pro (commercial, so Hanken Grotesk is the open body and label substitute), slider, marquee.
+  Reference winner: Cedar Springs Landscapes, https://cedarsprings.net/ (Awwwards Honorable Mention, 20 Nov 2025), opened 2027-01-01 at 1440 and 390. What the winner does: a full-viewport photo cover with a huge light lowercase statement low-left, logo top-left and a direct action top-right on a hairline, then a clean white statement, featured work chapters with plain facts, process, property care and a contact close. Taken exact: grounds and neutrals white #FFFFFF, ink #212123, body #333333, mist #D0D0D0 (plus surface #F2F2F0); display face Epilogue 300 (88px, line-height 90px on desktop); hero composition full-viewport edge-to-edge photo with the headline low-left and the direct action on the top line; section order hero, statement, one chapter per service, proof, phone-first close; button shape rectangular with square corners (reference 3 to 4px radius, build 0px), one filled action per screen, bold label. Accent from the shop, not the reference: brand green #104E0F (sampled from photo D) on the Call button, the display phone, the two call links and the kicker ticks; on ink grounds the 50% tint #88A787; button hover tint #2E7D2C. Not taken: the reference blue #1578F7, words, photos, logo, Elementor code, Akzidenz-Grotesk Next Pro (commercial, so Hanken Grotesk is the open body and label substitute), slider, marquee.
   Other references opened 2027-01-01: The Garden Builders https://gardenbuilders.co.uk/ (Awwwards Nominee 12 May 2025; square 0px buttons, full-bleed real-work hero); Vertdure https://vertdure.com/en/ (Awwwards Honorable Mention 28 Jan 2026; Quebec lawn care, full-screen lawn hero); 3 Seasons Landscaping https://3seasons.ca/ (Winnipeg; dark ground pause after the photo); Great Canadian Landscaping https://gclc.ca/ (North Vancouver; trade expectations: services, area, proof); local competitor Northscape http://cleancutyardworks.ca/ (Guelph; expectations only).
-  Accent source: Cedar Springs #1578F7 (primary Call button, focus ring, one 12px square tick before the statement kicker). Logo green #104E0F is sampled from photo D and appears only in the logo plate and favicon. Hairlines: 2 (under the hero top bar, above the footer). No JavaScript; reduced motion removes the hero settle and smooth scroll. Demo page: noindex, nofollow.
+  Accent: shop brand green #104E0F, sampled from the logo (photo D), is the one accent. Jobs: Call button fill (white label 9.91:1), display phone link in the close (green on surface 8.84:1), the two quiet call links (green on surface 8.84:1; tint #88A787 on ink 6.07:1), focus ring on light grounds, and one recurring mark: a 12px square tick before the kicker of the statement, lawn and snow sections (green on white and surface, tint #88A787 on ink). The top bar phone and footer phone stay white because they sit on the dark hero photo and the ink ground, where green does not reach 4.5:1. Hairlines: 2 (under the hero top bar, above the footer). No JavaScript; reduced motion removes the hero settle and smooth scroll. Demo page: noindex, nofollow.
+  Fix pass 2027-01-01 after an independent critic scored the page 90/100 against the 95 gate: T1 brand green accent (button, phone, call links, recurring kicker tick); T2 close rewritten to "Book by phone." and "Call to book lawn mowing or snow removal in Guelph." (no free estimate is in the facts record, so none is promised); T3 plow photo dropped (soft at shown size) and the snow chapter set text-only on ink; plowing wording replaced with snow removal and snow clearing because only lawn mowing and snow removal are evidenced.
 -->
 <html lang="en-CA">
 <head>
@@ -39,7 +40,7 @@
 @font-face{font-family:"Hanken Grotesk";src:url(assets/fonts/hanken-grotesk-latin-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
 :root{
   --white:#FFFFFF; --surface:#F2F2F0; --ink:#212123; --body:#333333; --mist:#D0D0D0; --muted:#5E5E62;
-  --accent:#1578F7; --on-accent:#FFFFFF; --pad:40px;
+  --accent:#104E0F; --accent-lift:#88A787; --accent-hover:#2E7D2C; --on-accent:#FFFFFF; --pad:40px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--white)}
@@ -84,7 +85,7 @@ a{color:inherit}
 .hero-proof{margin-top:16px;font:700 17px/1.4 "Hanken Grotesk","Helvetica Neue",Arial,sans-serif;color:#FFFFFF}
 .hero-cta{margin-top:28px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;background:var(--accent);color:var(--on-accent);font:700 19px/1.1 "Hanken Grotesk","Helvetica Neue",Arial,sans-serif;letter-spacing:.01em;text-decoration:none;border:0;border-radius:0;transition:background-color .25s ease}
-.btn:hover{background:#0F66D8}
+.btn:hover{background:var(--accent-hover)}
 
 /* Shared section rhythm */
 .section{padding-top:112px;padding-bottom:112px}
@@ -108,17 +109,17 @@ a{color:inherit}
 .lawn-copy{grid-column:9/13}
 .lawn-copy .kicker{margin-bottom:16px}
 .lawn-copy h2{margin-bottom:18px;font-size:clamp(32px,3.1vw,44px)}
-.lawn-copy .quiet{margin-top:18px}
+.lawn-copy .quiet{margin-top:18px;color:var(--accent)}
 
-/* S4 snow removal */
+/* S4 snow removal: dark text chapter, no photo (plow photo dropped in the fix pass) */
 .snow{background:var(--ink);padding-top:112px;padding-bottom:112px}
-.snow-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:48px;row-gap:30px;align-items:center}
-.snow-copy{grid-column:1/5}
-.snow-media{grid-column:6/13}
+.snow-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:48px}
+.snow-copy{grid-column:1/8}
 .snow-copy .kicker{color:var(--mist);margin-bottom:16px}
+.snow .kicker.tick::before{background:var(--accent-lift)}
 .snow-copy h2{color:#FFFFFF;margin-bottom:18px;font-size:clamp(32px,3.1vw,44px)}
 .snow-copy p{color:var(--mist)}
-.snow-copy .quiet{color:#FFFFFF;margin-top:18px}
+.snow-copy .quiet{color:var(--accent-lift);margin-top:18px}
 
 /* S5 reviews */
 .reviews{padding-top:112px;padding-bottom:112px}
@@ -138,7 +139,7 @@ a{color:inherit}
 .visit-main{grid-column:1/8}
 .visit-logo{width:300px;height:auto;margin-bottom:30px}
 .visit-main h2{font-size:clamp(34px,3.8vw,56px);margin-bottom:10px}
-.visit-phone{display:inline-flex;align-items:center;min-height:56px;padding:4px 0;font:300 clamp(36px,5.2vw,76px)/1.04 "Epilogue","Helvetica Neue",Arial,sans-serif;letter-spacing:-.025em;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em;margin:6px 0 14px}
+.visit-phone{display:inline-flex;align-items:center;min-height:56px;padding:4px 0;font:300 clamp(36px,5.2vw,76px)/1.04 "Epilogue","Helvetica Neue",Arial,sans-serif;letter-spacing:-.025em;color:var(--accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em;margin:6px 0 14px}
 .visit-line{font-size:19px;line-height:1.6;color:var(--body)}
 .visit-facts{grid-column:9/13;display:flex;flex-direction:column;gap:26px}
 .fact-label{font:700 16px/1.3 "Hanken Grotesk","Helvetica Neue",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
@@ -164,7 +165,7 @@ footer{background:var(--ink);color:var(--mist);border-top:1px solid rgba(255,255
 @media (max-width:999px){
   .section,.statement,.lawn,.snow,.reviews,.visit{padding-top:76px;padding-bottom:76px}
   .st-grid,.lawn-grid,.snow-grid,.rev-grid,.visit-grid{grid-template-columns:1fr;row-gap:28px}
-  .st-main,.st-side,.lawn-media,.lawn-copy,.snow-copy,.snow-media,.rev-lead,.rev-side,.visit-main,.visit-facts{grid-column:1/-1}
+  .st-main,.st-side,.lawn-media,.lawn-copy,.snow-copy,.rev-lead,.rev-side,.visit-main,.visit-facts{grid-column:1/-1}
   .st-side{max-width:560px}
   .lawn-copy,.snow-copy{max-width:600px}
   .rev-head{margin-bottom:36px}
@@ -185,7 +186,6 @@ footer{background:var(--ink);color:var(--mist);border-top:1px solid rgba(255,255
   .hero-proof{margin-top:12px}
   .hero-cta{margin-top:20px}
   .section,.statement,.lawn,.snow,.reviews,.visit{padding-top:60px;padding-bottom:60px}
-  .snow-media{margin-left:calc(var(--pad) * -1);margin-right:calc(var(--pad) * -1)}
   .rev-head{margin-bottom:30px;align-items:flex-start}
   .visit-logo{width:224px;margin-bottom:24px}
   .visit-facts{grid-template-columns:1fr;row-gap:24px}
@@ -291,7 +291,7 @@ footer{background:var(--ink);color:var(--mist);border-top:1px solid rgba(255,255
     <div class="wrap st-grid">
       <div class="st-main">
         <p class="kicker tick">Tortuga Landscaping</p>
-        <h2 id="statement-h">Mowing in summer. Plowing in winter.</h2>
+        <h2 id="statement-h">Mowing in summer. Snow removal in winter.</h2>
       </div>
       <div class="st-side">
         <p>Tortuga Landscaping is a landscaper on Woodlawn Road East in Guelph, Ontario. The shop cuts lawns and clears snow.</p>
@@ -310,7 +310,7 @@ footer{background:var(--ink);color:var(--mist);border-top:1px solid rgba(255,255
         <img src="assets/img/lawn-mower-1000.webp" srcset="assets/img/lawn-mower-700.webp 700w, assets/img/lawn-mower-1000.webp 1000w" sizes="(max-width: 699px) calc(100vw - 40px), (max-width: 999px) calc(100vw - 80px), (min-width: 1200px) 657px, 55vw" width="1000" height="667" loading="lazy" decoding="async" alt="An orange ride-on mower on a freshly cut field, with a fence, trees and blue sky.">
       </div>
       <div class="lawn-copy">
-        <p class="kicker">Lawn mowing</p>
+        <p class="kicker tick">Lawn mowing</p>
         <h2 class="h2" id="lawn-h">Cut lawns, with stripes.</h2>
         <p class="body">Lawn mowing in Guelph. Tortuga Landscaping uses a ride-on mower and leaves a striped finish.</p>
         <a class="quiet" href="tel:+15197314118">Call about lawn mowing</a>
@@ -318,17 +318,14 @@ footer{background:var(--ink);color:var(--mist);border-top:1px solid rgba(255,255
     </div>
   </section>
 
-  <!-- S4 snow removal: inverted dark split, photo right -->
+  <!-- S4 snow removal: dark text chapter, no photo (plow photo dropped in the fix pass) -->
   <section class="snow" id="snow" aria-labelledby="snow-h">
     <div class="wrap snow-grid">
       <div class="snow-copy">
-        <p class="kicker">Snow removal</p>
-        <h2 class="h2" id="snow-h">Plowing<br>after snowfall.</h2>
-        <p class="body">Snow removal in Guelph. Plowing and clearing after a snowfall.</p>
+        <p class="kicker tick">Snow removal</p>
+        <h2 class="h2" id="snow-h">Cleared<br>after snowfall.</h2>
+        <p class="body">Snow removal in Guelph. Tortuga Landscaping clears snow after a snowfall.</p>
         <a class="quiet" href="tel:+15197314118">Call about snow removal</a>
-      </div>
-      <div class="snow-media">
-        <img src="assets/img/snow-plow-1000.webp" srcset="assets/img/snow-plow-700.webp 700w, assets/img/snow-plow-1000.webp 1000w, assets/img/snow-plow-1400.webp 1400w" sizes="(max-width: 699px) 100vw, (max-width: 999px) calc(100vw - 80px), (min-width: 1200px) 657px, 55vw" width="1000" height="750" loading="lazy" decoding="async" alt="A red plow truck clearing snow on a residential street at dusk.">
       </div>
     </div>
   </section>
@@ -359,14 +356,14 @@ footer{background:var(--ink);color:var(--mist);border-top:1px solid rgba(255,255
     </div>
   </section>
 
-  <!-- S6 visit close: logo plate, display phone, area, address, hours -->
+  <!-- S6 visit close: logo plate, booking heading, display phone, area, address, hours -->
   <section class="visit" id="visit" aria-labelledby="visit-h">
     <div class="wrap visit-grid">
       <div class="visit-main">
         <img class="visit-logo" src="assets/img/logo-560.webp" srcset="assets/img/logo-560.webp 560w, assets/img/logo-900.webp 900w" sizes="(max-width: 699px) 224px, 300px" width="900" height="320" loading="lazy" decoding="async" alt="Tortuga Landscaping logo: a white wordmark with a turtle and leaf on a green square.">
-        <h2 id="visit-h">Call Tortuga.</h2>
+        <h2 id="visit-h">Book by phone.</h2>
         <a class="visit-phone" href="tel:+15197314118">(519) 731-4118</a>
-        <p class="visit-line">Call for lawn mowing or snow removal.</p>
+        <p class="visit-line">Call to book lawn mowing or snow removal in Guelph.</p>
       </div>
       <div class="visit-facts">
         <div class="fact">
