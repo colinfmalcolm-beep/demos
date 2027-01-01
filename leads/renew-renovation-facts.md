@@ -1,6 +1,6 @@
 # Renew Renovation: facts, photo record, references, design lock and QA
 
-Single-direction rebuild: `looks/renew-renovation/rebuild/index.html`. Business picked from the 31 Dec 2026 retro audit (52/100: one photo, same family look as its set, thin proof). Rebuilt 2027-01-01. The old `look-1.html` to `look-5.html`, `facts.md`, `styles.md` and every shared file in `looks/renew-renovation/assets/` were left untouched.
+Single-direction rebuild: `looks/renew-renovation/rebuild/index.html`. Business picked from the 31 Dec 2026 retro audit (52/100: one photo, same family look as its set, thin proof). Rebuilt 2027-01-01. Fix pass 2027-01-01: see section 7, which supersedes the palette, fonts, type scale, word count and photo variants in sections 4 to 6 where they differ. The old `look-1.html` to `look-5.html`, `facts.md`, `styles.md` and every shared file in `looks/renew-renovation/assets/` were left untouched.
 
 ## 1. Facts ledger
 
@@ -170,4 +170,57 @@ Published 2027-01-01 from `main` through one-shot GitHub Actions workflow `.gith
 - Live browser QA on the GitHub Pages URL: widths 1440, 1024, 768, 699, 390 and 375 all have sideways scroll 0, rendered text under 16px 0, taps under 44px 0, single-word last lines 0. Prata 400 and Open Sans 700 loaded; all five photos painted (hero 1600, bath 1100, kitchen-two 800, sink 720, tile 1000 at 1440 DPR 1). axe-core 4.10.2: 0 violations, 37 passes. Title "Renew Renovation | Renovations in Cambridge, Ontario"; h1 "Kitchen and bathroom renovations in Cambridge."; canonical self URL; robots noindex, nofollow; JSON-LD HomeAndConstructionBusiness. At 390x844: header 72px, Call button spans y 426 to 482, proof "4.9 from 30 Google reviews" is in the first screen. Live screenshots at 1440 and 390 reviewed.
 - Ledger note: on `main` at `5587945` (before this publish) the ledger no longer had the Tortuga Landscaping rebuild row or the AM Building Solutions rebuild row; both were present at `c2a124e`. The Royal City Plumbing publish commit `518d390` replaced or dropped them. This publish did not edit or restore any other row; it only added the Renew Renovation row after the Royal City row. Flag this for the system owner.
 - Not done: no independent critic pass on the page.
+
+## 7. Fix pass 2027-01-01
+
+Independent critic: 84/100 against the 95 gate, no critical faults. Scope: fix N1 (identity), N2 (type scale) and N3 (echo rows) only. Layout, section order, section rhythm and other copy unchanged.
+
+### N1 identity
+
+- Source material checked: the shop's own listing photos r00 to r04 (white kitchens, marble-look slabs with gold veins, brass/gold taps and cabinet pulls, black fluted vanity, herringbone tile) and the repo assets. No shop logo, sign or van is in the repo, on the Google listing (the cover photo and the "Photo of Renew renovation" button both show r02), or on the public directory pages fetched 2027-01-01 (ProsGrade, Birdeye, allbizcanada, Ontario Home Renovations Directory; their images are directory marks or the same listing photos). The old Facebook link still resolves to another company's page per old facts and was not used. Identity is taken from the work itself; no logo, sign or van was invented.
+- Accent: deep antique brass `#7A5A1E` (hue 39.1 degrees), taken from the brass/gold taps, pulls and marble veins in r00 to r03. The bright brass/gold in the photos measures about `#B08A45` and fails 4.5:1 at 3.20:1 against white (2.98:1 on `#F7F7F7`), so it is not used for text or button fills. `#7A5A1E` is a deeper shade of the same hue: white on it 6.35:1, it on white 6.35:1, it on `#F7F7F7` 5.92:1, it on `#F2F2F2` 5.67:1; hover `#5F4515` with white 8.94:1. The visit band is `#7A5A1E`; all text on it is white (small and large; 6.35:1). Focus ring `#7A5A1E` on light grounds (6.35:1) and `#FFFFFF` on the band (6.35:1). One accent only. Neutral grounds and text (`#FFFFFF`, `#F7F7F7`, `#F2F2F2`, `#333333`, `#666666`) stay as before; body text `#666666` is 5.74:1 on white, 5.36:1 on `#F7F7F7`, 5.13:1 on `#F2F2F2`.
+- Display face: Fraunces variable 600 (optical size 144 on h1/h2/h3; 600 wordmark, headings and visit phone; 500 pull quote), a soft warm serif that matches the crafted brass, marble and fluted finishes. Prata removed (`prata-latin-400.woff2` and `OFL-prata.txt` deleted; `fraunces-latin-var.woff2` 67,380 bytes and `OFL-Fraunces.txt` added; README updated). Body face stays Open Sans variable; body 18px, hours 17px, labels 16px, never below 16px.
+- Theme colour and favicon fill changed to `#7A5A1E`; the R path stays white.
+
+### N2 type scale
+
+- h1 `clamp(38px, 4.17vw, 60px)` (the old 1120px override to 52px is gone): 60px at 1440, 50.04px at 1200, 42.70px at 1024, 38px at 768, 699, 390 and 375.
+- Visit phone `clamp(32px, 3.33vw, 48px)`: 47.95px at 1440, 39.96px at 1200, 34.10px at 1024, 32px at 768, 699, 390 and 375. The phone stays prominent and is always smaller than h1.
+- h2 base 42px at 1440 / 40.8px at 1200 / 34.82px at 1024 / 30px below; visit h2 44 / 37.2 / 31.74 / 30px; h3 24px. h1 is the largest line at every width.
+
+### N3 echo rows and word count
+
+- Removed: work intro "Four photos of finished work." (5 words); visit line "Call and tell us which room you want to change." (10 words, repeated the services intro line); and the four service descriptions that restated their headings: Basement finishing "Unfinished basement space turned into finished rooms." (7), Decks "Deck building, including a 600 square foot deck." (8), Front entry finishing "Finishing the space inside the front door." (7), Home renovations "Home renovations, big or small." (5). Kitchen and Bathroom scope lines stay.
+- Word count: 254 words in the source text (296 before; 42 removed), 250 in rendered `innerText` below 860px where the top nav is hidden by layout. No echo prose line remains; name, phone, nav labels, call buttons and hours summary remain as functional repeats. All six service headings remain; all facts F1 to F22 remain true.
+
+### Photos added for the 2x QA gate
+
+- The DPR 2 sweep found two upscales in the original export: hero-kitchen at 1024 (displayed 1009 CSS px, needs 2018px at 2x; old max 1600) and kitchen-two at 768 and 699 (needs 1378px and 1240px; old max 1200).
+- Added `hero-kitchen-2200.webp` (2200x1650, 307,814 bytes) from r00, crop x162 y203 3492x2619, grade 0.9, WebP q80; added `kitchen-two-1600.webp` (1600x1200, 183,886 bytes) from r01, crop x243 y211 3492x2619, grade 0.9, WebP q80. Both are downscales from the same raw listing photos and crops (no upscaling). srcset updated with 2200w and 1600w. The rebuild now has 17 WebP files + og.jpg.
+
+### Local QA 2027-01-01 (preview host)
+
+| Width | scrollWidth = clientWidth | h1 px | phone px | Call bottom / fold | text <16 | taps <44 | axe | upscaled 1x / 2x | weight 1x / 2x (bytes) |
+|---|---|---|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 60 | 47.95 | 523.6 / 900 | 0 | 0 | 0 (37 passes) | 0 / 0 | 374,932 / 750,048 |
+| 1200 | 1185 = 1185 | 50.04 | 39.96 | 452.6 / 900 | 0 | 0 | 0 | 0 / 0 | 289,226 / 690,696 |
+| 1024 | 1009 = 1009 | 42.70 | 34.10 | 371.9 / 768 | 0 | 0 | 0 | 0 / 0 | 405,038 / 832,061 |
+| 768 | 753 = 753 | 38 | 32 | 402.5 / 1024 | 0 | 0 | 0 | 0 / 0 | 423,021 / 807,585 |
+| 699 | 684 = 684 | 38 | 32 | 402.5 / 900 | 0 | 0 | 0 | 0 / 0 | 368,470 / 807,592 |
+| 390 | 375 = 375 | 38 | 32 | 442.0 / 844 | 0 | 0 | 0 (37 passes) | 0 / 0 | 289,148 / 423,029 |
+| 375 | 360 = 360 | 38 | 32 | 481.5 / 667 | 0 | 0 | 0 | 0 / 0 | 289,209 / 368,473 |
+
+- Local checks at all widths: 0 console errors, 0 failed requests, Fraunces and Open Sans loaded, 0 upscaled images at DPR 1 and DPR 2 (all five images painted), max weight 832,061 bytes at 1024 DPR 2 and 423,021 bytes at 768 DPR 1; all under 1 MB. axe-core 4.10.2: 0 violations (37 passes) at 1440 and 390; live QA runs axe at all seven widths. First screen at 390x664: Call button bottom 442px, above the fold.
+
+### Fix pass publish record (PENDING)
+
+- Publish commit: PENDING_FIX_PUBLISH_SHA
+- Workflow: PENDING (one-shot `.github/workflows/renew-renovation-fix.yml`, removed in the same commit)
+- Payload: PENDING
+- Live URL: https://colinfmalcolm-beep.github.io/demos/looks/renew-renovation/rebuild/
+- Live index.html sha256: PENDING
+- Live QA: PENDING
+- Ledger: legacy Renew look-set row marked superseded; Renew rebuild row added after the Craig Dool rebuild row.
+- Not done: no independent critic pass on the fix pass.
+- Open for owner (unchanged): service towns beyond Cambridge, Friday hours confirmation (listing says closed), email or booking link, prices or estimates, licence, insurance, WSIB or warranty, years in business, staff count, languages, payment methods, ownership outside the review quote, whether all five used photos are the shop's own jobs, and the Facebook link content. The shop has no confirmed public logo, sign or van; the page identity comes from the work photos.
 
