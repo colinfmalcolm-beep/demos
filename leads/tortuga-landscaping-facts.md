@@ -464,5 +464,5 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667.
 
 ### Publish record (small fix pass)
 
-- Publish commit and live QA: recorded in the follow-up record commit.
+- Publish commit `7e183027dd02a023403794c721432aa68e506ee3`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Rokkitt 600/700 and Hanken Grotesk 400/700 loaded, all images loaded, Call above the fold at every width (bottom 868/900, 775/800, 741/768, 931/1024, 844/900, 813/844, 662/667). Header heights: 212 at 1440, 1200 and 1024; 268 at 768; 193 at 699; 186 at 390; 181 at 375. Logo displayed width and selected file: 560px with logo-560 (1.00x) at DPR 1 or logo-1200 (2.14x) at DPR 2 at 1440, 1200, 1024 and 768; 394px inside the 684px band at 699 with logo-560 (1.42x) at DPR 1 or logo-900 (2.29x) at DPR 2; 375px at 390 with logo-560 (1.49x) or logo-900 (2.40x); 360px at 375 with logo-560 (1.56x) or logo-900 (2.50x). Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 908,873 bytes at 1440, 908,824 at 1200, 817,713 at 1024, 797,342 at 768, 787,886 at 699, 361,118 at 390, 361,143 at 375; worst 908,873 at 1440, under 1 MB.
 
