@@ -11,6 +11,7 @@
   Fix pass 1 2027-01-01 after an independent critic scored the page 90/100 against the 95 gate: T1 brand green accent (button, phone, call links, recurring kicker tick); T2 close rewritten to "Book by phone." and "Call to book lawn mowing or snow removal in Guelph." (no free estimate is in the facts record, so none is promised); T3 plow photo dropped (soft at shown size) and the snow chapter set text-only on ink; plowing wording replaced with snow removal and snow clearing because only lawn mowing and snow removal are evidenced.
   Fix pass 3 2027-01-01 after the third critic pass scored the page 90/100 against the 95 gate: display face Rokkitt variable 600 and 700, replacing Sora (Sora files and licence removed); hero photo set to 58 percent of the first screen at every width (522px of 900 at 1440, 464 of 800 at 1200, 445 of 768 at 1024, 594 of 1024 at 768, 522 of 900 at 699, 490 of 844 at 390, 387 of 667 at 375) with the solid #104E0F band below carrying the h1, lead, proof, phone and Call button; the text-only snow band is cut and snow removal is folded into the lawn section as a compact row (#snow) with the same wording and no empty band. The known portrait-crop upscale at 768 and 699 DPR 2 stays, per the settled ruling; no wider crop was made.
   Fix pass 4 2027-01-01 after the fourth critic pass scored the page 94/100 against the 95 gate: snow removal now sits in its own solid #104E0F service block under the lawn chapter, with a Rokkitt heading at the lawn heading scale, the same snow wording and a white call link, no photo and no new claims; on phones (699px and below) the logo plate runs the full width of the top bar with no photo strip beside it and the phone link sits under it on its own row (48px tap), hero photo, 58 percent split and Call button unchanged.
+  Small fix pass 2027-01-01 after the fifth critic pass found two faults at 699: the header logo srcset now includes logo-900.webp and sizes describes the displayed logo width at every width ((min-width: 600px) and (max-width: 699px) 394px, (max-width: 699px) 100vw, 560px) so the browser picks a file at or above the displayed size with no upscaling at DPR 1 or 2; at 600 to 699px only the logo image is 140px tall (about 394px wide) centred on a full-width #104F0E band that matches the logo ground, so the header falls from 296px to 193px and the phone row stays 48px. 390, 375, 768 and up are unchanged. No copy or fact changed.
 -->
 <html lang="en-CA">
 <head>
@@ -201,6 +202,10 @@ footer{background:var(--ink);color:var(--mist);border-top:1px solid rgba(255,255
   .foot-grid{grid-template-columns:1fr;row-gap:22px}
   .f-brand,.f-addr,.f-contact,.f-top{grid-column:1/-1;text-align:left}
 }
+@media (min-width:600px) and (max-width:699px){
+  .brand{display:flex;justify-content:center;align-items:center;background:#104F0E}
+  .brand img{width:auto;height:140px;max-width:100%}
+}
 @media (max-width:599px){
   .hero-cta .btn{width:100%}
 }
@@ -277,7 +282,7 @@ footer{background:var(--ink);color:var(--mist);border-top:1px solid rgba(255,255
   </div>
   <div class="topbar">
     <div class="wrap topbar-in">
-      <a class="brand" href="#top"><img src="assets/img/logo-560.webp" srcset="assets/img/logo-560.webp 560w, assets/img/logo-1200.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), 560px" width="560" height="199" alt="Tortuga Landscaping"></a>
+      <a class="brand" href="#top"><img src="assets/img/logo-560.webp" srcset="assets/img/logo-560.webp 560w, assets/img/logo-900.webp 900w, assets/img/logo-1200.webp 1200w" sizes="(min-width: 600px) and (max-width: 699px) 394px, (max-width: 699px) 100vw, 560px" width="560" height="199" alt="Tortuga Landscaping"></a>
       <nav class="nav" aria-label="Sections">
         <a href="#lawn">Lawn mowing</a>
         <a href="#snow">Snow removal</a>

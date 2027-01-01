@@ -436,3 +436,33 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667.
 
 - Publish commit `972bbe044807d10e2764e02d9c07de77f75296aa`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Rokkitt 600/700 and Hanken Grotesk 400/700 loaded, Call above the fold at every width (bottom 868/900, 775/800, 741/768, 931/1024, 844/900, 813/844, 662/667), header phone above the fold at every width (bottom 130/900, 130/800, 130/768, 261/1024, 293/900, 183/844, 178/667), snow block solid rgb(16,78,15) at 342px tall at 390 and 375 and 240px at 1440, logo plate at full content width at 390 (375px), 375 (360px) and 699 (684px) with no photo strip beside it, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 908,691 bytes at 1440, 908,664 at 1200, 817,456 at 1024, 797,056 at 768, 791,753 at 699, 364,992 at 390, 365,037 at 375; worst 908,691 at 1440, under 1 MB.
 
+
+## 10. Small fix pass 2027-01-01 (fifth critic pass T5 and T6 at 699)
+
+The fifth independent critic pass scored the page 94/100 and found two new faults at 699px wide. This pass fixes only those two items and changes no copy, fact, photo, font or colour.
+
+### What changed
+
+- **T5 header logo file selection.** The header logo `srcset` now lists `logo-560.webp 560w, logo-900.webp 900w, logo-1200.webp 1200w`, and `sizes` now describes the displayed logo width at every width: `(min-width: 600px) and (max-width: 699px) 394px, (max-width: 699px) 100vw, 560px`. No new image file was added and no file is upscaled. Measured picks: DPR 1 selects `logo-560.webp` (560px) at every width (560/560 = 1.00x at 1440, 1200, 1024 and 768; 560/394 = 1.42x at 699; 560/375 = 1.49x at 390; 560/360 = 1.56x at 375). DPR 2 selects `logo-1200.webp` at 1440, 1200, 1024 and 768 (1200/560 = 2.14x) and `logo-900.webp` at 699 (900/394 = 2.28x), 390 (900/375 = 2.40x) and 375 (900/360 = 2.50x). Every selected file is at or above the displayed logo width at DPR 1 and DPR 2.
+- **T6 shorter plate and header at 699px.** At 600 to 699px only, the top bar logo band is a full-width `#104F0E` band matching the logo ground (sampled from the logo files) and the logo image is 140px tall (about 394px wide) centred in it. At 699px the header height falls from 296px to 193px (band 140px plus the unchanged 48px phone row and 5px of margins and rule), and the phone link stays a 48px tap at 644x48. Heights at 390 (186px), 375 (181px), 768 (268px) and 1024 and up (212px) are unchanged. The hero 58 percent split and Call button are unchanged; the Call button stays above the fold at every width (bottom 844 of 900 at 699, 813 of 844 at 390, 662 of 667 at 375).
+
+### Local QA after the small fix pass (Chromium, DPR 1 and DPR 2, fresh context per width, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667.
+
+| Width | header height | logo displayed width | DPR 1 file (ratio) | DPR 2 file (ratio) | sideways | Call bottom / fold | DPR 2 bytes | errors / failed / 4xx |
+|---|---|---|---|---|---|---|---|---|
+| 1440 | 212 | 560 | logo-560 (1.00x) | logo-1200 (2.14x) | no | 868 / 900 | 928,704 | 0 / 0 / 0 |
+| 1200 | 212 | 560 | logo-560 (1.00x) | logo-1200 (2.14x) | no | 775 / 800 | 928,704 | 0 / 0 / 0 |
+| 1024 | 212 | 560 | logo-560 (1.00x) | logo-1200 (2.14x) | no | 741 / 768 | 837,503 | 0 / 0 / 0 |
+| 768 | 268 | 560 | logo-560 (1.00x) | logo-1200 (2.14x) | no | 931 / 1024 | 817,122 | 0 / 0 / 0 |
+| 699 | 193 | 394 | logo-560 (1.42x) | logo-900 (2.28x) | no | 844 / 900 | 807,645 | 0 / 0 / 0 |
+| 390 | 186 | 375 | logo-560 (1.49x) | logo-900 (2.40x) | no | 813 / 844 | 381,131 | 0 / 0 / 0 |
+| 375 | 181 | 360 | logo-560 (1.56x) | logo-900 (2.50x) | no | 662 / 667 | 381,131 | 0 / 0 / 0 |
+
+- Fonts loaded: Rokkitt 600/700 and Hanken Grotesk 400/700 at every width; all images loaded; 0 sideways scroll; 0 console errors, 0 failed requests, 0 4xx. Worst local DPR 2 weight: 928,704 bytes at 1440 and 1200, under 1 MB.
+
+### Publish record (small fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
+
