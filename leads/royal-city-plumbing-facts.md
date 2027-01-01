@@ -361,3 +361,35 @@ No photo passes the 24+/30 hero gate with 4+/5 direction fit for a full-screen e
 - Reduced motion on live: scroll-behavior auto, transitions 0s.
 - Weight on live: 313,390 bytes at 1440 DPR 1 (HTML 37,429; fonts 78,968; logo 26,100; work-600 48,546; van-1100 96,598; family-500 25,554; favicon 195); worst case 546,056 bytes (work-1200 134,294; van-1900 231,706; family-700 37,364); both under 1 MB.
 - Not run live: Lighthouse, a real phone, 200 percent zoom. Not self-scored: no fresh independent critic pass after this fix.
+
+
+## 12. Second fix pass 2027-01-01 (critic band 88 to 93, 95 gate)
+
+A second critic pass scored the five live rebuild pages in the 88 to 93 band against the 95 gate with no critical faults. This pass changes only item 5a for this page (the header logo is faint). Layout, copy, palette, display and body faces, photos and metadata are unchanged.
+
+### What changed
+
+- **No colour logo exists.** The shop's own site media library holds only the white-outline `royal-city-plumbing-logo-white-outline.png` (525x230); no colour version of the logo was found on the shop site. The tighter crop option was used.
+- **Tighter crop at a larger real size.** `assets/img/logo.png` was cropped to the mark's alpha bounding box (524x215, transparent margin trimmed; the original file is kept at `work/five/rcp-logo-orig.png`, not committed); the `<img>` width/height attributes are 524/215. Shown at 180px wide on desktop (1.46x its pixels at DPR 2), 150px at 390px and up (1.75x at DPR 2), 130px below 390px (2.02x at DPR 2), and 92px below 360px (unchanged). The 130px step was added because the 150px plate pushed the header 10px past the viewport at 375; the header now fits at every width. Never upscaled at DPR 1 or DPR 2.
+- **Reads clearly on `#F1F5F8`.** The tighter crop removes the faint outer margin and enlarges the plate from 148px to 180px on desktop (122px to 150px on phones), so the mark and lettering read clearly on the light ground in the reviewed screenshots; no contrast value is claimed beyond the unchanged logo artwork.
+
+### Local QA after the second fix pass (Chromium in the preview browser, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screenshots saved in `work/five/shots/royal-{width}-top.jpg` and `-full.jpg` (not committed); metrics in `work/five/qa-royal-dpr1.json` and `work/five/qa-royal-dpr2.json` (not committed).
+
+| Width | scrollWidth = clientWidth | logo shown px | Call bottom / fold | text <16 | taps <44 | axe | DPR 1 weight (bytes) | DPR 2 weight (bytes) |
+|---|---|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 180 | 694.6 / 900 | 0 | 0 | 0 violations (7 incomplete) | 307,777 | 540,553 |
+| 1200 | 1185 = 1185 | 180 | 661.2 / 800 | 0 | 0 | 0 (7 incomplete) | 307,777 | 540,553 |
+| 1024 | 1009 = 1009 | 180 | 586.5 / 768 | 0 | 0 | 0 (7 incomplete) | 307,777 | 540,553 |
+| 768 | 753 = 753 | 150 | 404.8 / 1024 | 0 | 0 | 0 (7 incomplete) | 307,777 | 484,105 |
+| 699 | 684 = 684 | 150 | 399.1 / 900 | 0 | 0 | 0 (7 incomplete) | 256,463 | 484,105 |
+| 390 | 375 = 375 | 150 | 471.6 / 844 | 0 | 0 | 0 (7 incomplete) | 256,463 | 308,897 |
+| 375 | 360 = 360 | 130 | 471.2 / 667 | 0 | 0 | 0 (7 incomplete) | 256,463 | 308,897 |
+
+- Fonts loaded: Nunito variable and Hanken Grotesk 400/600/700, unchanged; no banned face request. 0 console errors, 0 page errors, 0 failed requests at all 7 widths. axe-core 0 violations at all 7 widths; incomplete color-contrast 7 nodes on the hero radial tint, unchanged and hand-checked in the first fix pass. Logo file 524x215 shown at 180 / 150 / 130px: DPR 2 ratios 1.46x / 1.75x / 2.02x, no upscaling at any width. Max weight 540,553 bytes at 1440 DPR 2 and 307,777 bytes at 1440 DPR 1; all under 1 MB. Screenshots reviewed at 1440 (top and full), 390 and 375 (top).
+- Not done: fresh independent critic score after this pass; Lighthouse, a real phone and 200 percent zoom not run.
+
+### Publish record (second fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.

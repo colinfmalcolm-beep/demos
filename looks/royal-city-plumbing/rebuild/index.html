@@ -55,7 +55,7 @@
     family: own site media https://royalcityplumbing.ca/wp-content/uploads/2022/03/gomes-family-870x430-1.png, real 870x430 PNG with transparency, crop 20 percent
           focus 60,50 -> box left 55 top 23 778x385; files family-700/500.webp (700x346, 500x247); about inset max 350px CSS (700px file = 2.0x at retina).
     og.jpg: 1200x630 jpg from the van photo, crop box left 0 top 235 2048x1075, grade 0.9, quality 82, for OG and Twitter only.
-    logo.png: own site media royal-city-plumbing-logo-white-outline.png, real 525x230.
+    logo.png: own site media royal-city-plumbing-logo-white-outline.png, real 525x230; no colour version exists on the shop site (the own-site media library holds only the white-outline logo). Fix pass 2027-01-01: cropped tighter to the mark (524x215, transparent margin trimmed) and shown at 180px wide on desktop (150px at 390px and up, 130px below 390px so the header fits at 375px, 92px below 360px) on the #F1F5F8 ground; file pixels stay above the shown device pixels at DPR 1 and DPR 2, no upscaling. Nothing else on the page changed.
     Rejected: p03 duplicate, site IMG_3055c (ambiguous family group), brand strip (text as image), theme stock images, listing thumbnails g2 (water heater, not attributable)
     and g3 (another company's LOCAL OWN COMFORT van and crew).
     Hero decision: type-led first screen. No photo passes the 24+/30 full-bleed hero gate (work 22/30, van 23/30, family 19/30); the 2048px van is not used full-bleed
@@ -155,7 +155,7 @@ blockquote{margin:0}
 .site-head{position:sticky;top:0;z-index:100;background:var(--ground);border-bottom:1px solid var(--line2)}
 .head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:var(--headh);padding-block:6px}
 .brand{display:inline-flex;align-items:center;min-height:48px;flex:none}
-.brand img{width:148px;height:auto}
+.brand img{width:180px;height:auto}
 .nav{display:flex;align-items:center;gap:8px;margin-left:auto}
 .nav a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px;font-size:17px;font-weight:600;text-decoration:none;color:var(--ink)}
 .nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:var(--accent)}
@@ -259,7 +259,7 @@ h1 .accent{display:block;color:var(--accent)}
 @media (max-width:899px){
   html{scroll-padding-top:84px}
   :root{--headh:66px}
-  .brand img{width:122px}
+  .brand img{width:150px}
   .nav{display:none}
   .head-in .btn{font-size:16px;padding:11px 13px}
   .hero-in{grid-template-columns:1fr;gap:28px;padding-block:26px 40px}
@@ -276,6 +276,9 @@ h1 .accent{display:block;color:var(--accent)}
   .foot-in{grid-template-columns:1fr;gap:10px;padding-block:24px 30px}
   .foot-nav{justify-content:flex-start;gap:2px 12px}
   .van-call{white-space:normal}
+}
+@media (max-width:389px){
+  .brand img{width:130px}
 }
 @media (max-width:359px){
   .head-in{gap:8px}
@@ -330,7 +333,7 @@ h1 .accent{display:block;color:var(--accent)}
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="#top" aria-label="Royal City Plumbing and Gas Works, back to top">
-      <img src="./assets/img/logo.png" width="525" height="230" alt="Royal City Plumbing and Gas Works">
+      <img src="./assets/img/logo.png" width="524" height="215" alt="Royal City Plumbing and Gas Works">
     </a>
     <nav class="nav" aria-label="Page sections">
       <a href="#services">Services</a>
