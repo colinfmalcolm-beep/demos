@@ -307,3 +307,34 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 ### Publish record (third fix pass)
 
 - Publish commit `41062d534ee89d81d60c088c20c76cde8c522790`, plus follow-up commit `f48d4f944b96bf66315ae9425bea41b327cf05bc` keeping the two-row header at 390 and 375 with the existing section links under the brand. Live QA after the follow-up on 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Spectral 600/700 and Open Sans variable loaded, hero Call above the fold at every width (bottom 551/900, 520/800, 431/768, 418/1024, 418/900, 529/844, 529/667), header two rows at 390 and 375 (104px tall) and one row at 699 and above, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 731,168 bytes at 1440, 671,754 at 1200, 813,186 at 1024, 788,692 at 768 and 699, 404,166 at 390, 349,616 at 375; worst 813,186 at 1024, under 1 MB. Live screenshots: `shots/fix2/renew-1440-full.png`, `shots/fix2/renew-390-full.png`.
+
+## 10. Fourth fix pass 2027-01-01 (critic 94/100, 95 gate)
+
+The fourth independent critic pass scored this page 94/100 against the 95 gate. This pass fixes only the two layout faults listed for Renew and changes no business fact, copy, colour, type, photo or footer.
+
+### What changed
+
+- **Section links at 768 and 699.** The two-row header used at 390 and 375 now applies at 859px and below, so the four section links show under the brand at 768 and 699 as well; from 860px the header stays one row. Each link keeps min-height 48px and min-width 44px and is visible at every width from 375 to 1440. The header is 104px tall at 768 and 699; the hero Call button stays above the fold at every width.
+- **Work heading before the first work photo.** The "The work" heading (`.work-head`) is moved before the bathroom photo figure in the DOM inside `.work-grid`. Below 861px the heading now comes before the first work photo; at 861px and up it keeps its existing place in the right column, top-aligned with the bathroom photo, so the 1440 layout is unchanged.
+
+### Local QA after the fourth fix pass (Chromium, DPR 2, fresh context per width, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667.
+
+| Width | scrollWidth = clientWidth | nav links | header rows / height | h2 before first work photo | Call bottom / fold | small text / taps <44 | DPR 2 bytes | errors / failed / 4xx |
+|---|---|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 4 visible, 48px tall | 1 row / 76px | side by side, top aligned (unchanged) | 551 / 900 | 0 / 0 | 749,804 | 0 / 0 / 0 |
+| 1200 | 1185 = 1185 | 4 visible, 48px tall | 1 row / 76px | side by side, top aligned (unchanged) | 520 / 800 | 0 / 0 | 690,389 | 0 / 0 / 0 |
+| 1024 | 1009 = 1009 | 4 visible, 48px tall | 1 row / 76px | side by side, top aligned (unchanged) | 431 / 768 | 0 / 0 | 831,821 | 0 / 0 / 0 |
+| 768 | 753 = 753 | 4 visible, 48px tall | 2 rows / 104px | yes (heading 34px above photo) | 450 / 1024 | 0 / 0 | 807,328 | 0 / 0 / 0 |
+| 699 | 684 = 684 | 4 visible, 48px tall | 2 rows / 104px | yes (heading 34px above photo) | 450 / 900 | 0 / 0 | 807,328 | 0 / 0 / 0 |
+| 390 | 375 = 375 | 4 visible, 48px tall | 2 rows / 104px | yes (heading 34px above photo) | 529 / 844 | 0 / 0 | 422,798 | 0 / 0 / 0 |
+| 375 | 360 = 360 | 4 visible, 48px tall | 2 rows / 104px | yes (heading 34px above photo) | 529 / 667 | 0 / 0 | 368,248 | 0 / 0 / 0 |
+
+- Nav links measured at 768 and 699: Services 64x48, Work 44x48, Reviews 64x48, Visit 44x48, all visible, all 48px tall and at least 44px wide; the nav is display flex at every width from 375 to 1440.
+- Fonts loaded: Spectral 600/700 and Open Sans variable at every width; no banned face request. Images all loaded at or above 1x. Worst DPR 2 weight: 831,821 bytes at 1024, under 1 MB. No fresh independent critic score after this pass.
+
+### Publish record (fourth fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
+

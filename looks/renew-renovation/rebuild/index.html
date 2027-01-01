@@ -11,6 +11,7 @@
   Other references opened 2027-01-01: ALBO Design Build https://alboreno.com/ (split hero 694px 694px, section order base, square buttons; its palette #EA5514 / #0F1A27 / #E24D0C and Clash Display are not used); Zezula Renovation https://zezula-renovation.com/ (full-bleed photo hero, Cormorant Garamond 79.2px, paper #F7F4EF, navy #1B2436 buttons); KitchenVisions https://www.kitchenvisions.com/ (Cormorant Garamond 96px hero, pill buttons, Define Design Deliver); Sawhill Kitchens https://sawhillkitchens.com/ (Playfair Display 88px hero, taupe #B99A84 button, kitchen-only).
   Accent source: deep antique brass #7A5A1E (display line, filled buttons, closing band; hover #5F4515), taken from the gold/brass taps, cabinet pulls and gold-veined marble in the shop's own photos. Hairlines: 0. Square buttons, no JavaScript; reduced motion removes smooth scroll and transitions. Noindex, nofollow demo page.
   Fix pass 3 2027-01-01 after the third critic pass scored the page 92/100 against the 95 gate: display face Spectral 600 and 700, replacing Archivo (Archivo files and licence removed); header phone button and services Call button removed, so the two Call actions are the hero button and the visit band phone (the plain footer phone link stays); the services list is now two described rows (Kitchen renovations, Bathroom renovations) with the other four services grouped under them in an Also group, no invented facts; to keep the two-row header at 390 and 375 after the header phone button was removed, the four section links show as a second row under the brand at 480px and below; the white rule on the brass visit band stays.
+  Fix pass 4 2027-01-01 after the fourth critic pass scored the page 94/100 against the 95 gate: the four section links now show at 768 and 699 in the same two-row header used at 390 and 375 (two rows up to 859px, one row from 860px; each link is 48px tall); the work heading is moved before the first work figure in the DOM so it comes before the large bathroom photo at every width, with the desktop grid layout unchanged.
 -->
 <html lang="en-CA">
 <head>
@@ -83,7 +84,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .nav a{display:inline-flex;align-items:center;min-width:44px;min-height:48px;font:400 17px/1.2 var(--body);color:var(--text);text-decoration:none}
 .nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
 @media (min-width:860px){.top-in{min-height:76px}.brand{font-size:22px}.nav{display:flex}}
-@media (max-width:480px){.top-in{flex-direction:column;align-items:flex-start;gap:0;padding-top:4px;padding-bottom:4px}.nav{display:flex;flex-wrap:wrap;gap:0 18px}}
+@media (max-width:859px){.top-in{flex-direction:column;align-items:flex-start;gap:0;padding-top:4px;padding-bottom:4px}.nav{display:flex;flex-wrap:wrap;gap:0 18px}}
 
 /* hero: split with a shared edge (ALBO layout, shop-brass accent and Archivo type) */
 .hero{background:var(--white)}
@@ -136,15 +137,14 @@ ul,ol{margin:0;padding:0;list-style:none}
 .work img{width:100%;height:auto}
 .work-side{display:flex;flex-direction:column}
 .work-head{display:flex;flex-direction:column;gap:8px}
-.work-two{margin-top:18px}
 .work-sink{width:72%;justify-self:end}
 @media (min-width:861px){
   .work{padding:96px 0 112px}
   .work-grid{grid-template-columns:repeat(12,1fr);column-gap:var(--gap);row-gap:32px}
   .work-bath{grid-column:1/8;grid-row:1}
-  .work-side{grid-column:9/13;grid-row:1}
-  .work-head{width:100%;max-width:290px}
-  .work-two{margin-top:auto;padding-top:28px}
+  .work-head{grid-column:9/13;grid-row:1;align-self:start;width:100%;max-width:290px}
+  .work-side{grid-column:9/13;grid-row:1;align-self:end}
+  .work-two{padding-top:28px}
   .work-sink{grid-column:2/6;grid-row:2;width:100%;justify-self:stretch}
   .work-tile{grid-column:7/13;grid-row:2}
 }
@@ -298,13 +298,13 @@ ul,ol{margin:0;padding:0;list-style:none}
   <section class="work" id="work" aria-labelledby="work-h">
     <div class="wrap">
       <div class="work-grid">
+        <div class="work-head">
+          <h2 id="work-h">The work</h2>
+        </div>
         <figure class="work-bath">
           <img src="assets/img/bath-feature-1100.webp" srcset="assets/img/bath-feature-760.webp 760w, assets/img/bath-feature-1100.webp 1100w, assets/img/bath-feature-1600.webp 1600w" sizes="(min-width:861px) 57vw, 100vw" width="1600" height="1200" loading="lazy" decoding="async" alt="Bathroom with marble-look tile with gold veins, a glass walk-in shower, a white tub, a black fluted vanity and a backlit mirror.">
         </figure>
         <div class="work-side">
-          <div class="work-head">
-            <h2 id="work-h">The work</h2>
-          </div>
           <figure class="work-two">
             <img src="assets/img/kitchen-two-800.webp" srcset="assets/img/kitchen-two-560.webp 560w, assets/img/kitchen-two-800.webp 800w, assets/img/kitchen-two-1200.webp 1200w, assets/img/kitchen-two-1600.webp 1600w" sizes="(min-width:861px) 32vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="White shaker kitchen with a herringbone tile backsplash, a stainless range and microwave, and a window over the sink.">
           </figure>
