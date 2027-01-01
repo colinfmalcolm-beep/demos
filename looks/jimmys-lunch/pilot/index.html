@@ -91,7 +91,7 @@
   PHOTOS (all from the business Google listing, 2026-12-31; tool tools/photo/photo.mjs, crop 25 percent of area, one grade starters/photo-grade.mjs, strength 1)
   hero-stove-*.webp   source j20.jpg  4032x3024  focus 100,50  crop box x540 y203 3492x2619  1450,820,560
   counter-*.webp      source p03.jpg  4080x3064  focus 50,50   crop box x274 y205 3534x2653  1320,1100,620
-  tables-*.webp       source p01.jpg  2160x3840  focus 50,55   crop box x145 y283 1871x3326  640,400
+  tables-*.webp       source p01.jpg  2160x3840  focus 50,55   crop box x145 y283 1871x3326  1000,760,620
   plate-*.webp        source p02.jpg  3000x4000  focus 50,50   crop box x201 y268 2598x3464  900,760,560,400
   red-table-*.webp    source j02.jpg  4032x3024  focus 50,50   crop box x270 y203 3492x2619  960,760,560,400
   regulars-*.webp     source p00.jpg  3648x2736  focus 50,50   crop box x245 y184 3159x2369  1240,1000,760,480
@@ -182,8 +182,8 @@ p,.menu dd{text-wrap:pretty;}
 .room-copy h2{font-size:clamp(32px,3.4vw,48px);line-height:1.03;margin:10px 0 18px;max-width:13ch;text-wrap:balance;}
 .room-copy p{font-size:18px;line-height:1.6;margin:0 0 14px;}
 .room-copy p:last-child{margin-bottom:0;}
-.room-low{display:grid;grid-template-columns:clamp(220px,23vw,300px) minmax(0,1fr);gap:clamp(28px,5vw,88px);align-items:center;margin-top:clamp(48px,6vw,96px);}
-.room-tables{margin:0;}
+.room-low{display:grid;grid-template-columns:min(43vw,620px) minmax(0,1fr);gap:clamp(28px,5vw,88px);align-items:center;margin-top:clamp(48px,6vw,96px);}
+.room-tables{margin:0;width:100%;}
 .room-tables img{width:100%;height:auto;}
 .room-quote{border-top:2px solid var(--ink);padding-top:22px;max-width:620px;}
 .room-quote blockquote{margin:0;}
@@ -274,6 +274,10 @@ p,.menu dd{text-wrap:pretty;}
   .reg-photo{width:calc(100% + 2 * var(--pad));margin:0 calc(-1 * var(--pad));}
   .reg-photo img{width:100%;}
 }
+@media (max-width:899px){
+  .room-low{grid-template-columns:1fr;gap:26px;}
+  .room-tables{width:58vw;}
+}
 @media (max-width:860px){
   .food-grid{grid-template-columns:1fr;grid-template-areas:"head" "plate" "menu" "quote" "table";}
   .food-plate{width:78vw;margin:26px 0 26px auto;margin-right:calc(-1 * var(--pad));}
@@ -291,8 +295,6 @@ p,.menu dd{text-wrap:pretty;}
   .foot-links{flex-direction:row;flex-wrap:wrap;gap:0 28px;}
 }
 @media (max-width:640px){
-  .room-low{grid-template-columns:1fr;gap:26px;}
-  .room-tables{width:58vw;}
   .room-quote{padding-top:18px;}
   .menu-row{grid-template-columns:1fr;gap:3px;padding:14px 0;}
   .menu dd{margin-top:0;}
@@ -336,7 +338,7 @@ p,.menu dd{text-wrap:pretty;}
 <section class="hero" aria-labelledby="page-title">
   <figure class="hero-photo">
     <picture>
-      <source type="image/webp" sizes="(max-width: 900px) 100vw, 900px"
+      <source type="image/webp" sizes="(max-width: 900px) 101vw, 900px"
         srcset="./assets/img/hero-stove-560.webp 560w, ./assets/img/hero-stove-820.webp 820w, ./assets/img/hero-stove-1450.webp 1450w">
       <img src="./assets/img/hero-stove-820.webp" width="1450" height="1088" fetchpriority="high" decoding="async"
         alt="The cook in a black cap and shirt looks up from the flat-top, where eggs, bacon and home fries are cooking.">
@@ -361,7 +363,7 @@ p,.menu dd{text-wrap:pretty;}
   <div class="room-top">
     <figure class="room-photo">
       <picture>
-        <source type="image/webp" sizes="(max-width: 980px) 100vw, 60vw"
+        <source type="image/webp" sizes="(max-width: 980px) 101vw, 60.5vw"
           srcset="./assets/img/counter-620.webp 620w, ./assets/img/counter-1100.webp 1100w, ./assets/img/counter-1320.webp 1320w">
         <img src="./assets/img/counter-1100.webp" width="1320" height="992" loading="lazy" decoding="async"
           alt="The long counter with round stools, a chalkboard, shelves of bottles and a Betty Boop figure.">
@@ -378,9 +380,9 @@ p,.menu dd{text-wrap:pretty;}
     <div class="room-low">
       <figure class="room-tables">
         <picture>
-          <source type="image/webp" sizes="(max-width: 640px) 58vw, 300px"
-            srcset="./assets/img/tables-400.webp 400w, ./assets/img/tables-640.webp 640w">
-          <img src="./assets/img/tables-400.webp" width="640" height="1138" loading="lazy" decoding="async"
+          <source type="image/webp" sizes="(max-width: 899px) 58.5vw, (max-width: 1439px) 43.3vw, 620px"
+            srcset="./assets/img/tables-620.webp 620w, ./assets/img/tables-760.webp 760w, ./assets/img/tables-1000.webp 1000w">
+          <img src="./assets/img/tables-620.webp" width="1000" height="1778" loading="lazy" decoding="async"
             alt="A black-and-white checkerboard table with red chairs beside the counter.">
         </picture>
       </figure>
@@ -404,7 +406,7 @@ p,.menu dd{text-wrap:pretty;}
     </div>
     <figure class="food-plate">
       <picture>
-        <source type="image/webp" sizes="(max-width: 860px) 78vw, 42vw"
+        <source type="image/webp" sizes="(max-width: 860px) 78.3vw, 42vw"
           srcset="./assets/img/plate-400.webp 400w, ./assets/img/plate-560.webp 560w, ./assets/img/plate-760.webp 760w, ./assets/img/plate-900.webp 900w">
         <img src="./assets/img/plate-760.webp" width="900" height="1200" loading="lazy" decoding="async"
           alt="A plate of eggs, sausages, home fries and toast, with coffee beside it.">
@@ -440,7 +442,7 @@ p,.menu dd{text-wrap:pretty;}
     </div>
     <figure class="food-table">
       <picture>
-        <source type="image/webp" sizes="(max-width: 860px) 86vw, 43vw"
+        <source type="image/webp" sizes="(max-width: 860px) 86.2vw, 43.3vw"
           srcset="./assets/img/red-table-400.webp 400w, ./assets/img/red-table-560.webp 560w, ./assets/img/red-table-760.webp 760w, ./assets/img/red-table-960.webp 960w">
         <img src="./assets/img/red-table-760.webp" width="960" height="720" loading="lazy" decoding="async"
           alt="A plate of ham and eggs, home fries and toast on a red table, with orange juice and a hand holding a fork.">
@@ -458,7 +460,7 @@ p,.menu dd{text-wrap:pretty;}
     </div>
     <figure class="reg-photo">
       <picture>
-        <source type="image/webp" sizes="(max-width: 900px) 100vw, 54vw"
+        <source type="image/webp" sizes="(max-width: 900px) 101vw, (max-width: 1328px) 58.4vw, 780px"
           srcset="./assets/img/regulars-480.webp 480w, ./assets/img/regulars-760.webp 760w, ./assets/img/regulars-1000.webp 1000w, ./assets/img/regulars-1240.webp 1240w">
         <img src="./assets/img/regulars-760.webp" width="1240" height="930" loading="lazy" decoding="async"
           alt="The dining room with a red fridge, shelves of books, statuettes and model cars, and red vinyl booths and chrome-edged tables.">
@@ -485,7 +487,7 @@ p,.menu dd{text-wrap:pretty;}
     </div>
     <figure class="visit-photo">
       <picture>
-        <source type="image/webp" sizes="(max-width: 860px) 100vw, 46vw"
+        <source type="image/webp" sizes="(max-width: 860px) 101vw, (max-width: 1440px) 49vw, 640px"
           srcset="./assets/img/open-sign-500.webp 500w, ./assets/img/open-sign-760.webp 760w, ./assets/img/open-sign-1100.webp 1100w">
         <img src="./assets/img/open-sign-760.webp" width="1100" height="825" loading="lazy" decoding="async"
           alt="A painted window sign reading &ldquo;Come in, We&#39;re Open&rdquo;, lit by a warm lamp.">
