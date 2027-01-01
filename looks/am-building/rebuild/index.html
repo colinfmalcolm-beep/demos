@@ -94,13 +94,14 @@ Hero desktop: p10 5471x3647, crop 4738x3158 at 367,220 (25%), focus 50,45; grade
 Hero phone: p10 full source, tall slice 1685x3647 at 1455,0, graded strength 1; hero-phone 1170, 780, 560 webp.
 Work kitchen: p12 5176x3456, crop 4483x2993 at 347,232 (25%), focus 50,50; work-kitchen 1400, 1000, 700 webp.
 Work bathroom: p14 7958x5311, crop 6892x4599 at 480,392 (25%), focus 45,55; work-bath 1200, 800, 560 webp.
-Work cabinets: p06 4032x3024, crop 3492x2619 at 270,182 (25%), focus 50,45; work-cabinets 1000, 700, 480 webp.
+Work cabinets: p06 4032x3024, crop 3421x2566 at 0,182 (28%), focus 0,39.74, right edge pulled in 8.5 percent from the first crop so the blue chair leaves the frame; work-cabinets 1000, 700, 480 webp.
 Visit shopfront: p11 3024x4032, crop 2619x3492 at 203,259 (25%), focus 50,48; visit-front 800, 560, 400 webp.
 OG: 1200x630 jpg from the graded p10 25 percent crop.
 Rejected: p08 duplicate of p10; p05 dining room (plain, dark corners); p03 powder room (video mute icon, 1080px cap); p17 fireplace (682x714, below 800px); old look crops l1 to l5 (max 1800px wide, replaced by full listing sources).
 Grade: starters/photo-grade.mjs, strength 1, same on every photo.
 Fonts: Clash Display 600 and 700, Satoshi 400 and 700, self-hosted woff2 in assets/fonts, copied from the repo Fontshare set in looks/video-set/assets/fonts; licence note in assets/fonts/LICENSE-fontshare.txt.
 Colour source: reference site ALBO Renovations (alboreno.com): white #FFFFFF, navy #0F1A27, deep orange #E24D0C, light orange #FF793F, pale steel #EEF1F5 taken from its computed styles.
+Shopfront awning and sign sampled from p11 on 2027-01-01 for a possible accent: awning tan #C2A080 (2.43 on white, 7.21 on navy), awning dark #6E5E52 (6.2 on white, 2.83 on navy), sign cream #FDF0DF (1.12 on white), sign lettering #313B42 (11.45 on white, 1.53 on navy). None reaches 4.5 on both, so the orange stays.
 REFERENCES (all opened in Chromium at 1440x900 and 390x844 on 2027-01-01; screenshots checked):
 1. ALBO Renovations, https://alboreno.com/ (Toronto, Ontario; WON: same-region design-build renovator, clear split hero, concrete facts, call number, portfolio, services, reviews, costs, process).
    What it does: 60/40 split first screen with a two-line display headline in the left white panel (first line orange, second line navy), four checkmarked facts, one paragraph, two square buttons side by side, a finished kitchen photo on the right, a white top bar with a navy phone block at right, then an awards strip, project grid, service rows, about, review list, costs, process, before and after, FAQ, quote form.
@@ -156,10 +157,10 @@ cite{font-style:normal}
 .hero-in{max-width:740px}
 h1{font-family:var(--disp);font-weight:600;font-size:clamp(44px,5.6vw,84px);line-height:.94;letter-spacing:-.025em;text-wrap:balance}
 h1 .hl{color:var(--orange-lt)}
+.nb{white-space:nowrap}
 .lead{margin-top:22px;max-width:46ch;font-size:19px;line-height:1.5;color:#E8EEF5}
-.facts{margin-top:22px;display:grid;gap:9px}
-.facts li{display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.45;color:#F3F7FB}
-.facts li::before{content:"";flex:none;width:9px;height:9px;margin-top:7px;background:var(--orange-lt)}
+.facts{margin-top:22px;display:grid;gap:4px}
+.facts li{font-size:17px;line-height:1.45;color:#F3F7FB}
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
 .proof{margin-top:24px;display:inline-flex;align-items:center;gap:10px;padding-bottom:4px;border-bottom:2px solid var(--orange-lt);font-size:17px;line-height:1.3;color:#E8EEF5}
 .proof b{font-family:var(--disp);font-weight:600;font-size:22px;line-height:1;color:var(--orange-lt)}
@@ -193,13 +194,15 @@ h3{font-family:var(--disp);font-weight:600;font-size:clamp(22px,2.2vw,28px);line
 .svc-list p{font-size:17px;line-height:1.5;color:var(--on-navy);max-width:52ch;text-wrap:pretty}
 .svc-cta{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
 .svc-cta p{font-size:16px;line-height:1.4;color:var(--on-navy)}
-.reviews{background:var(--steel)}
-.rev-grid{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:32px clamp(32px,5.5vw,80px);align-items:start}
-.rev-intro{margin-top:18px;font-size:18px;line-height:1.55;color:var(--muted);max-width:34ch;text-wrap:pretty}
-.rev-list{display:grid;gap:clamp(26px,3.2vw,40px)}
-.rev p{font-family:var(--disp);font-weight:600;font-size:clamp(21px,2vw,27px);line-height:1.2;letter-spacing:-.012em;color:var(--navy);text-wrap:pretty}
-.rev:first-child p{font-size:clamp(25px,2.6vw,34px);line-height:1.14}
-.rev .by{margin-top:12px;font-size:16px;line-height:1.4;font-weight:700;color:#33465B}
+.reviews{background:var(--steel);padding:clamp(52px,5vw,72px) 0}
+.rev-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:20px clamp(24px,4vw,56px);align-items:end;margin-bottom:clamp(26px,3vw,40px)}
+.rev-intro{font-size:18px;line-height:1.55;color:var(--muted);max-width:46ch;justify-self:end;text-wrap:pretty}
+.rev-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(28px,3.2vw,36px) clamp(20px,3vw,40px);align-items:start}
+.rev{grid-column:1 / span 7}
+.rev-side{grid-column:8 / span 5;display:grid;gap:clamp(22px,2vw,24px)}
+.rev p{font-family:var(--disp);font-weight:600;font-size:22px;line-height:1.18;letter-spacing:-.008em;color:var(--navy);text-wrap:pretty}
+.rev-lead p{font-size:clamp(28px,2.4vw,34px);line-height:1.14;letter-spacing:-.012em}
+.rev .by{display:block;margin-top:8px;font-size:16px;line-height:1.4;font-weight:700;color:#33465B;text-wrap:pretty}
 .visit-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px clamp(32px,6vw,80px);align-items:start}
 .visit-intro{margin-top:18px;font-size:18px;line-height:1.55;color:var(--muted);max-width:46ch;text-wrap:pretty}
 .visit-actions{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
@@ -238,6 +241,9 @@ h3{font-family:var(--disp);font-weight:600;font-size:clamp(22px,2.2vw,28px);line
 .wk-cab img{order:1}
 .wk-cab .wk-copy{order:2;border-top:2px solid var(--navy);padding-top:12px}
 .wk-cab .wk-copy p{max-width:52ch}
+.rev-head{grid-template-columns:1fr;align-items:start}
+.rev-intro{justify-self:start}
+.rev,.rev-side{grid-column:1 / -1}
 .svc-grid,.rev-grid,.visit-grid{grid-template-columns:1fr}
 .svc-intro,.rev-intro,.visit-intro{max-width:50ch}
 .visit-photo{margin-left:0;max-width:360px}
@@ -249,9 +255,9 @@ h3{font-family:var(--disp);font-weight:600;font-size:clamp(22px,2.2vw,28px);line
 .top-call{min-height:48px;padding:0 12px;font-size:16px}
 .hero-body{padding:84px 0 clamp(22px,4.2vh,44px)}
 .hero::after{background:linear-gradient(180deg,rgba(15,26,39,.18) 0%,rgba(15,26,39,.42) 28%,rgba(15,26,39,.88) 58%,rgba(15,26,39,.97) 100%)}
-h1{font-size:clamp(36px,10.4vw,56px)}
+h1{font-size:clamp(34px,9.2vw,56px)}
 .lead{margin-top:14px;font-size:17px;line-height:1.45}
-.facts{margin-top:14px;gap:6px}
+.facts{margin-top:14px;gap:2px}
 .facts li{font-size:16px;line-height:1.4}
 .hero-actions{margin-top:20px;gap:10px}
 .proof{margin-top:16px;font-size:16px}
@@ -294,12 +300,11 @@ html{scroll-behavior:auto}
 <div class="hero-body">
 <div class="wrap">
 <div class="hero-in">
-<h1 id="hero-title"><span class="hl">Kitchens and bathrooms.</span> Whole homes too.</h1>
+<h1 id="hero-title"><span class="hl"><span class="nb">Kitchens and</span> <span class="nb">bathrooms.</span></span> <span class="nb">Whole homes too.</span></h1>
 <p class="lead">AM Building Solutions is a renovation company in Guelph, Ontario. The crew builds kitchens, bathrooms, basements and custom&nbsp;cabinets.</p>
 <ul class="facts">
-<li>Basements finished into living space</li>
-<li>Custom cabinets, lockers and quartz&nbsp;countertops</li>
-<li>Shop at 20 Taggart St Unit 5, Guelph</li>
+<li>20 Taggart St Unit 5, Guelph</li>
+<li>Mon to Fri, 9 a.m. to 5 p.m.</li>
 </ul>
 <div class="hero-actions">
 <a class="btn" href="tel:+12269797721">Call (226) 979-7721</a>
@@ -325,7 +330,7 @@ html{scroll-behavior:auto}
 <img src="./assets/img/work-kitchen-1000.webp" srcset="./assets/img/work-kitchen-700.webp 700w, ./assets/img/work-kitchen-1000.webp 1000w, ./assets/img/work-kitchen-1400.webp 1400w" sizes="(max-width:900px) 92vw, (max-width:1280px) 56vw, 720px" width="1400" height="935" loading="lazy" decoding="async" alt="A white kitchen with a marble-look backsplash, a gas range, gold cabinet pulls and white cabinets.">
 <div class="wk-copy">
 <h3>Kitchens</h3>
-<p>White cabinets, a full-height marble-look backsplash and quartz counters around a gas range.</p>
+<p>White cabinets, a full-height marble-look backsplash and a gas range.</p>
 </div>
 </article>
 <article class="wk wk-bath">
@@ -361,7 +366,7 @@ html{scroll-behavior:auto}
 </li>
 <li>
 <h3>Bathrooms</h3>
-<p>Tub and shower replacements, tile, vanities and full bathroom rebuilds.</p>
+<p>Tub and shower replacements, tile and full bathroom rebuilds.</p>
 </li>
 <li>
 <h3>Basements</h3>
@@ -373,11 +378,11 @@ html{scroll-behavior:auto}
 </li>
 <li>
 <h3>Custom cabinets and lockers</h3>
-<p>Locker walls, built-in cabinets and desks fitted to the space.</p>
+<p>Locker walls and built-in cabinets fitted to the space.</p>
 </li>
 <li>
 <h3>Quartz countertops</h3>
-<p>Quartz countertop installation for kitchens, vanities and&nbsp;built-ins.</p>
+<p>Quartz countertop installation for kitchen remodels.</p>
 </li>
 </ul>
 <div class="svc-cta">
@@ -388,17 +393,20 @@ html{scroll-behavior:auto}
 </div>
 </section>
 <section class="sec reviews" id="reviews" aria-labelledby="rev-title">
-<div class="wrap rev-grid">
+<div class="wrap">
+<div class="rev-head">
 <div>
 <p class="eyebrow">Reviews</p>
 <h2 id="rev-title">What customers say.</h2>
-<p class="rev-intro">Three customers wrote about a full home, a kitchen and a basement.</p>
 </div>
-<div class="rev-list">
-<blockquote class="rev">
+<p class="rev-intro">Three customers wrote about a full home, a kitchen and kitchen cabinets.</p>
+</div>
+<div class="rev-grid">
+<blockquote class="rev rev-lead">
 <p>AM recently completed our full home renovation, and the results exceeded our expectations. The project included a complete kitchen remodel, three fully renovated bathrooms, new flooring throughout the entire home, a new fireplace with beautiful tile work...</p>
 <cite class="by">Scott Hogewoning, Google review, December 2025</cite>
 </blockquote>
+<div class="rev-side">
 <blockquote class="rev">
 <p>Ali and his team were amazing to work with. Their attention to detail, creative design ideas and professionalism was incredible. Ali and his team completed a major kitchen/main floor renovation and ensured everything stayed on track and on budget...</p>
 <cite class="by">Dave Lohnes, Google review, December 2022</cite>
@@ -407,6 +415,7 @@ html{scroll-behavior:auto}
 <p>Ali and his team assembled and installed cabinets and installed quartz countertop for our kitchen remodel. AM Building Solutions were great to work with and very professional and knowledgeable. Ali paid attention to detail and ensured that everything about the project was on time and on budget. We highly reccommend AM Building Solutions for your remodelling needs...</p>
 <cite class="by">Sarah Johnston - Alloa PS (1457), Google review, May 2022</cite>
 </blockquote>
+</div>
 </div>
 </div>
 </section>

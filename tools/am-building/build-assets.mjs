@@ -35,7 +35,8 @@ const JOBS = [
   { name: "hero-desk", key: "p10", focus: [50, 45], crop: 25, widths: [2400, 1600, 900], quality: 76 },
   { name: "work-kitchen", key: "p12", focus: [50, 50], crop: 25, widths: [1400, 1000, 700], quality: 80 },
   { name: "work-bath", key: "p14", focus: [45, 55], crop: 25, widths: [1200, 800, 560], quality: 80 },
-  { name: "work-cabinets", key: "p06", focus: [50, 45], crop: 25, widths: [1000, 700, 480], quality: 80 },
+  // Cabinets: right edge pulled in 8.5 percent from the first crop (28 percent of the area removed) so the blue chair leaves the frame.
+  { name: "work-cabinets", key: "p06", focus: [0, 39.74], crop: 28, widths: [1000, 700, 480], quality: 80 },
   { name: "visit-front", key: "p11", focus: [50, 48], crop: 25, widths: [800, 560, 400], quality: 80 },
 ];
 
