@@ -160,5 +160,14 @@ Self-check against `docs/system/08-critic-rubric.md` (self, not an independent c
 
 ## 6. Publish record
 
-Publish details are added after the one-shot workflow run (live URL, commit sha, live QA).
+Published 2027-01-01 from `main` through one-shot GitHub Actions workflow `.github/workflows/renew-renovation-rebuild.yml` (added in `4e23376ac2d0e77890f66d82ddf68650fe8628d1`, triggered on push of the workflow file). The job downloaded a tar.gz payload and a manifest from envs.sh, checked both sha256 digests and every file in the manifest, refused to overwrite existing target paths, copied the files, 3-way merged `docs/system/ledger.md` against the current `main` copy, removed the workflow file, committed and pushed to `main`.
+
+- Publish commit: `9998acce37929893c991fd5a9fb8962862394c0d` ("Rebuild Renew Renovation at looks/renew-renovation/rebuild with facts, references and QA"). Parent: `4e23376`. Changed paths: `looks/renew-renovation/rebuild/` (index.html, 15 WebP, og.jpg, 2 woff2, 3 font text files, favicon.svg), `leads/renew-renovation-facts.md`, one added row in `docs/system/ledger.md`, and deleted `.github/workflows/renew-renovation-rebuild.yml`. No other path changed.
+- Workflow on `main` after publish: absent. The publish added commits `4e23376` and `9998acc` only.
+- Payload: payload.tar.gz 1,290,472 bytes, sha256 `eab5519eebdd4c269566bf3e7c5fbee264b95106d547f946041b60260a20ab05`; manifest.sha256 sha256 `d58a3e39b558bfea73c2656ec5615e6ba499fa5b914c419c3302cf8c4091f13f`.
+- Live URL: https://colinfmalcolm-beep.github.io/demos/looks/renew-renovation/rebuild/
+- Live check after publish (2027-01-01): HTTP 200, 27,507 bytes; sha256 of the served index.html equals the repo file (`b8761560a5aa3367...`). hero-kitchen-1600.webp, og.jpg, prata-latin-400.woff2, open-sans-latin-var.woff2 and favicon.svg all return 200 with the right content types (image/webp, image/jpeg, font/woff2, font/woff2, image/svg+xml).
+- Live browser QA on the GitHub Pages URL: widths 1440, 1024, 768, 699, 390 and 375 all have sideways scroll 0, rendered text under 16px 0, taps under 44px 0, single-word last lines 0. Prata 400 and Open Sans 700 loaded; all five photos painted (hero 1600, bath 1100, kitchen-two 800, sink 720, tile 1000 at 1440 DPR 1). axe-core 4.10.2: 0 violations, 37 passes. Title "Renew Renovation | Renovations in Cambridge, Ontario"; h1 "Kitchen and bathroom renovations in Cambridge."; canonical self URL; robots noindex, nofollow; JSON-LD HomeAndConstructionBusiness. At 390x844: header 72px, Call button spans y 426 to 482, proof "4.9 from 30 Google reviews" is in the first screen. Live screenshots at 1440 and 390 reviewed.
+- Ledger note: on `main` at `5587945` (before this publish) the ledger no longer had the Tortuga Landscaping rebuild row or the AM Building Solutions rebuild row; both were present at `c2a124e`. The Royal City Plumbing publish commit `518d390` replaced or dropped them. This publish did not edit or restore any other row; it only added the Renew Renovation row after the Royal City row. Flag this for the system owner.
+- Not done: no independent critic pass on the page.
 
