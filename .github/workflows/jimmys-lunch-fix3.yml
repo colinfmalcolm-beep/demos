@@ -1,0 +1,39 @@
+name: Jimmy's Lunch pilot fix 3
+on:
+  push:
+    paths:
+      - .github/workflows/jimmys-lunch-fix3.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/jl
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/payload.tar.gz "https://envs.sh/nYQqibJ5.gz"
+          echo "52730b16b442890c7f27eb9aba48f4aff8a76a2ba29e6c60920aa47927899d04  /tmp/jl/payload.tar.gz" | sha256sum -c -
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/manifest.sha256 "https://envs.sh/f5g2YYdj.sha256"
+          echo "6eaabb3a819e691d30b8f9b3c778d5814d7cd0bf2b6769f2525ceb6412aaddbf  /tmp/jl/manifest.sha256" | sha256sum -c -
+          tar -xzf /tmp/jl/payload.tar.gz -C /tmp/jl
+          (cd /tmp/jl && sha256sum -c /tmp/jl/manifest.sha256)
+      - name: Apply files, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          cp /tmp/jl/looks/jimmys-lunch/pilot/index.html looks/jimmys-lunch/pilot/index.html
+          cp /tmp/jl/looks/jimmys-lunch/pilot/assets/img/tables-620.webp looks/jimmys-lunch/pilot/assets/img/tables-620.webp
+          cp /tmp/jl/looks/jimmys-lunch/pilot/assets/img/tables-760.webp looks/jimmys-lunch/pilot/assets/img/tables-760.webp
+          cp /tmp/jl/looks/jimmys-lunch/pilot/assets/img/tables-1000.webp looks/jimmys-lunch/pilot/assets/img/tables-1000.webp
+          git rm -q looks/jimmys-lunch/pilot/assets/img/tables-400.webp looks/jimmys-lunch/pilot/assets/img/tables-640.webp
+          git rm -q .github/workflows/jimmys-lunch-fix3.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/jimmys-lunch/pilot/index.html looks/jimmys-lunch/pilot/assets/img/tables-620.webp looks/jimmys-lunch/pilot/assets/img/tables-760.webp looks/jimmys-lunch/pilot/assets/img/tables-1000.webp
+          git commit -m "Fill the S2 checkerboard inset column and fix srcset sizes"
+          git pull --rebase origin main
+          git push origin HEAD:main
