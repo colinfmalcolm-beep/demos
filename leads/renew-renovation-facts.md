@@ -212,14 +212,28 @@ Independent critic: 84/100 against the 95 gate, no critical faults. Scope: fix N
 
 - Local checks at all widths: 0 console errors, 0 failed requests, Fraunces and Open Sans loaded, 0 upscaled images at DPR 1 and DPR 2 (all five images painted), max weight 832,061 bytes at 1024 DPR 2 and 423,021 bytes at 768 DPR 1; all under 1 MB. axe-core 4.10.2: 0 violations (37 passes) at 1440 and 390; live QA runs axe at all seven widths. First screen at 390x664: Call button bottom 442px, above the fold.
 
-### Fix pass publish record (PENDING)
+### Live QA 2027-01-01 (GitHub Pages)
 
-- Publish commit: PENDING_FIX_PUBLISH_SHA
-- Workflow: PENDING (one-shot `.github/workflows/renew-renovation-fix.yml`, removed in the same commit)
-- Payload: PENDING
+| Width | scrollWidth = clientWidth | h1 px | phone px | Call bottom / fold | text <16 | taps <44 | axe | upscaled 1x / 2x | weight 1x / 2x (bytes) | console / failed |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 60 | 47.95 | 523.6 / 900 | 0 | 0 | 0 (37 passes) | 0 / 0 | 373,943 / 748,846 | 0 / 0 |
+| 1200 | 1185 = 1185 | 50.04 | 39.96 | 452.6 / 900 | 0 | 0 | 0 (37 passes) | 0 / 0 | 288,020 / 689,432 | 0 / 0 |
+| 1024 | 1009 = 1009 | 42.70 | 34.10 | 371.9 / 768 | 0 | 0 | 0 (37 passes) | 0 / 0 | 403,816 / 830,864 | 0 / 0 |
+| 768 | 753 = 753 | 38 | 32 | 402.5 / 1024 | 0 | 0 | 0 (37 passes) | 0 / 0 | 421,844 / 806,370 | 0 / 0 |
+| 699 | 684 = 684 | 38 | 32 | 402.5 / 900 | 0 | 0 | 0 (37 passes) | 0 / 0 | 367,294 / 806,370 | 0 / 0 |
+| 390 | 375 = 375 | 38 | 32 | 442.0 / 844 | 0 | 0 | 0 (37 passes) | 0 / 0 | 288,020 / 421,844 | 0 / 0 |
+| 375 | 360 = 360 | 38 | 32 | 481.5 / 667 | 0 | 0 | 0 (37 passes) | 0 / 0 | 288,020 / 367,294 | 0 / 0 |
+
+- Live checks: axe-core 4.10.2, 0 violations (37 passes) at all seven widths; 0 text under 16px; 0 taps under 44px; 0 sideways scroll; 0 upscaled images at DPR 1 and DPR 2; 0 console errors and failed requests; Call action above the fold at every width; Fraunces and Open Sans loaded; all five photos painted. First screen at 390x664: Call bottom 442px, above the fold, smallest text 16px. Max weight 830,864 bytes at 1024 DPR 2 and 421,844 bytes at 768 DPR 1; page at 1440 DPR 1 is 373,943 bytes, all under 1 MB.
+- Live metadata: title "Renew Renovation | Renovations in Cambridge, Ontario"; theme-color #7A5A1E; robots noindex, nofollow; JSON-LD HomeAndConstructionBusiness, name Renew Renovation, tel +1-519-569-1144, aggregateRating 4.9/30. Live screenshots reviewed at 1440, 1200, 1024, 768, 699, 390 and 375 (first screen and full page) plus 390x664 first screen (files `work/rn-fix/live-*`).
+
+### Fix pass publish record
+
+- Publish commit: `ca80348809daa5e2555bbb77e79856f2a0e3d7ab` ("Fix Renew Renovation rebuild: brass accent and Fraunces display from shop work, h1 60px scale, echo rows removed"). Parent: `d9b5fb0a8ce195b7c78a8adf4965bede39286c72` (temporary workflow added). Changed paths: `looks/renew-renovation/rebuild/index.html`, `assets/favicon.svg`, `assets/fonts/fraunces-latin-var.woff2`, `assets/fonts/OFL-Fraunces.txt`, `assets/fonts/README.txt`, `assets/img/hero-kitchen-2200.webp`, `assets/img/kitchen-two-1600.webp`, deleted `assets/fonts/prata-latin-400.woff2` and `assets/fonts/OFL-prata.txt`, `leads/renew-renovation-facts.md`, `docs/system/ledger.md`, deleted `.github/workflows/renew-renovation-fix.yml`. No other path changed.
+- Workflow: one-shot `.github/workflows/renew-renovation-fix.yml`, run 53141023102, conclusion success; removed from `main` in the publish commit.
+- Payload: payload.tar.gz 1,844,438 bytes, sha256 `6caadddb513e4492ad150498186dd1a935a75e7ab43e1e039acd396d0f5e8279`; manifest.sha256 sha256 `399bdb790efed22c7b5b4e43f5e7a155089287c49506a36300cf3cdd3339f205` (28 files).
 - Live URL: https://colinfmalcolm-beep.github.io/demos/looks/renew-renovation/rebuild/
-- Live index.html sha256: PENDING
-- Live QA: PENDING
+- Live check after publish (2027-01-01): index HTTP 200, 27,993 bytes; served index.html sha256 `2d755851fcfabf86adbfb1f8a6555b2b9e13ed0bc1e60168b270260bba7cd6b7` equals the repo file. New assets 200: fraunces-latin-var.woff2 67,380 bytes, OFL-Fraunces.txt 4,391, README.txt 849, hero-kitchen-2200.webp 307,814, kitchen-two-1600.webp 183,886, favicon.svg 288. Removed prata-latin-400.woff2 and OFL-prata.txt return 404.
 - Ledger: legacy Renew look-set row marked superseded; Renew rebuild row added after the Craig Dool rebuild row.
 - Not done: no independent critic pass on the fix pass.
 - Open for owner (unchanged): service towns beyond Cambridge, Friday hours confirmation (listing says closed), email or booking link, prices or estimates, licence, insurance, WSIB or warranty, years in business, staff count, languages, payment methods, ownership outside the review quote, whether all five used photos are the shop's own jobs, and the Facebook link content. The shop has no confirmed public logo, sign or van; the page identity comes from the work photos.
