@@ -238,3 +238,36 @@ Independent critic: 84/100 against the 95 gate, no critical faults. Scope: fix N
 - Not done: no independent critic pass on the fix pass.
 - Open for owner (unchanged): service towns beyond Cambridge, Friday hours confirmation (listing says closed), email or booking link, prices or estimates, licence, insurance, WSIB or warranty, years in business, staff count, languages, payment methods, ownership outside the review quote, whether all five used photos are the shop's own jobs, and the Facebook link content. The shop has no confirmed public logo, sign or van; the page identity comes from the work photos.
 
+
+
+## 8. Second fix pass 2027-01-01 (critic band 88 to 93, 95 gate)
+
+A second critic pass scored the five live rebuild pages in the 88 to 93 band against the 95 gate with no critical faults. This pass changes only items 2a to 2c for this page. Layout, section order, section rhythm, copy, facts, palette and the Open Sans body face are unchanged.
+
+### What changed
+
+- **2a Archivo display, Fraunces removed.** Deleted `assets/fonts/fraunces-latin-var.woff2` and `assets/fonts/OFL-Fraunces.txt`; updated `assets/fonts/README.txt`. Added Archivo variable (`assets/fonts/archivo-latin-var.woff2`, `OFL-Archivo.txt`) at weights 600 and 700 only: h1, h2, h3, lead quote, side quotes and visit phone at 600; wordmark (header brand and footer name) at 700, uppercase, letter-spacing 0.08em (22px at desktop, 19px below 900, 1.76px and 1.52px tracking). Body stays Open Sans variable 400/700. No banned face loads.
+- **2b brass rule detail.** One small solid rule, 56x3px, no gradient: `.hero-rule` directly under the h1 and `.visit-rule` at the top of the visit block. `.hero-rule` is the brass `#7A5A1E`. Deviation: the visit band ground is the brass `#7A5A1E` itself, so a brass rule is invisible there; `.visit-rule` is white (`#FFFFFF`) on the band at the same 56x3px size and position. This is the one place the brief's exact colour could not be kept.
+- **2c scale and weight.** h1 60px at 1440 (50.04 at 1200, 42.70 at 1024, 38 at 768 and below); phone 47.95px at 1440, 39.96 at 1200, 34.10 at 1024, 32 below; phone smaller than h1 at every width. DPR 2 weight under 1 MB at every width.
+- **Header at 390 and 375.** The wider uppercase Archivo wordmark no longer fits the top row beside the Call button, so the header wraps to two rows (brand row, Call button below) at 390 and 375 (header height 104px). Nothing else changed to work around it; the Call action in the hero stays above the fold (bottom 528.5 at 390x844 and 375x667).
+
+### Local QA after the second fix pass (Chromium in the preview browser, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screenshots saved in `work/five/shots/renew-{width}-top.jpg` and `-full.jpg` (not committed); metrics in `work/five/qa-renew-dpr1.json` and `work/five/qa-renew-dpr2.json` (not committed).
+
+| Width | scrollWidth = clientWidth | h1 px | phone px | Call bottom / fold | text <16 | taps <44 | axe | upscaled 1x / 2x | weight 1x / 2x (bytes) |
+|---|---|---|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 60 | 47.95 | 550.7 / 900 | 0 | 0 | 0 (0 incomplete) | 0 / 0 | 362,063 / 737,199 |
+| 1200 | 1185 = 1185 | 50.04 | 39.96 | 519.6 / 800 | 0 | 0 | 0 | 0 / 0 | 276,373 / 677,785 |
+| 1024 | 1009 = 1009 | 42.70 | 34.10 | 431.3 / 768 | 0 | 0 | 0 | 0 / 0 | 392,169 / 819,217 |
+| 768 | 753 = 753 | 38 | 32 | 417.5 / 1024 | 0 | 0 | 0 | 0 / 0 | 410,197 / 794,723 |
+| 699 | 684 = 684 | 38 | 32 | 417.5 / 900 | 0 | 0 | 0 | 0 / 0 | 355,647 / 794,723 |
+| 390 | 375 = 375 | 38 | 32 | 528.5 / 844 | 0 | 0 | 0 | 0 / 0 | 276,373 / 410,197 |
+| 375 | 360 = 360 | 38 | 32 | 528.5 / 667 | 0 | 0 | 0 | 0 / 0 | 276,373 / 355,647 |
+
+- Fonts loaded: Archivo variable 600 to 700 and Open Sans variable 400/700 at every width; no Fraunces, Inter, Roboto, Arial, DM Sans, Playfair, Cormorant or Instrument request. Rules computed: `.hero-rule` rgb(122,90,30) 56x3, `.visit-rule` rgb(255,255,255) 56x3. 0 console errors, 0 page errors, 0 failed requests at every width. axe-core: 0 violations and 0 incomplete at all 7 widths (40 passes). Max DPR 2 weight 819,217 bytes at 1024 and 737,199 bytes at 1440; max DPR 1 weight 410,197 bytes at 768; all under 1 MB. Screenshots reviewed at 1440 (top and full), 390 and 375 (top).
+- Not done: fresh independent critic score after this pass; Lighthouse, a real phone and 200 percent zoom not run.
+
+### Publish record (second fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
