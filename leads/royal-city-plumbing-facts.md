@@ -397,3 +397,34 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 - Live URL: https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/rebuild/. Live check 2027-01-01: live `index.html` HTTP 200, sha256 `3afd3a753a8c7b05bf8887bdd2458a55d0647f59664a2b7e1e5b4dbfa5d13d5d`, equals the committed file; all 18 asset files on the commit return 200 with sha256 matching the commit; `assets/img/logo.png` is the 524x215 crop (20,088 bytes).
 - Live browser QA (Playwright Chromium, fresh context per width, DPR 2, 2027-01-01) at 1440, 1200, 1024, 768, 699, 390, 375: page 200, 0 console errors, 0 failed requests, 0 4xx/5xx, all images loaded; Nunito variable and Hanken Grotesk 400/600/700 loaded; no sideways scroll; header logo shown 180px wide at 1440/1200/1024, 150px at 768/699/390, 130px at 375; Call bottom 694.6/900, 661.2/800, 586.5/768, 404.8/1024, 399.1/900, 471.6/844, 463.7/667; live DPR 2 transfer 518,112 bytes at 1440, 1200 and 1024, 461,664 at 768 and 699, 286,456 at 390 and 375; all under 1 MB.
 - Not done: no fresh independent critic pass after this second fix pass.
+
+
+## 13. Third fix pass 2027-01-01 (critic 93/100, 95 gate)
+
+The third independent critic pass scored this page 93/100. This pass changes only the two items listed for Royal and changes no business fact. Palette, Nunito display, Hanken Grotesk body, copy, photos, logo crop and all other sections stay.
+
+### What changed
+
+- **Header logo on a small dark plate.** The white-outline logo now sits in a dark plate in existing ink `var(--ink)` (#1A1F2A) behind it, so the white mark reads on the pale `#F1F5F8` ground. No new colour is introduced and the page colours are unchanged. Plate padding is 5px 10px on desktop; the logo is still 180px wide on desktop, 150px at 390 and up, 130px below 390 and 92px below 360. At 899px and below the plate padding is 4px 4px and the header gap 6px, so the header stays one row at 375 (height 74px) and at 390 (height 83px); desktop header height is 97px. No colour logo was chased (none exists on the shop site) and no finished-job photo was chased.
+- **Services tightened.** Kept all nine rows and every fact in the two groups. Shorter rows: row padding 8px 0 (was 15px 0), row title clamp 1.15rem to 1.35rem (was 1.25rem to 1.5rem), description line-height 1.45. Tighter group gap clamp 24px to 34px (was 34px to 54px), menu top margin clamp 22px to 34px (was 30px to 48px) and section padding clamp 40px to 68px (was 52px to 92px). At 1440 the services section is 893px tall, down from 1,139px; it sits closer to the hero and the van band. Mobile row padding is 10px (was 13px).
+
+### Local QA after the third fix pass (Chromium, DPR 2, fresh context per width, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screenshots saved in `shots/fix2/royal-1440-full.png` and `shots/fix2/royal-390-full.png`.
+
+| Width | scrollWidth = clientWidth | header height | logo shown px | services height | Call bottom / fold | small text / taps <44 | DPR 2 bytes | errors / failed / 4xx |
+|---|---|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 97 | 180 | 893 | 705 / 900 | 0 / 0 | 543,685 | 0 / 0 / 0 |
+| 1200 | 1185 = 1185 | 97 | 180 | 868 | 671 / 800 | 0 / 0 | 543,685 | 0 / 0 / 0 |
+| 1024 | 1009 = 1009 | 97 | 180 | 833 | 597 / 768 | 0 / 0 | 543,685 | 0 / 0 / 0 |
+| 768 | 753 = 753 | 83 | 150 | 835 | 413 / 1024 | 0 / 0 | 487,237 | 0 / 0 / 0 |
+| 699 | 684 = 684 | 83 | 150 | 1064 | 407 / 900 | 0 / 0 | 487,237 | 0 / 0 / 0 |
+| 390 | 375 = 375 | 83 | 150 | 1204 | 480 / 844 | 0 / 0 | 312,029 | 0 / 0 / 0 |
+| 375 | 360 = 360 | 74 | 130 | 1203 | 471 / 667 | 0 / 0 | 312,029 | 0 / 0 / 0 |
+
+- Fonts loaded: Nunito variable and Hanken Grotesk 400/600/700 at every width; no banned face request.
+- Logo file 524x215 on the ink plate: DPR 2 ratios 1.46x at 1440/1200/1024, 1.75x at 768/699/390, 2.02x at 375; no upscaling. Other images unchanged and all at or above 1x. Header one row at 375 and 390. Worst DPR 2 weight: 543,685 bytes at 1440, 1200 and 1024, under 1 MB. No fresh independent critic score after this pass.
+
+### Publish record (third fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
