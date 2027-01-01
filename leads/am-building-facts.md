@@ -1,6 +1,6 @@
 # AM Building Solutions, rebuild facts
 
-Record for the rebuild at `looks/am-building/rebuild/`, built 2027-01-01. Every fact used on the page is listed with its source. Items the owner still has to confirm are in section 2.
+Record for the rebuild at `looks/am-building/rebuild/`, built and published 2027-01-01, with a fix pass the same day (section 8). Every fact used on the page is listed with its source. Items the owner still has to confirm are in section 2.
 
 ## 1. Confirmed facts
 
@@ -86,7 +86,7 @@ Every photo on the public Google Maps listing was swept on 2027-01-01. Full-size
 | p03 | 1080x1154 | Powder room, video mute icon visible, capped at 1080px | Rejected, overlay icon and low resolution |
 | p17 | 682x714 | Fireplace | Rejected, below 800px |
 
-Output files (webp except the JPG open graph image). No output is wider than its crop, nothing is upscaled, each crop is 25 percent of the source area (limit 20 to 30 percent), and one grade (strength 1) is used on every photo. Source URLs and sha256 hashes are pinned in `tools/am-building/build-assets.mjs`.
+Output files (webp except the JPG open graph image). No output is wider than its crop, nothing is upscaled, each crop removes 25 percent of the source area, except the cabinets recrop at 28 percent (limit 20 to 30 percent), and one grade (strength 1) is used on every photo. Source URLs and sha256 hashes are pinned in `tools/am-building/build-assets.mjs`.
 
 | Use on page | Source | Real pixels | Crop and focus | Output sizes | Bytes |
 |---|---|---|---|---|---|
@@ -94,20 +94,20 @@ Output files (webp except the JPG open graph image). No output is wider than its
 | Hero phone (picture under 900px) | p10 | 5471x3647 | tall slice 1685x3647 at 1455,0, focus left | 1170x2532, 780x1688, 560x1212 | 93 KB, 46 KB, 26 KB |
 | Work, kitchens | p12 | 5176x3456 | 4483x2993 at 347,232 (25% area), focus 50,50 | 1400x935, 1000x668, 700x467 | 50 KB, 32 KB, 20 KB |
 | Work, bathrooms | p14 | 7958x5311 | 6892x4599 at 480,392 (25% area), focus 45,55 | 1200x801, 800x534, 560x374 | 38 KB, 20 KB, 12 KB |
-| Work, cabinets and lockers | p06 | 4032x3024 | 3492x2619 at 270,182 (25% area), focus 50,45 | 1000x750, 700x525, 480x360 | 65 KB, 32 KB, 15 KB |
+| Work, cabinets and lockers | p06 | 4032x3024 | 3421x2566 at 0,182 (28% area removed), focus 0,39.74. Right edge pulled in 341px (8.5 percent of the source width) from the first crop so the blue chair leaves the frame; locker wall and drawer stack stay in view | 1000x750, 700x525, 480x360 | 64 KB, 31 KB, 15 KB |
 | Visit, shopfront | p11 | 3024x4032 | 2619x3492 at 203,259 (25% area), focus 50,48 | 800x1067, 560x747, 400x533 | 137 KB, 66 KB, 34 KB |
 | Open Graph and Twitter image | p10 | 5471x3647 | 1200x630 from the graded p10 25% box | og.jpg 1200x630 | 57 KB |
 
-Images total 19 files, about 0.95 MB. Each is shown at or below its file width; `sizes` picks a file at or above the CSS slot. The shopfront photo is in a 420px column on desktop and about 88vw on phones, so its 800px file covers 2x on phones and 1.9x on desktop.
+Images total 19 files, about 0.94 MB. Each is shown at or below its file width; `sizes` picks a file at or above the CSS slot. The shopfront photo is in a 420px column on desktop and about 88vw on phones, so its 800px file covers 2x on phones and 1.9x on desktop.
 
 ## 5. Page structure
 
 - One page at `looks/am-building/rebuild/index.html`, no JavaScript, so reduced motion needs no special handling (checked with `prefers-reduced-motion: reduce`).
 - Top bar: brand at left, anchor nav (Work, Services, Reviews, Visit) in the middle, navy phone block at right. On phones the nav hides and brand plus phone block stay.
-- Hero (100svh photo cover): h1 "Kitchens and bathrooms. Whole homes too.", lead, three facts, Call and See the work buttons, proof line "4.9 from 30 Google reviews".
+- Hero (100svh photo cover): h1 "Kitchens and bathrooms. Whole homes too.", lead, address and hours only (20 Taggart St Unit 5, Guelph; Mon to Fri, 9 a.m. to 5 p.m.) with no list markers, Call and See the work buttons, proof line "4.9 from 30 Google reviews". On phones up to 760px the h1 sets in three lines: "Kitchens and" / "bathrooms." / "Whole homes too." (34.5px at 375, 35.88px at 390).
 - Work: kitchens and bathrooms side by side, then cabinets and lockers as a wide row.
 - Services: navy band, ruled six-row list, call button and one line.
-- Reviews: pale steel band, three verbatim blockquotes.
+- Reviews: pale steel band with a header row like Work (eyebrow, heading left, intro at right: "Three customers wrote about a full home, a kitchen and kitchen cabinets."), then the lead quote in 7 columns on the left and the two shorter quotes stacked in 5 columns on the right, each with its byline. Quote type 22px (side) to 34px (lead). At 390 the order is heading, intro, quotes.
 - Visit: address, directions link, hours, where we work, online, call and email actions, shopfront photo.
 - Footer: navy, brand, anchor links, legal name and address, phone and hours.
 - Two hairlines only: top of the services list and top of the footer.
@@ -132,9 +132,31 @@ First-screen fit (headline, call action, proof line and header phone all within 
 
 No JavaScript and `prefers-reduced-motion: reduce`: page loads with 0 animations and full content. Screenshots at every width were viewed: no sideways scroll, no overlap, no clipped text. Fixes made during QA: brand mark spacing between "AM" and "Building Solutions"; brand `aria-label` removed (axe label-content-name-mismatch); phone hero tightened so the proof line and call button fit the 375x667 first screen.
 
+Fix pass 2027-01-01: local and live checks were repeated at the seven widths; results and numbers are in section 8.
+
 ## 7. Build and ship
 
 - Asset builder: `tools/am-building/build-assets.mjs` (downloads the five pinned listing photos, checks sha256, crops, grades, writes webp sets, og.jpg, favicon.svg, copies fonts, writes the licence note). One-shot workflow `.github/workflows/am-building-rebuild.yml` ran it on GitHub Actions, committed the generated assets to `main`, then removed its own workflow file from `main`.
 - Live URL: https://colinfmalcolm-beep.github.io/demos/looks/am-building/rebuild/
+- Fix pass 2027-01-01: commit 37b8b993e1a4e3a64cdc2c6290c2e5380ae7542e on `main`, from workflow commit 10b313859bd6d75accd5e4cb473aa601640158d9 (run 53120676283, success). The workflow rebuilt the assets from the pinned sources, committed, and removed itself from `main`.
 - Legacy five-look set (`looks/am-building/look-1.html` to `look-5.html`) and its assets were not touched.
-- Ledger: active row added in `docs/system/ledger.md` and the planned AM Building row marked built.
+- Ledger: later publishes had dropped the Tortuga Landscaping (rebuild) and AM Building Solutions (rebuild) active rows. Both were restored in the Active pages table of `docs/system/ledger.md` on 2027-01-01 with no other rows changed. The planned AM Building (rebuild) row still reads Planned on `main`.
+
+## 8. Fix pass (2027-01-01)
+
+An independent critic scored the first publish 84/100 against the 95 gate and found one critical factual fault. Six items were fixed without changing the palette, fonts, section order, hero photo or any photo other than the cabinets recrop.
+
+| Ref | Fault | Change made |
+|---|---|---|
+| A1 | Reviews intro said the third review was about a basement; no review mentions a basement | Intro now reads "Three customers wrote about a full home, a kitchen and kitchen cabinets." The three reviews are unchanged (checked against commit c2a124e) |
+| A2 | Reviews band left a wide empty column under the heading at 1440 and 1024 | Header row like Work (eyebrow, heading left, intro right), then the lead quote in 7 columns on the left and the two shorter quotes stacked in 5 columns on the right, each with its byline. Quote type 22px (side) to 34px (lead). At 1440 the band is 751px tall and the steel under the lead quote is 172px; at 1024 the lead gap is 371px and the band is 837px. At 390 the order is heading, intro, quotes |
+| A3 | Phone h1 put "Whole" alone on a line | Phrases are kept together with nowrap spans. At 375 the h1 is 34.5px and at 390 35.88px; both set as "Kitchens and" / "bathrooms." / "Whole homes too." |
+| A4 | Blue stacking chair at the right edge of the cabinets photo | p06 recropped to 3421x2566 at 0,182 (28 percent of area removed, focus 0,39.74): right edge pulled in 341px (8.5 percent of the source width) from the first crop. The chair leaves the frame; the locker wall and drawer stack stay in view. Files work-cabinets-480, 700 and 1000 (480x360, 700x525, 1000x750); no upscale; same grade |
+| A5 | "desks", "vanities" and "quartz counters" were not in the record | Bathrooms service: "Tub and shower replacements, tile and full bathroom rebuilds." Cabinets service: "Locker walls and built-in cabinets fitted to the space." Kitchen caption: "White cabinets, a full-height marble-look backsplash and a gas range." Quartz service: "Quartz countertop installation for kitchen remodels." No new facts added to the record |
+| A6 | Hero facts repeated the headline and lead and copied the reference's square markers | Hero facts cut to the shop address and hours only ("20 Taggart St Unit 5, Guelph"; "Mon to Fri, 9 a.m. to 5 p.m."). List markers removed |
+
+Design point, accent colour: the shopfront awning and sign (p11) were sampled for a possible accent. Awning tan #C2A080 reads 2.43 on white and 7.21 on navy; awning dark #6E5E52 reads 6.2 on white and 2.83 on navy; sign cream #FDF0DF reads 1.12 on white; sign lettering #313B42 reads 11.45 on white and 1.53 on navy. None reaches 4.5:1 on both white and navy, so the ALBO orange stays.
+
+QA after the fix pass, local (`qa/check.mjs`, `qa/report.json`) and live (`qa/live.mjs`, `qa/live-report.json`, `qa/shots/live-*-top.png` and `live-*-full.png`), with live file hashes matching `main`: at 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667, sideways scroll 0, text under 16px 0, taps under 44px 0, images shown wider than their file 0, h1 1, single-word last lines 0, console errors 0, failed requests 0. Live axe-core violations 0 at all seven widths. Call button, See the work button and proof line are above the fold at every width. The word "basement" is absent from the reviews section at every width. Live screenshots at every width were viewed.
+
+Publish: fix pass commit 37b8b993e1a4e3a64cdc2c6290c2e5380ae7542e on `main`; workflow commit 10b313859bd6d75accd5e4cb473aa601640158d9, run 53120676283, success; the workflow removed itself from `main`. `docs/system/ledger.md` on `main` had lost the Tortuga Landscaping (rebuild) and AM Building Solutions (rebuild) active rows after later publishes; both were restored in the Active pages table with no other rows changed.
