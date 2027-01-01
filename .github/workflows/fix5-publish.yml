@@ -1,0 +1,44 @@
+name: fix5 publish Tortuga small fix pass
+
+on:
+  push:
+    paths:
+      - .github/workflows/fix5-publish.yml
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and verify payload
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/fix5
+          cd /tmp/fix5
+          curl -fsSL -o payload.tar.gz https://envs.sh/VRdUG6JC.gz
+          echo "03627540b81d878b868a6e38abb0d21e301d612f0dd123e3f652411f96b86c28  payload.tar.gz" | sha256sum -c -
+          curl -fsSL -o manifest.sha256 https://envs.sh/YV46coNR.sha256
+          echo "b0f0257dbad4878cdb30aa5d9c4c931572c86121b9bff271bd18f6164ba8dc5d  manifest.sha256" | sha256sum -c -
+          tar -xzf payload.tar.gz
+          sha256sum -c manifest.sha256
+          echo "payload verified"
+      - name: Apply commit to main
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "colinfmalcolm-beep"
+          git config user.email "colinfmalcolm-beep@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main origin/main
+          git rm -q .github/workflows/fix5-publish.yml
+          cp /tmp/fix5/looks/tortuga-landscaping/rebuild/index.html looks/tortuga-landscaping/rebuild/index.html
+          cp /tmp/fix5/leads/tortuga-landscaping-facts.md leads/tortuga-landscaping-facts.md
+          git add looks/tortuga-landscaping leads/tortuga-landscaping-facts.md
+          git commit -q -m "Fix Tortuga Landscaping rebuild: sharper 699 header logo file choice, shorter tablet header"
+          git push origin main
+          git log --oneline -3
