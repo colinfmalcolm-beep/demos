@@ -3,13 +3,15 @@
 // usable locally with sharp installed). Downloads the four chosen photos from
 // Blueprint Painting Co.'s own Google Maps listing, crops them with
 // tools/photo/photo.mjs (25 percent of area, one grade strength 0.8, webp),
-// and downloads the OFL fonts. Nothing is upscaled, and every export is
-// narrower than its crop's real pixels.
+// builds the 1200x630 og.jpg social card from the garden room 1400w file, and
+// downloads the OFL fonts. Nothing is upscaled, and every export is narrower
+// than its crop's real pixels.
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { photo } from "../photo/photo.mjs";
+import { sharp } from "../../starters/photo-grade.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..", "..");
@@ -42,7 +44,7 @@ const FONTS = [
   ["https://raw.githubusercontent.com/google/fonts/main/ofl/atkinsonhyperlegible/OFL.txt", "OFL-AtkinsonHyperlegible.txt", "f32d22b3908fcad2c86a74000614ec22e6a7f66ea7e867e616026a27aebdc143"],
 ];
 
-const EXPECTED_IMAGES = JOBS.flatMap(([name, , , , , , widths]) => widths.map((w) => `${name}-${w}.webp`)).sort();
+const EXPECTED_IMAGES = [...JOBS.flatMap(([name, , , , , , widths]) => widths.map((w) => `${name}-${w}.webp`)), "og.jpg"].sort();
 
 async function get(url, dest) {
   const res = await fetch(url, { headers: { "user-agent": "Mozilla/5.0 blueprint-painting-assets" } });
@@ -83,6 +85,20 @@ async function main() {
       rows.push({ file: path.basename(o.file), out: `${o.width}x${o.height}`, bytes: o.bytes, crop: `${r.crop.width}x${r.crop.height} at ${r.crop.left},${r.crop.top} (${r.crop.percentOfArea}%)`, grade: r.grade.strength });
     }
   }
+
+  const ogSrc = path.join(OUT_IMG, "work-exterior-garden-room-1400.webp");
+  const ogFile = path.join(OUT_IMG, "og.jpg");
+  await sharp(ogSrc)
+    .resize({ width: 1200, height: 630, fit: "cover", position: "top" })
+    .jpeg({ quality: 82, mozjpeg: true, progressive: true })
+    .toFile(ogFile);
+  const ogMeta = await sharp(ogFile).metadata();
+  const ogBytes = fs.statSync(ogFile).size;
+  if (ogMeta.width !== 1200 || ogMeta.height !== 630 || ogMeta.format !== "jpeg") {
+    throw new Error(`og.jpg wrong size or format: ${ogMeta.width}x${ogMeta.height} ${ogMeta.format}`);
+  }
+  if (ogBytes >= 300 * 1024) throw new Error(`og.jpg is ${ogBytes} bytes, over 300 KB`);
+  rows.push({ file: "og.jpg", out: "1200x630", bytes: ogBytes, crop: "top-anchored cover from work-exterior-garden-room-1400.webp", grade: 0.8 });
 
   for (const [url, name, want] of FONTS) {
     const dest = path.join(OUT_FONT, name);

@@ -18,11 +18,16 @@
   reviews lead quote full width with a ruled side strip and the Google link on the heading row; provenance
   note removed; quiet link "See recent jobs"; closing two words plus ellipsis of the two truncated
   review quotes kept together (.nb) so no line ends on one word.
+  Panel fix pass BP2 2027-01-01: 1200x630 og.jpg top-anchored from the teal garden room for OG and Twitter;
+  meta robots noindex, nofollow; local assets/favicon.svg replaces the data: icon placeholder; order is
+  kitchen (s7), teal garden room (s5), white-sided shed (s5), stairway hall (s7), with garden room and shed
+  2-up at 699px and below and the garden room beside the lead kitchen at 1440 and 1200.
 -->
 <html lang="en-CA">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Blueprint Painting Co. | Painter in Waterloo, Ontario</title>
 <meta name="description" content="Interior and exterior painting in Waterloo from Blueprint Painting Co. Free estimates, fully insured. Serving Kitchener, Waterloo, Cambridge and Guelph.">
 <meta name="theme-color" content="#F7F1E4">
@@ -31,13 +36,15 @@
 <meta property="og:description" content="Interior and exterior painting in Waterloo from Blueprint Painting Co. Free estimates, fully insured. Serving Kitchener, Waterloo, Cambridge and Guelph.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://colinfmalcolm-beep.github.io/demos/looks/blueprint-painting/new/">
-<meta property="og:image" content="https://colinfmalcolm-beep.github.io/demos/looks/blueprint-painting/new/assets/img/work-exterior-siding-1400.webp">
-<meta property="og:image:width" content="1400">
-<meta property="og:image:height" content="1050">
-<meta property="og:image:alt" content="White clapboard siding and dark fascia on a garden shed, with a flowering tree and lawn beside it.">
+<meta property="og:image" content="https://colinfmalcolm-beep.github.io/demos/looks/blueprint-painting/new/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Teal painted wood siding and white window trim on a garden room beside a stone house.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://colinfmalcolm-beep.github.io/demos/looks/blueprint-painting/new/assets/img/work-exterior-siding-1400.webp">
-<meta name="twitter:image:alt" content="White clapboard siding and dark fascia on a garden shed, with a flowering tree and lawn beside it.">
+<meta name="twitter:title" content="Blueprint Painting Co. | Painter in Waterloo, Ontario">
+<meta name="twitter:description" content="Interior and exterior painting in Waterloo from Blueprint Painting Co. Free estimates, fully insured. Serving Kitchener, Waterloo, Cambridge and Guelph.">
+<meta name="twitter:image" content="https://colinfmalcolm-beep.github.io/demos/looks/blueprint-painting/new/assets/img/og.jpg">
+<meta name="twitter:image:alt" content="Teal painted wood siding and white window trim on a garden room beside a stone house.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -78,7 +85,7 @@
   }
 }
 </script>
-<link rel="icon" href="data:,">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="./assets/fonts/zilla-slab-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./assets/fonts/atkinson-hyperlegible-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./assets/fonts/atkinson-hyperlegible-latin-700.woff2" as="font" type="font/woff2" crossorigin>
@@ -204,7 +211,8 @@ a{color:inherit}
   .docket{padding:26px 22px 24px}
   .work{padding:56px 0 52px}
   .sheet{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;row-gap:28px;margin-top:26px}
-  .s7,.s5{grid-column:1/-1}
+  .s7{grid-column:1/-1}
+  .s5{grid-column:span 1}
   .rev-side{grid-template-columns:1fr;gap:20px}
   .reviews{padding:56px 0 54px}
   .visit{padding:56px 0 60px}
@@ -257,13 +265,13 @@ a{color:inherit}
           <img src="./assets/img/work-kitchen-cabinets-760.webp" srcset="./assets/img/work-kitchen-cabinets-520.webp 520w, ./assets/img/work-kitchen-cabinets-760.webp 760w, ./assets/img/work-kitchen-cabinets-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="White kitchen cabinets, a grey countertop and a white subway tile backsplash." loading="lazy" decoding="async">
         </figure>
         <figure class="s5">
-          <img src="./assets/img/work-exterior-siding-760.webp" srcset="./assets/img/work-exterior-siding-520.webp 520w, ./assets/img/work-exterior-siding-760.webp 760w, ./assets/img/work-exterior-siding-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="White clapboard siding and dark fascia on a garden shed, with a flowering tree and lawn beside it." loading="lazy" decoding="async">
+          <img src="./assets/img/work-exterior-garden-room-760.webp" srcset="./assets/img/work-exterior-garden-room-520.webp 520w, ./assets/img/work-exterior-garden-room-760.webp 760w, ./assets/img/work-exterior-garden-room-1100.webp 1100w, ./assets/img/work-exterior-garden-room-1400.webp 1400w" sizes="(max-width: 699px) calc(50vw - 27px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="Teal painted wood siding and white window trim on a garden room beside a stone house." loading="lazy" decoding="async">
         </figure>
         <figure class="s5">
-          <img src="./assets/img/work-interior-hall-760.webp" srcset="./assets/img/work-interior-hall-520.webp 520w, ./assets/img/work-interior-hall-760.webp 760w, ./assets/img/work-interior-hall-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="Hallway with grey walls, a white ceiling, white stair spindles and a dark hardwood floor." loading="lazy" decoding="async">
+          <img src="./assets/img/work-exterior-siding-760.webp" srcset="./assets/img/work-exterior-siding-520.webp 520w, ./assets/img/work-exterior-siding-760.webp 760w, ./assets/img/work-exterior-siding-1400.webp 1400w" sizes="(max-width: 699px) calc(50vw - 27px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="White clapboard siding and dark fascia on a garden shed, with a flowering tree and lawn beside it." loading="lazy" decoding="async">
         </figure>
         <figure class="s7">
-          <img src="./assets/img/work-exterior-garden-room-760.webp" srcset="./assets/img/work-exterior-garden-room-520.webp 520w, ./assets/img/work-exterior-garden-room-760.webp 760w, ./assets/img/work-exterior-garden-room-1100.webp 1100w, ./assets/img/work-exterior-garden-room-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="Teal painted wood siding and white window trim on a garden room beside a stone house." loading="lazy" decoding="async">
+          <img src="./assets/img/work-interior-hall-760.webp" srcset="./assets/img/work-interior-hall-520.webp 520w, ./assets/img/work-interior-hall-760.webp 760w, ./assets/img/work-interior-hall-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="Hallway with grey walls, a white ceiling, white stair spindles and a dark hardwood floor." loading="lazy" decoding="async">
         </figure>
       </div>
     </div>
