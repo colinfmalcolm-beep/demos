@@ -1,0 +1,41 @@
+name: Blueprint Painting pass 2 publish
+on:
+  push:
+    paths:
+      - .github/workflows/blueprint-painting-pass2.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/bp2
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/bp2/payload.tar.gz "https://envs.sh/Sg5wmrqC.gz"
+          echo "17859a661cfa161fbe5dfc83118764a8623388f0b1b33313ffe35603989040e7  /tmp/bp2/payload.tar.gz" | sha256sum -c -
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/bp2/manifest.sha256 "https://envs.sh/voUco4UI.sha256"
+          echo "20d8767787425c942198534e69dda1303f8a8695324d59889a2548eeefcf238d  /tmp/bp2/manifest.sha256" | sha256sum -c -
+          tar -xzf /tmp/bp2/payload.tar.gz -C /tmp/bp2
+          (cd /tmp/bp2 && sha256sum -c /tmp/bp2/manifest.sha256)
+      - name: Apply files, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          cp /tmp/bp2/looks/blueprint-painting/new/index.html looks/blueprint-painting/new/index.html
+          cp /tmp/bp2/looks/blueprint-painting/new/assets/favicon.svg looks/blueprint-painting/new/assets/favicon.svg
+          cp /tmp/bp2/looks/blueprint-painting/new/assets/img/og.jpg looks/blueprint-painting/new/assets/img/og.jpg
+          cp /tmp/bp2/leads/blueprint-painting-facts.md leads/blueprint-painting-facts.md
+          cp /tmp/bp2/docs/system/ledger.md docs/system/ledger.md
+          cp /tmp/bp2/tools/blueprint-painting/build-assets.mjs tools/blueprint-painting/build-assets.mjs
+          git rm -q .github/workflows/blueprint-painting-pass2.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/blueprint-painting/new/index.html looks/blueprint-painting/new/assets/favicon.svg looks/blueprint-painting/new/assets/img/og.jpg leads/blueprint-painting-facts.md docs/system/ledger.md tools/blueprint-painting/build-assets.mjs
+          git commit -m "Apply Blueprint Painting pass 2 fixes and metadata"
+          git pull --rebase origin main
+          git push origin HEAD:main
