@@ -339,3 +339,33 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 - Live URL: https://colinfmalcolm-beep.github.io/demos/looks/craig-dool/rebuild/. Live check 2027-01-01: live `index.html` HTTP 200, sha256 `526bbe05be0dc6180ff329c27046dd9baf0163cdbc3b5e88799b626053750355`, equals the committed file; all 57 asset files on the commit return 200 with sha256 matching the commit (including all 14 AVIF files).
 - Live browser QA (Playwright Chromium, fresh context per width, DPR 2, 2027-01-01) at 1440, 1200, 1024, 768, 699, 390, 375: page 200, 0 console errors, 0 failed requests, 0 4xx/5xx, all images loaded; Barlow 400/600/700 and Rubik italic variable 700 to 900 loaded; no sideways scroll; Call bottom 666.9/900, 594.8/800, 565.3/768, 379.3/1024, 445.4/900, 419.5/844, 419.5/667; live DPR 2 transfer 936,431 bytes at 1440, 874,509 at 1200, 771,676 at 1024, 545,606 at 768, 869,292 at 699, 591,707 at 390 and 375; all under 1 MB (1440 and 699 reported).
 - Not done: no fresh independent critic pass after this second fix pass.
+
+
+## 10. Third fix pass 2027-01-01 (critic 94/100, 95 gate)
+
+The third independent critic pass scored this page 94/100. This pass changes only the two items listed for Craig and changes no business fact. Display face Rubik italic, body Barlow, palette, crops, grade, snow row and square corners stay.
+
+### What changed
+
+- **Text off the work photos, into one ruled index strip.** Each `<figure>` in `.sheet` now holds only its `<picture>`; the four work names and their existing description lines are removed from the figures and placed in one `<ol class="work-index">` directly under the photo grid. The strip has a 1px top and bottom hairline in the existing `--hair` colour, four columns at desktop, two at 1024 and below, one below 700. Wording is unchanged: Cedar fence, Concrete walkway, Deck build, Stone edge and their four description lines. No photo carries text on it or under it.
+- **Smaller work photo files.** Re-encoded all 14 AVIF and 14 WebP work files from the same raw photos, same crops and grade 0.9, same pixel sizes, with lower quality (AVIF 40 to 48, WebP 52 to 66). Pixel dimensions are unchanged: fence 1400/1000/620, walkway 1400/1200/800/560, deck 1400/1000/620, stone 1440/1200/1000/520. Every work photo stays at or above 1x at 1440 and 390 at DPR 2 (1440 picks: fence-1400 1.02x, walkway-1200 1.24x, deck-1400 1.45x, stone-1440 1.05x; 390 picks: fence-1000 1.49x, walkway-800 1.19x, deck-1000 1.49x, stone-1000 1.49x). DPR 2 page weight falls from 959,503 to 803,991 bytes at 1440, and from 892,364 to 727,662 bytes at 699.
+
+### Local QA after the third fix pass (Chromium, DPR 2, fresh context per width, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screenshots saved in `shots/fix2/craig-1440-full.png` and `shots/fix2/craig-390-full.png`.
+
+| Width | scrollWidth = clientWidth | Call bottom / fold | index height | small text / taps <44 | DPR 2 bytes | errors / failed / 4xx |
+|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 667 / 900 | 133 | 0 / 0 | 803,991 | 0 / 0 / 0 |
+| 1200 | 1185 = 1185 | 595 / 800 | 130 | 0 / 0 | 758,102 | 0 / 0 / 0 |
+| 1024 | 1009 = 1009 | 565 / 768 | 153 | 0 / 0 | 674,803 | 0 / 0 / 0 |
+| 768 | 753 = 753 | 379 / 1024 | 220 | 0 / 0 | 474,527 | 0 / 0 / 0 |
+| 699 | 684 = 684 | 445 / 900 | 390 | 0 / 0 | 727,662 | 0 / 0 / 0 |
+| 390 | 375 = 375 | 420 / 844 | 390 | 0 / 0 | 501,794 | 0 / 0 / 0 |
+| 375 | 360 = 360 | 420 / 667 | 390 | 0 / 0 | 501,794 | 0 / 0 / 0 |
+
+- Fonts loaded: Barlow 400/600/700 and Rubik italic 700 to 900 at every width; no banned face request. All 10 images at or above 1x at every width (lowest 1.02x at 768 hero and 699 hero; 1440 work photos 1.02x to 1.45x; 390 work photos 1.19x to 1.49x); 0 upscaled. All work photos are AVIF at DPR 2. Worst DPR 2 weight: 803,991 bytes at 1440, under 1 MB; 699 weight 727,662 bytes. No fresh independent critic score after this pass.
+
+### Publish record (third fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
