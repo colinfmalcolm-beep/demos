@@ -91,7 +91,7 @@ Tool: `tools/photo/photo.mjs` (crop 25 percent of area, aspect kept, focus point
 |---|---|---|---|---|---|---|
 | hero-stove-*.webp | j20.jpg | 100,50 | x540 y203 | 3492x2619 | 25 | 1450 (162 KB), 820 (67 KB), 560 (37 KB) |
 | counter-*.webp | p03.jpg | 50,50 | x274 y205 | 3534x2653 | 25 | 1320 (151 KB), 1100 (117 KB), 620 (46 KB) |
-| tables-*.webp | p01.jpg | 50,55 | x145 y283 | 1871x3326 | 25 | 640 (74 KB), 400 (42 KB) |
+| tables-*.webp | p01.jpg | 50,55 | x145 y283 | 1871x3326 | 25 | 1240 (171 KB), 1000 (135 KB), 760 (100 KB), 620 (78 KB) |
 | plate-*.webp | p02.jpg | 50,50 | x201 y268 | 2598x3464 | 25 | 900 (100 KB), 760 (77 KB), 560 (48 KB), 400 (28 KB) |
 | red-table-*.webp | j02.jpg | 50,50 | x270 y203 | 3492x2619 | 25 | 960 (43 KB), 760 (33 KB), 560 (23 KB), 400 (16 KB) |
 | regulars-*.webp | p00.jpg | 50,50 | x245 y184 | 3159x2369 | 25 | 1240 (146 KB), 1000 (105 KB), 760 (69 KB), 480 (33 KB) |
@@ -360,7 +360,7 @@ Presentation choices from `13-presentation-library.md`:
 |---|---|---|---|---|
 | hero-stove | 893 / 1450 (1.62x) | 744 / 1450 | 390 / 560 (1.44x) | 820 |
 | counter | 864 / 1100 (1.27x) | 720 / 1100 | 390 / 620 (1.59x) | 1100 |
-| tables | 300 / 400 (1.33x) | 276 / 400 | 226 / 400 (1.77x) | 640 |
+| tables | 619 / 620 (1.00x); 1240 at DPR 2 | 516 / 620 | 226 / 620 (2.74x) | 620 |
 | plate | 540 / 760 (1.41x) | 483 / 560 | 304 / 400 (1.32x) | 760 |
 | red-table | 619 / 760 (1.23x) | 516 / 560 | 335 / 400 (1.19x) | 760 |
 | regulars | 767 / 1000 (1.30x) | 688 / 760 | 390 / 480 (1.23x) | 1000 |
@@ -378,7 +378,15 @@ No photo is ever shown wider than its chosen file; no upscaling anywhere. Source
 6. Full-page screenshots missed one lazy image until images were decoded before capture; QA script now calls `decode()` on every image and scrolls the page first.
 7. Mobile ticket overlap increased from 64px to 84px so the call link ends at y 636, inside the 390x664 first screen.
 
-### Ledger row proposed (for whoever owns `ledger.md`; not written to `docs/system/` by this chat)
+### Panel fix passes (2027-01-01)
+
+- Pass 3 (five-critic panel): S2 checkerboard inset fills the column at 900px and wider (`min(43vw,620px)` column, new `tables-1000/760/620.webp`, old `tables-400/640.webp` removed); srcset `sizes` values adjusted so no image is shown wider than its file at 1440, 1200, 1024, 768, 390 and 375.
+- Pass 4 (JL3 fixes, five-critic score 96.5/100):
+  - JL3-F1: `@media (min-width:861px) and (max-width:990px){ .menu-row{grid-template-columns:1fr;gap:3px;} }` stacks each menu label over its description so no label leaves one word on the last line. At 900, 940 and 980 each label sets on one line in the full menu width: row width 449.0, 469.4 and 489.8 CSS px, all five labels one line, description below label. At 1024, 1200 and 1440 the menu row stays two columns (209.9/278.2, 248.4/329.3, 276.5/366.6 px), all labels one line.
+  - JL3-F2: `tables-1240.webp` exported from the same p01.jpg crop (x145 y283 1871x3326, focus 50,55, crop 25, grade strength 1, quality 82): 1240x2204, 175,346 bytes. `tables-620.webp`, `tables-760.webp` and `tables-1000.webp` are unchanged (same SHA-256). `./assets/img/tables-1240.webp 1240w` added to the srcset; `sizes` unchanged. At 1440 DPR 1 the browser picks `tables-620.webp` (shown 619.2 CSS px, file 620 px). At 1440 DPR 2 it picks `tables-1240.webp` (619.2 CSS px at 2x = 1238.4 device px, file 1240 px).
+  - QA after pass 4 at 1440, 1200, 1024, 990, 940, 900, 768, 390 and 375: no sideways scroll, 0 text under 16px, 0 tap targets under 44px, 0 console errors, axe 0 at every width. No prose block or section heading leaves one word on its last line. The H1 brand name sets on two lines on purpose at 1440, 390 and 375 ("Jimmy's" / "Lunch") and is left as designed.
+
+### Ledger row (added to `docs/system/ledger.md` on 2027-01-01 in the JL3 fix pass)
 
 | Business name | Industry | Display font | Body font | Palette | Archetype | Hero composition | Gallery arrangement | Service presentation | Visual identity | Reference sites | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|

@@ -91,7 +91,7 @@
   PHOTOS (all from the business Google listing, 2026-12-31; tool tools/photo/photo.mjs, crop 25 percent of area, one grade starters/photo-grade.mjs, strength 1)
   hero-stove-*.webp   source j20.jpg  4032x3024  focus 100,50  crop box x540 y203 3492x2619  1450,820,560
   counter-*.webp      source p03.jpg  4080x3064  focus 50,50   crop box x274 y205 3534x2653  1320,1100,620
-  tables-*.webp       source p01.jpg  2160x3840  focus 50,55   crop box x145 y283 1871x3326  1000,760,620
+  tables-*.webp       source p01.jpg  2160x3840  focus 50,55   crop box x145 y283 1871x3326  1240,1000,760,620
   plate-*.webp        source p02.jpg  3000x4000  focus 50,50   crop box x201 y268 2598x3464  900,760,560,400
   red-table-*.webp    source j02.jpg  4032x3024  focus 50,50   crop box x270 y203 3492x2619  960,760,560,400
   regulars-*.webp     source p00.jpg  3648x2736  focus 50,50   crop box x245 y184 3159x2369  1240,1000,760,480
@@ -259,6 +259,9 @@ p,.menu dd{text-wrap:pretty;}
 .foot a{color:var(--cream);font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px;}
 .foot a:hover{text-decoration-color:var(--red);}
 
+@media (min-width:861px) and (max-width:990px){
+  .menu-row{grid-template-columns:1fr;gap:3px;}
+}
 @media (max-width:980px){
   .room-top{grid-template-columns:1fr;}
   .room-copy{padding:26px var(--pad) 0;}
@@ -381,7 +384,7 @@ p,.menu dd{text-wrap:pretty;}
       <figure class="room-tables">
         <picture>
           <source type="image/webp" sizes="(max-width: 899px) 58.5vw, (max-width: 1439px) 43.3vw, 620px"
-            srcset="./assets/img/tables-620.webp 620w, ./assets/img/tables-760.webp 760w, ./assets/img/tables-1000.webp 1000w">
+            srcset="./assets/img/tables-620.webp 620w, ./assets/img/tables-760.webp 760w, ./assets/img/tables-1000.webp 1000w, ./assets/img/tables-1240.webp 1240w">
           <img src="./assets/img/tables-620.webp" width="1000" height="1778" loading="lazy" decoding="async"
             alt="A black-and-white checkerboard table with red chairs beside the counter.">
         </picture>
