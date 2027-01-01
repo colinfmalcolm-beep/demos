@@ -1,0 +1,48 @@
+name: fix4 record publish and live QA
+
+on:
+  push:
+    paths:
+      - .github/workflows/fix4-record.yml
+
+permissions:
+  contents: write
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and verify record payload
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/fix4rec
+          cd /tmp/fix4rec
+          curl -fsSL -o payload.tar.gz https://envs.sh/L6cr3bPA.gz
+          echo "4a466f4e8c59416b13226799602f782fc6108221fd4d41292ecacd0a6e5878e5  payload.tar.gz" | sha256sum -c -
+          curl -fsSL -o manifest.sha256 https://envs.sh/gSjiCCqs.sha256
+          echo "8e6e2c4f1c7f76ddabb3b91900663e5595578c545e1c7c94e108b54acd5e3cc1  manifest.sha256" | sha256sum -c -
+          tar -xzf payload.tar.gz
+          sha256sum -c manifest.sha256
+          echo "payload verified"
+      - name: Apply record commit to main
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "colinfmalcolm-beep"
+          git config user.email "colinfmalcolm-beep@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main origin/main
+          git rm -q .github/workflows/fix4-record.yml
+          cp /tmp/fix4rec/leads/renew-renovation-facts.md leads/renew-renovation-facts.md
+          cp /tmp/fix4rec/leads/tortuga-landscaping-facts.md leads/tortuga-landscaping-facts.md
+          cp /tmp/fix4rec/leads/seonas-braids-facts.md leads/seonas-braids-facts.md
+          cp /tmp/fix4rec/leads/craig-dool-facts.md leads/craig-dool-facts.md
+          cp /tmp/fix4rec/leads/royal-city-plumbing-facts.md leads/royal-city-plumbing-facts.md
+          cp /tmp/fix4rec/docs/system/ledger.md docs/system/ledger.md
+          git add leads docs/system/ledger.md .github/workflows
+          git commit -q -m "Record fourth fix pass: publish commits, live QA, settled rulings in facts and ledger"
+          git push origin main
+          git log --oneline -3
