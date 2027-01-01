@@ -336,3 +336,36 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667, plus 39
 - Reduced motion (`prefers-reduced-motion: reduce`): `scroll-behavior: auto`, hero animation `none`, transform `none`.
 - Live metadata and copy: canonical live URL; robots noindex nofollow; theme-color `#104E0F`; OG and Twitter title, description, image the live 1200x630 `assets/img/og.jpg`, summary_large_image; LocalBusiness JSON-LD parses; 0 dashes, 0 exclamation marks outside reviews, 0 emoji, 0 banned words; 280 words. Close reads "Book by phone." and "Call to book lawn mowing or snow removal in Guelph."; statement reads "Mowing in summer. Snow removal in winter."; snow heading reads "Cleared" / "after snowfall."
 - Independent critic pass: the 90/100 score that started this fix pass is recorded at the top of this section; a fresh critic score after the fix was not run in this session.
+
+
+## 7. Second fix pass 2027-01-01 (critic band 88 to 93, 95 gate)
+
+A second critic pass scored the five live rebuild pages in the 88 to 93 band against the 95 gate with no critical faults. This pass changes only items 1a to 1d for this page. Layout, section order, section rhythm, copy, facts, palette and the Hanken Grotesk body face are unchanged.
+
+### What changed
+
+- **1a logo plate in the top bar.** The top bar now shows the shop's own logo plate `assets/img/logo-560.webp` at its real size (560 CSS px on desktop, downscaling on narrow screens), with "Tortuga Landscaping" as alt text, in place of the text wordmark. Added `assets/img/logo-1200.webp` (1200x427, 18,584 bytes) to the header srcset so DPR 2 does not upscale the plate. The text wordmark remains only in the footer. The visit block keeps its existing logo plate. The top bar sits over the photo on its own dark gradient; the nav is hidden at 1249px and below so the plate and phone fit.
+- **1b display face Sora.** Epilogue is removed (`epilogue-latin-300.woff2`, `epilogue-latin-600.woff2` and `OFL-Epilogue.txt` deleted). Sora variable (`sora-latin-var.woff2`, `OFL-Sora.txt`) is the display face at weights 600 and 700 only, no thin weight: h1, h2 and the visit phone at 700; the reviews lead quote and footer wordmark at 600. No banned face loads. Body stays Hanken Grotesk 400/700.
+- **1c hero broken from the reference.** The full-height lawn photo stays, but the photo now sits above and a solid deep green band `#104E0F` in the lower part of the hero carries the white h1 and the phone. h1 white on green 9.91:1. The Call button is white with a `#104E0F` label (9.91:1; hover `#E9EDE6`) and stays above the fold at every width. Header and green band together fill the viewport (`100svh`).
+- **1d DPR 2 source files.** Added `assets/img/hero-lawn-3000.avif` (414,301 bytes, AVIF q42 effort 5) and `assets/img/lawn-mower-1400.webp` (393,020 bytes, WebP q42) from the same crops and grade, and added both to the srcsets. At 1440 and 1200 DPR 2 the browser loads `hero-lawn-3000.avif` (1.05x / 1.27x) and `lawn-mower-1400.webp` (1.07x / 1.12x); nothing upscales at 1440 or 1200 at DPR 1 or DPR 2.
+
+### Local QA after the second fix pass (Chromium in the preview browser, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screenshots saved in `work/five/shots/tortuga-{width}-top.jpg` and `-full.jpg` (not committed); metrics in `work/five/qa-tortuga-dpr1.json` and `work/five/qa-tortuga-dpr2.json` (not committed).
+
+| Check | Result |
+|---|---|
+| Sideways scroll | None: scrollWidth = clientWidth at all 7 widths (1425, 1185, 1009, 753, 684, 375, 360) |
+| Text under 16px / tap targets under 44px | 0 / 0 at all 7 widths |
+| Call above the fold | Call button bottom 856/900 (1440), 756/800 (1200), 724/768 (1024), 980/1024 (768), 872/900 (699), 816/844 (390), 639/667 (375) |
+| Fonts | Sora variable 600 to 700 and Hanken Grotesk 400/700 loaded at every width; no Epilogue, Inter, Roboto, Arial, DM Sans, Playfair, Fraunces, Cormorant or Instrument request |
+| Top bar and band contrast | Worst pixel under the top bar glyphs: nav links 8.62:1 to 14.28:1 and phone 8.72:1 at 1440; phone 12.16:1 at 1024, 8.78:1 at 390, 7.78:1 at 375; h1 white on `#104E0F` 9.91:1 |
+| axe-core | 0 violations at all 7 widths; incomplete: color-contrast only for text over the hero photo (5 nodes at 1440, 1 node elsewhere), covered by the worst-pixel pass above |
+| Console, page, failed requests | 0 at all 7 widths |
+| Images | No upscale at 1440, 1200, 1024, 390, 375 at DPR 1 or DPR 2. Header logo uses logo-560 at DPR 1 (560/560 = 1.00x) and logo-1200 at DPR 2 (1200/1120 = 1.07x). Limitation left open: `hero-lawn-phone-1100.avif` is 0.73x at 768 DPR 2 (needs 1506px, has 1100px) and 0.80x at 699 DPR 2 (needs 1368px); the portrait crop is 1397px wide, so 1100 is the largest variant from that crop |
+| Page weight (fresh local transfer, bytes) | DPR 1: 409,306 at 1440; 309,588 at 1200 and 1024; 359,425 at 768, 699, 390 and 375. DPR 2: 921,498 at 1440 and 1200; 830,297 at 1024; 809,916 at 768; 804,622 at 699; 378,109 at 390 and 375. All under 1 MB |
+| Not done | No fresh independent critic score after this pass; Lighthouse, a real phone and 200 percent zoom not run |
+
+### Publish record (second fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
