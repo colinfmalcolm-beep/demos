@@ -391,3 +391,34 @@ Viewports: 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667.
 - Live image picks, checked against the real file dimensions with object-fit cover on the hero: DPR 1 — 1440/1200/1024 hero 1600w landscape (1600x1000), 768/699/390/375 hero 780w portrait (780x1688); 1440/1200/1024 boho 720w (720x900) and box 640w/640w/440w; 768/699 boho 720w and box 640w; 390/375 boho 480w (480x600) and box 440w (440x587). DPR 2 — 1440 hero 3000w AVIF (3000x1875), boho 1242w (1242x1552), box 1242w (1242x1656); 1200 and 1024 hero 3000w, boho 1242w, box 900w (900x1200); 768 and 699 hero phone 1600w (1600x3463), boho 1242w, box 1242w; 390 and 375 hero phone 780w (780x1688), boho 720w (720x900), box 640w (640x853). Zero upscaled images at DPR 1 and DPR 2 at all seven widths; all three photos complete and decoded. Live work tops: 1442 / 1442 at 1440, 1317.6 / 1317.6 at 1200, 1280.4 / 1280.4 at 1024; stacked with 28px gap at 768 (1639.7 to 2442.7), 699 (1371.8 to 2174.8), 390 (1378.2 to 1825) and 375 (1201.2 to 1629.2); `.work-b` computed margin-top 0px at all seven widths.
 - Live word count: 278 rendered `innerText` words on desktop where the nav shows, 274 below 900 where the nav is hidden (268 visible words when the skip link and screen-reader spans are also excluded), unchanged from local QA and at or under 280. All live checks passed; no live faults found.
 - Open for owner (unchanged): prices; owner name, years in business, insurance, email and walk-in status; holiday hours notice (listing shows a date-specific New Year notice, not shown on the page); the Instagram profile @guelph_braider lists a different phone number (519 770 4835) from the listing and page (519 760 4835) and was not used; home visits appear only in one review quote (Shanice Smalling) and are not listed as a service; any service area wider than Guelph; confirmation that the three used listing photos (p03, p09, p04) are the shop's own work; owner approval. No logo, sign or card exists for the shop; identity comes from the shop's own p02 and p07 lettering and its work photos.
+
+
+## 7. Second fix pass 2027-01-01 (critic band 88 to 93, 95 gate)
+
+A second critic pass scored the five live rebuild pages in the 88 to 93 band against the 95 gate with no critical faults. This pass changes only items 3a and 3b for this page. Red `#B3162E`, copy, facts, layout, section order, section rhythm, photos and the Outfit body face are unchanged.
+
+### What changed
+
+- **3a Familjen Grotesk display.** Deleted `assets/fonts/instrument-sans-latin.woff2` and `assets/fonts/OFL-InstrumentSans.txt`. Added Familjen Grotesk variable (`assets/fonts/familjen-grotesk-latin-var.woff2`, `OFL-FamiljenGrotesk.txt`) at weights 500 and 700 only. h1, h2, h3, wordmark, footer wordmark, visit phone and buttons stay at 700; side quotes at 500; the lead review quote moved from 600 to 700 because only 500 and 700 are loaded. No banned face loads.
+- **3b work photos bottom-aligned.** `.work-grid{align-items:end}`; no new photo files. Image bottoms match exactly: 2217 / 2217 at 1440 (tops 1442 / 1600.4), 2092.6 at 1200 (1317.6 / 1506.5), 1933.6 at 1024 (1280.4 / 1444.8). Below 900px the photos stack in one column with the 28px gap, unchanged.
+
+### Local QA after the second fix pass (Chromium in the preview browser, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screenshots saved in `work/five/shots/seona-{width}-top.jpg` and `-full.jpg` (not committed); metrics in `work/five/qa-seona-dpr1.json` and `work/five/qa-seona-dpr2.json` (not committed).
+
+| Width | scrollWidth = clientWidth | h1 px | min text | taps <44 | Call bottom / fold | work bottoms A / B | axe | DPR 1 weight (bytes) | DPR 2 weight (bytes) |
+|---|---|---|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 103.68 | 16 | 0 | 848 / 900 | 2217 / 2217 | 0 violations (13 incomplete) | 285,819 | 571,935 |
+| 1200 | 1185 = 1185 | 86.4 | 16 | 0 | 748 / 800 | 2092.6 / 2092.6 | 0 (13 incomplete) | 285,819 | 543,742 |
+| 1024 | 1009 = 1009 | 73.73 | 16 | 0 | 716 / 768 | 1933.6 / 1933.6 | 0 (13 incomplete) | 263,096 | 543,742 |
+| 768 | 753 = 753 | 55.3 | 16 | 0 | 972 / 1024 | stacked | 0 (9 incomplete) | 280,144 | 617,749 |
+| 699 | 684 = 684 | 50.33 | 16 | 0 | 870 / 900 | stacked | 0 (9 incomplete) | 280,144 | 617,749 |
+| 390 | 375 = 375 | 42 | 16 | 0 | 762 / 844 | stacked | 0 (9 incomplete) | 236,514 | 280,144 |
+| 375 | 360 = 360 | 42 | 16 | 0 | 585 / 667 | stacked | 0 (9 incomplete) | 236,514 | 280,144 |
+
+- Fonts loaded: Familjen Grotesk variable 500 to 700 and Outfit variable at every width; no Instrument, Inter, Roboto, Arial, DM Sans, Playfair, Fraunces or Cormorant request. h1 computed weight 700, visit phone 700. 0 console errors, 0 page errors, 0 failed requests at every width. axe-core: 0 violations at all 7 widths; incomplete color-contrast 13 nodes at 1024 and wider and 9 nodes below 900 (hero text over the photo), covered by the worst-pixel pass. Worst pixel under the hero text glyphs: h1 8.36:1 at 1440, 17.67:1 at 768, 17.27:1 at 390, 14.62:1 at 375; smallest value anywhere in the hero 6.23:1 (kicker at 768); Call button white on red 6.84:1. Images: no upscale at DPR 1 or DPR 2 at all 7 widths. Max weight 617,749 bytes at 768 and 699 DPR 2, 571,935 bytes at 1440 DPR 2; all under 1 MB. Screenshots reviewed at 1440 (top and full), 1024 (full) and 390 (top).
+- Not done: fresh independent critic score after this pass; Lighthouse, a real phone and 200 percent zoom not run.
+
+### Publish record (second fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
