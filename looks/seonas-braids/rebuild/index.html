@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<!--
+  Seona's African Braids rebuild: looks/seonas-braids/rebuild/index.html
+  Facts: leads/seonas-braids-facts.md. Source: Google Maps listing for SEONA'S AFRICAN BRAIDS (place ID ChIJ8aBzAU-bK4gRomf4R_DCioE), read 2027-01-01 signed out in Chromium. F1 name, F2 category/trade, F3 address, F4 phone, F5 rating 4.7 from 34 Google reviews, F6 hours (Open 24 hours, every day), F7 services, F8 reviews verbatim, F9 phone-only booking (no website or booking page), F10 area Guelph, F11 to F13 prices, owner details and holiday notice not shown, F14 photos, F15 maps links, F16 Instagram phone conflict not used, F17 About tab note not shown. Photo evidence for services not used on the page: p05 (braids with beads), p07 (cornrows). No prices, email, years in business, owner name, insurance or booking link found; none are shown.
+  Photos: the shop's own Google listing uploads, saved at full size and scored in the facts record. p03 4284x5712 is the hero: desktop frame 4284x2678 at left 0 top 800 (16:10, hero-specific crop for the full-viewport frame); phone frame 2639x5712 at left 900 top 0 (390:844, full height). p09 1242x2208 work-boho: crop 1242x1552 at left 0 top 0 (4:5, 29.7 percent of area removed). p04 1242x2208 work-box: crop 1242x1656 at left 0 top 150 (3:4, 25 percent of area removed). og.jpg 1200x630 from p03 crop 4284x2249 at left 0 top 1000. All page photos and og.jpg: starters/photo-grade.mjs formula, strength 0.8. Nothing upscaled.
+  Fonts: Lora 500 (normal and italic, variable latin woff2) for display, quotes and style names; Outfit 400 and 600 (variable latin woff2) for body, labels and actions. Both OFL 1.1; licence files in assets/fonts/.
+  Reference winner: Awa Hair Studio, https://www.awahairstudio.com/ (African hair braiding, the Bronx, NY), opened 2027-01-01 at 1440 and 390. Taken: palette deep plum #2B0418, wine #4E072C, footer #1F0211, cream #FFFCF2, honey gold #D1A23F, light gold #F6E3A1, deep gold #8F6218; display face Lora 500 with italic accent; type scale (h1 about 116px desktop and 48px phone, 64px h2 on the reference; here clamp 42 to 108px, 103.7px at 1440, and 62px h2); hero composition (full-viewport edge-to-edge close-up of finished braids, dark plum gradient, large serif headline low-left, top bar over the photo); section rhythm (photo hero, work lookbook on plum, services, reviews, visit). Body Inter is replaced by open Outfit; pill buttons become square buttons. Not taken: words, photos, logo, booking system, prices, star icons, chat bubble.
+  Other references opened 2027-01-01: Braid-edByLee https://braidedbylee.com/ (Accra; full-screen photo hero, editorial rhythm), Etnia Braids https://etniabraids.com/ (Queens; close-up braid hero on a dark ground), Emma Blessed Hair Braiding https://emmabraids.com/ (Dallas; work-first layout, Marcellus and Jost), ZAG Hair Braiding https://zaghairbraiding.com/ (Lawrenceville; private-studio framing, work gallery), Braids Your Way https://braidsyourwayinc.com/ (Los Angeles; trade expectations check: services, gallery, booking).
+  Accent source: honey gold #D1A23F and light gold #F6E3A1 from the Awa reference. Gold is the Call button, the h1 italic "done in Guelph.", the hero kicker, the visit phone underline, one 12px square mark in the statement band and the reviews heading, and focus rings on dark grounds; deep gold #7A5212 is used for small labels and links on light grounds. Hairlines: 2 (under the hero top bar, above the footer). No JavaScript; reduced motion removes the hero settle and smooth scroll. Demo page: noindex, nofollow.
+-->
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seona's African Braids | Braids in Guelph, Ontario</title>
+<meta name="description" content="Box braids, boho braids, knotless braids and braids with beads at 17 Laurine Ave in Guelph. Rated 4.7 from 34 Google reviews. Call (519) 760-4835.">
+<link rel="canonical" href="https://colinfmalcolm-beep.github.io/demos/looks/seonas-braids/rebuild/">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2B0418">
+<meta property="og:title" content="Seona's African Braids | Braids in Guelph, Ontario">
+<meta property="og:description" content="Box braids, boho braids, knotless braids and braids with beads at 17 Laurine Ave in Guelph. Rated 4.7 from 34 Google reviews. Call (519) 760-4835.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://colinfmalcolm-beep.github.io/demos/looks/seonas-braids/rebuild/">
+<meta property="og:image" content="https://colinfmalcolm-beep.github.io/demos/looks/seonas-braids/rebuild/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Long black boho braids with loose curls, lifted to show clean partings and a gold hoop earring.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Seona's African Braids | Braids in Guelph, Ontario">
+<meta name="twitter:description" content="Box braids, boho braids, knotless braids and braids with beads at 17 Laurine Ave in Guelph. Rated 4.7 from 34 Google reviews. Call (519) 760-4835.">
+<meta name="twitter:image" content="https://colinfmalcolm-beep.github.io/demos/looks/seonas-braids/rebuild/assets/img/og.jpg">
+<meta name="twitter:image:alt" content="Long black boho braids with loose curls, lifted to show clean partings and a gold hoop earring.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/lora-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Seona's African Braids",
+  "url": "https://colinfmalcolm-beep.github.io/demos/looks/seonas-braids/rebuild/",
+  "telephone": "+1-519-760-4835",
+  "image": "https://colinfmalcolm-beep.github.io/demos/looks/seonas-braids/rebuild/assets/img/og.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "17 Laurine Ave",
+    "addressLocality": "Guelph",
+    "addressRegion": "ON",
+    "postalCode": "N1E 4N1",
+    "addressCountry": "CA"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Guelph"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "34"
+  },
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJ8aBzAU-bK4gRomf4R_DCioE"
+}
+</script>
+<style>
+@font-face{font-family:"Lora";src:url(assets/fonts/lora-latin-500.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Lora";src:url(assets/fonts/lora-latin-500-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Outfit";src:url(assets/fonts/outfit-latin.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  --plum:#2B0418; --wine:#4E072C; --footer:#1F0211; --cream:#FFFCF2; --sand:#F3E6CF;
+  --gold:#D1A23F; --gold-light:#F6E3A1; --gold-text:#7A5212;
+  --muted-dark:#DCC8CF; --muted-light:#5E3F4E; --pad:48px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--plum)}
+body{margin:0;background:var(--cream);color:var(--plum);font:400 18px/1.6 "Outfit","Helvetica Neue",Arial,sans-serif;text-rendering:optimizeLegibility}
+h1,h2,h3{font-family:"Lora",Georgia,"Times New Roman",serif;font-weight:500;color:inherit;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-9999px;top:0;z-index:20;background:var(--cream);color:var(--plum);font:600 17px/1.2 "Outfit";padding:14px 20px;text-decoration:underline}
+.skip:focus{left:16px;top:16px}
+:focus-visible{outline:3px solid var(--gold-text);outline-offset:3px}
+.hero :focus-visible,.work :focus-visible,.reviews :focus-visible,.footer :focus-visible{outline-color:var(--gold-light)}
+.wrap{width:100%;max-width:1240px;margin-left:auto;margin-right:auto;padding-left:var(--pad);padding-right:var(--pad)}
+.kicker{display:block;margin:0;font:600 16px/1.35 "Outfit","Helvetica Neue",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;background:var(--gold);color:var(--plum);font:600 19px/1.1 "Outfit","Helvetica Neue",Arial,sans-serif;letter-spacing:.01em;text-decoration:none;border:0;border-radius:0;transition:background-color .25s ease}
+.btn:hover{background:#C2932F}
+.quiet{display:inline-flex;align-items:center;min-height:48px;font:600 18px/1.3 "Outfit","Helvetica Neue",Arial,sans-serif;color:var(--cream);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px}
+.quiet:hover{text-decoration-thickness:2.5px}
+
+/* S1 hero: full-viewport photo cover, Awa Hair Studio composition */
+.hero{position:relative;height:100svh;min-height:640px;display:flex;flex-direction:column;overflow:hidden;background:#1A020E;isolation:isolate;color:var(--cream)}
+.hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media picture{display:block;width:100%;height:100%}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(22,2,12,.95) 0%,rgba(22,2,12,.88) 28%,rgba(22,2,12,.55) 48%,rgba(22,2,12,.14) 66%,rgba(22,2,12,0) 80%),
+    linear-gradient(180deg,rgba(22,2,12,.84) 0%,rgba(22,2,12,.40) 11%,rgba(22,2,12,0) 24%),
+    linear-gradient(0deg,rgba(22,2,12,.74) 0%,rgba(22,2,12,.30) 26%,rgba(22,2,12,0) 46%)}
+.topbar{position:relative;z-index:2}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;min-height:80px;padding-top:6px;padding-bottom:6px;border-bottom:1px solid rgba(255,252,242,.28)}
+.brand{font:600 20px/1.1 "Lora",Georgia,serif;letter-spacing:-.01em;color:var(--cream);text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;min-height:48px}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:48px;padding:0 4px;font:500 17px/1.2 "Outfit","Helvetica Neue",Arial,sans-serif;color:var(--cream);text-decoration:none}
+.nav a:hover,.nav a:focus-visible{text-decoration:underline;text-underline-offset:5px}
+.top-tel{display:inline-flex;align-items:center;min-height:48px;font:600 17px/1.2 "Outfit","Helvetica Neue",Arial,sans-serif;color:var(--cream);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px;white-space:nowrap}
+.hero-body{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-top:36px;padding-bottom:52px}
+.hero-copy{max-width:860px}
+.hero .kicker{color:var(--gold-light);margin-bottom:18px}
+.hero h1{color:var(--cream);font-size:clamp(42px,7.2vw,108px);line-height:.98;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--gold-light)}
+.hero-lead{margin-top:22px;max-width:44ch;font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:var(--cream)}
+.hero-proof{margin-top:16px;font:600 17px/1.4 "Outfit","Helvetica Neue",Arial,sans-serif;color:var(--cream)}
+.hero-cta{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .hero-media img{animation:settle 1200ms cubic-bezier(.16,1,.3,1) both}
+  @keyframes settle{from{transform:scale(1.06)}to{transform:scale(1)}}
+}
+
+/* Shared section rhythm */
+.section{padding-top:112px;padding-bottom:112px}
+.h2{font-size:clamp(36px,4.4vw,62px);line-height:1.03;letter-spacing:-.02em}
+
+/* S2 statement band on cream */
+.statement{background:var(--cream);padding-top:112px;padding-bottom:112px}
+.st-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;row-gap:28px;align-items:end}
+.st-quote{grid-column:4/13}
+.st-quote blockquote{margin:0;font-family:"Lora",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(40px,6.4vw,92px);line-height:1.04;letter-spacing:-.02em;color:var(--plum);text-wrap:balance}
+.st-side{grid-column:1/4;grid-row:1}
+.st-side .kicker{color:var(--gold-text);display:inline-flex;align-items:center;gap:12px}
+.st-side .kicker::before{content:"";width:12px;height:12px;background:var(--gold-text);flex:none}
+.st-byline{margin-top:16px;font:600 17px/1.4 "Outfit","Helvetica Neue",Arial,sans-serif;color:var(--plum)}
+.st-source{font:400 16px/1.45 "Outfit","Helvetica Neue",Arial,sans-serif;color:var(--muted-light)}
+
+/* S3 work lookbook on plum */
+.work{background:var(--plum);color:var(--cream);padding-top:112px;padding-bottom:112px}
+.work-head{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;row-gap:18px;align-items:end;margin-bottom:52px}
+.work-head h2{grid-column:1/7}
+.work-head p{grid-column:8/13;font-size:18px;line-height:1.55;color:var(--muted-dark)}
+.work-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;row-gap:28px;align-items:start}
+.work-a{grid-column:1/8}
+.work-b{grid-column:8/13;margin-top:112px}
+.work figure{margin:0}
+.work picture{display:block}
+.work img{width:100%;height:auto}
+
+/* S4 services menu on sand */
+.services{background:var(--sand);color:var(--plum);padding-top:112px;padding-bottom:112px}
+.sv-head{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;row-gap:22px;align-items:end;margin-bottom:34px}
+.sv-head h2{grid-column:1/9}
+.sv-call{grid-column:9/13;font-size:18px;line-height:1.5;color:var(--plum)}
+.sv-call a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.sv-call a:hover{text-decoration-thickness:2.5px}
+.sv-row{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;row-gap:6px;padding-top:24px;padding-bottom:24px;align-items:baseline}
+.sv-row h3{grid-column:1/5;font-size:clamp(25px,2.4vw,33px);line-height:1.12;letter-spacing:-.01em}
+.sv-row p{grid-column:5/12;font-size:18px;line-height:1.55;color:var(--muted-light)}
+
+/* S5 reviews on wine */
+.reviews{background:var(--wine);color:var(--cream);padding-top:112px;padding-bottom:112px}
+.rv-head{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;row-gap:16px;align-items:end;margin-bottom:46px}
+.rv-head h2{grid-column:1/8;display:inline-flex;align-items:center;gap:18px}
+.rv-head h2::before{content:"";width:14px;height:14px;background:var(--gold);flex:none}
+.rv-link{grid-column:9/13}
+.rv-link a{display:inline-flex;align-items:center;min-height:48px;font:600 17px/1.3 "Outfit","Helvetica Neue",Arial,sans-serif;color:var(--cream);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px}
+.rv-link a:hover{text-decoration-thickness:2.5px}
+.rv-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:56px;row-gap:40px;align-items:start}
+.rv-lead{grid-column:1/8}
+.rv-lead blockquote{margin:0;font-family:"Lora",Georgia,serif;font-weight:500;font-size:clamp(27px,2.8vw,40px);line-height:1.24;letter-spacing:-.01em;color:var(--cream)}
+.rv-side{grid-column:8/13;display:grid;row-gap:36px}
+.rv-side blockquote{margin:0;font-family:"Lora",Georgia,serif;font-weight:500;font-size:21px;line-height:1.42;color:var(--cream)}
+.rv-by{margin-top:18px;font:600 17px/1.4 "Outfit","Helvetica Neue",Arial,sans-serif;color:var(--cream)}
+.rv-src{font:400 16px/1.45 "Outfit","Helvetica Neue",Arial,sans-serif;color:var(--muted-dark)}
+
+/* S6 visit close on cream */
+.visit{background:var(--cream);color:var(--plum);padding-top:112px;padding-bottom:112px}
+.visit-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:48px;row-gap:36px;align-items:start}
+.visit-main{grid-column:1/8}
+.visit-main .kicker{color:var(--gold-text)}
+.visit h2{margin-top:18px;font-size:clamp(36px,4.6vw,62px);line-height:1.03;letter-spacing:-.02em}
+.visit-phone{display:inline-flex;align-items:center;margin-top:24px;min-height:64px;font-family:"Lora",Georgia,serif;font-weight:500;font-size:clamp(36px,5.2vw,72px);line-height:1.08;letter-spacing:-.02em;color:var(--plum);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:4px;text-underline-offset:10px}
+.visit-phone{text-underline-offset:14px}
+.visit-phone:hover{text-decoration-thickness:5px}
+.visit-note{margin-top:28px;max-width:40ch;font-size:19px;line-height:1.55;color:var(--plum)}
+.visit-facts{grid-column:9/13;display:grid;row-gap:34px;padding-top:6px}
+.fact .kicker{color:var(--gold-text);margin-bottom:10px}
+.fact p{font-size:19px;line-height:1.5;color:var(--plum)}
+.fact .sub{display:block;margin-top:2px;font-size:16px;line-height:1.45;color:var(--muted-light)}
+.fact a{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.fact a:hover{text-decoration-thickness:2.5px}
+
+/* Footer on the darkest plum */
+.footer{background:var(--footer);color:var(--cream);border-top:1px solid rgba(255,252,242,.18);padding-top:64px;padding-bottom:40px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr .8fr;column-gap:40px;row-gap:28px}
+.foot-brand{font:600 22px/1.2 "Lora",Georgia,serif;letter-spacing:-.01em;color:var(--cream);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.foot-line{margin-top:8px;font-size:16px;line-height:1.5;color:var(--muted-dark)}
+.foot .lab{font:600 16px/1.35 "Outfit","Helvetica Neue",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.foot p,.foot a{font-size:16px;line-height:1.5;color:var(--muted-dark)}
+.foot-tel,.foot-top{display:inline-flex;align-items:center;min-height:44px;color:var(--cream) !important;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.foot-links{display:grid;justify-items:start}
+.foot-link{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.foot-link:hover{color:var(--cream) !important;text-decoration:underline;text-underline-offset:4px}
+
+/* Tablet */
+@media (max-width:900px){
+  :root{--pad:32px}
+  .nav{display:none}
+  .st-grid,.work-head,.sv-head,.rv-head,.rv-grid,.visit-grid{grid-template-columns:minmax(0,1fr);column-gap:0}
+  .st-quote,.st-side,.work-head h2,.work-head p,.sv-head h2,.sv-call,.rv-head h2,.rv-link,.rv-lead,.rv-side,.visit-main,.visit-facts{grid-column:1/2}
+  .st-quote{order:1}
+  .st-side{grid-row:auto;order:2}
+  .work-grid{grid-template-columns:minmax(0,1fr)}
+  .work-a,.work-b{grid-column:1/2}
+  .work-b{width:78%;margin-left:auto;margin-top:0}
+  .sv-row h3{grid-column:1/5}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  :root{--pad:20px}
+  body{font-size:17px}
+  .section,.statement,.work,.services,.reviews,.visit{padding-top:72px;padding-bottom:72px}
+  .topbar-in{min-height:64px}
+  .brand{font-size:18px}
+  .top-tel{font-size:16px}
+  .hero{min-height:600px}
+  .hero::before{background:
+    linear-gradient(180deg,rgba(22,2,12,.86) 0%,rgba(22,2,12,.42) 10%,rgba(22,2,12,0) 22%),
+    linear-gradient(0deg,rgba(22,2,12,.96) 0%,rgba(22,2,12,.90) 24%,rgba(22,2,12,.66) 42%,rgba(22,2,12,.22) 60%,rgba(22,2,12,0) 74%)}
+  .hero-media img{object-position:50% 38%}
+  .hero-copy{position:relative;isolation:isolate}
+  .hero-copy::before{content:"";position:absolute;z-index:-1;left:-20px;right:-20px;top:-120px;bottom:-30px;pointer-events:none;background:linear-gradient(180deg,rgba(22,2,12,0) 0%,rgba(22,2,12,.35) 12%,rgba(22,2,12,.72) 26%,rgba(22,2,12,.86) 42%,rgba(22,2,12,.9) 100%)}
+  .hero-body{padding-top:24px;padding-bottom:30px}
+  .hero .kicker{margin-bottom:14px}
+  .hero-lead{margin-top:16px;font-size:18px}
+  .hero-proof{margin-top:12px;font-size:16px}
+  .hero-cta{margin-top:20px;gap:4px 20px}
+  .hero-cta .btn{width:100%;max-width:360px}
+  .work-head{margin-bottom:34px}
+  .work-b{width:86%}
+  .sv-row{grid-template-columns:minmax(0,1fr);column-gap:0;row-gap:4px;padding-top:18px;padding-bottom:18px}
+  .sv-row h3,.sv-row p{grid-column:1/2}
+  .sv-row p{font-size:17px}
+  .rv-lead blockquote{font-size:27px}
+  .rv-side blockquote{font-size:20px}
+  .visit-note{font-size:18px}
+  .foot-grid{grid-template-columns:1fr;column-gap:24px;row-gap:24px}
+  .foot-links{grid-template-columns:auto auto;justify-content:start;column-gap:32px}
+  .foot{padding-top:48px;padding-bottom:32px}
+}
+@media (max-width:360px){
+  .hero h1{font-size:40px}
+  .brand{font-size:17px}
+  .top-tel{font-size:16px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero" id="top">
+  <div class="hero-media">
+    <picture>
+      <source media="(orientation: portrait)" type="image/avif" srcset="assets/img/hero-braids-phone-780.avif 780w, assets/img/hero-braids-phone-1100.avif 1100w" sizes="100vw">
+      <source media="(orientation: portrait)" type="image/webp" srcset="assets/img/hero-braids-phone-780.webp 780w" sizes="100vw">
+      <source type="image/avif" srcset="assets/img/hero-braids-1200.avif 1200w, assets/img/hero-braids-1600.avif 1600w, assets/img/hero-braids-2300.avif 2300w" sizes="100vw">
+      <source type="image/webp" srcset="assets/img/hero-braids-1200.webp 1200w, assets/img/hero-braids-1600.webp 1600w" sizes="100vw">
+      <img src="assets/img/hero-braids-1600.webp" width="2300" height="1438" alt="Long black boho braids with loose curls, lifted to show clean partings and a gold hoop earring." fetchpriority="high" decoding="async">
+    </picture>
+  </div>
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#top">Seona's African Braids</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#styles">Styles</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="top-tel" href="tel:+15197604835">(519) 760-4835</a>
+    </div>
+  </div>
+  <div class="hero-body">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="kicker">African hair braiding &middot; Guelph, Ontario</p>
+        <h1>Neat braids,<br><em>done in Guelph.</em></h1>
+        <p class="hero-lead">Box braids, boho braids, knotless braids, cornrows and braids with beads at 17 Laurine Ave in Guelph.</p>
+        <p class="hero-proof">4.7 from 34 Google reviews</p>
+        <div class="hero-cta">
+          <a class="btn" href="tel:+15197604835">Call (519) 760-4835</a>
+          <a class="quiet" href="#work">See the work</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- S2 statement band: one verbatim sentence from Daberechi Felicia Ike's Google review -->
+  <section class="statement" aria-labelledby="statement-title">
+    <div class="wrap">
+      <div class="st-grid">
+        <div class="st-quote">
+          <blockquote><p>Her hands are gold.</p></blockquote>
+        </div>
+        <div class="st-side">
+          <h2 id="statement-title" class="kicker">Google review</h2>
+          <p class="st-byline">Daberechi Felicia Ike</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 work: two own listing photos, each used once -->
+  <section class="work section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="work-head">
+        <h2 class="h2" id="work-title">The work.</h2>
+        <p>Boho curls, long box braids and clean partings, done at 17 Laurine Ave in Guelph.</p>
+      </div>
+      <div class="work-grid">
+        <figure class="work-a">
+          <picture>
+            <source type="image/avif" srcset="assets/img/work-boho-480.avif 480w, assets/img/work-boho-720.avif 720w, assets/img/work-boho-1000.avif 1000w" sizes="(min-width: 1240px) 655px, (min-width: 861px) 55vw, 100vw">
+            <source type="image/webp" srcset="assets/img/work-boho-480.webp 480w, assets/img/work-boho-720.webp 720w" sizes="(min-width: 1240px) 655px, (min-width: 861px) 55vw, 100vw">
+            <img src="assets/img/work-boho-720.webp" width="1242" height="1552" alt="Honey-blonde boho braids with loose curls, seen in side profile with a gold hoop earring." loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <figure class="work-b">
+          <picture>
+            <source type="image/avif" srcset="assets/img/work-box-440.avif 440w, assets/img/work-box-640.avif 640w, assets/img/work-box-900.avif 900w" sizes="(min-width: 1240px) 461px, (min-width: 861px) 39vw, (min-width: 521px) 78vw, 86vw">
+            <source type="image/webp" srcset="assets/img/work-box-440.webp 440w, assets/img/work-box-640.webp 640w" sizes="(min-width: 1240px) 461px, (min-width: 861px) 39vw, (min-width: 521px) 78vw, 86vw">
+            <img src="assets/img/work-box-640.webp" width="1242" height="1656" alt="Long honey-blonde box braids with curls at the ends, seen from behind." loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 services: editorial menu, no prices invented -->
+  <section class="services section" id="styles" aria-labelledby="styles-title">
+    <div class="wrap">
+      <div class="sv-head">
+        <h2 class="h2" id="styles-title">Braids, cornrows and boho curls.</h2>
+        <p class="sv-call">Call <a href="tel:+15197604835">(519) 760-4835</a> to ask about a style, length or price.</p>
+      </div>
+      <div class="sv-list">
+        <div class="sv-row">
+          <h3>Box braids</h3>
+          <p>Long box braids parted in squares, with curls at the ends.</p>
+        </div>
+        <div class="sv-row">
+          <h3>Boho braids</h3>
+          <p>Braids with loose curls left out through the length.</p>
+        </div>
+        <div class="sv-row">
+          <h3>Knotless braids</h3>
+          <p>Braids started flat at the root, with clean partings.</p>
+        </div>
+        <div class="sv-row">
+          <h3>Cornrows</h3>
+          <p>Braids worked close to the scalp in rows.</p>
+        </div>
+        <div class="sv-row">
+          <h3>Braids with beads</h3>
+          <p>Small braids finished with colour beads at the ends.</p>
+        </div>
+        <div class="sv-row">
+          <h3>Braids for children</h3>
+          <p>Braids for children.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 reviews: real Google reviews, verbatim, trimmed with "..." only -->
+  <section class="reviews section" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="rv-head">
+        <h2 class="h2" id="reviews-title">In their words.</h2>
+        <p class="rv-link"><a href="https://www.google.com/maps/place/?q=place_id:ChIJ8aBzAU-bK4gRomf4R_DCioE" target="_blank" rel="noopener">See the Google listing<span class="sr"> (opens in a new tab)</span></a></p>
+      </div>
+      <div class="rv-grid">
+        <div class="rv-lead">
+          <blockquote><p>She was very welcoming and nice, she made sure I was comfortable the whole time. I have a very sensitive scalp but her braids were not painful at all. ...</p></blockquote>
+          <p class="rv-by">Amadedon Rejoice</p>
+          <p class="rv-src">Google review</p>
+        </div>
+        <div class="rv-side">
+          <div>
+            <blockquote><p>Very nice lady and I really liked her work, she was fast and did nice neat braids, also took a very short time. ...</p></blockquote>
+            <p class="rv-by">Tae Tae</p>
+            <p class="rv-src">Google review</p>
+          </div>
+          <div>
+            <blockquote><p>I had such a wonderful experience with her. While I was pregnant and unable to travel, she kindly came to my home to braid my hair for my delivery. ...</p></blockquote>
+            <p class="rv-by">Shanice Smalling</p>
+            <p class="rv-src">Google review</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 visit close: phone as display type, address and hours once -->
+  <section class="visit section" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="visit-grid">
+        <div class="visit-main">
+          <p class="kicker">Book by phone</p>
+          <h2 id="visit-title">Call to ask about a style.</h2>
+          <a class="visit-phone" href="tel:+15197604835">(519) 760-4835</a>
+          <p class="visit-note">Call to ask about a style or book a time. Seona's African Braids is at 17 Laurine Ave in Guelph.</p>
+        </div>
+        <div class="visit-facts">
+          <div class="fact">
+            <p class="kicker">Address</p>
+            <p>17 Laurine Ave<br>Guelph, ON N1E 4N1</p>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Seona%27s%20African%20Braids%2C%2017%20Laurine%20Ave%2C%20Guelph%2C%20ON%20N1E%204N1" target="_blank" rel="noopener">Directions<span class="sr"> (opens in a new tab)</span></a>
+          </div>
+          <div class="fact">
+            <p class="kicker">Hours</p>
+            <p>Open 24 hours, every day</p>
+            <span class="sub">Monday to Sunday</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="foot-brand" href="#top">Seona's African Braids</a>
+        <p class="foot-line">African hair braiding in Guelph, Ontario.</p>
+      </div>
+      <div class="foot">
+        <p class="lab">Visit</p>
+        <p>17 Laurine Ave<br>Guelph, ON N1E 4N1</p>
+      </div>
+      <div class="foot">
+        <p class="lab">Call</p>
+        <a class="foot-tel" href="tel:+15197604835">(519) 760-4835</a>
+        <p>Open 24 hours, every day</p>
+      </div>
+      <div class="foot foot-links">
+        <p class="lab">On this page</p>
+        <a class="foot-link" href="#work">Work</a>
+        <a class="foot-link" href="#styles">Styles</a>
+        <a class="foot-link" href="#reviews">Reviews</a>
+        <a class="foot-link foot-top" href="#top">Back to top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
