@@ -406,3 +406,33 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 ### Publish record (third fix pass)
 
 - Publish commit `fee940c1d7128cb7811971f28ffa9401f72ab020`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Rokkitt 600/700 and Hanken Grotesk 400/700 loaded, Call above the fold at every width, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 908,474 bytes at 1440 and 1200, 817,273 at 1024, 796,892 at 768, 791,598 at 699, 365,085 at 390 and 375; worst 908,474 at 1440 and 1200, under 1 MB. Live screenshots: `shots/fix2/tortuga-1440-full.png`, `shots/fix2/tortuga-390-full.png`.
+
+## 9. Fourth fix pass 2027-01-01 (critic 94/100, 95 gate)
+
+The fourth independent critic pass scored this page 94/100 against the 95 gate. This pass changes only the two items listed for Tortuga and changes no business fact or copy wording. Palette, Rokkitt display, Hanken Grotesk body (the settled display-only no-shared-face rule allows body faces to repeat; Hanken Grotesk body is also used on Royal City), hero 58 percent split, tablet portrait-crop upscale and footer stay.
+
+### What changed
+
+- **Snow removal as its own service block.** The compact snow row is replaced by a solid brand-green `#104E0F` block under the lawn chapter inside the same `.lawn` section (`#snow`): kicker with white tick, Rokkitt heading "Cleared after snowfall." at the lawn heading scale, the same body line "Snow removal in Guelph. Tortuga Landscaping clears snow after a snowfall." and the same white "Call about snow removal" link in a two-column layout (heading left, copy and link right). Text is white on green (9.91:1). No photo is added (none is in the facts record and no stock or AI snow is used), no snow claim or scope is invented, and the block is 240px tall at 1440 (229 at 1200, 244 at 1024, 278 at 768 and 699, 342 at 390 and 375). The old `.lawn-snow` rules are removed.
+- **Clean phone header.** At 699px and below the logo plate runs edge to edge across the top bar with no photo strip beside it (image 375px wide at 390 and 684px at 699, both at the full content width); the header padding is removed there and the phone link sits on its own row under the plate at the page gutter with a 48px tap height (335x48 at 390, 320x48 at 375). Top bar height is 186px at 390, 181px at 375 and 296px at 699. The hero photo stays at 58 percent of the first screen, the hero copy and Call button are unchanged, and the Call button stays above the fold at every width (bottom 813 of 844 at 390, 662 of 667 at 375). Above 699px the header is unchanged. No new photo, no wider crop.
+
+### Local QA after the fourth fix pass (Chromium, DPR 2, fresh context per width, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667.
+
+| Width | scrollWidth = clientWidth | header phone bottom / fold | Call bottom / fold | snow block height | small text / taps <44 | DPR 2 bytes | errors / failed / 4xx |
+|---|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 130 / 900 | 868 / 900 | 240 | 0 / 0 | 927,817 | 0 / 0 / 0 |
+| 1200 | 1185 = 1185 | 130 / 800 | 775 / 800 | 229 | 0 / 0 | 927,817 | 0 / 0 / 0 |
+| 1024 | 1009 = 1009 | 130 / 768 | 741 / 768 | 244 | 0 / 0 | 836,616 | 0 / 0 / 0 |
+| 768 | 753 = 753 | 261 / 1024 | 931 / 1024 | 278 | 0 / 0 | 816,235 | 0 / 0 / 0 |
+| 699 | 684 = 684 | 293 / 900 | 844 / 900 | 278 | 0 / 0 | 810,940 | 0 / 0 / 0 |
+| 390 | 375 = 375 | 183 / 844 | 813 / 844 | 342 | 0 / 0 | 384,426 | 0 / 0 / 0 |
+| 375 | 360 = 360 | 178 / 667 | 662 / 667 | 342 | 0 / 0 | 384,426 | 0 / 0 / 0 |
+
+- Fonts loaded: Rokkitt 600/700 and Hanken Grotesk 400/700 at every width; no banned face request. Images all loaded; hero photo still 58 percent of the first screen at every width; the known tablet portrait-crop upscale at 768 and 699 DPR 2 is unchanged per the settled ruling. Worst DPR 2 weight: 927,817 bytes at 1440 and 1200, under 1 MB. No fresh independent critic score after this pass.
+
+### Publish record (fourth fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
+
