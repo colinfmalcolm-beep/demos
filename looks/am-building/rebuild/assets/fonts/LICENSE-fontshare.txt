@@ -1,0 +1,6 @@
+Fontshare Free Font License (ITF)
+Typefaces: Clash Display (weights 600, 700) and Satoshi (weights 400, 700)
+Source: https://www.fontshare.com/fonts/clash-display and https://www.fontshare.com/fonts/satoshi
+License: https://www.fontshare.com/licenses/ffl
+Free for personal and commercial use. The files in this folder are copied from the
+repo's self-hosted set in looks/video-set/assets/fonts/.
