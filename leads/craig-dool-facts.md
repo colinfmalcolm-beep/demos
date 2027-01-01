@@ -4,6 +4,7 @@ Rebuild page: `looks/craig-dool/rebuild/index.html`. The old five looks, `facts.
 Research date: 2027-01-01. All listing facts were re-read today signed out on Google Maps (place URL
 `https://www.google.com/maps/place/Craig+Dool+Property+Maintenance/@43.5466653,-80.2404958,17z/data=!3m1!4b1!4m6!3m5!1s0x882b85574bde89b5:0x682ab6780d5fa4c3!8m2!3d43.5466653!4d-80.2404958!16s%2Fg%2F1tgc0dp1`,
 place ID `0x882b85574bde89b5:0x682ab6780d5fa4c3`, CID 7506012355703055555, hex place id `ChIJtYneS1eFK4gRw6RfDXi2Kmg`).
+Fix pass 2027-01-01 (section 8, live version): palette and display face from the company truck, split hero, one shared work-row height rule, balanced reviews, snow row cut to the category name. Sections 3, 5 and 7 keep the first-build record with fix-pass notes.
 
 ## 1. Facts ledger
 
@@ -17,14 +18,14 @@ place ID `0x882b85574bde89b5:0x682ab6780d5fa4c3`, CID 7506012355703055555, hex p
 | F6 | Hours | Monday to Sunday, Open 24 hours | Listing hours block "Open 24 hours", and the place data lists each day as "Open 24 hours" (2027-01-01) | verified | visit hours row, footer summary, JSON-LD |
 | F7 | Holiday note | Listing shows "New Year's Day might affect these hours" on 2027-01-01 | Listing hours block (2027-01-01) | verified but date-bound; not shown on the page | none |
 | F8 | Coordinates and plus code | 43.5466653, -80.2404958; GQW5+MR Guelph, Ontario | Listing (2027-01-01) | verified | JSON-LD geo; plus code not shown |
-| F9 | Homes and commercial properties | "We offer services such as excavation, building maintenance, and property improvements both commercially and residentially." | Business's own Facebook page `https://www.facebook.com/100054294979444` shown in search results (2027-01-01); the page itself returned HTTP 400 to the fetch, so this rests on the indexed page text | verified from indexed own-page text | hero lead, services list (snow row), visit service area line, JSON-LD description |
+| F9 | Homes and commercial properties | "We offer services such as excavation, building maintenance, and property improvements both commercially and residentially." | Business's own Facebook page `https://www.facebook.com/100054294979444` shown in search results (2027-01-01); the page itself returned HTTP 400 to the fetch, so this rests on the indexed page text | verified from indexed own-page text | hero lead, visit service area line, JSON-LD description |
 | F10 | Excavation | Excavating contractor category; photo c05 shows a trench, an excavator and three workers | Listing categories (F2); listing photo c05 (2027-01-01); Facebook description (F9) | verified | services row 1, work photo? (c05 is hero only) |
 | F11 | Grading and drainage | "Did tons of grading and drainage work" | Liverpool Renovation Google review, listing (2027-01-01) | verified | services rows 1 and 2, reviews |
 | F12 | Fences | Fence contractor category; "built us a beautiful fence for a good price"; photo c02 shows a new cedar fence | Listing categories (F2); Liverpool Renovation review; listing photo c02 (2027-01-01) | verified | services row 3, work feature c02 |
 | F13 | Concrete walkways and sidewalks, including stamped concrete | "Craig and crew completed a stamped concrete sidewalk for us last year"; "Craig and his team did an amazing job with our concrete walkways"; photo c04 shows a new concrete walkway | Michelle Tyldesley and Cathy F Google reviews; listing photo c04 (2027-01-01) | verified | services row 4, work feature c04 |
 | F14 | Decks | Service tag "Services: General construction, Deck construction" on the Liverpool Renovation review; photo c03 shows a deck build | Old `looks/craig-dool/facts.md`, listing read 2026-12-30; today's limited view did not re-show the service tags; photo c03 fetched today (2027-01-01) | carried from the 2026-12-30 listing read; re-confirm with owner | services row 5, work feature c03 |
 | F15 | Retaining walls | "along with a stone retaining wall"; Retaining wall supplier category | Tiffany F Google review and listing categories (F2), read 2027-01-01 | verified | services row 6 |
-| F16 | Snow removal | Snow removal service category | Listing categories (F2), read 2027-01-01 | category only; scope (residential, commercial, contracts, season) NOT FOUND | services row 7 "Snow removal in winter." |
+| F16 | Snow removal | Snow removal service category | Listing categories (F2), read 2027-01-01 | category only; scope (residential, commercial, contracts, season) NOT FOUND; page copy cut to the category name in the 2027-01-01 fix pass (C4) | services row 7 "Snow removal." |
 | F17 | Demolition | Demolition contractor category | Listing categories (F2), read 2027-01-01 | category only; not shown as a service on the page | facts only |
 | F18 | Website | None ("Add website" on the listing) | Listing (2027-01-01) | verified | no website link; JSON-LD has no sameAs website |
 | F19 | Service area towns | NOT FOUND on the business's own listing or page | Listing has no service area field (2027-01-01). A third-party directory (ContractorsRanked, updated 2026-12-16) lists Guelph plus Cambridge, Waterloo, Kitchener, Milton and Burlington within 40 km, and says the list is based on the business's location and the usual service radius; that is not the business's own claim | open for owner; not used | visit service area line says only "Guelph, Ontario. Call to ask if your address is covered." |
@@ -41,7 +42,7 @@ place ID `0x882b85574bde89b5:0x682ab6780d5fa4c3`, CID 7506012355703055555, hex p
 
 Notes on wording:
 - "Yards graded. Fences built. Concrete poured." rests on F11 (grading), F12 (fence), F13 (concrete walkway/sidewalk).
-- "Excavation, grading and drainage, fences, concrete, decks, retaining walls and snow removal, for homes and commercial properties in Guelph." rests on F9 to F16 and F3.
+- "Excavation, grading and drainage, fences, concrete, decks, retaining walls and snow removal, for homes and commercial properties in Guelph." rests on F9 to F16 and F3. The snow row itself reads only "Snow removal." (F16, C4); the homes and commercial phrase stays in the hero lead and JSON-LD on F9.
 - "Open 24 hours, every day" is F6. The date-bound New Year's Day note (F7) is left off; today is that day.
 - No price, estimate, licence, insurance, warranty, staff count, founding year or service-area town is claimed.
 - Old record conflicts: the old `facts.md` listed services as grading and drainage, fence construction, concrete work, deck construction, general construction, property maintenance. Today's listing categories add Excavating contractor, Retaining wall supplier, Snow removal service and Demolition contractor. The rebuild keeps the six verified services plus retaining walls and snow removal (7 rows); "General construction" is folded into the lead and F9; "Demolition" is recorded only. The old record's second listing "Dool Holding Corp" was not re-checked and is not part of this page.
@@ -60,29 +61,30 @@ Swept the business's own Google Business listing on 2027-01-01: the listing show
 
 | Photo | Real size | Score /30 | Decision | Role on the page |
 |---|---|---|---|---|
-| c05 trench, excavator and workers | 3120x4160 | 25: res 3, sharpness 2 (soft at 100% on soil, crisp at 1200px), light 3, composition 2 (van, apartment, rubble at edges), subject 2, negative space 1, desktop crop 2, mobile crop 3, appeal 2, relevance 3. Direction fit 4/5 | Keep, hero | Full-bleed photo cover, full viewport height. It is the only photo that shows the lead service (excavation) at full-screen scale with a clear dark left third for type. Sharpness 2 is below the 04 hero gate's 3 at 100%; it reads crisp at display size (file 1500px AVIF for 1440 CSS width, 1800px for DPR 2, crop ceiling 2702px), and no wider encode fits the 350 KB hero cap. |
+| c05 trench, excavator and workers | 3120x4160 | 25: res 3, sharpness 2 (soft at 100% on soil, crisp at 1200px), light 3, composition 2 (van, apartment, rubble at edges), subject 2, negative space 1, desktop crop 2, mobile crop 3, appeal 2, relevance 3. Direction fit 4/5 | Keep, hero | Split hero right plate (copy left on black), max 561px CSS at 1440, 440px stacked at 768 and 699, 335px at 390 and 320px at 375 (desktop scrollbar included). It is the only photo that shows the lead service (excavation). Sharpness 2 is below the 04 hero gate's 3 at 100%; it reads crisp at display size (crop 2702x3603, box max 561 CSS px; DPR 1 900 AVIF, DPR 2 1500 AVIF at 1440, 1200 and 1024, 900 at 768 and below; never wider than the file). |
 | c02 new cedar fence | 4160x3120 | 23: res 3, sharpness 2, light 2 (overcast, true colour), composition 2 (people in the right edge of the source, removed by the crop), subject 2, negative space 2, desktop crop 2, mobile crop 2, appeal 2, relevance 3 | Keep, work feature | Work row 1 left, 2940x3120 crop (29.3%), no people in frame |
 | c04 new concrete walkway | 3120x4160 | 27: res 3, sharpness 3 (crisp at 100%), light 3, composition 2, subject 2, negative space 2, desktop crop 3 (tall 3:4 frame), mobile crop 3, appeal 3, relevance 3. Direction fit as a full-screen wide hero 2/5 (portrait source would lose the walkway length at 1440x900) | Keep, work feature | Work row 1 right, tall 3:4 (2702x3603), 25% crop |
 | c03 deck build with laser level | 4160x3120 | 24: res 3, sharpness 2, light 3, composition 2 (wheelbarrow, pipe, boxes), subject 2, negative space 2, desktop crop 3 (4:3), mobile crop 2, appeal 2, relevance 3 | Keep, work feature | Work row 2 left, 4:3, 25% crop |
-| c00 stone edge with topsoil | 1440x810 | 23: res 2 (under 1800), sharpness 3, light 3, composition 2, subject 2, negative space 2, desktop crop 3 (16:9), mobile crop 1, appeal 2, relevance 3 | Keep, work feature | Work row 2 right, 16:9, 25.1% crop, shown at 535 CSS px max (file 700/1000 px) |
+| c00 stone edge with topsoil | 1440x810 | 23: res 2 (under 1800), sharpness 3, light 3, composition 2, subject 2, negative space 2, desktop crop 3 (16:9), mobile crop 1, appeal 2, relevance 3 | Keep, work feature | Work row 2 right, 16:9 full frame 1440x810 (no crop; source is only 1440 wide), shown at 688 CSS px max at 1440; variants 520, 1000, 1200, 1440 |
 | c01 basement bar mid-fit | 3120x4160 | 14: indoor mixed light 1, cluttered counter and unfinished ceiling, subject 1, appeal 1, relevance 2 | Reject (under 18; messy mid-job interior) | none |
 | c07 basement kitchenette mid-fit | 3120x4160 | 17: bucket, bags, patchy wall and boxes dominate; composition 1, subject 1, appeal 1, relevance 2 | Reject (under 18; messy mid-job interior) | none |
-| c06 company pickup truck | 3120x4160 | Relevance 0: a truck door with the company name does not show the work | Reject (relevance 0; keep only photos that show the work) | none |
+| c06 company pickup truck | 3120x4160 | Relevance 0 for work: a truck door does not show the work | Identity reference only, not shown as work (fix pass C1): black Ram pickup, lime-green italic door decal "Craig Dool / PROPERTY MAINTENANCE / 519-362-0609" with a leaf; source of the accent hue and the Rubik italic display face | none |
 
-Outputs (one grade: `starters/photo-grade.mjs` via `tools/craig-dool-rebuild/build-assets.mjs`, strength 0.9; crops keep 70 to 80 percent of source area; no file wider than its crop; nothing upscaled):
+Outputs (one grade: `starters/photo-grade.mjs` via `tools/craig-dool-rebuild/build-assets.mjs`, strength 0.9; crops keep 70 to 80 percent of source area, except work-stone which uses the full frame because c00 is only 1440 wide; no file wider than its crop; nothing upscaled):
 
 | Use | File | Crop box | Outputs (px, bytes) |
 |---|---|---|---|
 | Hero | hero-trench (c05) | 2702x3603, left 209, top 234, 25% | AVIF 1800x2400 (303,627), 1500x2000 (249,629), 900x1200 (138,613); WebP fallback 1450x1934 (319,588) |
 | Work row 1 left | work-fence (c02) | 2940x3120, left 0, top 0, 29.3% | WebP 1400x1486 (256,556), 1000x1061 (149,200), 620x658 (64,998) |
-| Work row 1 right | work-walkway (c04) | 2702x3603, left 209, top 323, 25% | WebP 1200x1600 (254,606), 800x1067 (121,822), 560x747 (62,668) |
+| Work row 1 right | work-walkway (c04) | 2702x3603, left 209, top 323, 25% | WebP 1400x1867 (322,104), 1200x1600 (254,606), 800x1067 (121,822), 560x747 (62,668) |
 | Work row 2 left | work-deck (c03) | 3603x2702, left 251, top 217, 25% | WebP 1400x1050 (218,042), 1000x750 (113,606), 620x465 (43,620) |
-| Work row 2 right | work-stone (c00) | 1247x701, left 97, top 60, 25.1% | WebP 1000x562 (98,648), 700x394 (48,688), 520x292 (29,824) |
+| Work row 2 right | work-stone (c00) | full frame 1440x810, no crop (source is only 1440 wide) | WebP 1440x810 (186,876), 1200x675 (131,354), 1000x563 (94,672), 520x293 (26,974) |
 | OG and Twitter card | og.jpg | c02 2940x1544 at left 0, top 709, 29.3% of source; 1200x630 JPEG q82 | 1200x630 (122,980) |
 
-- c05 is used once (hero only). c02, c04, c03 and c00 are used once each in the work grid.
+- c05 is used once (hero only). c02, c04, c03 and c00 are used once each in the work grid. c06 is not shown; it is the identity reference for the 2027-01-01 fix pass.
 - Alt text describes what is visible in each frame; no captions are used as labels under photos; the scope lines sit above each photo as headings and sentences.
-- Hero files: AVIF 1500px (249.6 KB) is served at 1440, 1200, 1024 and 768 DPR 1; 1800px AVIF (303.6 KB) at DPR 2; 900px AVIF (138.6 KB) on phones. WebP fallback: 1450px only (the 1800px and 900px WebP files were removed after the critic passes; the `<img>` has no fallback srcset). All are below the crop ceiling of 2702px.
+- Hero files (split hero, fix pass C5): sizes `(min-width: 900px) 46vw, (min-width: 600px) 440px, calc(100vw - 40px)`; box 561px at 1440, 496.5px at 1200, 422.6px at 1024, 440px stacked at 768 and 699, 335px at 390 and 320px at 375. DPR 1 picks 900px AVIF (138.6 KB) at all seven widths. DPR 2 picks 1500px AVIF (249.6 KB) at 1440 (1122 device px), 1200 (993) and 1024 (845), and 900px AVIF at 768 (880), 699 (880), 390 (670) and 375 (640). The 1800px AVIF (303.6 KB) stays in the folder as an unused ceiling variant; WebP fallback 1450px (319,588 bytes). All are below the crop ceiling of 2702px and none is upscaled.
+- Work sheet (fix pass C2): `.sheet` max-width 1200px, centred; one shared rule `.sheet img{width:100%;height:var(--work-h);object-fit:cover}` with `--work-h: clamp(214px,27.8vw,400px)` in two columns and `clamp(250px,44vw,330px)` below 700px; `.sheet p{min-height:4.5em}` (three lines at 18px/1.5). DPR 1 picks at 1440: fence-1000 (149,200), walkway-560 (62,668), deck-1000 (113,606), stone-1000 (94,672); at 1200: fence-1000, walkway-560, deck-620, stone-1000; at 1024: fence-620, walkway-560, deck-620, stone-1000; at 768: fence-620, walkway-560, deck-620, stone-520; at 699: fence-1000, walkway-800, deck-1000, stone-1000; at 390 and 375: fence-620, walkway-560, deck-620, stone-520. DPR 2 picks at 1440: fence-1400 (256,556), walkway-1200 (254,606), deck-1400 (218,042), stone-1440 (186,876); at 1200: fence-1400, walkway-1200, deck-1000, stone-1440; at 1024: fence-1400, walkway-800, deck-1000, stone-1200; at 768: fence-1000, walkway-800, deck-620, stone-1000; at 699: fence-1400, walkway-1400, deck-1400, stone-1440; at 390 and 375: fence-1000, walkway-800, deck-1000, stone-1000. The deck `sizes` asks for 700px above 1350px so DPR 2 loads its 1400x1050 variant, which covers the 400px box height. No file is shown wider than its pixels at DPR 1 or DPR 2.
 
 ## 4. References opened 2027-01-01
 
@@ -158,6 +160,17 @@ Checked and not used: The Gardner's Inc. (https://thegardnersinc.com/) answered 
 - Contrast: ink on white 18.4:1, ink on sand 17.9:1, navy on sand 13.6:1, muted on sand 9.1:1, white on navy 13.7:1, sky label on navy 10.9:1, light body on navy 8.7:1, white on red 5.83:1; hero text over the navy scrim measured on the rendered screenshot (section 7).
 - Not the default cream-and-serif or black-and-neon look: a navy and red trade palette with Barlow, square 2px buttons, real work photos and no serif.
 
+#### Fix pass lock (2027-01-01, live; C1 and C5; replaces the values above)
+
+- Display: Rubik italic variable 700 to 900 (OFL; `rubik-italic-var.woff2` 36,616 bytes + `OFL-Rubik.txt`), a heavy slanted sans taken from the italic lime door decal on the company truck (c06). Used for h1, h2, h3, brand, labels, figcaptions, buttons, phone, proof strong and the footer name. Body stays Barlow 400/600/700 (16px floor kept). Removed: `barlow-800.woff2`, `barlow-condensed-700.woff2`, `barlow-condensed-800.woff2`, `OFL-BarlowCondensed.txt`.
+- Accent source: the truck decal in c06. Sampled decal green `#627D43` (hue 87.9, saturation 0.46, value 0.49): 4.63:1 with white (passes) but 4.23:1 on the paper ground (fails 4.5:1). Leaf highlight `#8CAE54`: 2.53:1 with white (fails). Neither is used for text or buttons.
+- Accent in use: deeper shade of the same lime hue, `#496628`: white on it 6.53:1, on white 6.53:1, on paper `#F4F5F1` 5.97:1, on stone `#E6E8E1` 5.29:1; hover `#354D18`: white 9.43:1. Tint `#D6E5B0` on dark grounds only: 14.36:1 on `#0D0F10`, 14.46:1 on `#0C0E0F`. One accent only. Accent jobs: Call buttons, labels on light grounds (`.label.dark`), the visit phone link and Directions link.
+- Grounds: `#FFFFFF` white, `#F4F5F1` paper, `#E6E8E1` stone, `#0D0F10` black (hero panel and reviews band), `#0C0E0F` ink (footer); text `#0C0E0F` ink, `#3F4A43` muted, `#EDF0EA` hero lead, `#D9DED6` light body on dark; hairline `rgba(13,15,16,.22)`.
+- Contrast of the live pairs: white on accent 6.53:1; accent on paper 5.97:1; white on hover 9.43:1; tint on black 14.36:1; white on black 19.21:1; lead on black 16.7:1; light body on black 14.06:1; muted on paper 8.44:1; muted on white 9.24:1; ink on paper 17.67:1; ink on white 19.35:1; white on ink 19.35:1. axe-core (default rules) reports 0 violations at all seven widths.
+- Focus ring: one `:focus-visible` rule reads `--ring`; white on `.top`, `.hero`, `.reviews` and `.foot`, ink `#0C0E0F` default on light grounds (3px, 3px offset).
+- Meta theme-color `#0D0F10`; favicon recoloured black `#0D0F10` with `#D6E5B0` rails. Title, description, canonical, robots, OG, Twitter and JSON-LD unchanged.
+- Hero (C5): split, not full-bleed. Black panel with copy left, c05 trench photo as a 3:4 plate right (max 561px at 1440, 440px stacked under the copy below 900px). The old full-bleed cover needed 2880 device px at 1440 DPR 2 while the c05 crop is 2702px wide and files stopped at 1800px (soft on Retina), and it showed 1500px at 1.05x its width at DPR 1. The split shows the file at or below its real size at DPR 1 and DPR 2 (max 0.984x). No stock or AI image added.
+
 ### Page composition plan
 
 - Direction / hero pattern: A editorial/photo-led, C supporting; hero pattern 1, photo cover (full-bleed photo, full viewport height, left navy scrim on desktop, bottom scrim on phones).
@@ -185,7 +198,7 @@ Checked and not used: The Gardner's Inc. (https://thegardnersinc.com/) answered 
 
 | Business name | Industry | Display font | Body font | Palette (ground / ink / accent) | As-built archetype | Hero composition | Gallery arrangement | Service presentation | Visual identity | Reference sites (opened) | Status / notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Craig Dool Property Maintenance (rebuild, `looks/craig-dool/rebuild/`) | Property maintenance, Guelph | Barlow 800 + Barlow Condensed 800 | Barlow 400, 600 and 700 | #FBFAF7 sand, #FFFFFF white, #052F52 navy, #CC0220 red | A editorial/photo-led, C supporting | Photo cover: full-bleed c05 trench photo at 100svh, left navy scrim, type left | Asymmetric sheet: fence 7 (0.94) beside walkway 5 (3:4), deck 5 (4:3) beside stone edge 7 (16:9) | Ruled two-column list of 7 services opened and closed by 2 hairlines | Navy and red trade field, full-bleed excavation hero, Barlow 800 and Condensed phone display | Boston Landscape Co. (winner), Vertdure, Nice & Tidy Landscaping, Lawn Guys Co. | Built 2027-01-01. One page at `looks/craig-dool/rebuild/`; old `look-1` to `look-5`, `facts.md`, `styles.md` untouched. Facts in `leads/craig-dool-facts.md`. Superseded by the final row in `docs/system/ledger.md`, which carries the built values (walkway 3:4, Barlow 400, 600 and 700). |
+| Craig Dool Property Maintenance (rebuild, `looks/craig-dool/rebuild/`) | Property maintenance, Guelph | Barlow 800 + Barlow Condensed 800 | Barlow 400, 600 and 700 | #FBFAF7 sand, #FFFFFF white, #052F52 navy, #CC0220 red | A editorial/photo-led, C supporting | Photo cover: full-bleed c05 trench photo at 100svh, left navy scrim, type left | Asymmetric sheet: fence 7 (0.94) beside walkway 5 (3:4), deck 5 (4:3) beside stone edge 7 (16:9) | Ruled two-column list of 7 services opened and closed by 2 hairlines | Navy and red trade field, full-bleed excavation hero, Barlow 800 and Condensed phone display | Boston Landscape Co. (winner), Vertdure, Nice & Tidy Landscaping, Lawn Guys Co. | Built 2027-01-01. One page at `looks/craig-dool/rebuild/`; old `look-1` to `look-5`, `facts.md`, `styles.md` untouched. Facts in `leads/craig-dool-facts.md`. Superseded by the final row in `docs/system/ledger.md`, which carries the built values (walkway 3:4, Barlow 400, 600 and 700). This pre-build proposal predates the 2027-01-01 fix pass: the live row carries Rubik italic display, accent `#496628`, the split hero and the work-sheet height rule. |
 
 ## 7. Build and QA record
 
@@ -214,4 +227,65 @@ Critic pass 3 (freebuff-auditor, same model, provisional), 2027-01-01: 94/100, n
 Publish boundary (decided after pass 3): the payload ships the page folder including `notes/qa/` (QA screenshots and `report.json`, about 4.0 MB), the facts ledger, the two tools, the six reference screenshots and the ledger row. Live URL: https://colinfmalcolm-beep.github.io/demos/looks/craig-dool/rebuild/. Live QA and the publish commit sha are recorded in the publish record line below.
 
 Publish record: Published 2027-01-01 via one-shot GitHub Actions workflow in commit a38074d723a958b931c4d76f77511e588d4ce2f7 ("Rebuild Craig Dool Property Maintenance at looks/craig-dool/rebuild with facts, references and QA"). The workflow file `.github/workflows/craig-dool-rebuild.yml` was removed by that commit and is not on main. Old `look-1` to `look-5`, `facts.md` and `styles.md` are byte-identical to the base commit. Live at https://colinfmalcolm-beep.github.io/demos/looks/craig-dool/rebuild/. Live QA with the same harness against the live URL passed at 1440, 1200, 1024, 768, 699, 390 and 375 plus 390x664: no sideways scroll; hero height equals viewport height; 0 text under 16px; 0 taps under 44px; 0 single-word last lines; axe 0 violations at all seven widths; no console errors or failed requests; exactly 2 hairlines; red only on the 2 Call buttons; images not upscaled at DPR 1 or DPR 2; all 19 focus stops show a 3px ring; 0 animations under reduced motion; JS off shows all 2,647 characters; metadata, canonical, robots, OG and Twitter complete and JSON-LD parsing; live og.jpg (122,980 bytes), hero-trench-1500.avif (249,629 bytes), Barlow fonts, favicon.svg and notes/qa/report.json all return HTTP 200 with the right content types.
+
+## 8. Fix pass 2027-01-01 (independent critic 86/100, 95 gate)
+
+- An independent critic scored the first publish 86/100 against the 95 gate, with no critical faults, and named five faults C1 to C5. This pass changes only those five items; layout, section order, section rhythm and page copy are unchanged except the C4 snow sentence. No stock or AI images were added.
+- Not self-scored: a fresh independent critic pass after this fix was not run.
+
+### C1 identity: accent and display face from the shop's own truck
+
+- Source: c06, the company pickup on its own Google listing. Black Ram pickup, lime-green italic door decal "Craig Dool / PROPERTY MAINTENANCE / 519-362-0609" with a leaf in a white keyline. The white van in c05 belongs to another company and was not used.
+- Sampled shop colours, and why they are not used raw: decal green `#627D43` (hue 87.9, saturation 0.46, value 0.49) gives 4.63:1 with white (passes) but 4.23:1 on the paper ground `#F4F5F1` (fails 4.5:1). The bright leaf highlight `#8CAE54` gives 2.53:1 with white (fails). Used a deeper shade of the same lime hue, `#496628`: white on it 6.53:1, on white 6.53:1, on paper 5.97:1, on stone 5.29:1; hover `#354D18` 9.43:1. Tint `#D6E5B0` on dark grounds only (14.36:1 on `#0D0F10`, 14.46:1 on `#0C0E0F`). One accent only.
+- Display face: Rubik italic variable 700 to 900 (heavy slanted sans matching the decal lettering), replacing Barlow 800 and Barlow Condensed. Body stays Barlow 400/600/700 at 16px or more. Files: `rubik-italic-var.woff2` (36,616) and `OFL-Rubik.txt` added; `barlow-800.woff2`, `barlow-condensed-700.woff2`, `barlow-condensed-800.woff2` and `OFL-BarlowCondensed.txt` removed. h1, h2, h3, brand, labels, figcaptions, buttons, phone, proof strong and footer name use Rubik italic.
+- Palette: black `#0D0F10`, ink `#0C0E0F`, paper `#F4F5F1`, white `#FFFFFF`, stone `#E6E8E1`, muted `#3F4A43`, light body `#D9DED6`, hero lead `#EDF0EA`, hairline `rgba(13,15,16,.22)`. Favicon recoloured `#0D0F10` with `#D6E5B0` rails; theme-color `#0D0F10`. Title, description, canonical, robots, OG, Twitter and JSON-LD unchanged.
+- Contrast (WCAG luminance, computed): white on accent 6.53:1; accent on white 6.53:1; accent on paper 5.97:1; accent on stone 5.29:1; white on hover 9.43:1; tint on black 14.36:1; tint on ink 14.46:1; white on black 19.21:1; lead on black 16.7:1; light body on black 14.06:1; light body on ink 14.16:1; muted on paper 8.44:1; muted on white 9.24:1; ink on paper 17.67:1; ink on white 19.35:1; white on ink 19.35:1. Nothing used falls below 4.5:1.
+
+### C2 work rows: one shared height rule
+
+- One rule: `.sheet img{width:100%;height:var(--work-h);object-fit:cover}` with per-figure object-position; `--work-h: clamp(214px, 27.8vw, 400px)` in two columns and `clamp(250px, 44vw, 330px)` below 700px; `.sheet p{min-height:4.5em}` (three-line caption floor at 18px/1.5) on all four captions; the old 700-1199px nth-child rule is removed. `.sheet` max-width 1200px, centred, `column-gap: clamp(18px,2vw,28px)`.
+- Measured image heights: 1440 400px; 1200 333.6; 1024 284.7; 768 214; 699 307.6; 390 250; 375 250. All four figure heights are equal in every row at every width (1440 534.3; 1200 464.2; 1024 412.5; 768 341.8; 699 435.4; 390 377.8; 375 377.8); no caption exceeds its three-line floor; row tops match within 0px.
+- Photo changes: work-stone re-exported from the full c00 frame 1440x810 (no crop) as 1440/1200/1000/520 webp; old work-stone-700 removed; work-walkway-1400 added; deck variants unchanged, but its `sizes` asks for 700px above 1350px so DPR 2 loads deck-1400 (its 1000x750 file is shorter than 2 x 400px box height). `tools/craig-dool-rebuild/build-assets.mjs` updated (full flag for stone, stone variants, walkway 1400).
+
+### C3 reviews void: columns balanced
+
+- The old 256px empty gap at 1024 is gone. At 1024px and wider the lead quote is set at 34.5px (1024-1252px), 35.5px (1253-1283px) and 35px (1284px and up), line-height 1.32, on a 1.06fr / .94fr grid. Side column bottom minus lead column bottom: 1440 -5.6px, 1200 +12.4px, 1024 -23.3px; a 4px-step scan from 1024 to 1440 found a worst gap of 23.9px, less than one side line (29.45px) and one lead line (44.9 to 47.5px). Below 1024px the band is one column with gap `clamp(22px,2.4vw,28px)` (22px at 390 and 375, 28px at 768); no empty band taller than a line.
+
+### C4 snow row: category only
+
+- Services row 7 copy cut from "Winter clearing for homes and commercial properties." to "Snow removal." (listing category only). No replacement claim added. F16 and F9 updated; the hero lead and JSON-LD keep the F9 homes and commercial phrase unchanged.
+
+### C5 hero: split hero, never upscaled
+
+- Chose a split hero: black panel with copy left, c05 trench photo as a 3:4 plate right (max 561px at 1440, 496.5px at 1200, 422.6px at 1024; stacked under the copy below 900px, max 440px at 768 and 699; 335px at 390 and 320px at 375). Reason: a full-bleed hero needed 2880px at 1440 DPR 2, but the c05 crop is 2702px wide and the files stopped at 1800px, so the photo was soft on Retina and shown at about 1.05x its file width at DPR 1. The shop's other photos are portrait 3120x4160 with 25% crops at most 2702px wide, so no own photo fills a full-screen 1440-wide hero at DPR 2 without upscaling. No stock or AI image added.
+- `sizes="(min-width: 900px) 46vw, (min-width: 600px) 440px, calc(100vw - 40px)"` on the preload, AVIF source and WebP fallback img. DPR 1 picks 900 AVIF at all seven widths (max 561/900 = 0.62x); DPR 2 picks 1500 AVIF at 1440, 1200 and 1024 (1122 / 993 / 845 device px) and 900 at 768, 699, 390 and 375 (880 / 880 / 670 / 640). 1800 AVIF stays as an unused ceiling variant; WebP fallback 1450.
+
+### Local QA 2027-01-01 (final fix build, before publish)
+
+| Check | Result |
+|---|---|
+| Widths 1440x900, 1200x900, 1024x768, 768x1024, 699x900, 390x844, 375x667; first screen and full page; screenshots saved and viewed | pass |
+| Sideways scroll | 0 at all 7 widths (scrollWidth = clientWidth) |
+| Text under 16px | 0 |
+| Tap targets under 44px | 0 |
+| Call action above the fold | hero Call button bottom 666.9/900 (1440), 644.8/900 (1200), 565.3/768 (1024), 379.3/1024 (768), 445.4/900 (699), 419.5/844 (390), 419.5/667 (375); 390x664: 419.5/664 |
+| Work rows | all four figures equal height at every width: 534.3 (1440), 464.2 (1200), 412.5 (1024), 341.8 (768), 435.4 (699), 377.8 (390), 377.8 (375); image height 400 / 333.6 / 284.7 / 214 / 307.6 / 250 / 250; caption overflow 0 |
+| Reviews | 2 columns at 1440, 1200, 1024: column bottoms within 23.3px (1440 -5.6, 1200 +12.4, 1024 -23.3); 1 column at 768, 699, 390, 375 with row gap 22px (28px upper clamp); no empty band taller than a line |
+| axe-core (default rules) | 0 violations at all 7 widths |
+| Console errors, page errors, failed requests | 0 |
+| Images | all loaded; DPR 1 and DPR 2 picks at or below real file pixels at all 7 widths (worst cover scale 0.9877, stone-1440 at 1440 DPR 2); 0 upscaled, 0 shown wider than file |
+| DPR 2 worst cover scale by width | 1440 0.9877 (stone-1440); 1200 0.8932 (fence-1400); 1024 0.9359 (walkway-800); 768 0.9204 (deck-620); 699 0.9778 (hero-900); 390 0.8881 (stone-1000); 375 0.8881 (stone-1000) |
+| Headings, fonts | 1 h1, 4 h2; fonts loaded: Barlow 400/600/700 + Rubik italic variable 700-900; 0 animations (document.getAnimations = 0), no transition, no script |
+| Metadata / JSON-LD | unchanged from first publish: title 51 chars, description 157 chars, canonical, robots noindex nofollow, theme-color #0D0F10, OG/Twitter, LocalBusiness + GeneralContractor JSON-LD, 65 Duke St Guelph ON N1E 5L1, (519) 362-0609, 4.8 / 26, open 24 hours |
+| Weight | 1440 DPR 1: 700,044 bytes (683.6 KiB / 0.67 MB): HTML 36,483; fonts 104,372; favicon 430; hero-900 138,613; fence-1000 149,200; walkway-560 62,668; deck-1000 113,606; stone-1000 94,672. 1440 DPR 2: 1,306,994 bytes (1.25 MB), recorded; under 1 MB at DPR 1 |
+| Not run | Lighthouse, a real phone, 200 percent zoom |
+
+### Publish record (fix pass)
+
+- Fix publish commit: PENDING-PUBLISH-SHA
+- PENDING-PUBLISH-DETAILS
+
+### Live QA (fix pass)
+
+- PENDING-LIVE-QA
 

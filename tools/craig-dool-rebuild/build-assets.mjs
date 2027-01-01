@@ -3,8 +3,9 @@
 //
 // Rebuilds every web photo for looks/craig-dool/rebuild/ from the business's
 // own Google listing uploads (c00 to c07, original size =s0), plus the 1200x630
-// og.jpg. One crop rule (25 percent of area), one grade (strength 0.9), never
-// wider than the real crop pixels.
+// og.jpg. One crop rule (25 percent of area; work-stone uses the full frame
+// because its source is only 1440 wide), one grade (strength 0.9), never wider
+// than the real crop pixels.
 //
 // Usage: node tools/craig-dool-rebuild/build-assets.mjs
 // Needs sharp (installed in starters/).
@@ -56,15 +57,15 @@ export const JOBS = [
   },
   {
     name: "work-walkway", src: "c04.jpg", focus: [50, 58],
-    variants: [[1200, "webp", 65], [800, "webp", 65], [560, "webp", 72]],
+    variants: [[1400, "webp", 64], [1200, "webp", 65], [800, "webp", 65], [560, "webp", 72]],
   },
   {
     name: "work-deck", src: "c03.jpg", focus: [45, 52],
     variants: [[1400, "webp", 65], [1000, "webp", 65], [620, "webp", 72]],
   },
   {
-    name: "work-stone", src: "c00.jpg", focus: [50, 55],
-    variants: [[1000, "webp", 72], [700, "webp", 72], [520, "webp", 78]],
+    name: "work-stone", src: "c00.jpg", full: true,
+    variants: [[1440, "webp", 68], [1200, "webp", 68], [1000, "webp", 70], [520, "webp", 76]],
   },
 ];
 
@@ -117,12 +118,12 @@ async function main() {
   for (const job of JOBS) {
     const srcPath = path.join(RAW, job.src);
     const [W, H] = REAL[job.src];
-    const box = job.box || cropBox(W, H, job.focus);
-    const cropPercent = checkCrop(job.name, W, H, box);
+    const box = job.full ? { left: 0, top: 0, width: W, height: H } : (job.box || cropBox(W, H, job.focus));
+    const cropPercent = job.full ? 0 : checkCrop(job.name, W, H, box);
     const tile = await grade(await sharp(srcPath).autoOrient().extract(box).png().toBuffer(), { strength: STRENGTH }).png().toBuffer();
     const outputs = [];
     for (const [width, format, quality] of job.variants) {
-      if (width >= box.width) throw new Error(`${job.name}: width ${width} is not below crop width ${box.width}`);
+      if (width > box.width) throw new Error(`${job.name}: width ${width} is above crop width ${box.width}`);
       const file = path.join(OUT, `${job.name}-${width}.${format}`);
       const pipe = sharp(tile).resize({ width, withoutEnlargement: true });
       if (format === "avif") await pipe.avif({ quality, effort: 6 }).toFile(file);
