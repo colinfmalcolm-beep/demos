@@ -1,0 +1,96 @@
+name: the-patch-publish
+on:
+  push:
+    branches: [the-patch-build]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: the-patch-build
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install sharp
+        run: npm install sharp --no-audit --no-fund
+      - name: Build the page images and fonts from the shop's own sources
+        run: |
+          mkdir -p /tmp/patchraw looks/the-patch/new/assets/img looks/the-patch/new/assets/fonts
+          curl -sSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5zhctYf1Cw6yAfpzbPVa1r9TXrQJND1kfU_RKn4wVTaFBO5pLaNF8UG1leVK0QLly_zhlOXmmHs_7732A6dAOBWRq15hlc_XO_SqDEzubYTI4kQk0-NiLXrS_2gzAz08n1Qast=s0" -o /tmp/patchraw/g1.jpg
+          curl -sSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4_w8npWI6MQQX_dTnteK-712PSkc4g9I9ZQLYNv7HFNCqDM8fqM9V5Y52cfhDT3w18w795bYkYLFMJfYyWwv79hKFvgTG4pe1SeaECOhsNBgxleNRoGh6JFCp96MD-yWZu9mrXLA=s0" -o /tmp/patchraw/g2.jpg
+          curl -sSL "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6Fa5ILZvUDbv6qt3lSsn3yOWGWISE73Fdw2CHzH1P706e6NXVrNTS05OqkM9XyPOGxQcEQb1ed8ao_9f0jzDUITJR2gkdxthwrObK9efRWnHC5RjagapNWZ-C5Kj7UBIPeZnCetHMNTGw4=s0" -o /tmp/patchraw/g4.jpg
+          curl -sSL "https://thepatchsolutions.com/assets/images/image07.jpg?v=b8232575" -o /tmp/patchraw/site-image07.jpg
+          curl -sSL "https://cdn.jsdelivr.net/fontsource/fonts/caprasimo@latest/latin-400-normal.woff2" -o looks/the-patch/new/assets/fonts/caprasimo-latin-400-normal.woff2
+          curl -sSL "https://cdn.jsdelivr.net/fontsource/fonts/public-sans@latest/latin-400-normal.woff2" -o looks/the-patch/new/assets/fonts/public-sans-latin-400-normal.woff2
+          curl -sSL "https://cdn.jsdelivr.net/fontsource/fonts/public-sans@latest/latin-600-normal.woff2" -o looks/the-patch/new/assets/fonts/public-sans-latin-600-normal.woff2
+          curl -sSL "https://raw.githubusercontent.com/google/fonts/main/ofl/caprasimo/OFL.txt" -o looks/the-patch/new/assets/fonts/OFL-Caprasimo.txt
+          curl -sSL "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/OFL.txt" -o looks/the-patch/new/assets/fonts/OFL-PublicSans.txt
+          node - <<'JS'
+          const fs = require('fs');
+          const sharp = require('sharp');
+          const RAW = '/tmp/patchraw/';
+          const OUT = 'looks/the-patch/new/assets/img/';
+          const S = 0.8;
+          const GR = { contrast: 1.04, lift: 3, warm: [245, 236, 221], warmMix: 0.055, saturation: 1.06 };
+          const grade = (input) => {
+            const a1 = 1 + (GR.contrast - 1) * S;
+            const b1 = 128 * (1 - a1) + GR.lift * S;
+            const mix = GR.warmMix * S;
+            const a2 = 1 - mix;
+            const a = [a1 * a2, a1 * a2, a1 * a2];
+            const b = [0, 1, 2].map((i) => a2 * b1 + mix * GR.warm[i]);
+            return sharp(input).autoOrient().linear(a, b).modulate({ saturation: 1 + (GR.saturation - 1) * S });
+          };
+          (async () => {
+            const avif = [
+              ['g1.jpg', { left: 0, top: 140, width: 4032, height: 2268 }, 'hero-window', [[2880, 50, 4], [1920, 52, 4], [1440, 58, 4], [960, 60, 4], [640, 62, 5]]],
+              ['g1.jpg', { left: 500, top: 140, width: 2240, height: 2218 }, 'hero-window-mobile', [[900, 54, 4], [600, 62, 5]]],
+            ];
+            for (const [src, crop, name, outs] of avif) {
+              const base = await grade(RAW + src).extract(crop).png().toBuffer();
+              for (const [w, q, e] of outs) {
+                await sharp(base).resize({ width: w }).avif({ quality: q, effort: e }).toFile(OUT + name + '-' + w + '.avif');
+              }
+            }
+            const webp = [
+              ['site-image07.jpg', { left: 0, top: 0, width: 1440, height: 1800 }, 'sell-flatlay', [[1040, 74], [1000, 78], [720, 78], [480, 78]]],
+              ['looks/the-patch/assets/photos/mannequins.jpg', { left: 60, top: 60, width: 1210, height: 1654 }, 'mannequins', [[1140, 74], [840, 78], [600, 78], [420, 78]]],
+              ['g4.jpg', { left: 100, top: 150, width: 1336, height: 2018 }, 'racks', [[800, 76], [600, 76], [400, 76]]],
+              ['looks/the-patch/assets/photos/tee.jpg', { left: 60, top: 60, width: 1127, height: 1127 }, 'tee', [[700, 78], [500, 78], [340, 78]]],
+              ['g2.jpg', { left: 80, top: 60, width: 1888, height: 1258 }, 'inside', [[1160, 72], [1000, 76], [720, 76], [480, 76]]],
+            ];
+            for (const [src, crop, name, outs] of webp) {
+              const path = src.startsWith('looks/') ? src : RAW + src;
+              const base = await grade(path).extract(crop).png().toBuffer();
+              for (const [w, q] of outs) {
+                await sharp(base).resize({ width: w }).webp({ quality: q }).toFile(OUT + name + '-' + w + '.webp');
+              }
+            }
+            const og = await grade(RAW + 'g1.jpg').extract({ left: 0, top: 340, width: 4032, height: 2117 }).png().toBuffer();
+            await sharp(og).resize(1200, 630).jpeg({ quality: 80, mozjpeg: true }).toFile(OUT + 'og.jpg');
+            const list = fs.readdirSync(OUT).sort().map((f) => {
+              const b = fs.readFileSync(OUT + f);
+              return { f, bytes: b.length, sha: require('crypto').createHash('sha256').update(b).digest('hex').slice(0, 16) };
+            });
+            fs.writeFileSync('the-patch-assets.json', JSON.stringify(list, null, 1));
+            console.log(JSON.stringify(list));
+          })();
+          JS
+          rm -f the-patch-assets.json
+      - name: Publish to main and remove this one-shot workflow
+        run: |
+          git config user.name 'the-patch-bot'
+          git config user.email 'the-patch-bot@users.noreply.github.com'
+          git add -A looks/the-patch/new leads/the-patch-facts.md
+          git commit -m "Build The Patch page images and fonts" || echo 'nothing to commit'
+          git checkout -B main origin/main
+          git merge --no-ff --no-edit -m "Publish The Patch flagship build" the-patch-build
+          git rm -q .github/workflows/the-patch-publish.yml
+          git commit -m "Remove one-shot the-patch-publish workflow"
+          git push origin main
+          git push origin --delete the-patch-build || true
