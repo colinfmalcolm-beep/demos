@@ -1,0 +1,66 @@
+name: Publish Seona's African Braids rebuild
+
+on:
+  push:
+    paths:
+      - .github/workflows/seonas-braids-publish.yml
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/sp && cd /tmp/sp
+          curl -fsSL --retry 5 --retry-delay 2 -o part0 "https://envs.sh/WunNud8O.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o part1 "https://envs.sh/8G9SbELn.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o part2 "https://envs.sh/1lOaiUSs.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o part3 "https://envs.sh/qNXuNmYb.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o part4 "https://envs.sh/GVbYaoiC.bin"
+          cat part0 part1 part2 part3 part4 > payload.tar.gz
+          echo "f7e166152bf0eb5fdfe9392845d6214636c1a51c411d9e9fa1f0f9e914cbdc57  payload.tar.gz" | sha256sum -c -
+          curl -fsSL --retry 5 --retry-delay 2 -o manifest.sha256 "https://envs.sh/ygT4LY42.txt"
+          echo "174b9e65c6fc693fce2d1470dffa7fc5337702d2f81514937dcf00f3d0331672  manifest.sha256" | sha256sum -c -
+          mkdir root && tar -xzf payload.tar.gz -C root
+          cd root
+          ok=$(sha256sum -c /tmp/sp/manifest.sha256 2>/dev/null | grep -c ': OK$')
+          echo "manifest files OK: $ok"
+          test "$ok" = "44"
+      - name: Apply files, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          ROOT=/tmp/sp/root
+          mkdir -p looks/seonas-braids/rebuild
+          cp -R "$ROOT/looks/seonas-braids/rebuild/." looks/seonas-braids/rebuild/
+          cp "$ROOT/leads/seonas-braids-facts.md" leads/seonas-braids-facts.md
+          cp "$ROOT/docs/references/"seona-*.jpg docs/references/
+          for f in docs/system/ledger.md docs/references-index.md; do
+            cp "$f" /tmp/sp/current.md
+            if cmp -s "$ROOT/base/$f" /tmp/sp/current.md; then
+              cp "$ROOT/$f" "$f"
+            else
+              set +e
+              git merge-file -p "$ROOT/$f" "$ROOT/base/$f" /tmp/sp/current.md > /tmp/sp/merged.md
+              rc=$?
+              set -e
+              if [ "$rc" -ne 0 ]; then echo "CONFLICT merging $f"; exit 1; fi
+              cp /tmp/sp/merged.md "$f"
+            fi
+          done
+          git rm -q .github/workflows/seonas-braids-publish.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short | tail -60
+          git commit -m "Rebuild Seona's African Braids at looks/seonas-braids/rebuild with facts, references and QA"
+          git pull --rebase origin main
+          git push origin HEAD:main
