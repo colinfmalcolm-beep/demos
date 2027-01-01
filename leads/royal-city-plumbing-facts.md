@@ -273,9 +273,15 @@ No photo passes the 24+/30 hero gate with 4+/5 direction fit for a full-screen e
 - Pass 2: 93.0/100, fail (below 95), no critical or major faults. Minor: records still said 400px; about grid left a 305px gap at 1440. Fixed: all 400px references to 350px; about grid capped at 1040px aligned with the services menu (copy to photo gap 158px at 1440, photo right edge 1133).
 - Pass 3: 94.0/100, fail (below 95 by 1 point), no critical or major faults, whole-page rule met. Minor record fixes only (family photo ground white; contrast 15.3:1), applied. Stop rule applied at pass 3: the remaining gap is photo supply (soft 870px family cut-out, no finished-job or owner-at-work photo for the hero) and owner facts, not code or layout. The builder did not score its own page.
 
-### Live record
+### Live record (2027-01-01)
 
-- Publish commit: pending.
-- Workflow: `.github/workflows/royal-city-plumbing-publish.yml` triggered on the workflow file push, verified the payload sha256, applied the files, removed itself, committed as github-actions[bot].
+- Publish commit: `518d390` ("Rebuild Royal City Plumbing and Gas Works page", github-actions[bot]; 21 files: the rebuild page, 12 images, 5 font files, favicon, facts record, ledger row; temporary workflow `.github/workflows/royal-city-plumbing-publish.yml` added in `9443ae8` and removed in `518d390`).
+- Workflow: run `53111919311` on `main`, conclusion success. Payload `payload.tar.gz` sha256 `19c1853f555a2e8bc74349fc9ecbf7150aa43dfaf0b07604f73802495f9a7702`; manifest sha256 `7d87438ad06ca08709534370a7851d019eb9d8ccd4fb3c017fd85638ae08ff34`; all 20 manifest files verified in the run.
 - Live URL: https://colinfmalcolm-beep.github.io/demos/looks/royal-city-plumbing/rebuild/
-- Live QA: pending.
+- Live QA, 2027-01-01, cache buster `?v=live-20270101a`, Chromium via cloud preview:
+  - Page HTTP 200; assets HTTP 200 with correct types: og.jpg 1200x630 111,045 bytes, work-900.webp 89,060, van-1100.webp 96,598, family-700.webp 37,364, logo.png 26,100, favicon.svg 195, hanken-grotesk-800.woff2 13,860.
+  - Widths 1440, 1200, 768, 390, 375: no sideways scroll; 0 text under 16px; 0 links under 44px; 0 single-word last lines; all images loaded and rendered at or below real pixels; anchors land 17px below the sticky header; Top returns scrollY 0.
+  - Title 57 chars, description 153 chars, canonical, robots noindex nofollow, og:image absolute URL, one h1, fonts loaded, JSON-LD Plumber 5.0 / 37. axe-core 4.10.2 at 1440 and 390: 0 violations (7 hero items incomplete over the radial tint, hand-checked on the local build: all above 4.5:1 for normal text). No console errors; no 4xx responses. One cancelled request (van-1100.webp) during rapid viewport changes; the file serves 200 on its own.
+  - Live screenshots: `work/shots/live-1440.png`, `live-1200.png`, `live-768.png`, `live-390.png`, `live-375.png` (chat workspace).
+  - Not run live: real phone, Lighthouse, 200 percent zoom.
+- Record commit: `docs/system/ledger.md` status set to Live; page file unchanged.
