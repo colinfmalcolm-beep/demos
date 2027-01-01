@@ -152,3 +152,25 @@ Default pattern reasons: none used (no centred hero with button, no service card
 ## 9. Technical QA (local build, 2027-01-01, then live)
 
 See section 10 for the filled QA results and log.
+
+## 10. QA results and log
+
+Critic gate: the named critic chat "Critics: Tortuga and AM Building rebuilds" (chatId 9ad20fa9-331e-4bca-b658-bdd265c858eb) was NOT reachable from the workspace. Fresh-eyes passes on the whole page were used instead (Freebuff auditor, same model, provisional). Pass 1: 95/100, pass, zero critical faults; three minor faults fixed. Pass 2: 90/100, fail, one major: phone mosaic tiles overlapped after the fix pass (grid-row persisted); fixed with grid-row auto for .m-a to .m-d at 640px, measured 0 overlapping tiles at 1440, 1200, 768, 390, 375. Pass 3: 96/100, pass, zero critical faults, whole-page rule met (categories 18/20, 19/20, 14/15, 15/15, 15/15, 10/10, 5/5). Remaining minor: gap above the tee tile at 390 (accepted as asymmetry).
+
+Awwwards Site of the Day question (answered in both pass 1 and pass 3): NO. Biggest gap: no distinctive interactive or motion moment. Below the hero the page is a well-composed static stack, and the street line repeats as a rule instead of something the visitor acts on. The gap was not fixed in this build (no JS, limited motion), so it is reported as the honest answer.
+
+Live QA (2027-01-01, https://colinfmalcolm-beep.github.io/demos/looks/the-patch/new/ with cache buster, full page scrolled, cloud browser): widths 1440, 1200, 1024, 768, 699, 390, 375. 0 console errors, 0 failed requests, 0 4xx responses, no sideways scroll at any width (scrollWidth <= innerWidth; 15px scrollbar accounts for the difference), all 6 images complete with alt text, all 3 fonts loaded (Caprasimo 400, Public Sans 400 and 600). Call button in the first screen at every width: bottom 438 at 1440, 402 at 1200, 366 at 1024, 315 at 768, 302 at 699, 384 at 390x844, 384 at 375x667.
+
+Image check (real file width vs shown CSS width, DPR 1 and DPR 2, PASS or FAIL per width; real widths from the exported files, not the preview proxy):
+- 1440 DPR 1: hero 1920 vs 1425 PASS; flat lay 720 vs 507 PASS; mannequins 600 vs 570 PASS; inside 720 vs 570 PASS; racks 400 vs 271 PASS; tee 340 vs 271 PASS. DPR 2: hero 2880 vs 2850 PASS; flat lay 1040 vs 1014 PASS; mannequins 1140 vs 1140 PASS; inside 1160 vs 1140 PASS; racks 800 vs 542 PASS; tee 700 vs 542 PASS.
+- 1200 DPR 1: hero 1920 vs 1185 PASS; 720 vs 468 PASS; 600 vs 525 PASS; 720 vs 525 PASS; 400 vs 250 PASS; 340 vs 250 PASS. DPR 2: hero 2880 vs 2370 PASS; 1040 vs 937 PASS; 1140 vs 1049 PASS; 1160 vs 1049 PASS; 800 vs 501 PASS; 700 vs 501 PASS.
+- 1024 DPR 1: hero 1920 vs 1009 PASS; 720 vs 391 PASS; 600 vs 438 PASS; 720 vs 438 PASS; 400 vs 209 PASS; 340 vs 209 PASS. DPR 2: hero 2880 vs 2018 PASS; 1040 vs 782 PASS; 1140 vs 877 PASS; 1160 vs 877 PASS; 600 vs 418 PASS; 700 vs 418 PASS.
+- 768 DPR 1: hero 1920 vs 753 PASS; 720 vs 520 PASS; 840 vs 520 PASS; 720 vs 337 PASS; 400 vs 337 PASS; 340 vs 337 PASS. DPR 2: hero 2880 vs 1506 PASS; 1040 vs 1040 PASS; 1140 vs 673 PASS; 1160 vs 673 PASS; 800 vs 673 PASS; 700 vs 673 PASS.
+- 699 DPR 1: hero 1920 vs 684 PASS; 720 vs 520 PASS; 840 vs 520 PASS; 720 vs 302 PASS; 400 vs 302 PASS; 340 vs 302 PASS. DPR 2: hero 2880 vs 1368 PASS; 1040 vs 1040 PASS; 1140 vs 604 PASS; 1160 vs 604 PASS; 800 vs 604 PASS; 700 vs 604 PASS.
+- 390 DPR 1: hero mobile 600 vs 375 PASS; 720 vs 331 PASS; 840 vs 331 PASS; 720 vs 331 PASS; 400 vs 160 PASS; 340 vs 160 PASS. DPR 2: hero mobile 900 vs 750 PASS; 1040 vs 662 PASS; 1140 vs 662 PASS; 1160 vs 662 PASS; 800 vs 319 PASS; 700 vs 319 PASS.
+- 375 DPR 1: hero mobile 600 vs 360 PASS; 720 vs 316 PASS; 840 vs 316 PASS; 720 vs 316 PASS; 400 vs 152 PASS; 340 vs 152 PASS. DPR 2: hero mobile 900 vs 720 PASS; 1040 vs 632 PASS; 1140 vs 632 PASS; 1160 vs 632 PASS; 800 vs 304 PASS; 700 vs 304 PASS.
+All widths PASS. No upscaling: every source is larger than every export (g1 4032, site-image07 1440, mannequins 1330, g2 2048, g4 1536, tee 1247).
+
+Delivered 1x weight at 1440 (GitHub Pages headers, encoded bodies): HTML 4,267 B; CSS 3,193 B; fonts 49,684 B; favicon 218 B; hero-window-1920.avif 262,195 B; sell-flatlay-720.webp 99,544 B; mannequins-600.webp 100,634 B; inside-720.webp 49,650 B; racks-400.webp 39,676 B; tee-340.webp 24,680 B. Total 633,741 B (619 KB) for the chosen files; 838,858 B (819 KB) counting the extra hero-window-1440.avif fetch that the img src fallback triggers before srcset selection. Both under 1 MB.
+
+Commits on main: `b138a86` build page images and fonts in CI; `a404f8b` publish The Patch flagship build (merge); `c9d9ead` remove one-shot the-patch-publish workflow. Branch the-patch-build deleted, workflow file gone from main. Second one-shot workflow the-patch-index adds the library card, this ledger row, this record and the 500x312 thumb, then removes itself.
