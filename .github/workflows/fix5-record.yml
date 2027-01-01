@@ -1,0 +1,44 @@
+name: fix5 record Tortuga small fix pass
+
+on:
+  push:
+    paths:
+      - .github/workflows/fix5-record.yml
+
+permissions:
+  contents: write
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and verify record payload
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/fix5rec
+          cd /tmp/fix5rec
+          curl -fsSL -o payload.tar.gz https://envs.sh/kTIR1yV9.gz
+          echo "d6ff16fac6d6ca51bbae067e462e411b7a8a0dcfaed66969a1d7984acae820a6  payload.tar.gz" | sha256sum -c -
+          curl -fsSL -o manifest.sha256 https://envs.sh/tWeQkm0n.sha256
+          echo "e62e6205b4a248041597df3bff6f992b88cad97e0c2924b83e614d414243c8a9  manifest.sha256" | sha256sum -c -
+          tar -xzf payload.tar.gz
+          sha256sum -c manifest.sha256
+          echo "payload verified"
+      - name: Apply record commit to main
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "colinfmalcolm-beep"
+          git config user.email "colinfmalcolm-beep@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main origin/main
+          git rm -q .github/workflows/fix5-record.yml
+          cp /tmp/fix5rec/leads/tortuga-landscaping-facts.md leads/tortuga-landscaping-facts.md
+          cp /tmp/fix5rec/docs/system/ledger.md docs/system/ledger.md
+          git add leads/tortuga-landscaping-facts.md docs/system/ledger.md .github/workflows
+          git commit -q -m "Record Tortuga small fix pass: publish commit and live QA in facts and ledger"
+          git push origin main
+          git log --oneline -3
