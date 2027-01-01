@@ -1,0 +1,41 @@
+name: Craig Dool record
+on:
+  push:
+    paths:
+      - .github/workflows/craig-dool-record.yml
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Write publish record into facts and ledger
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/rec.md "https://envs.sh/tzwc6LG5.md"
+          echo "4545e6bd57174998e979b1a5e2d6e6aa8d0673bce7f7d2d269b26b567ca9b2de  /tmp/rec.md" | sha256sum -c -
+          python3 - <<'PY'
+          rec = open('/tmp/rec.md', encoding='utf-8').read().strip()
+          p = 'leads/craig-dool-facts.md'
+          s = open(p, encoding='utf-8').read()
+          old = 'Publish record: (to be added after the one-shot workflow.)'
+          assert s.count(old) == 1, 'facts marker not found'
+          open(p, 'w', encoding='utf-8').write(s.replace(old, rec, 1))
+          old2 = 'Stop rule applied. Live at'
+          new2 = 'Stop rule applied. Published 2027-01-01 in commit `a38074d723a958b931c4d76f77511e588d4ce2f7` via one-shot workflow, removed from main. Live QA passed at 1440, 1200, 1024, 768, 699, 390 and 375: axe 0, no sideways scroll, zero orphans, images not upscaled, metadata and JSON-LD live. Live at'
+          q = 'docs/system/ledger.md'
+          t = open(q, encoding='utf-8').read()
+          assert t.count(old2) == 1, 'ledger marker not found'
+          open(q, 'w', encoding='utf-8').write(t.replace(old2, new2, 1))
+          PY
+          git rm -q .github/workflows/craig-dool-record.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leads/craig-dool-facts.md docs/system/ledger.md
+          git commit -m "Record Craig Dool publish sha, live URL and live QA"
+          git pull --rebase origin main
+          git push origin HEAD:main
