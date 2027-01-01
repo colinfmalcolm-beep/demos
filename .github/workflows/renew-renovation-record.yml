@@ -1,0 +1,35 @@
+name: Renew Renovation record
+on:
+  push:
+    paths:
+      - .github/workflows/renew-renovation-record.yml
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Write publish record into facts section 6
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/sec6.md "https://envs.sh/mv5FNIKM.md"
+          echo "fdb84dc55b6a1240eb20636f7c8d637c3ab35ef5b2b639bb761c791529ffc7d1  /tmp/sec6.md" | sha256sum -c -
+          python3 - <<'PY'
+          p = 'leads/renew-renovation-facts.md'
+          s = open(p, encoding='utf-8').read()
+          old = 'Publish details are added after the one-shot workflow run (live URL, commit sha, live QA).\n'
+          new = open('/tmp/sec6.md', encoding='utf-8').read()
+          assert s.count(old) == 1, 'marker line not found'
+          open(p, 'w', encoding='utf-8').write(s.replace(old, new, 1))
+          PY
+          git rm -q .github/workflows/renew-renovation-record.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leads/renew-renovation-facts.md
+          git commit -m "Record Renew Renovation publish sha, live URL and live QA"
+          git pull --rebase origin main
+          git push origin HEAD:main
