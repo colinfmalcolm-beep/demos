@@ -109,6 +109,8 @@ Opened live on 2027-01-01 with read_url (live fetch, HTTP 200, title and rendere
 
 ## 5. Photo audit (Step 2)
 
+- Note 2027-01-01 fix pass (R2): the van photo is no longer full-bleed; it is a contained plate max 900px CSS, never upscaled at DPR 1 or 2. The work photo and family inset are as scored below. See section 11.
+
 ### Sources swept (2027-01-01)
 
 - Google Business Profile listing photo area (signed out, limited view: one listing photo visible in the Overview and the photo viewer). The old 30 Dec 2026 capture recorded three listing photo URLs (p00, p01, p03); re-downloaded at original size (`=s0`) on 2027-01-01. p03 and p00 are the same file (identical md5 b8de59795a66522fb9224cbf7535088a), so the listing holds two unique photos: the van (2048x1536) and the work photo (3024x4032).
@@ -162,6 +164,8 @@ Opened live on 2027-01-01 with read_url (live fetch, HTTP 200, title and rendere
 No photo passes the 24+/30 hero gate with 4+/5 direction fit for a full-screen edge-to-edge hero (work photo 22/30, van 23/30, family 19/30). The van is 2048px wide (2000px or more) but is a 2014 snapshot with the van's rear at the frame edge and would be cut in half by a 9:16 phone crop, so it is not strong enough full-screen. The rebuild therefore opens **type-led** on a flat cream field with the tall work photo as the first-screen media column (pattern 10, service-led split), and uses the van at full-bleed width as a wide band at the largest size its pixels allow (1440 CSS, 2048 source, 1.42x). The owner/family photo is a small inset, 350px maximum (700px file = 2.0x at retina). Grade: tools/photo photo.mjs and starters/photo-grade.mjs, strength **0.9** on every photo.
 
 ## 6. Design strategy and plan (Steps 3 to 5)
+
+- Note 2027-01-01 fix pass (R1): the palette and display face described in this section were replaced with the shop's own water-blue palette and Nunito display face. Layout, section order, rhythm and copy are unchanged. See section 11.
 
 ### Design strategy: Royal City Plumbing and Gas Works (royal-city-plumbing)
 
@@ -285,3 +289,59 @@ No photo passes the 24+/30 hero gate with 4+/5 direction fit for a full-screen e
   - Live screenshots: `work/shots/live-1440.png`, `live-1200.png`, `live-768.png`, `live-390.png`, `live-375.png` (chat workspace).
   - Not run live: real phone, Lighthouse, 200 percent zoom.
 - Record commit: `docs/system/ledger.md` status set to Live; page file unchanged.
+
+## 11. Fix pass 2027-01-01 (independent critic 86/100, 95 gate)
+
+- An independent critic scored the first publish 86/100 against the 95 gate, with no critical faults. Faults: R1 identity (the page copied the Gareth Williams Heating cream/red palette and Hanken Grotesk headline face); R2 photos (only one work photo used; the 2014 van shot is soft for a 2014 photo).
+- This pass changes only R1 and R2. Layout, section order, section rhythm and all page copy are unchanged (body text before and after is identical: 3,171 characters).
+- Not self-scored: a fresh independent critic pass after this fix was not run.
+
+### R1 identity: colours and headline face from the shop's own photos
+
+- Sampled from the shop's own photos already in the repo (van photo p00 `van-1900.webp` and `r2-van.jpg`; logo `logo.png`; family photo): van body white #EEF1F4; van lettering #2C303E (letter strokes read darker, about #1A1F2A in use); dark glass #131B28; van water-stream blue #188DCD; logo water blue #8DD4F2; crown gold #EEC562; flame orange #F8AF3B; pipe grey #7B7C7F; sky #75AAE8.
+- One accent: the water blue, the plumbing mark in the logo and on the van. Gold and orange stay inside the photos and logo only. No second accent was added.
+- Shop colours that fail 4.5:1, and what replaced them:
+  - van water blue #188DCD: 3.66:1 with white, 3.34:1 on the ground. Used a deep shade of the same water blue (hue 203, saturation 79): #116192. White label on it 6.67:1; as text on white 6.67:1, on ground #F1F5F8 6.08:1, on mist #E3EDF5 5.62:1, on hero tint #DDEFFA 5.65:1. Hover/press #0B486C: white on it 9.73:1.
+  - logo water blue #8DD4F2: 1.64:1 on white. Used only on the dark ink band #111823 (10.89:1): big phone underline, directions and email underlines.
+  - crown gold #EEC562 (1.64:1), flame orange #F8AF3B (1.88:1), sky #75AAE8 (2.42:1), pipe grey #7B7C7F (4.17:1): not used for text or buttons; they remain in the photos and logo only.
+- Palette in use: ground #F1F5F8 (van white); surface #FFFFFF; mist band #E3EDF5 (sky blue on white); ink #1A1F2A (van lettering); soft #414C59; muted #5A6774; line-strong #C6D2DC; ink band #111823 (dark van glass); light #F1F5F8; light2 #B7C7D3; hero tint #DDEFFA.
+- Contrast: computed in the browser on 37 text and button pairs at 1440 and 375: minimum 5.28:1, none below 4.5:1. Key values: ink on ground 15.04:1; soft 7.97:1; muted 5.28:1; accent 6.08:1; soft on mist 7.37:1; muted on mist 4.88:1; accent on mist 5.62:1; light on ink 16.25:1; light2 on ink 10.28:1; white on ink 17.82:1; water blue #8DD4F2 on ink 10.89:1. Hero radial tint end #DDEFFA (axe marks the 7 hero items incomplete over the gradient; checked by hand there): ink 13.98:1, soft 7.41:1, muted 4.91:1, accent 5.65:1.
+- Display face: Nunito 800/900 (OFL; variable woff2 `nunito-var.woff2`, `OFL-Nunito.txt`), a heavy rounded sans taken from the heavy rounded lettering on the van and logo ("ROYAL CITY / Plumbing & Gas Works"). Used for h1 (900), h2 and h3 (800), service names, group labels, buttons and call links (800), the lead quote (800) and the big phone (900). Not the reference face.
+- Body face: Hanken Grotesk 400/600/700 (OFL, `OFL-HankenGrotesk.txt`), 17 to 19px, 16px floor kept on all labels. Hanken Grotesk 800 removed (file, @font-face, preload). Preload is now `nunito-var.woff2`.
+- Favicon recoloured: ink #111823 square, water blue #8DD4F2 drop. Meta theme-color #F1F5F8. Title, description, canonical, robots, OG, Twitter and JSON-LD are unchanged.
+
+### R2 photos: real pixel sizes, soft shot not stretched
+
+- Real pixel sizes checked with sharp before use: work-600/900/1200.webp 600x800, 900x1200, 1200x1600; van-700/1100/1600/1900.webp 700x420, 1100x660, 1600x960, 1900x1140; family-500/700.webp 500x247, 700x346; logo.png 525x230; og.jpg 1200x630.
+- Work photo (p01): the only real work photo in the repo. It stays the hero photo at max 520px CSS. DPR 1 uses work-600 (1.15x at 1440); DPR 2 uses work-1200 for 1040px (1.15x). The listing has only two unique photos (van p00, work p01); the own-site media library has the family photos, logo and brand strip only (all swept earlier). No stock or AI images were added.
+- Van photo (p00, 2014): was full-bleed up to 1425px CSS from a 1900px file (1.12x at DPR 1; upscaled at DPR 2: 1900px file for 2850px) and soft at that size. Now a contained plate, max 900px CSS centered, with the same statement band below. At 900px CSS: DPR 1 uses van-1100 (1.22x); DPR 2 uses van-1900 for 1800px (1.06x). At 390 (335px plate): DPR 1 uses van-700 (2.09x); DPR 2 uses van-700 for 670px (1.04x). No width shows a file wider than its pixels; no upscaling at 1x or 2x.
+- Family photo: about inset max 350px CSS. DPR 1 family-500 (1.43x); DPR 2 family-700 (1.00x). Logo: 148px CSS (122px on phones) from a 525px file (1.77x to 4.3x).
+- Markup: van picture sizes `(min-width: 940px) 900px, calc(100vw - 40px)`; van `img` width/height 1900x1140 (the largest real file); all three pictures otherwise unchanged.
+- Below 360px: header logo 92px and call button padding 11px 9px (max-width:359px media query) so the header fits at 320 with no sideways scroll; nothing changes at 375 and up. This was added because the Nunito 800 call label is wider than the old Hanken label.
+
+### Local QA 2027-01-01 (final fix build)
+
+| Check | Result |
+|---|---|
+| Widths 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844, 375x667; first screen and full page; screenshots viewed | pass |
+| Sideways scroll | 0 at all 7 widths; 0 in a 95-width sweep 320 to 1920 |
+| Text under 16px | 0 |
+| Tap targets under 44px | 0 |
+| Single-word last lines | 0 |
+| Call action above the fold | hero call button bottom 687/900 (1440), 653/800, 579/768, 397/1024, 392/900, 464/844 (390), 464/667 (375); header call visible at all times; 390x664 call button bottom 464/664 |
+| Console errors, page errors, failed requests, 4xx/5xx | 0 |
+| axe-core (wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa, best-practice) | 0 violations at 1440 and 390; 7 hero items incomplete over the radial tint, hand-checked at the tint end (all at or above 4.5:1) |
+| Images | all loaded; at or below real pixels at DPR 1 and DPR 2 (fresh-page checks); 0 upscaled; 0 shown wider than their file |
+| Headings, hairlines, fonts | 1 h1, 5 h2; 2 hairlines (header bottom, footer top); 4 fonts loaded (Hanken Grotesk 400/600/700, Nunito variable) |
+| Copy | identical to the first build; 0 dashes, 0 exclamation marks, 0 emoji, 0 banned words |
+| Weight | 313,390 bytes at 1440 DPR 1; worst case 546,056 bytes (all largest image variants and fonts); under 1 MB |
+| Reduced motion | scroll-behavior auto, transitions 0s |
+| Not run | Lighthouse, a real phone, 200 percent zoom |
+
+### Publish record (fix pass)
+
+- PENDING-PUBLISH
+
+### Live QA (fix pass)
+
+- PENDING-LIVE
