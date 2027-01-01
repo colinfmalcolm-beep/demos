@@ -107,7 +107,10 @@
        (less than one side line of 29.45px). Below 1024px the band is one column with gaps of 28px or less.
     C4 snow row: cut from "Winter clearing for homes and commercial properties." to "Snow removal." (listing
        category only, no scope claim). Recorded in leads/craig-dool-facts.md F16.
-    C5 hero: split hero instead of the full-bleed cover: black panel with the copy left, the c05 trench photo as a
+    Fix pass 2 2027-01-01 after the second independent critic scored the page 88/100 against the 95 gate: C6 weight: the four work photos (fence, walkway, deck, stone) are re-encoded as WebP (quality 60 to 72) with the same crops and grade and served as AVIF (quality 48 to 58) alongside WebP through <picture> elements; all four work photos stay at or above 1x at 1440 and 390.
+  C7 service list: the detail line under Snow removal is removed, so the row is the name only.
+  C8 shape: border-radius 0 on the Call button and on the sheet images.
+  C5 hero: split hero instead of the full-bleed cover: black panel with the copy left, the c05 trench photo as a
        3:4 plate right (max 561 px at 1440; stacked under the copy below 900px, max 440px). The full-bleed cover
        needed 2880px at 1440 DPR 2 while the c05 crop is 2702px wide and the files stop at 1800px, so it was
        upscaled on Retina. Never shown wider than the file; no upscaling at DPR 1 or DPR 2.
@@ -233,7 +236,7 @@ a{color:inherit}
 .hero h1{font:italic 800 clamp(2.3rem,4.4vw,4rem)/1.04 var(--display);letter-spacing:-.005em;color:#FFFFFF;margin:14px 0 18px}
 .lead{font:400 clamp(1.12rem,1.55vw,1.32rem)/1.48 var(--body);color:#EDF0EA;max-width:46ch;margin-bottom:24px}
 .actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 26px;margin-bottom:22px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border:0;border-radius:2px;background:var(--accent);color:#FFFFFF;font:italic 800 19px/1.1 var(--display);text-decoration:none;letter-spacing:.005em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border:0;border-radius:0;background:var(--accent);color:#FFFFFF;font:italic 800 19px/1.1 var(--display);text-decoration:none;letter-spacing:.005em}
 .btn:hover{background:var(--accent-d)}
 .quiet{display:inline-flex;align-items:center;min-height:44px;font:600 18px/1.2 var(--body);color:#FFFFFF;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 .quiet:hover{text-decoration:underline;text-decoration-thickness:3px}
@@ -258,7 +261,8 @@ a{color:inherit}
 .s5{grid-column:span 5}
 .sheet h3{font:italic 800 clamp(1.35rem,2vw,1.7rem)/1.15 var(--display);color:var(--ink);margin-bottom:6px}
 .sheet p{font:400 18px/1.5 var(--body);color:var(--muted);max-width:46ch;margin-bottom:16px;min-height:4.5em}
-.sheet img{width:100%;height:var(--work-h);object-fit:cover;background:var(--stone);border-radius:2px}
+.sheet picture{display:block}
+.sheet img{width:100%;height:var(--work-h);object-fit:cover;background:var(--stone);border-radius:0}
 .sheet figure:nth-child(1) img{object-position:50% 58%}
 .sheet figure:nth-child(2) img{object-position:50% 30%}
 .sheet figure:nth-child(3) img{object-position:44% 54%}
@@ -416,7 +420,6 @@ a{color:inherit}
         </li>
         <li>
           <h3>Snow removal</h3>
-          <p>Snow removal.</p>
         </li>
       </ul>
     </div>
@@ -430,22 +433,22 @@ a{color:inherit}
         <figure class="s7">
           <h3>Cedar fence</h3>
           <p>A new privacy fence along a backyard lawn, with fresh soil at its base.</p>
-          <img src="./assets/img/work-fence-1000.webp" srcset="./assets/img/work-fence-620.webp 620w, ./assets/img/work-fence-1000.webp 1000w, ./assets/img/work-fence-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1400px) 689px, 53vw" width="1000" height="1061" alt="A new cedar fence along a lawn, with dark soil at its base." loading="lazy" decoding="async">
+          <picture><source type="image/avif" srcset="./assets/img/work-fence-620.avif 620w, ./assets/img/work-fence-1000.avif 1000w, ./assets/img/work-fence-1400.avif 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1400px) 689px, 53vw"><img src="./assets/img/work-fence-1000.webp" srcset="./assets/img/work-fence-620.webp 620w, ./assets/img/work-fence-1000.webp 1000w, ./assets/img/work-fence-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1400px) 689px, 53vw" width="1000" height="1061" alt="A new cedar fence along a lawn, with dark soil at its base." loading="lazy" decoding="async"></picture>
         </figure>
         <figure class="s5">
           <h3>Concrete walkway</h3>
           <p>A new walk from the driveway to the front steps of a brick house.</p>
-          <img src="./assets/img/work-walkway-800.webp" srcset="./assets/img/work-walkway-560.webp 560w, ./assets/img/work-walkway-800.webp 800w, ./assets/img/work-walkway-1200.webp 1200w, ./assets/img/work-walkway-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1400px) 488px, 37.7vw" width="800" height="1067" alt="A new concrete walkway curving from a driveway to the front step of a brick house." loading="lazy" decoding="async">
+          <picture><source type="image/avif" srcset="./assets/img/work-walkway-560.avif 560w, ./assets/img/work-walkway-800.avif 800w, ./assets/img/work-walkway-1200.avif 1200w, ./assets/img/work-walkway-1400.avif 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1400px) 488px, 37.7vw"><img src="./assets/img/work-walkway-800.webp" srcset="./assets/img/work-walkway-560.webp 560w, ./assets/img/work-walkway-800.webp 800w, ./assets/img/work-walkway-1200.webp 1200w, ./assets/img/work-walkway-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1400px) 488px, 37.7vw" width="800" height="1067" alt="A new concrete walkway curving from a driveway to the front step of a brick house." loading="lazy" decoding="async"></picture>
         </figure>
         <figure class="s5">
           <h3>Deck build</h3>
           <p>A deck under construction on a two-storey house, with a laser level set up in the grass.</p>
-          <img src="./assets/img/work-deck-1000.webp" srcset="./assets/img/work-deck-620.webp 620w, ./assets/img/work-deck-1000.webp 1000w, ./assets/img/work-deck-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1350px) 700px, 37.7vw" width="1000" height="750" alt="A backyard deck build in progress on a two-storey house, with a worker under the deck and a laser level on a tripod in the grass." loading="lazy" decoding="async">
+          <picture><source type="image/avif" srcset="./assets/img/work-deck-620.avif 620w, ./assets/img/work-deck-1000.avif 1000w, ./assets/img/work-deck-1400.avif 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1350px) 700px, 37.7vw"><img src="./assets/img/work-deck-1000.webp" srcset="./assets/img/work-deck-620.webp 620w, ./assets/img/work-deck-1000.webp 1000w, ./assets/img/work-deck-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1350px) 700px, 37.7vw" width="1000" height="750" alt="A backyard deck build in progress on a two-storey house, with a worker under the deck and a laser level on a tripod in the grass." loading="lazy" decoding="async"></picture>
         </figure>
         <figure class="s7">
           <h3>Stone edge</h3>
           <p>A curved stone retaining wall and steps beside a wooden fence, with fresh topsoil behind it.</p>
-          <img src="./assets/img/work-stone-1000.webp" srcset="./assets/img/work-stone-520.webp 520w, ./assets/img/work-stone-1000.webp 1000w, ./assets/img/work-stone-1200.webp 1200w, ./assets/img/work-stone-1440.webp 1440w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1400px) 689px, 53vw" width="1000" height="563" alt="A curved stone edge and steps beside a wooden fence, with fresh topsoil, a shovel and a level resting on the stones." loading="lazy" decoding="async">
+          <picture><source type="image/avif" srcset="./assets/img/work-stone-520.avif 520w, ./assets/img/work-stone-1000.avif 1000w, ./assets/img/work-stone-1200.avif 1200w, ./assets/img/work-stone-1440.avif 1440w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1400px) 689px, 53vw"><img src="./assets/img/work-stone-1000.webp" srcset="./assets/img/work-stone-520.webp 520w, ./assets/img/work-stone-1000.webp 1000w, ./assets/img/work-stone-1200.webp 1200w, ./assets/img/work-stone-1440.webp 1440w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1400px) 689px, 53vw" width="1000" height="563" alt="A curved stone edge and steps beside a wooden fence, with fresh topsoil, a shovel and a level resting on the stones." loading="lazy" decoding="async"></picture>
         </figure>
       </div>
     </div>

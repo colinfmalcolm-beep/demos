@@ -303,3 +303,35 @@ Publish record: Published 2027-01-01 via one-shot GitHub Actions workflow in com
 - Weight on live: 700,044 bytes at 1440 DPR 1 (document 36,483; fonts 104,372; favicon 430; hero-900 138,613; fence-1000 149,200; walkway-560 62,668; deck-1000 113,606; stone-1000 94,672), 683.6 KiB / 0.67 MB, under 1 MB; 1440 DPR 2 recorded at 1,306,994 bytes (1.25 MB).
 - Not run live: Lighthouse, a real phone, 200 percent zoom. Not self-scored: no fresh independent critic pass after this fix.
 
+
+
+## 9. Second fix pass 2027-01-01 (critic band 88 to 93, 95 gate)
+
+A second critic pass scored the five live rebuild pages in the 88 to 93 band against the 95 gate with no critical faults. This pass changes only items 4a to 4c for this page. Display face, body face, palette, layout, section order, crops, grade and all other copy are unchanged.
+
+### What changed
+
+- **4a DPR 2 weight under 1 MB with AVIF plus WebP.** Re-encoded the four work photo sets from the raw photos with the same crops and grade 0.9 (WebP q60 to q72, AVIF q48 to q56): added `work-fence-{620,1000,1400}.avif`, `work-walkway-{560,800,1200,1400}.avif`, `work-deck-{620,1000,1400}.avif` and `work-stone-{520,1000,1200,1440}.avif`; rewrote the 13 existing `work-*.webp` files at the same pixel sizes. All four work photos are now in a `<picture>` element with the AVIF source first and the WebP `img` fallback (same srcset and sizes; `.sheet picture{display:block}`). New DPR 2 weight: 959,503 bytes at 1440 and 892,364 bytes at 699 (was 1,306,994 bytes at 1440). All four work photos are at or above 1x at DPR 2 at 1440 (fence-1400 1.02x, walkway-1200 1.24x, deck-1400 1.45x, stone-1440 1.05x) and at 390 (fence-1000 1.49x, walkway-800 1.19x, deck-1000 1.49x, stone-1000 1.49x).
+- **4b Snow removal row.** Removed the detail line (`<p>`) under Snow removal in the services list; the row now holds only the heading "Snow removal".
+- **4c square corners.** Border-radius 0 on the Call button (`.btn`) and on `.sheet img`; computed 0px at every width.
+
+### Local QA after the second fix pass (Chromium in the preview browser, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screenshots saved in `work/five/shots/craig-{width}-top.jpg` and `-full.jpg` (not committed); metrics in `work/five/qa-craig-dpr1.json` and `work/five/qa-craig-dpr2.json` (not committed).
+
+| Width | scrollWidth = clientWidth | Call bottom / fold | text <16 | taps <44 | axe | DPR 1 weight (bytes) | DPR 2 weight (bytes) | DPR 2 picks (hero, fence, walkway, deck, stone) |
+|---|---|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 666.9 / 900 | 0 | 0 | 0 violations, 0 incomplete | 576,510 | 959,503 | 1500, 1400, 1200, 1400, 1440 |
+| 1200 | 1185 = 1185 | 594.8 / 800 | 0 | 0 | 0, 0 | 530,409 | 897,581 | 1500, 1400, 1200, 1000, 1440 |
+| 1024 | 1009 = 1009 | 565.3 / 768 | 0 | 0 | 0, 0 | 476,121 | 794,748 | 1500, 1400, 800, 1000, 1200 |
+| 768 | 753 = 753 | 379.3 / 1024 | 0 | 0 | 0, 0 | 432,700 | 568,678 | 900, 1000, 800, 620, 1000 |
+| 699 | 684 = 684 | 445.4 / 900 | 0 | 0 | 0, 0 | 614,779 | 892,364 | 900, 1400, 1400, 1400, 1440 |
+| 390 | 375 = 375 | 419.5 / 844 | 0 | 0 | 0, 0 | 432,700 | 614,779 | 900, 1000, 800, 1000, 1000 |
+| 375 | 360 = 360 | 419.5 / 667 | 0 | 0 | 0, 0 | 432,700 | 614,779 | 900, 1000, 800, 1000, 1000 |
+
+- Fonts loaded: Barlow 400/600/700 and Rubik italic variable 700 to 900 at every width; no banned face request. Computed border-radius 0px on `.btn` and `.sheet img`. Snow removal row innerHTML is `<h3>Snow removal</h3>` with 0 `<p>` elements. 0 console errors, 0 page errors, 0 failed requests at every width. AVIF picked for every work photo and the hero at DPR 1 and DPR 2; 0 upscaled at all 7 widths at DPR 1 and DPR 2; all four work photos load and decode. DPR 2 weight at 1440 is 959,503 bytes and at 699 is 892,364 bytes, both under 1 MB; max DPR 1 weight 614,779 bytes at 699. Screenshots reviewed at 1440 (top and full work sheet) and 390 (top).
+- Not done: fresh independent critic score after this pass; Lighthouse, a real phone and 200 percent zoom not run.
+
+### Publish record (second fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
