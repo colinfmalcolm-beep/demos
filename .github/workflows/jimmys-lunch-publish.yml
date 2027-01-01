@@ -1,0 +1,93 @@
+name: Jimmy's Lunch pilot publish
+on:
+  push:
+    paths:
+      - .github/workflows/jimmys-lunch-publish.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/jl
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/chunk_0 "https://envs.sh/dx6iUapw.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/chunk_1 "https://envs.sh/Ryc7BTpZ.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/chunk_2 "https://envs.sh/SGRWzHw3.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/chunk_3 "https://envs.sh/QaFp4eK7.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/chunk_4 "https://envs.sh/yx2b0iPx.bin"
+          cat /tmp/jl/chunk_0 /tmp/jl/chunk_1 /tmp/jl/chunk_2 /tmp/jl/chunk_3 /tmp/jl/chunk_4 > /tmp/jl/payload.tar.gz
+          echo "76ea1181cd22700be3546edcfb059c215e3fac73c520a7f948d1b8b3d7816b98  /tmp/jl/payload.tar.gz" | sha256sum -c -
+          tar -xzf /tmp/jl/payload.tar.gz -C /tmp/jl
+          cat > /tmp/jl/manifest.sha256 <<'EOF_MANIFEST'
+aa955f6416080fece8c44c11b8af8b10263099ca3acda01aa655d498f2289ff5  leads/jimmys-lunch-facts.md
+9820f17fbea24072973ef590092613eabb69bb4ff43cc7fd4afa596820426317  looks/jimmys-lunch/pilot/assets/favicon.svg
+e315abc82a78710c7242e2f2e6529651fd631d4d50e6ad98ea194f9b54c3d701  looks/jimmys-lunch/pilot/assets/fonts/OFL-AlfaSlabOne.txt
+2710268527181a27b8e938617551bae29e714e6525247be6679bf897a9942a60  looks/jimmys-lunch/pilot/assets/fonts/OFL-LibreFranklin.txt
+1125288bbfdaa22c45fc25488985df9c6e8c8cc04e815c837c5a6dad77f0b30d  looks/jimmys-lunch/pilot/assets/fonts/alfa-slab-one-400.woff2
+e9605961d5853f616baf077ae59690e86b9fa6a9c3734f17d6c7f5e3d5e69fe8  looks/jimmys-lunch/pilot/assets/fonts/libre-franklin-var.woff2
+8e7c20f15ce49ae1d452d4523f964c4c6ec4437c9d5d4307f2ac6b6b16916731  looks/jimmys-lunch/pilot/assets/img/counter-1100.webp
+98569f728bac79ce087f9f47a4783d99406254b4f785f43c583bf065c84d302d  looks/jimmys-lunch/pilot/assets/img/counter-1320.webp
+2463283314ad4f66b778ef565bed178a3e80a5984d09d92f1a4deb63f2c974c9  looks/jimmys-lunch/pilot/assets/img/counter-620.webp
+cc6fe944e08c222bf8abd89f6bc9f111730c98f74239d60e366a6afdef870293  looks/jimmys-lunch/pilot/assets/img/hero-stove-1450.webp
+96f6dc15b9ed6f1d15143adf00267a15dbc79c08173bc3271f044a3fbe6462da  looks/jimmys-lunch/pilot/assets/img/hero-stove-560.webp
+b8408f44782c88771cedf8f8ec7e67a8ce9edfdfcbeb1e9b7681105af6cfa21c  looks/jimmys-lunch/pilot/assets/img/hero-stove-820.webp
+3bfc1d8a7c6155c202f2fe6808f632c535c2bf6b9f763ac411f287a06ba66c4f  looks/jimmys-lunch/pilot/assets/img/og.jpg
+b95f2983b40888700c73615d8ef261d2b5f464ed3b53c672229fc35515f34a8c  looks/jimmys-lunch/pilot/assets/img/open-sign-1100.webp
+9163476e79975fccd93af5da162862eb42738bae4f2b3f9200abc5d6342a5a97  looks/jimmys-lunch/pilot/assets/img/open-sign-500.webp
+ce58e52e2149488b281963d80accf36584b76569dce3bab7ff00e5d092f85878  looks/jimmys-lunch/pilot/assets/img/open-sign-760.webp
+325555d833b9f2f634fc5a9fad18a2a9267be2c8fa182d14dc97693409a6d729  looks/jimmys-lunch/pilot/assets/img/plate-400.webp
+b12ff3ddbee54a0bf1f1b798305950c0a85e27b00771c97d073f7004ab820339  looks/jimmys-lunch/pilot/assets/img/plate-560.webp
+ed6c3f9263e7a28849857f94449fb131957b9c8784d95471f9447611cdcdaf0c  looks/jimmys-lunch/pilot/assets/img/plate-760.webp
+d965289b77002766b28a3b2f39d23517d60c37e0fa52625e6f8a8d2db301282f  looks/jimmys-lunch/pilot/assets/img/plate-900.webp
+cf697d3e345521a79739da0972df94ea6980af545c52285fe7b063f7486a9bb6  looks/jimmys-lunch/pilot/assets/img/red-table-400.webp
+74e7d9c5308094f0757638672e37daae7d9ae4138bd4755b38118ae3afedc970  looks/jimmys-lunch/pilot/assets/img/red-table-560.webp
+1b23e6985b4c06a15f3bf0aa2aad45b0b07eb38cb1bf44f941c9310cbcebe634  looks/jimmys-lunch/pilot/assets/img/red-table-760.webp
+07fa44fc6b6aef746483ae924a32d5d98f50973b3263e891e81cf69469c957e9  looks/jimmys-lunch/pilot/assets/img/red-table-960.webp
+324738739e60242f1c97efefd3c5974e20f3e1fd4acb2d51aa4425d6e0f0e37a  looks/jimmys-lunch/pilot/assets/img/regulars-480.webp
+22648ae278a5f425c5bb7982d1887d51b9b164954d238595d017270b3502569a  looks/jimmys-lunch/pilot/assets/img/regulars-760.webp
+3dff23a8613fa6a77c61b24796a0bd9fab2cbfacad4af49751cfb609388cd34f  looks/jimmys-lunch/pilot/assets/img/regulars-1000.webp
+0a5b8e8b72c5a0a25f9f1d19a6497b1e87bcae0b459f3a82b6a4b4c5f8cb2f11  looks/jimmys-lunch/pilot/assets/img/regulars-1240.webp
+d090f34cb3a72f41b72030d18e2c1e67f5c60b196f8b44edc341fe66c93aa2a7  looks/jimmys-lunch/pilot/favicon.ico
+29627bb9f3dad318aa333fd952c350204d5296c887798df30877e3f174898357  looks/jimmys-lunch/pilot/index.html
+5e32a98b85986882feecef4e9733e7085250b37210785f4c9601c59f692e050c  looks/jimmys-lunch/pilot/notes/plan.md
+a15d64be51d442aaf8dc1bbb79b04a9e4bcc0ab1c2407945aa5ec52e83be6641  looks/jimmys-lunch/pilot/notes/qa.md
+67cbbb26866598b7db1c3618bb4ac4eb219c7815d08455b9795e304783e6643e  looks/jimmys-lunch/pilot/notes/qa/1200-top.jpg
+028a3bfb35ff8235ba08369331e9a451a7e7dcb10e6e484f09be17c24cfe43ee  looks/jimmys-lunch/pilot/notes/qa/1440-full.jpg
+9ce65dd40f024fb154cb6b4eb693fab369a36296879962c1007c56bdbe511fad  looks/jimmys-lunch/pilot/notes/qa/1440-top.jpg
+69698c8ec90537b86296a8c06bf6e4df155d4b2ccb8d056914b32f78d8e4b0fd  looks/jimmys-lunch/pilot/notes/qa/375-top.jpg
+8dfd66ff126600361473a78750654b3ae0c0b5c4495dcac05b50d3fb8d3262d9  looks/jimmys-lunch/pilot/notes/qa/390-dpr2-top.jpg
+f301d62104c10004e835c3413bd7d03162e39c8a09b4ff4205b2b0e1ed6402c5  looks/jimmys-lunch/pilot/notes/qa/390-full.jpg
+c55e530efbedceede6530e0056a877421c5ea69004d188632985c9486eba9cf9  looks/jimmys-lunch/pilot/notes/qa/390-nojs-top.jpg
+d434a345c030b6fc5a019eba36f844dc39c2179b7ef9d5ba3a4c7c4bb0b9b08d  looks/jimmys-lunch/pilot/notes/qa/390-top.jpg
+de7970d7ec1df08949d07b21383010d501d3c7529c118ac322d6f2fbe7dd366c  looks/jimmys-lunch/pilot/notes/qa/390x664-top.jpg
+96744e7ec892cf20fab0e5bfeb65a9f8cde384d5f6a6473fd9ec9609bd48a0f9  looks/jimmys-lunch/pilot/notes/references/bernice-bakery-1440.jpg
+940b0cf231f95a7fbe61a7702a4cf0993269a1de8dc9607b50f44b900461d312  looks/jimmys-lunch/pilot/notes/references/bernice-bakery-390.jpg
+117b2ac81e7fdef9b28819aafca3249547d182896ee8574775986e45c6951609  looks/jimmys-lunch/pilot/notes/references/cafe-binocle-1440.jpg
+5b099a3f0121bddc9e73ef6c3f3ed07f5e5dbfb348fe6ba6b81ea1ea150905ab  looks/jimmys-lunch/pilot/notes/references/cafe-binocle-390.jpg
+283de45fd3b8562e0d47cd483a79d1b87fdd5b62dc7c2a8e001263c6bc3a6431  looks/jimmys-lunch/pilot/notes/references/delta-cafes-1440.jpg
+352eed3ec94e4d455515690e144ecbc60d2a1173e4d4e2f9ee0f5bd545cd97cd  looks/jimmys-lunch/pilot/notes/references/delta-cafes-390.jpg
+3c518c0dcfc1e2d1b28c36d165186060168acff3b962cbee5acde3a73ba9983d  looks/jimmys-lunch/pilot/notes/references/korner-kitchen-1440.jpg
+dab599badeab4e70170daf3d7337278a0b2abe3a7183db8672c4c6bfdf3bf076  looks/jimmys-lunch/pilot/notes/references/korner-kitchen-390.jpg
+56c922df19f29655290aa233ba6a268b0674f2d54a5e11ae24b7e2a89e5df75f  looks/jimmys-lunch/pilot/notes/references/mels-diner-1440.jpg
+bafa245835d13272e9390cdba261ebcc4cbd2e156d4d0b6946d4a121f0a530c7  looks/jimmys-lunch/pilot/notes/references/mels-diner-390.jpg
+EOF_MANIFEST
+          (cd /tmp/jl && sha256sum -c /tmp/jl/manifest.sha256)
+      - name: Apply files, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          cp /tmp/jl/leads/jimmys-lunch-facts.md leads/jimmys-lunch-facts.md
+          mkdir -p looks/jimmys-lunch
+          cp -a /tmp/jl/looks/jimmys-lunch/pilot looks/jimmys-lunch/pilot
+          git rm -q .github/workflows/jimmys-lunch-publish.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leads/jimmys-lunch-facts.md looks/jimmys-lunch/pilot
+          git commit -m "Add Jimmy's Lunch hospitality pilot page and facts record"
+          git pull --rebase origin main
+          git push origin HEAD:main
