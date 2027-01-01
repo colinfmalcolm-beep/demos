@@ -1,0 +1,58 @@
+name: Craig Dool fix pass publish
+on:
+  push:
+    paths:
+      - .github/workflows/craig-dool-fix.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/tf && cd /tmp/tf
+          curl -fsSL --retry 5 --retry-delay 2 -o payload.tar.gz "https://envs.sh/dX43PGwH.gz"
+          echo "f7d695df433e46e262819b10fea34c2fe57cb8ab29a8768c46dced03563af3ed  payload.tar.gz" | sha256sum -c -
+          curl -fsSL --retry 5 --retry-delay 2 -o manifest.sha256 "https://envs.sh/ul1pvs49.sha256"
+          echo "eb2c7f4fa19b032579a7c622cf7645efb68c9bafbb4cb2b8950f2807da7811b7  manifest.sha256" | sha256sum -c -
+          mkdir -p root && tar -xzf payload.tar.gz -C root
+          (cd root && sha256sum -c /tmp/tf/manifest.sha256)
+      - name: Apply fix pass files, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          P=/tmp/tf/root
+          test -f looks/craig-dool/rebuild/assets/fonts/barlow-800.woff2
+          test -f looks/craig-dool/rebuild/assets/fonts/barlow-condensed-700.woff2
+          test -f looks/craig-dool/rebuild/assets/fonts/barlow-condensed-800.woff2
+          test -f looks/craig-dool/rebuild/assets/fonts/OFL-BarlowCondensed.txt
+          test -f looks/craig-dool/rebuild/assets/img/work-stone-700.webp
+          cp "$P/looks/craig-dool/rebuild/index.html" looks/craig-dool/rebuild/index.html
+          cp "$P/looks/craig-dool/rebuild/assets/favicon.svg" looks/craig-dool/rebuild/assets/favicon.svg
+          cp "$P/looks/craig-dool/rebuild/assets/fonts/rubik-italic-var.woff2" looks/craig-dool/rebuild/assets/fonts/rubik-italic-var.woff2
+          cp "$P/looks/craig-dool/rebuild/assets/fonts/OFL-Rubik.txt" looks/craig-dool/rebuild/assets/fonts/OFL-Rubik.txt
+          for f in work-stone-520.webp work-stone-1000.webp work-stone-1200.webp work-stone-1440.webp work-walkway-1400.webp; do
+            cp "$P/looks/craig-dool/rebuild/assets/img/$f" "looks/craig-dool/rebuild/assets/img/$f"
+          done
+          cp "$P/tools/craig-dool-rebuild/build-assets.mjs" tools/craig-dool-rebuild/build-assets.mjs
+          git rm -q looks/craig-dool/rebuild/assets/fonts/barlow-800.woff2 looks/craig-dool/rebuild/assets/fonts/barlow-condensed-700.woff2 looks/craig-dool/rebuild/assets/fonts/barlow-condensed-800.woff2 looks/craig-dool/rebuild/assets/fonts/OFL-BarlowCondensed.txt looks/craig-dool/rebuild/assets/img/work-stone-700.webp
+          cp "$P/leads/craig-dool-facts.md" leads/craig-dool-facts.md
+          for f in docs/system/ledger.md; do
+            cp "$f" /tmp/current.md
+            cp "$P/_base/$f" /tmp/base.md
+            cp "$P/$f" /tmp/other.md
+            git merge-file /tmp/current.md /tmp/base.md /tmp/other.md
+            cp /tmp/current.md "$f"
+          done
+          git rm -q .github/workflows/craig-dool-fix.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/craig-dool/rebuild/index.html looks/craig-dool/rebuild/assets/favicon.svg looks/craig-dool/rebuild/assets/fonts/rubik-italic-var.woff2 looks/craig-dool/rebuild/assets/fonts/OFL-Rubik.txt looks/craig-dool/rebuild/assets/img/work-stone-520.webp looks/craig-dool/rebuild/assets/img/work-stone-1000.webp looks/craig-dool/rebuild/assets/img/work-stone-1200.webp looks/craig-dool/rebuild/assets/img/work-stone-1440.webp looks/craig-dool/rebuild/assets/img/work-walkway-1400.webp tools/craig-dool-rebuild/build-assets.mjs leads/craig-dool-facts.md docs/system/ledger.md
+          git commit -m "Fix Craig Dool Property Maintenance rebuild: truck-decal lime palette, Rubik display face, split hero, even work rows"
+          git pull --rebase origin main
+          git push origin HEAD:main
