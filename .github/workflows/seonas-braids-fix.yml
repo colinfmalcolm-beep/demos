@@ -1,0 +1,61 @@
+name: Seona's African Braids fix pass publish
+on:
+  push:
+    paths:
+      - .github/workflows/seonas-braids-fix.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/tf && cd /tmp/tf
+          curl -fsSL --retry 5 --retry-delay 2 -o part-00.bin "https://envs.sh/922RYnDd.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o part-01.bin "https://envs.sh/scbUp2YL.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o part-02.bin "https://envs.sh/D0SndfmJ.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o part-03.bin "https://envs.sh/zSyfTVcL.bin"
+          cat part-00.bin part-01.bin part-02.bin part-03.bin > payload.tar.gz
+          echo "f846e9aa3d2634c228218b73f02d288ced542bb080b9a85c6cb76f2bd6ebe322  payload.tar.gz" | sha256sum -c -
+          curl -fsSL --retry 5 --retry-delay 2 -o manifest.sha256 "https://envs.sh/Kk5xAYjv.sha256"
+          echo "c0ad10b90711f337b0d419090ccd0ef4585d6a201d2026ee4407482474583216  manifest.sha256" | sha256sum -c -
+          mkdir -p root && tar -xzf payload.tar.gz -C root
+          (cd root && sha256sum -c /tmp/tf/manifest.sha256)
+      - name: Apply fix pass files, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          P=/tmp/tf/root
+          test -f looks/seonas-braids/rebuild/index.html
+          test -f looks/seonas-braids/rebuild/assets/fonts/lora-latin-500.woff2
+          test -f "$P/looks/seonas-braids/rebuild/assets/fonts/instrument-sans-latin.woff2"
+          test -f "$P/looks/seonas-braids/rebuild/assets/img/hero-braids-3000.avif"
+          test -f "$P/looks/seonas-braids/rebuild/assets/img/work-boho-1242.avif"
+          cp "$P/looks/seonas-braids/rebuild/index.html" looks/seonas-braids/rebuild/index.html
+          cp "$P/looks/seonas-braids/rebuild/assets/favicon.svg" looks/seonas-braids/rebuild/assets/favicon.svg
+          cp "$P/looks/seonas-braids/rebuild/assets/fonts/instrument-sans-latin.woff2" looks/seonas-braids/rebuild/assets/fonts/instrument-sans-latin.woff2
+          cp "$P/looks/seonas-braids/rebuild/assets/fonts/OFL-InstrumentSans.txt" looks/seonas-braids/rebuild/assets/fonts/OFL-InstrumentSans.txt
+          for f in hero-braids-3000.avif hero-braids-3000.webp hero-braids-phone-1600.avif hero-braids-phone-1600.webp work-boho-1242.avif work-boho-1242.webp work-box-1242.avif work-box-1242.webp; do
+            cp "$P/looks/seonas-braids/rebuild/assets/img/$f" "looks/seonas-braids/rebuild/assets/img/$f"
+          done
+          git rm -q looks/seonas-braids/rebuild/assets/fonts/lora-latin-500.woff2 looks/seonas-braids/rebuild/assets/fonts/lora-latin-500-italic.woff2 looks/seonas-braids/rebuild/assets/fonts/OFL-Lora.txt looks/seonas-braids/rebuild/assets/img/hero-braids-1200.avif looks/seonas-braids/rebuild/assets/img/hero-braids-1200.webp looks/seonas-braids/rebuild/assets/img/hero-braids-2300.avif
+          cp "$P/leads/seonas-braids-facts.md" leads/seonas-braids-facts.md
+          for f in docs/system/ledger.md; do
+            cp "$f" /tmp/current.md
+            cp "$P/_base/$f" /tmp/base.md
+            cp "$P/$f" /tmp/other.md
+            git merge-file /tmp/current.md /tmp/base.md /tmp/other.md
+            cp /tmp/current.md "$f"
+          done
+          git rm -q .github/workflows/seonas-braids-fix.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/seonas-braids/rebuild/index.html looks/seonas-braids/rebuild/assets/favicon.svg looks/seonas-braids/rebuild/assets/fonts/instrument-sans-latin.woff2 looks/seonas-braids/rebuild/assets/fonts/OFL-InstrumentSans.txt looks/seonas-braids/rebuild/assets/img/hero-braids-3000.avif looks/seonas-braids/rebuild/assets/img/hero-braids-3000.webp looks/seonas-braids/rebuild/assets/img/hero-braids-phone-1600.avif looks/seonas-braids/rebuild/assets/img/hero-braids-phone-1600.webp looks/seonas-braids/rebuild/assets/img/work-boho-1242.avif looks/seonas-braids/rebuild/assets/img/work-boho-1242.webp looks/seonas-braids/rebuild/assets/img/work-box-1242.avif looks/seonas-braids/rebuild/assets/img/work-box-1242.webp leads/seonas-braids-facts.md docs/system/ledger.md
+          git commit -m "Fix Seona's African Braids rebuild: red accent and Instrument Sans display from shop lettering, stagger removed, 2x photos added, echo rows removed"
+          git pull --rebase origin main
+          git push origin HEAD:main
