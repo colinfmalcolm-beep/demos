@@ -426,3 +426,35 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 - Live URL: https://colinfmalcolm-beep.github.io/demos/looks/seonas-braids/rebuild/. Live check 2027-01-01: live `index.html` HTTP 200, sha256 `af99e9d78ac851820854988c0ec310a557e620ab7350e5b5d6a31509e37fa562`, equals the committed file; all 29 asset files on the commit return 200 with sha256 matching the commit; deleted Instrument Sans font and licence return 404.
 - Live browser QA (Playwright Chromium, fresh context per width, DPR 2, 2027-01-01) at 1440, 1200, 1024, 768, 699, 390, 375: page 200, 0 console errors, 0 failed requests, 0 4xx/5xx, all images loaded; Familjen Grotesk 500 to 700 and Outfit loaded; no sideways scroll; Call bottom 848/900, 748/800, 716/768, 972/1024, 870/900, 762/844, 585/667; live DPR 2 transfer 551,334 bytes at 1440, 523,141 at 1200 and 1024, 597,148 at 768 and 699, 259,543 at 390 and 375; all under 1 MB.
 - Not done: no fresh independent critic pass after this second fix pass.
+
+
+## 8. Third fix pass 2027-01-01 (critic 92/100, 95 gate)
+
+The third independent critic pass scored this page 92/100. This pass changes only the three items listed for Seona's and changes no business fact. Palette, red `#B3162E`, work diptych bottom alignment, hero, visit close and footer stay.
+
+### What changed
+
+- **Display face Anybody.** Removed `familjen-grotesk-latin-var.woff2` and `OFL-FamiljenGrotesk.txt`; added `anybody-latin-var.woff2` and `OFL-Anybody.txt`. Anybody variable at weights 500 to 800: h1, h2, h3, wordmark, footer wordmark, visit phone, service names and lead quotes at 700; side review quotes at 500. Body stays Outfit. No banned face loads. Anybody is not loaded by any other page under `looks/` or `exports/` (checked before commit).
+- **Reviews merged into one red band.** The separate white statement section is removed. Its verbatim quote "Her hands are gold." with byline Daberechi Felicia Ike is now the feature quote in the red `In their words.` band, above Amadedon Rejoice; the right column keeps Tae Tae and Shanice Smalling, and the See the Google listing link stays. All four quotes used before are still on the page, each once, verbatim.
+- **Services changed from ruled rows to a two-column editorial menu.** Six services in a two-column grid (one column at 900px and below) with large display names in Anybody (clamp 30px to 48px, 1.0 line-height) and the same plain detail lines; braids for children stays name only. No rules, no prices, no invented detail.
+
+### Local QA after the third fix pass (Chromium, DPR 2, fresh context per width, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screenshots saved in `shots/fix2/seona-1440-full.png` and `shots/fix2/seona-390-full.png`.
+
+| Width | scrollWidth = clientWidth | Call bottom / fold | small text / taps <44 | DPR 2 bytes | errors / failed / 4xx |
+|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 848 / 900 | 0 / 0 | 577,977 | 0 / 0 / 0 |
+| 1200 | 1185 = 1185 | 748 / 800 | 0 / 0 | 549,784 | 0 / 0 / 0 |
+| 1024 | 1009 = 1009 | 716 / 768 | 0 / 0 | 549,784 | 0 / 0 / 0 |
+| 768 | 753 = 753 | 972 / 1024 | 0 / 0 | 623,791 | 0 / 0 / 0 |
+| 699 | 684 = 684 | 870 / 900 | 0 / 0 | 623,791 | 0 / 0 / 0 |
+| 390 | 375 = 375 | 762 / 844 | 0 / 0 | 286,186 | 0 / 0 / 0 |
+| 375 | 360 = 360 | 585 / 667 | 0 / 0 | 286,186 | 0 / 0 / 0 |
+
+- Fonts loaded: Anybody 500 to 800 and Outfit variable at every width; no Familjen Grotesk, Instrument, Inter, Roboto, Arial, DM Sans, Playfair, Fraunces or Cormorant request.
+- Images all at or above 1x at every width (boho 1242 at 1440 = 1.00x; hero 3000 at 1440 = 1.05x; phone 780 at 390 = 1.04x); 0 upscaled. Services menu height 350px at 1440 in two columns; reviews one red band. Worst DPR 2 weight: 623,791 bytes at 768 and 699, under 1 MB. No fresh independent critic score after this pass.
+
+### Publish record (third fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
