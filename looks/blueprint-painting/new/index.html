@@ -22,6 +22,9 @@
   meta robots noindex, nofollow; local assets/favicon.svg replaces the data: icon placeholder; order is
   kitchen (s7), teal garden room (s5), white-sided shed (s5), stairway hall (s7), with garden room and shed
   2-up at 699px and below and the garden room beside the lead kitchen at 1440 and 1200.
+  Panel fix pass BP3 2027-01-01: at 699px and below the garden room and shed pair is unequal (1.15fr .85fr,
+  garden room wider) with sizes updated; lead review quote capped at 64ch under the full-width 2px rule;
+  3px blueprint-blue top border on the footer.
 -->
 <html lang="en-CA">
 <head>
@@ -153,7 +156,7 @@ a{color:inherit}
 .rev-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 28px;margin:14px 0 36px}
 .reviews h2{font:700 clamp(34px,4vw,52px)/1.02 var(--display);color:var(--paper);margin:0;text-wrap:balance}
 .rev-lead{border-top:2px solid var(--paper);padding-top:22px}
-.rev-lead blockquote{font:700 clamp(24px,2.35vw,31px)/1.3 var(--display);color:var(--paper);text-wrap:pretty}
+.rev-lead blockquote{font:700 clamp(24px,2.35vw,31px)/1.3 var(--display);color:var(--paper);text-wrap:pretty;max-width:64ch}
 .rev-lead figcaption{margin-top:18px}
 .rev-side{display:grid;grid-template-columns:1fr 1fr;gap:18px 56px;margin-top:34px}
 .rev-side figure{border-top:1px solid var(--lrule);padding:18px 0 0}
@@ -179,7 +182,7 @@ a{color:inherit}
 .hours .note{margin-top:14px}
 
 /* footer */
-.foot{background:var(--slate);color:var(--lmut);padding:48px 0 42px}
+.foot{background:var(--slate);color:var(--lmut);padding:48px 0 42px;border-top:3px solid var(--blue)}
 .foot-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr auto;gap:28px 32px;align-items:start}
 .foot-name{font:700 26px/1.1 var(--display);color:var(--paper)}
 .foot-sub{font-size:16px;line-height:1.5;margin-top:6px}
@@ -210,7 +213,7 @@ a{color:inherit}
   .quiet{align-self:flex-start}
   .docket{padding:26px 22px 24px}
   .work{padding:56px 0 52px}
-  .sheet{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;row-gap:28px;margin-top:26px}
+  .sheet{grid-template-columns:1.15fr .85fr;column-gap:14px;row-gap:28px;margin-top:26px}
   .s7{grid-column:1/-1}
   .s5{grid-column:span 1}
   .rev-side{grid-template-columns:1fr;gap:20px}
@@ -265,10 +268,10 @@ a{color:inherit}
           <img src="./assets/img/work-kitchen-cabinets-760.webp" srcset="./assets/img/work-kitchen-cabinets-520.webp 520w, ./assets/img/work-kitchen-cabinets-760.webp 760w, ./assets/img/work-kitchen-cabinets-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="White kitchen cabinets, a grey countertop and a white subway tile backsplash." loading="lazy" decoding="async">
         </figure>
         <figure class="s5">
-          <img src="./assets/img/work-exterior-garden-room-760.webp" srcset="./assets/img/work-exterior-garden-room-520.webp 520w, ./assets/img/work-exterior-garden-room-760.webp 760w, ./assets/img/work-exterior-garden-room-1100.webp 1100w, ./assets/img/work-exterior-garden-room-1400.webp 1400w" sizes="(max-width: 699px) calc(50vw - 27px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="Teal painted wood siding and white window trim on a garden room beside a stone house." loading="lazy" decoding="async">
+          <img src="./assets/img/work-exterior-garden-room-760.webp" srcset="./assets/img/work-exterior-garden-room-520.webp 520w, ./assets/img/work-exterior-garden-room-760.webp 760w, ./assets/img/work-exterior-garden-room-1100.webp 1100w, ./assets/img/work-exterior-garden-room-1400.webp 1400w" sizes="(max-width: 699px) calc(57.5vw - 31px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="Teal painted wood siding and white window trim on a garden room beside a stone house." loading="lazy" decoding="async">
         </figure>
         <figure class="s5">
-          <img src="./assets/img/work-exterior-siding-760.webp" srcset="./assets/img/work-exterior-siding-520.webp 520w, ./assets/img/work-exterior-siding-760.webp 760w, ./assets/img/work-exterior-siding-1400.webp 1400w" sizes="(max-width: 699px) calc(50vw - 27px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="White clapboard siding and dark fascia on a garden shed, with a flowering tree and lawn beside it." loading="lazy" decoding="async">
+          <img src="./assets/img/work-exterior-siding-760.webp" srcset="./assets/img/work-exterior-siding-520.webp 520w, ./assets/img/work-exterior-siding-760.webp 760w, ./assets/img/work-exterior-siding-1400.webp 1400w" sizes="(max-width: 699px) calc(42.5vw - 23px), (min-width: 1200px) 480px, 41vw" width="760" height="570" alt="White clapboard siding and dark fascia on a garden shed, with a flowering tree and lawn beside it." loading="lazy" decoding="async">
         </figure>
         <figure class="s7">
           <img src="./assets/img/work-interior-hall-760.webp" srcset="./assets/img/work-interior-hall-520.webp 520w, ./assets/img/work-interior-hall-760.webp 760w, ./assets/img/work-interior-hall-1400.webp 1400w" sizes="(max-width: 699px) calc(100vw - 40px), (min-width: 1200px) 680px, 57vw" width="760" height="570" alt="Hallway with grey walls, a white ceiling, white stair spindles and a dark hardwood floor." loading="lazy" decoding="async">
