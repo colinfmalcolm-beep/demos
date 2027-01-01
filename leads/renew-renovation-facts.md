@@ -275,3 +275,35 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 - Live URL: https://colinfmalcolm-beep.github.io/demos/looks/renew-renovation/rebuild/. Live check 2027-01-01: live `index.html` HTTP 200, sha256 `78ea73771b73fab8b8d3b44a314eb6a6025a2df871a8034c550031e11c6f8de3`, equals the committed file; all 24 asset files on the commit return 200 with sha256 matching the commit; deleted Fraunces font and licence return 404.
 - Live browser QA (Playwright Chromium, fresh context per width, DPR 2, 2027-01-01) at 1440, 1200, 1024, 768, 699, 390, 375: page 200, 0 console errors, 0 failed requests, 0 4xx/5xx, all images loaded; Archivo 600 to 700 and Open Sans loaded; no sideways scroll; Call bottom 550.7/900, 519.6/800, 431.3/768, 417.5/1024, 417.5/900, 528.5/844, 528.5/667; live DPR 2 transfer 719,660 bytes at 1440, 660,246 at 1200, 801,678 at 1024, 777,184 at 768 and 699, 392,658 at 390, 338,108 at 375; all under 1 MB.
 - Not done: no fresh independent critic pass after this second fix pass.
+
+
+## 9. Third fix pass 2027-01-01 (critic 92/100, 95 gate)
+
+The third independent critic pass scored this page 92/100. This pass changes only the three items listed for Renew and changes no business fact. Palette, brass rules (including the white visit-band rule), copy, hero split, work photos and footer stay.
+
+### What changed
+
+- **Display face Spectral.** Removed `archivo-latin-var.woff2`, `OFL-Archivo.txt` and updated `assets/fonts/README.txt`; added `spectral-latin-600.woff2`, `spectral-latin-700.woff2` and `OFL-Spectral.txt`. Spectral 600 for h1, h2, h3, quotes and visit phone; 700 for the uppercase 0.08em wordmark (header brand and footer name). Body stays Open Sans variable. No banned face loads. Spectral is not loaded by any other page under `looks/` or `exports/` (checked before commit).
+- **Call actions cut to two.** Removed the header phone button (`.top-tel`) and the services Call button (`.services-cta`) with its CSS. The two remaining Call actions are the hero Call button and the visit band phone; the footer keeps its plain underlined phone link as contact text. Removing the header phone button also makes the header one row at 390 and 375 (header height 72px at 390 and 375, 76px at desktop). This is the direct result of cutting the header Call button; the old two-row header was held by that button and is now one row.
+- **Services evened out with grouped items.** The services list now has two described rows, Kitchen renovations and Bathroom renovations, with the same description lines, and one full-width Also group holding the other four services in one line: "Basement finishing, decks, front entry finishing and home renovations." All six services and their facts remain; no price, scope claim or description is invented. No services Call button.
+
+### Local QA after the third fix pass (Chromium, DPR 2, fresh context per width, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screenshots saved in `shots/fix2/renew-1440-full.png` and `shots/fix2/renew-390-full.png`.
+
+| Width | scrollWidth = clientWidth | h1 px | phone px | Call bottom / fold | small text / taps <44 | DPR 2 bytes | errors / failed / 4xx |
+|---|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 60 | 47.95 | 551 / 900 | 0 / 0 | 750,909 | 0 / 0 / 0 |
+| 1200 | 1185 = 1185 | 50.04 | 39.96 | 520 / 800 | 0 / 0 | 691,495 | 0 / 0 / 0 |
+| 1024 | 1009 = 1009 | 42.70 | 34.10 | 431 / 768 | 0 / 0 | 832,927 | 0 / 0 / 0 |
+| 768 | 753 = 753 | 38 | 32 | 418 / 1024 | 0 / 0 | 808,433 | 0 / 0 / 0 |
+| 699 | 684 = 684 | 38 | 32 | 418 / 900 | 0 / 0 | 808,433 | 0 / 0 / 0 |
+| 390 | 375 = 375 | 38 | 32 | 497 / 844 | 0 / 0 | 423,907 | 0 / 0 / 0 |
+| 375 | 360 = 360 | 38 | 32 | 497 / 667 | 0 / 0 | 369,357 | 0 / 0 / 0 |
+
+- Fonts loaded: Spectral 600/700 and Open Sans variable at every width; no Archivo, Fraunces, Inter, Roboto, Arial, DM Sans, Playfair, Cormorant or Instrument request.
+- Computed rules: `.hero-rule` rgb(122,90,30) 56x3 brass; `.visit-rule` rgb(255,255,255) 56x3 white on the brass band, unchanged. h1 60px at 1440 and visit phone always below h1. Header one row at 390 and 375; hero Call above the fold at every width. Images all at or above 1x at every width; 0 upscaled. Worst DPR 2 weight: 832,927 bytes at 1024, under 1 MB. No fresh independent critic score after this pass.
+
+### Publish record (third fix pass)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
