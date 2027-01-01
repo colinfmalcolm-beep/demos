@@ -369,3 +369,33 @@ At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667. Screens
 ### Publish record (third fix pass)
 
 - Publish commit `a03a466adcee2537359a0e380f005a9c2576da86`. Live QA 2027-01-01 at 7 widths with cache buster on the live page: 0 console errors, 0 failed requests, 0 4xx, 0 sideways scroll, Barlow 400/600/700 and Rubik italic 700 to 900 loaded, Call above the fold at every width, all images loaded. Live DPR 2 transfer weight (Chromium, fresh cache per width, includes headers): 777,556 bytes at 1440, 731,667 at 1200, 648,368 at 1024, 448,092 at 768, 701,227 at 699, 475,359 at 390 and 375; worst 777,556 at 1440, under 1 MB. Live screenshots: `shots/fix2/craig-1440-full.png`, `shots/fix2/craig-390-full.png`.
+
+## 11. Fourth critic pass tidy 2027-01-01 (critic 96/100, pass)
+
+The fourth independent critic pass scored this page 96/100, a pass. This tidy changes only the work captions below 700px and changes no business fact, wording, photo, crop, grade, type or colour. At 1440 the ruled index strip stays as it was.
+
+### What changed
+
+- **Work names paired with their photos below 700px.** The `<ol class="work-index">` is removed. Each work name and its unchanged description line is now that figure's `<figcaption>` inside the same `<figure>` as its photo, so below 700px every caption sits directly under its own photo, off the image (10px gap, no rules).
+- **Ruled index strip from 700px up.** At 700px and wider the `.sheet` figures are `display: contents`, so each `<picture>` and `<figcaption>` becomes a grid item of the 12-column sheet: photos keep their 7/5 and 5/7 rows, and the captions form the ruled index strip under them, four columns from 1024px (each caption spans 3 columns, 279px wide at 1440) and two columns from 700 to 1023px. Top and bottom 1px `--hair` rules are on the captions, stretched to equal row height so the rules align, and bridged across column gaps with 1px pseudo-element segments; the 1440 strip matches the previous strip (1200px wide, four columns, rules at top 2753 and bottom 2886). The old `.work-index` rules and list are removed.
+
+### Local QA after the fourth critic pass tidy (Chromium, DPR 2, fresh context per width, 2027-01-01)
+
+At 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667.
+
+| Width | scrollWidth = clientWidth | Call bottom / fold | work captions | small text / taps <44 | DPR 2 bytes | errors / failed / 4xx |
+|---|---|---|---|---|---|---|
+| 1440 | 1425 = 1425 | 667 / 900 | ruled strip, 4 columns, 279px each | 0 / 0 | 803,736 | 0 / 0 / 0 |
+| 1200 | 1185 = 1185 | 595 / 800 | ruled strip, 4 columns | 0 / 0 | 757,847 | 0 / 0 / 0 |
+| 1024 | 1009 = 1009 | 565 / 768 | ruled strip, 4 columns | 0 / 0 | 674,547 | 0 / 0 / 0 |
+| 768 | 753 = 753 | 379 / 1024 | ruled strip, 2 columns (2 rows) | 0 / 0 | 474,270 | 0 / 0 / 0 |
+| 699 | 684 = 684 | 445 / 900 | caption under its own photo, 10px gap | 0 / 0 | 727,407 | 0 / 0 / 0 |
+| 390 | 375 = 375 | 420 / 844 | caption under its own photo, 10px gap | 0 / 0 | 501,537 | 0 / 0 / 0 |
+| 375 | 360 = 360 | 420 / 667 | caption under its own photo, 10px gap | 0 / 0 | 501,537 | 0 / 0 / 0 |
+
+- Captions at 390: photo bottom 2353 then caption top 2363; at 699: photo bottom 2462 then caption top 2472; at 1440 all four caption boxes top 2753 and bottom 2886 (rules aligned). Fonts loaded: Barlow 400/600/700 and Rubik italic 700 to 900 at every width; no banned face request. Images all loaded; work photos unchanged and at or above 1x at 1440 and 390. Worst DPR 2 weight: 803,736 bytes at 1440, under 1 MB; 699 weight 727,407 bytes. No fresh independent critic score after this pass.
+
+### Publish record (fourth critic pass tidy)
+
+- Publish commit and live QA: recorded in the follow-up record commit.
+
