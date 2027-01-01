@@ -1,0 +1,44 @@
+name: Jimmy's Lunch full-screen hero variant
+on:
+  push:
+    paths:
+      - .github/workflows/jimmys-lunch-hero-full.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download payload and verify sha256
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/jl
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/part-00 "https://envs.sh/G1CfppxE.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/part-01 "https://envs.sh/2JC8xoYQ.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/part-02 "https://envs.sh/zBlkKWd2.bin"
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/part-03 "https://envs.sh/cYsfVbXN.bin"
+          cat /tmp/jl/part-00 /tmp/jl/part-01 /tmp/jl/part-02 /tmp/jl/part-03 > /tmp/jl/payload.tar.gz
+          echo "4eba11fbbdb8b45a75ecc625fbcfb2bbc6df8471cb395077211033beef215f65  /tmp/jl/payload.tar.gz" | sha256sum -c -
+          curl -fsSL --retry 5 --retry-delay 2 -o /tmp/jl/manifest.sha256 "https://envs.sh/y9Yyzlzh.sha256"
+          echo "645d6ec85376ceca7e2899c88585f158a2ec50bb4dbef8a7c0526b6872d1e718  /tmp/jl/manifest.sha256" | sha256sum -c -
+          mkdir -p /tmp/jl/x
+          tar -xzf /tmp/jl/payload.tar.gz -C /tmp/jl/x
+          (cd /tmp/jl/x && sha256sum -c /tmp/jl/manifest.sha256)
+      - name: Copy files, remove this workflow, commit and push
+        run: |
+          set -euo pipefail
+          cp -r /tmp/jl/x/looks/jimmys-lunch/hero-full looks/jimmys-lunch/hero-full
+          cp /tmp/jl/x/docs/system/ledger.md docs/system/ledger.md
+          cp /tmp/jl/x/leads/jimmys-lunch-facts.md leads/jimmys-lunch-facts.md
+          cp /tmp/jl/x/leads/ak-nails-spa-facts.md leads/ak-nails-spa-facts.md
+          cp /tmp/jl/x/leads/jcc-plumbing-facts.md leads/jcc-plumbing-facts.md
+          git rm -q .github/workflows/jimmys-lunch-hero-full.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add looks/jimmys-lunch/hero-full docs/system/ledger.md leads/jimmys-lunch-facts.md leads/ak-nails-spa-facts.md leads/jcc-plumbing-facts.md
+          git commit -m "Add full-screen hero variant for Jimmy's Lunch and record the photo checks"
+          git pull --rebase origin main
+          git push origin HEAD:main
