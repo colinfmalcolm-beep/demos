@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Franklin Kitchen and Bath Decor | Kitchen Cabinets in Cambridge, ON</title>
+<meta name="description" content="Custom kitchen cabinets, built and installed in Cambridge, Ontario. Bathroom vanities too. Call Franklin Kitchen and Bath Decor.">
+<!--
+  MOCK, first screen only. Not a live page.
+  Facts: leads/franklin-kitchen-bath-facts.md (Google listing, 2027-01-02).
+    F1 name, F3 address, F4 phone, F5 rating 4.7 from 27 Google reviews, F6 hours, F10 custom kitchen cabinets, F12 bathroom vanities.
+  Photos (Google listing, 2027-01-02), grade strength 0.8 (starters/photo-grade.mjs):
+    l2-pair-a: google-photo-2-black-marble-kitchen.jpg, 2048x1536, crop 25% focus 52,48 = 1774x1330; web 1600x1200 and 900x675.
+    l2-pair-b: google-photo-3-kitchen-waterfall-island.jpg, 1200x1600, crop 25% focus 50,55 = 1039x1386; web 900x1201 and 600x800.
+  Fonts (self hosted woff2, OFL licence files in assets/fonts/): Gilda Display 400, Work Sans 400 to 600.
+  Palette: paper #EFE8DB (warm paper ground), ink #1B1713, muted #5C5347, accent #8A5A16 (brass cabinet pulls).
+  Reference: Loeven Morcel, https://www.loevenmorcel.com/ (Awwwards Site of the Day, 24 Oct 2020).
+    Taken: paper field, hairline header row, light uppercase serif headline set large and centred above the work.
+  Default pattern reason: B1 centred first screen with one button, because the reference and the shop's symmetric white cabinet wall call for a centred, ruled, editorial opening.
+-->
+<link rel="preload" href="../assets/fonts/gilda-display-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face {
+    font-family: "Gilda Display";
+    src: url("../assets/fonts/gilda-display-400.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Work Sans";
+    src: url("../assets/fonts/work-sans-var.woff2") format("woff2");
+    font-weight: 400 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  :root {
+    --paper: #EFE8DB;
+    --ink: #1B1713;
+    --muted: #5C5347;
+    --accent: #8A5A16;
+    --line: rgba(27,23,19,.28);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Work Sans", system-ui, -apple-system, sans-serif;
+    font-size: 18px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    min-height: 60px;
+    padding: 10px 48px;
+    border-bottom: 1px solid var(--line);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .top span:last-child { text-align: right; }
+  .head {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 46px 24px 0;
+    text-align: center;
+  }
+  .name {
+    margin: 0 0 22px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0 auto 26px;
+    max-width: 13em;
+    font-family: "Gilda Display", Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(40px, 7vw, 108px);
+    line-height: .98;
+    letter-spacing: .005em;
+    text-transform: uppercase;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  .lead {
+    margin: 0 auto 28px;
+    max-width: 34em;
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--muted);
+    text-wrap: balance;
+  }
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 14px 26px;
+  }
+  .call {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    padding: 0 28px;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.1;
+    text-decoration: none;
+    border: 0;
+    border-radius: 0;
+    transition: background-color .25s ease;
+  }
+  .call:hover { background: #33291F; }
+  .call:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .rating {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--muted);
+  }
+  .rating strong { color: var(--ink); font-weight: 600; }
+  .band {
+    display: grid;
+    grid-template-columns: 7fr 5fr;
+    gap: 0;
+    margin-top: 46px;
+    align-items: end;
+  }
+  .band figure { margin: 0; overflow: hidden; background: #DCD3C4; }
+  .band img { display: block; width: 100%; height: auto; }
+  .band .wide img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 48%; }
+  .band .tall img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 50%; }
+  @media (max-width: 899px) {
+    .top { padding: 8px 20px; font-size: 16px; min-height: 52px; }
+    .head { padding: 30px 20px 0; }
+    .name { margin-bottom: 16px; font-size: 16px; letter-spacing: .07em; text-wrap: balance; }
+    h1 { font-size: clamp(34px, 9.6vw, 50px); margin-bottom: 20px; max-width: 11em; }
+    .lead { font-size: 18px; margin-bottom: 22px; }
+    .row { gap: 14px; }
+    .call { width: 100%; min-height: 54px; }
+    .band { grid-template-columns: 1fr 1fr; margin-top: 32px; }
+    .band .wide img, .band .tall img { aspect-ratio: 3 / 4; }
+    .band .wide img { object-position: 56% 48%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .call { transition: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section aria-label="Franklin Kitchen and Bath Decor">
+    <div class="top">
+      <span>Cambridge, Ontario</span>
+      <span>Mon to Sat, 9 to 6</span>
+    </div>
+    <div class="head">
+      <p class="name">Franklin Kitchen and Bath Decor</p>
+      <h1>Kitchen cabinets, built and installed.</h1>
+      <p class="lead">Custom cabinets and bathroom vanities, made and fitted in Cambridge, Ontario.</p>
+      <div class="row">
+        <a class="call" href="tel:+14374387742">Call (437) 438-7742</a>
+        <p class="rating"><strong>4.7</strong> from 27 Google reviews</p>
+      </div>
+    </div>
+    <div class="band">
+      <figure class="wide">
+        <img
+          src="../assets/img/l2-pair-a-1600.webp"
+          srcset="../assets/img/l2-pair-a-900.webp 900w, ../assets/img/l2-pair-a-1600.webp 1600w"
+          sizes="(min-width: 900px) 58vw, 50vw"
+          width="1600" height="1200"
+          fetchpriority="high" decoding="async"
+          alt="A kitchen with white cabinets, black marble-look island and full-height backsplash, and black hardware.">
+      </figure>
+      <figure class="tall">
+        <img
+          src="../assets/img/l2-pair-b-900.webp"
+          srcset="../assets/img/l2-pair-b-600.webp 600w, ../assets/img/l2-pair-b-900.webp 900w"
+          sizes="(min-width: 900px) 42vw, 50vw"
+          width="900" height="1201"
+          decoding="async"
+          alt="A daylight kitchen with white cabinets, brass pulls and a waterfall quartz island with a sink.">
+      </figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>
