@@ -1,0 +1,54 @@
+# Builds the BRUMAR Construction photos, OG image, fonts and 500x312 thumbnail, then commits them.
+name: brumar-flooring-assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/brumar-flooring/build-assets.mjs'
+      - 'tools/brumar-flooring/build-thumb.mjs'
+      - 'tools/brumar-flooring/apply-records.mjs'
+      - '.github/workflows/brumar-flooring-assets.yml'
+      - 'looks/brumar-flooring/new/index.html'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install sharp and Playwright
+        run: npm ci --no-audit --no-fund
+      - name: Install Chromium for the thumbnail
+        run: npx playwright install chromium --with-deps
+      - name: Apply index card and record rows
+        run: node tools/brumar-flooring/apply-records.mjs
+      - name: Download the listing photos and build images, fonts, favicon and OG image
+        run: node tools/brumar-flooring/build-assets.mjs
+      - name: Build the 500x312 thumbnail from the local page
+        run: node tools/brumar-flooring/build-thumb.mjs
+      - name: List built files
+        run: |
+          set -x
+          ls -la looks/brumar-flooring/new/assets/img
+          ls -la looks/brumar-flooring/new/assets/fonts
+          ls -la thumbs/brumar-flooring.jpg
+      - name: Commit assets, raw photos and thumbnail
+        run: |
+          git config user.name 'brumar-flooring-bot'
+          git config user.email 'brumar-flooring-bot@users.noreply.github.com'
+          git add -A -f looks/brumar-flooring/new/assets looks/brumar-flooring/raw thumbs/brumar-flooring.jpg
+          git add -A index.html docs/system/ledger.md docs/references-index.md tools/brumar-flooring .github/workflows/brumar-flooring-assets.yml
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m "Build BRUMAR Construction page assets, thumbnail and records"
+            git pull --rebase --autostash origin main
+            git push
+          fi
