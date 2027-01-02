@@ -98,18 +98,18 @@ Runners-up (checked on Awwwards/CSSDA on 2027-01-02): Studio Dado (SOTD 25 Feb 2
 
 ## 6. Page, QA and critic record
 
-- Page: looks/jtg-drywall/new/index.html. Thumbnail: thumbs/jtg-drywall.jpg (500x312 from the 1440 first screen). Live: https://colinfmalcolm-beep.github.io/demos/looks/jtg-drywall/new/ (live QA recorded at the end of this section after publish).
-- Photos shown: none. All four own Instagram photos were rejected (section 2). The page uses no img tags; the OG image is a type-only 1200x630 card (og-1200.jpg, 50 KB) and the favicon is an SVG. Coverage of photos at DPR 2: no photo is displayed, so there is no ratio under 2.00x.
+- Page: looks/jtg-drywall/new/index.html. Thumbnail: thumbs/jtg-drywall.jpg (500x312 from the 1440 first screen). Live: https://colinfmalcolm-beep.github.io/demos/looks/jtg-drywall/new/
+- Photos shown: none. All four own Instagram photos were rejected (section 2). The page uses no img tags; the OG image is a type-only 1200x630 card (og-1200.jpg) and the favicon is an SVG. Coverage of photos at DPR 2: no photo is displayed, so there is no ratio under 2.00x.
 - Page weight at 1x: 48 to 49 KB loaded per view at 1440, 1200, 1024, 768, 699, 390 and 375 (HTML about 13 KB uncompressed, Staatliches 16 KB, Public Sans 26 KB, favicon 315 bytes). Same at DPR 2 because there are no raster images. Well under 1 MB.
 - Local QA (Playwright, Chromium, CDP device metrics, DPR 1 and 2, seven widths):
 
 | Width | Sideways scroll | Console errors / failed | Responses 400+ | Text under 16 px | Taps under 44 px | Body font | Phone on first screen | Call button on first screen | Weight DPR 1 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1440x900 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (127x44 at top 20) | yes (226x56 at top 686) | 49 KB |
-| 1200x800 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (top 20) | yes (top 605) | 49 KB |
-| 1024x768 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (top 20) | yes (top 577) | 48 KB |
-| 768x900 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (top 20) | yes (top 389) | 49 KB |
-| 699x900 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (top 20) | yes (top 535) | 48 KB |
+| 1200x800 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (127x44 at top 20) | yes (226x56 at top 605) | 49 KB |
+| 1024x768 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (127x44 at top 20) | yes (226x56 at top 577) | 48 KB |
+| 768x900 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (127x44 at top 20) | yes (226x56 at top 389) | 49 KB |
+| 699x900 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (127x44 at top 20) | yes (226x56 at top 535) | 48 KB |
 | 390x844 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (121x44 at top 20) | yes (201x56 at top 447) | 48 KB |
 | 375x667 | none | 0 / 0 | 0 | 0 | 0 | 18 px | yes (121x44 at top 20) | yes (201x56 at top 470) | 48 KB |
 
@@ -121,7 +121,20 @@ Runners-up (checked on Awwwards/CSSDA on 2027-01-02): Studio Dado (SOTD 25 Feb 2
   - Design major (mobile 375x667 showed a sliver of the plate at the fold and the kicker orphaned "Ontario"): kicker shortened to "Drywall and taping, Cambridge, Ontario"; plate top pushed below the 667 px fold at 375 (measured plate top 673 px, below the 667 px fold).
   - Design minor: "Call" nav item renamed "Info" and spaced from the phone; "Call" kicker replaced with "Cambridge, Ontario"; Mudding moved to column 1 and row gap raised; service names raised to clamp(32px,3.6vw,54px); "The work" kicker removed.
   - Copy minor: steel framing, insulation and custom builds lines rewritten to remove repeats and the unverified word "homes"; facts record section 6 filled.
-  - Technical major: og-1200.jpg was missing; generated at 1200x630 (type only), 50 KB, and og:image:alt now describes it.
+  - Technical major: og-1200.jpg was missing; generated at 1200x630 (type only), and og:image:alt now describes it.
   - Technical minor: font stacks no longer name Arial or Helvetica; Public Sans declared once as a variable face.
 - Local QA re-run after all fixes at the seven widths and DPR 1 and 2: all checks pass (same table values; plate top at 375 is 673 px, below the 667 px fold).
-- Live QA on the published page: recorded below after publish.
+- Live QA on the published page (2027-01-02, Playwright Chromium on https://colinfmalcolm-beep.github.io/demos/looks/jtg-drywall/new/, CDP device metrics, DPR 1 and 2, seven widths): all 14 passes clean.
+
+| Width | DPR 1 and 2: sideways scroll | Console errors / failed | Responses 400+ | Text under 16 px | Taps under 44 px | Phone top bar | Call button | Both on first screen |
+|---|---|---|---|---|---|---|---|---|
+| 1440x900 | none | 0 / 0 | 0 | 0 | 0 | 127x44 at top 20 | 226x56 at top 686 | yes |
+| 1200x800 | none | 0 / 0 | 0 | 0 | 0 | 127x44 at top 20 | 226x56 at top 605 | yes |
+| 1024x768 | none | 0 / 0 | 0 | 0 | 0 | 127x44 at top 20 | 226x56 at top 577 | yes |
+| 768x900 | none | 0 / 0 | 0 | 0 | 0 | 127x44 at top 20 | 226x56 at top 389 | yes |
+| 699x900 | none | 0 / 0 | 0 | 0 | 0 | 127x44 at top 20 | 226x56 at top 535 | yes |
+| 390x844 | none | 0 / 0 | 0 | 0 | 0 | 121x44 at top 20 | 201x56 at top 447 | yes |
+| 375x667 | none | 0 / 0 | 0 | 0 | 0 | 121x44 at top 20 | 201x56 at top 470 | yes |
+
+- Live weight at 1x: HTML 5.7 KB gzipped (20.2 KB raw) + Staatliches 16.1 KB + Public Sans 26.8 KB + favicon 237 bytes = 48.8 KB (49 KB) transferred; same at DPR 2. Fonts loaded: Staatliches 400, Public Sans 100 900. No img elements on the page. Coverage table of photos at DPR 2: no photo shown, so no file px divided by shown px entry and no ratio under 2.00x.
+- Live assets: og-1200.jpg returns 200 (50.9 KB, 1200x630), thumbs/jtg-drywall.jpg returns 200 (20.4 KB, 500x312). Live screenshots reviewed at 1440x900 and 375x667: plate top at 375 is 673 px, below the 667 px fold; phone and Call button on the first screen. Publish: commits by GitHub app plus the jtg-drywall-assets workflow run 53292181975 (success), GitHub Pages build from 4ddc88a.
