@@ -10,8 +10,6 @@ on:
       - 'tools/supreme-eavestrough/prepare.mjs'
       - 'tools/supreme-eavestrough/build-thumb.mjs'
       - 'tools/supreme-eavestrough/apply-records.mjs'
-      - 'tools/supreme-eavestrough/fix-r2.mjs'
-      - 'tools/supreme-eavestrough/fix-r3.mjs'
       - '.github/workflows/supreme-eavestrough-assets.yml'
       - 'looks/supreme-eavestrough/new/index.html'
   workflow_dispatch:
@@ -32,15 +30,13 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Install Chromium for the thumbnail
         run: npx playwright install chromium --with-deps
+      - name: Remove the retired round fix scripts
+        run: rm -f tools/supreme-eavestrough/fix-r2.mjs tools/supreme-eavestrough/fix-r3.mjs
       - name: Apply index card and record rows
         run: node tools/supreme-eavestrough/apply-records.mjs
-      - name: Apply round 2 page fixes
-        run: node tools/supreme-eavestrough/fix-r2.mjs
-      - name: Apply round 3 page fixes
-        run: node tools/supreme-eavestrough/fix-r3.mjs
-      - name: Download the four used listing photos, fonts and licences
+      - name: Download the used listing photos, fonts and licences
         run: node tools/supreme-eavestrough/prepare.mjs
-      - name: Build the page images, OG image and favicon
+      - name: Build the page images, OG image and favicon, prune unused
         run: node tools/supreme-eavestrough/build-assets.mjs
       - name: Build the 500x312 thumbnail from the local page
         run: node tools/supreme-eavestrough/build-thumb.mjs
@@ -49,7 +45,6 @@ jobs:
           set -x
           ls -la looks/supreme-eavestrough/new/assets/img
           ls -la looks/supreme-eavestrough/new/assets/fonts
-          ls -la looks/supreme-eavestrough/raw
           ls -la thumbs/supreme-eavestrough.jpg
           grep -c 'looks/supreme-eavestrough/new/' index.html
           grep -c 'Supreme Eavestrough' docs/system/ledger.md
