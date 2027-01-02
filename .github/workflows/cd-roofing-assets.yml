@@ -6,6 +6,7 @@ on:
     paths:
       - 'tools/cd-roofing/build-assets.mjs'
       - 'tools/cd-roofing/thumb.mjs'
+      - 'tools/cd-roofing/fix-records.mjs'
       - '.github/workflows/cd-roofing-assets.yml'
   workflow_dispatch:
 permissions:
@@ -27,6 +28,8 @@ jobs:
         run: npx playwright install chromium --with-deps
       - name: Build photos, fonts, images and records
         run: node tools/cd-roofing/build-assets.mjs
+      - name: Fix record escapes
+        run: node tools/cd-roofing/fix-records.mjs
       - name: Thumbnail from the 1440 first screen
         run: node tools/cd-roofing/thumb.mjs
       - name: Check assets are present
@@ -68,7 +71,7 @@ jobs:
           git config user.name 'cd-roofing-bot'
           git config user.email 'cd-roofing-bot@users.noreply.github.com'
           git add -f looks/cd-roofing/new/assets looks/cd-roofing/raw/image-report.json looks/cd-roofing/raw/sizes.json thumbs/cd-roofing.jpg
-          git add docs/system/ledger.md docs/references-index.md index.html
+          git add docs/system/ledger.md docs/references-index.md index.html leads/cd-roofing-facts.md docs/references/cd-roofing.md
           if git diff --cached --quiet; then
             echo 'nothing to commit'
           else
