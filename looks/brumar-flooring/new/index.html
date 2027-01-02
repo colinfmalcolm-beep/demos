@@ -9,15 +9,16 @@
   Facts: leads/brumar-flooring-facts.md. Facts used on this page:
     F1 name, F2 trade, F3 address, F4 phone, F5 hours, F6 rating 5.0 from 50, F7 service area Brantford,
     F8-F13 services, F14 tile types, F15-F17 reviews, F18 owner Bruno, F19 directions link, F20 Facebook,
-    F21 photos, F22 reviews link, F23 after the call.
+    F21 photos, F22 reviews link, F23 after the call. Hero note uses F7 and F3.
   Photos: the business's own Google Business Profile listing, place id ChIJ-8MPfjdlLIgRHW-UF9pUOt0, full size (=s0-rj).
-    g01 patterned-floor-bath: hero tall right, full frame 1706x2560.
-    g03 marble-shower: diptych left, top 240px cropped, 3000x3760.
-    g08 white-hex-bath: diptych right, full frame 900x1999.
-    g04 marble-floor-bath: floors spread left, bottom 462px cropped to remove the phone stamp, 4000x1790.
-    g06 hex-floor-shower: floors spread right, 2120x3300, right and bottom cropped to remove the phone stamp.
+    g01 patterned-floor-bath: hero tall right, full frame 1706x2560; widths 640, 720, 800, 1000, 1500.
+    g03 marble-shower: diptych left, top 240px cropped, 3000x3760; widths 480, 760, 960, 1400, 1700.
+    g08 white-hex-bath: diptych right, full frame 900x1999; widths 600, 760, 900; CSS cap about 448px so 900 covers DPR 2.
+    g04 marble-floor-bath: floors spread left, bottom 462px cropped to remove the phone stamp, 4000x1790; widths 700, 1050, 2000.
+    g06 hex-floor-shower: floors spread right, 2120x3300, right and bottom cropped to remove the phone stamp; widths 600, 1064, 1500.
     og-1200.jpg: 1200x630 from g04, graded.
     One grade on every photo on this page: saturate(.9) contrast(1.03) brightness(1.05), applied in CSS.
+    Every photo file is at or above 2x its shown CSS width where the source allows, so DPR 2 is sharp at all seven widths.
   Fonts: Bodoni Moda 500 and 700 (display), Libre Franklin 400, 600 and 700 (body). SIL OFL, licences in assets/fonts.
   Accent: #A83C2B. Grounds: celadon #DAE2D8, paper #F2F4EE, ink #13221B.
   No JavaScript beyond the JSON-LD block. No hairlines, no radius, no motion.
@@ -120,13 +121,13 @@ a{color:inherit}
 /* hero spread */
 .hero{display:grid;grid-template-columns:1fr;gap:28px;padding:30px 0 0}
 @media(min-width:940px){
-  .hero{grid-template-columns:repeat(12,1fr);gap:24px 44px;padding:48px 0 0;align-items:start}
-  .hero-copy{grid-column:1 / span 6}
-  .hero-art{grid-column:8 / span 5}
+  .hero{grid-template-columns:repeat(12,1fr);gap:24px 44px;padding:48px 0 0;align-items:stretch}
+  .hero-copy{grid-column:1 / span 7;display:flex;flex-direction:column;justify-content:space-between}
+  .hero-art{grid-column:8 / span 5;align-self:end}
 }
 .eyebrow{margin:0 0 16px;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 .eyebrow span{display:block;text-wrap:balance}
-h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:700;font-size:clamp(48px,7.2vw,116px);line-height:.95;letter-spacing:-.02em;margin:0 0 22px;text-wrap:balance}
+h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:700;font-size:clamp(48px,7.2vw,98px);line-height:.95;letter-spacing:-.03em;margin:0 0 22px;text-wrap:balance}
 h1 em{font-style:italic;font-weight:500}
 .lede{max-width:42ch;margin:0 0 24px;font-size:19px;line-height:1.55}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin:0 0 22px}
@@ -139,12 +140,17 @@ h1 em{font-style:italic;font-weight:500}
 .stars{display:inline-flex;gap:2px}
 .stars svg{width:18px;height:18px;display:block}
 .rate span{font-size:16px;font-weight:600;color:var(--muted)}
+.hero-note{display:none}
+@media(min-width:940px){
+  .hero-note{display:block;margin:0;padding-top:12px;border-top:3px solid var(--ink);font-size:17px;line-height:1.45;color:var(--muted)}
+  .hero-note b{display:block;margin-bottom:2px;font-weight:700;font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+}
 .hero-art figure{margin:0}
 .hero-art img{width:100%;height:auto}
 
 /* diptych and floors spread */
 .diptych{display:grid;grid-template-columns:1fr;gap:22px;padding:56px 0 0}
-@media(min-width:640px){.diptych{grid-template-columns:5fr 4fr;gap:24px 44px;align-items:end}}
+@media(min-width:640px){.diptych{grid-template-columns:minmax(0,5fr) minmax(0,2.7fr);gap:24px 44px;align-items:start}}
 .diptych figure{margin:0}
 .diptych img{width:100%;height:auto}
 
@@ -237,7 +243,7 @@ h2 em{font-style:italic;font-weight:500}
   <div class="wrap hero">
     <div class="hero-copy">
       <p class="eyebrow"><span>Tile installation and bathroom renovation,</span> <span>Brantford, Ontario</span></p>
-      <h1>Tile, <em>set true</em> in Brantford.</h1>
+      <h1>Floors, showers,<br><em>bathrooms.</em></h1>
       <p class="lede">Porcelain tile floors, tile showers and bathroom renovations, installed by Bruno. Call and Bruno comes out to look at the job, then quotes it.</p>
       <div class="hero-actions">
         <a class="telbig" href="tel:+14167860604">Call Bruno, (416) 786-0604</a>
@@ -254,10 +260,11 @@ h2 em{font-style:italic;font-weight:500}
         </span>
         <span>from 50 Google reviews</span>
       </p>
+      <p class="hero-note"><b>Where he works</b>Brantford, Ontario. Based at 159 Marlborough St.</p>
     </div>
     <div class="hero-art">
       <figure>
-        <img src="assets/img/hero-1100.webp" srcset="assets/img/hero-640.webp 640w, assets/img/hero-720.webp 720w, assets/img/hero-1100.webp 1100w" sizes="(min-width: 940px) 40vw, calc(100vw - 40px)" width="1100" height="1651" alt="Green, white and red patterned tile floor in a white tiled bathroom with a tub and brass fish taps." fetchpriority="high" decoding="async">
+        <img src="assets/img/hero-800.webp" srcset="assets/img/hero-640.webp 640w, assets/img/hero-720.webp 720w, assets/img/hero-800.webp 800w, assets/img/hero-1000.webp 1000w, assets/img/hero-1500.webp 1500w" sizes="(min-width: 940px) 40vw, calc(100vw - 40px)" width="1100" height="1651" alt="Green, white and red patterned tile floor in a white tiled bathroom with a tub and brass fish taps." fetchpriority="high" decoding="async">
       </figure>
     </div>
   </div>
@@ -265,10 +272,10 @@ h2 em{font-style:italic;font-weight:500}
   <section class="wrap" id="work" aria-label="Tile work">
     <div class="diptych">
       <figure>
-        <img src="assets/img/shower-760.webp" srcset="assets/img/shower-480.webp 480w, assets/img/shower-760.webp 760w, assets/img/shower-1440.webp 1440w" sizes="(min-width: 640px) calc(51vw - 12px), calc(100vw - 40px)" width="1440" height="1805" alt="Large-format marble-look tile shower with a tiled shower floor and a tiled niche." loading="lazy" decoding="async">
+        <img src="assets/img/shower-960.webp" srcset="assets/img/shower-480.webp 480w, assets/img/shower-760.webp 760w, assets/img/shower-960.webp 960w, assets/img/shower-1400.webp 1400w, assets/img/shower-1700.webp 1700w" sizes="(min-width: 1400px) 829px, (min-width: 640px) calc(65vw - 56px), calc(100vw - 40px)" width="1440" height="1805" alt="Large-format marble-look tile shower with a tiled shower floor and a tiled niche." loading="lazy" decoding="async">
       </figure>
       <figure>
-        <img src="assets/img/whitehex-600.webp" srcset="assets/img/whitehex-600.webp 600w, assets/img/whitehex-760.webp 760w, assets/img/whitehex-900.webp 900w" sizes="(min-width: 640px) calc(41vw - 20px), calc(100vw - 40px)" width="900" height="1999" alt="White hex tile floor, marble-look tile wall around a tub and shower, and a glass panel." loading="lazy" decoding="async">
+        <img src="assets/img/whitehex-600.webp" srcset="assets/img/whitehex-600.webp 600w, assets/img/whitehex-760.webp 760w, assets/img/whitehex-900.webp 900w" sizes="(min-width: 1400px) 448px, (min-width: 640px) calc(35vw - 30px), calc(100vw - 40px)" width="900" height="1999" alt="White hex tile floor, marble-look tile wall around a tub and shower, and a glass panel." loading="lazy" decoding="async">
       </figure>
     </div>
   </section>
@@ -307,7 +314,7 @@ h2 em{font-style:italic;font-weight:500}
               <p>Tile work around fireplaces.</p>
             </li>
           </ul>
-          <p class="types"><b>Tile he works with</b>Porcelain, ceramic, marble, granite, glass and stone.</p>
+          <p class="types"><b>The tile he works with</b>Porcelain, ceramic, marble, granite, glass and stone.</p>
         </div>
       </div>
     </section>
@@ -323,7 +330,7 @@ h2 em{font-style:italic;font-weight:500}
           </figure>
         </div>
         <figure>
-          <img src="assets/img/hexshower-600.webp" srcset="assets/img/hexshower-600.webp 600w, assets/img/hexshower-1064.webp 1064w" sizes="(min-width: 900px) calc(34vw - 28px), calc(100vw - 40px)" width="1064" height="1656" alt="Black hex tile floor and a marble herringbone tile shower with black fixtures." loading="lazy" decoding="async">
+          <img src="assets/img/hexshower-600.webp" srcset="assets/img/hexshower-600.webp 600w, assets/img/hexshower-1064.webp 1064w, assets/img/hexshower-1500.webp 1500w" sizes="(min-width: 900px) calc(34vw - 28px), calc(100vw - 40px)" width="1064" height="1656" alt="Black hex tile floor and a marble herringbone tile shower with black fixtures." loading="lazy" decoding="async">
         </figure>
       </div>
     </section>
