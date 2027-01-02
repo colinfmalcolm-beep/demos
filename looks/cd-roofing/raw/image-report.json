@@ -1,0 +1,428 @@
+[
+  {
+    "file": "looks/cd-roofing/new/assets/img/hero-desk-1600.webp",
+    "src": "g02.jpg",
+    "crop": {
+      "left": 3300,
+      "top": 0,
+      "width": 3672,
+      "height": 4590
+    },
+    "cropPercent": 55,
+    "width": 1600,
+    "height": 2000,
+    "kb": 188
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/hero-desk-1200.webp",
+    "src": "g02.jpg",
+    "crop": {
+      "left": 3300,
+      "top": 0,
+      "width": 3672,
+      "height": 4590
+    },
+    "cropPercent": 55,
+    "width": 1200,
+    "height": 1500,
+    "kb": 127
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/hero-desk-800.webp",
+    "src": "g02.jpg",
+    "crop": {
+      "left": 3300,
+      "top": 0,
+      "width": 3672,
+      "height": 4590
+    },
+    "cropPercent": 55,
+    "width": 800,
+    "height": 1000,
+    "kb": 74
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/hero-phone-1600.webp",
+    "src": "g02.jpg",
+    "crop": {
+      "left": 432,
+      "top": 243,
+      "width": 7296,
+      "height": 4104
+    },
+    "cropPercent": 20.1,
+    "width": 1600,
+    "height": 900,
+    "kb": 117
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/hero-phone-1200.webp",
+    "src": "g02.jpg",
+    "crop": {
+      "left": 432,
+      "top": 243,
+      "width": 7296,
+      "height": 4104
+    },
+    "cropPercent": 20.1,
+    "width": 1200,
+    "height": 675,
+    "kb": 77
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/hero-phone-800.webp",
+    "src": "g02.jpg",
+    "crop": {
+      "left": 432,
+      "top": 243,
+      "width": 7296,
+      "height": 4104
+    },
+    "cropPercent": 20.1,
+    "width": 800,
+    "height": 450,
+    "kb": 41
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/hero-phone-560.webp",
+    "src": "g02.jpg",
+    "crop": {
+      "left": 432,
+      "top": 243,
+      "width": 7296,
+      "height": 4104
+    },
+    "cropPercent": 20.1,
+    "width": 560,
+    "height": 315,
+    "kb": 23
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-roof-2560.avif",
+    "src": "g01.jpg",
+    "crop": {
+      "left": 1045,
+      "top": 0,
+      "width": 7115,
+      "height": 4002
+    },
+    "cropPercent": 24,
+    "width": 2560,
+    "height": 1440,
+    "kb": 270
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-roof-1400.avif",
+    "src": "g01.jpg",
+    "crop": {
+      "left": 1045,
+      "top": 0,
+      "width": 7115,
+      "height": 4002
+    },
+    "cropPercent": 24,
+    "width": 1400,
+    "height": 787,
+    "kb": 115
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-roof-900.avif",
+    "src": "g01.jpg",
+    "crop": {
+      "left": 1045,
+      "top": 0,
+      "width": 7115,
+      "height": 4002
+    },
+    "cropPercent": 24,
+    "width": 900,
+    "height": 506,
+    "kb": 49
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-roof-600.avif",
+    "src": "g01.jpg",
+    "crop": {
+      "left": 1045,
+      "top": 0,
+      "width": 7115,
+      "height": 4002
+    },
+    "cropPercent": 24,
+    "width": 600,
+    "height": 337,
+    "kb": 22
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-roof-1400-w.webp",
+    "src": "g01.jpg",
+    "crop": {
+      "left": 1045,
+      "top": 0,
+      "width": 7115,
+      "height": 4002
+    },
+    "cropPercent": 24,
+    "width": 1400,
+    "height": 787,
+    "kb": 240
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-roof-900-w.webp",
+    "src": "g01.jpg",
+    "crop": {
+      "left": 1045,
+      "top": 0,
+      "width": 7115,
+      "height": 4002
+    },
+    "cropPercent": 24,
+    "width": 900,
+    "height": 506,
+    "kb": 104
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-roof-600-w.webp",
+    "src": "g01.jpg",
+    "crop": {
+      "left": 1045,
+      "top": 0,
+      "width": 7115,
+      "height": 4002
+    },
+    "cropPercent": 24,
+    "width": 600,
+    "height": 337,
+    "kb": 46
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-soffit-1400.webp",
+    "src": "g03.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 2268,
+      "height": 2835
+    },
+    "cropPercent": 29.7,
+    "width": 1400,
+    "height": 1750,
+    "kb": 100
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-soffit-1200.webp",
+    "src": "g03.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 2268,
+      "height": 2835
+    },
+    "cropPercent": 29.7,
+    "width": 1200,
+    "height": 1500,
+    "kb": 96
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-soffit-900.webp",
+    "src": "g03.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 2268,
+      "height": 2835
+    },
+    "cropPercent": 29.7,
+    "width": 900,
+    "height": 1125,
+    "kb": 61
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-soffit-640.webp",
+    "src": "g03.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 2268,
+      "height": 2835
+    },
+    "cropPercent": 29.7,
+    "width": 640,
+    "height": 800,
+    "kb": 38
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-soffit-420.webp",
+    "src": "g03.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 2268,
+      "height": 2835
+    },
+    "cropPercent": 29.7,
+    "width": 420,
+    "height": 524,
+    "kb": 19
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-house-1600.avif",
+    "src": "g06.jpg",
+    "crop": {
+      "left": 559,
+      "top": 0,
+      "width": 2880,
+      "height": 1800
+    },
+    "cropPercent": 28,
+    "width": 1600,
+    "height": 1000,
+    "kb": 119
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-house-1400.avif",
+    "src": "g06.jpg",
+    "crop": {
+      "left": 559,
+      "top": 0,
+      "width": 2880,
+      "height": 1800
+    },
+    "cropPercent": 28,
+    "width": 1400,
+    "height": 875,
+    "kb": 102
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-house-900.avif",
+    "src": "g06.jpg",
+    "crop": {
+      "left": 559,
+      "top": 0,
+      "width": 2880,
+      "height": 1800
+    },
+    "cropPercent": 28,
+    "width": 900,
+    "height": 563,
+    "kb": 53
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-house-640.avif",
+    "src": "g06.jpg",
+    "crop": {
+      "left": 559,
+      "top": 0,
+      "width": 2880,
+      "height": 1800
+    },
+    "cropPercent": 28,
+    "width": 640,
+    "height": 400,
+    "kb": 30
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-house-480.avif",
+    "src": "g06.jpg",
+    "crop": {
+      "left": 559,
+      "top": 0,
+      "width": 2880,
+      "height": 1800
+    },
+    "cropPercent": 28,
+    "width": 480,
+    "height": 300,
+    "kb": 19
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-house-1600-w.webp",
+    "src": "g06.jpg",
+    "crop": {
+      "left": 559,
+      "top": 0,
+      "width": 2880,
+      "height": 1800
+    },
+    "cropPercent": 28,
+    "width": 1600,
+    "height": 1000,
+    "kb": 208
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-house-1200-w.webp",
+    "src": "g06.jpg",
+    "crop": {
+      "left": 559,
+      "top": 0,
+      "width": 2880,
+      "height": 1800
+    },
+    "cropPercent": 28,
+    "width": 1200,
+    "height": 750,
+    "kb": 149
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-house-900-w.webp",
+    "src": "g06.jpg",
+    "crop": {
+      "left": 559,
+      "top": 0,
+      "width": 2880,
+      "height": 1800
+    },
+    "cropPercent": 28,
+    "width": 900,
+    "height": 563,
+    "kb": 96
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-house-640-w.webp",
+    "src": "g06.jpg",
+    "crop": {
+      "left": 559,
+      "top": 0,
+      "width": 2880,
+      "height": 1800
+    },
+    "cropPercent": 28,
+    "width": 640,
+    "height": 400,
+    "kb": 51
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/work-house-480-w.webp",
+    "src": "g06.jpg",
+    "crop": {
+      "left": 559,
+      "top": 0,
+      "width": 2880,
+      "height": 1800
+    },
+    "cropPercent": 28,
+    "width": 480,
+    "height": 300,
+    "kb": 30
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/logo-192.webp",
+    "src": "g11.jpg",
+    "width": 192,
+    "height": 192,
+    "kb": 5
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/logo-96.webp",
+    "src": "g11.jpg",
+    "width": 96,
+    "height": 96,
+    "kb": 2
+  },
+  {
+    "file": "looks/cd-roofing/new/assets/img/og-1200.jpg",
+    "width": 1200,
+    "height": 630,
+    "kb": 104
+  }
+]
