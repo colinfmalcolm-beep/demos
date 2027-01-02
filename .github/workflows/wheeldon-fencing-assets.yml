@@ -1,0 +1,78 @@
+# Builds the Wheeldon Fencing photos, fonts, thumbnail and record rows from the
+# saved listing photo URLs, then commits them to main. The page HTML is committed separately.
+name: wheeldon-fencing-assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/wheeldon-fencing/build-assets.mjs'
+      - 'tools/wheeldon-fencing/prepare.mjs'
+      - 'tools/wheeldon-fencing/build-thumb.mjs'
+      - 'tools/wheeldon-fencing/apply-records.mjs'
+      - 'tools/wheeldon-fencing/finalize-records.mjs'
+      - '.github/workflows/wheeldon-fencing-assets.yml'
+      - 'looks/wheeldon-fencing/new/index.html'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install sharp and Playwright
+        run: npm ci --no-audit --no-fund
+      - name: Install Chromium for the thumbnail
+        run: npx playwright install chromium --with-deps
+      - name: Apply index card and record rows
+        run: node tools/wheeldon-fencing/apply-records.mjs
+      - name: Download the four used listing photos, fonts and licences
+        run: node tools/wheeldon-fencing/prepare.mjs
+      - name: Build the page images and OG image
+        run: node tools/wheeldon-fencing/build-assets.mjs
+      - name: Build the 500x312 thumbnail from the local page
+        run: node tools/wheeldon-fencing/build-thumb.mjs
+      - name: Check assets, records and thumbnail are present
+        run: |
+          set -e
+          test -s looks/wheeldon-fencing/new/index.html
+          test -s looks/wheeldon-fencing/new/assets/fonts/albert-sans-800-latin.woff2
+          test -s looks/wheeldon-fencing/new/assets/fonts/hanken-grotesk-latin.woff2
+          test -s looks/wheeldon-fencing/new/assets/fonts/OFL-AlbertSans.txt
+          test -s looks/wheeldon-fencing/new/assets/fonts/OFL-HankenGrotesk.txt
+          test -s looks/wheeldon-fencing/new/assets/img/favicon.svg
+          test -s looks/wheeldon-fencing/new/assets/img/og-1200.jpg
+          test -s looks/wheeldon-fencing/new/assets/img/hero-desk-1440.webp
+          test -s looks/wheeldon-fencing/new/assets/img/hero-desk-3200.webp
+          test -s looks/wheeldon-fencing/new/assets/img/hero-phone-800.webp
+          test -s looks/wheeldon-fencing/new/assets/img/hero-phone-2000.webp
+          test -s looks/wheeldon-fencing/new/assets/img/work-fence-2560.avif
+          test -s looks/wheeldon-fencing/new/assets/img/work-fence-2560.webp
+          test -s looks/wheeldon-fencing/new/assets/img/work-gate-1600.avif
+          test -s looks/wheeldon-fencing/new/assets/img/work-double-1200.webp
+          test -s thumbs/wheeldon-fencing.jpg
+          test "$(ls looks/wheeldon-fencing/new/assets/img/*.avif | wc -l)" = "5"
+          test "$(ls looks/wheeldon-fencing/new/assets/img/*.webp | wc -l)" = "14"
+          test "$(ls looks/wheeldon-fencing/raw/*.jpg | wc -l)" = "4"
+          grep -q 'looks/wheeldon-fencing/new/' index.html
+          grep -q 'Wheeldon Fencing' docs/system/ledger.md
+          ls -la looks/wheeldon-fencing/new/assets/img looks/wheeldon-fencing/new/assets/fonts thumbs/wheeldon-fencing.jpg
+      - name: Commit assets, thumbnail, raw photos and records
+        run: |
+          git config user.name 'wheeldon-fencing-bot'
+          git config user.email 'wheeldon-fencing-bot@users.noreply.github.com'
+          git add -A -f looks/wheeldon-fencing/new/assets looks/wheeldon-fencing/raw thumbs/wheeldon-fencing.jpg
+          git add -A index.html docs/system/ledger.md docs/references-index.md docs/references/wheeldon-fencing.md leads/wheeldon-fencing-facts.md looks/wheeldon-fencing/new/index.html tools/wheeldon-fencing .github/workflows/wheeldon-fencing-assets.yml
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m "Build Wheeldon Fencing page assets, thumbnail and records"
+            git pull --rebase --autostash origin main
+            git push
+          fi
