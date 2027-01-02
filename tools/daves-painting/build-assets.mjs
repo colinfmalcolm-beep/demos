@@ -8,12 +8,14 @@
 // One grade (strength 0.8, starters/photo-grade.mjs) for every photo.
 // Never upscales: every web width is checked against the crop width.
 //
-// Crop boxes (20 percent area crop of each source):
+// Crop boxes (20 percent area crop of each source; work ext and work tape
+// were tightened after critic pass 1 to cut the parked car sliver, most of
+// the lawn and the floor clutter):
 //   hero-*        photo-06 1200x1600 -> box 63,84 1074x1432 -> 1074 and 537 wide
 //   hero-phone-*  photo-06 1200x1600 -> box 63,250 1074x806 -> 1074 and 537 wide
 //   work-hall-*   photo-02 1200x1600 -> box 63,84 1074x1432 -> 1074 and 537 wide
-//   work-ext-*    photo-08 1200x900  -> box 63,47 1074x806  -> 1074 and 537 wide
-//   work-tape-*   photo-03 1200x736  -> box 63,38 1074x659  -> 1074 and 537 wide
+//   work-ext-*    photo-08 1200x900  -> box 126,30 1074x740 -> 1074 and 537 wide
+//   work-tape-*   photo-03 1200x736  -> box 63,28 1074x560  -> 1074 and 537 wide
 //   og-1200.jpg   photo-06 1200x1600 -> box 0,300 1200x630  -> 1200x630 jpg
 import fs from "node:fs";
 import path from "node:path";
@@ -34,8 +36,8 @@ const PHOTOS = [
   { raw: "photo-06.jpg", name: "hero", box: { left: 63, top: 84, width: 1074, height: 1432 }, widths: [1074, 537] },
   { raw: "photo-06.jpg", name: "hero-phone", box: { left: 63, top: 250, width: 1074, height: 806 }, widths: [1074, 537] },
   { raw: "photo-02.jpg", name: "work-hall", box: { left: 63, top: 84, width: 1074, height: 1432 }, widths: [1074, 537] },
-  { raw: "photo-08.jpg", name: "work-ext", box: { left: 63, top: 47, width: 1074, height: 806 }, widths: [1074, 537] },
-  { raw: "photo-03.jpg", name: "work-tape", box: { left: 63, top: 38, width: 1074, height: 659 }, widths: [1074, 537] },
+  { raw: "photo-08.jpg", name: "work-ext", box: { left: 126, top: 30, width: 1074, height: 740 }, widths: [1074, 537] },
+  { raw: "photo-03.jpg", name: "work-tape", box: { left: 63, top: 28, width: 1074, height: 560 }, widths: [1074, 537] },
 ];
 
 for (const p of PHOTOS) {
