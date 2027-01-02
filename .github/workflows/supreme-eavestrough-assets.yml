@@ -38,21 +38,14 @@ jobs:
         run: node tools/supreme-eavestrough/build-assets.mjs
       - name: Build the 500x312 thumbnail from the local page
         run: node tools/supreme-eavestrough/build-thumb.mjs
-      - name: List built files
-        run: |
-          set -x
-          ls -la looks/supreme-eavestrough/new/assets/img
-          ls -la looks/supreme-eavestrough/new/assets/fonts
-          ls -la looks/supreme-eavestrough/raw
-          ls -la thumbs/supreme-eavestrough.jpg
-          grep -c 'looks/supreme-eavestrough/new/' index.html
-          grep -c 'Supreme Eavestrough' docs/system/ledger.md
       - name: Commit assets, thumbnail, raw photos and records
         run: |
+          set -e
           git config user.name 'supreme-eavestrough-bot'
           git config user.email 'supreme-eavestrough-bot@users.noreply.github.com'
-          git add -A -f looks/supreme-eavestrough/new/assets looks/supreme-eavestrough/raw thumbs/supreme-eavestrough.jpg
-          git add -A index.html docs/system/ledger.md docs/references-index.md docs/references/supreme-eavestrough.md leads/supreme-eavestrough-facts.md looks/supreme-eavestrough/new/index.html tools/supreme-eavestrough .github/workflows/supreme-eavestrough-assets.yml
+          for p in looks/supreme-eavestrough/new/assets looks/supreme-eavestrough/raw thumbs/supreme-eavestrough.jpg index.html docs/system/ledger.md docs/references-index.md docs/references/supreme-eavestrough.md leads/supreme-eavestrough-facts.md looks/supreme-eavestrough/new/index.html tools/supreme-eavestrough .github/workflows/supreme-eavestrough-assets.yml; do
+            if [ -e "$p" ]; then git add -A -f "$p"; else echo "missing path $p"; fi
+          done
           if git diff --cached --quiet; then
             echo 'nothing to commit'
           else
