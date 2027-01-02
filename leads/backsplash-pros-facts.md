@@ -104,6 +104,7 @@ KARAK (https://karak.at/en), Awwwards Site of the Day 9 April 2022, live when op
 | Quiet link | See the work |
 | Rating | 5.0 from 98 Google reviews |
 | Promise | Free estimates. Serving Milton, Guelph, Burlington and Hamilton. |
+| Promise | Free estimates. Serving Milton, Guelph, Burlington and Hamilton. |
 | Work kicker, heading, note | The work / Recent work. / Showers, kitchen tile, a backsplash and a laundry room floor. |
 | Place tile | Based in / Milton / Serving Guelph, Burlington, Hamilton, Waterdown and surrounding areas. |
 | Services kicker, heading, lead | What we do / One room or the whole job. / We take on the whole room, and the fireplaces and carpentry that go with it. |
