@@ -9,7 +9,7 @@ Opened 2027-01-02. One model, three runners-up. Full facts and design lock: `lea
 - What it is: a Quebec tile, kitchen and bathroom renovation contractor (RBQ licensed). A trade people call.
 - One idea: a full black field with pale blue-grey type, the name set at monumental scale, small fact columns widely spaced around it, and every chapter opened by a two-digit label in the left margin.
 - Palette: `#000000` field, `#CBD1DB` pale steel text, monochrome photos. No accent colour.
-- Type: one neo-grotesk (Neue Haas Grotesk Display). Labels 13 to 14 px, lead statements 32 px, the wordmark about 1500 px wide across the screen bottom. Normal case, regular weight.
+- Type: one neo-grotesk (Neue Haas Grotesk Display). Labels 13 to 14 px, lead statements 32 px, the wordmark spanning nearly the full viewport width (about 1340 px wide, about 300 px tall at 1440). Normal case, regular weight.
 - Section rhythm at 1440: black hero (logo corner, nav row, contact column, giant wordmark) / 01 About (labels, 32 px statement, photo tile, two small paragraphs, six town names) / 02 Services (three entries, 32 px names and small paragraphs) / 03 Work (photo tiles) / 04 Contact (owner name, trades, giant phone number split over lines, free estimate line, address, email, Facebook).
 - Principle taken: the monumental wordmark as the first screen, the wide-spaced grid of small facts, chapter labels, the giant phone number at the close.
 - Not taken: code, French copy, photos, logo, Neue Haas Grotesk, rounded photo tiles, scroll-jacking.
