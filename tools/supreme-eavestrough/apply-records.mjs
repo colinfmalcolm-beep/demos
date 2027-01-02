@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // tools/supreme-eavestrough/apply-records.mjs
 // Adds the Supreme Eavestrough & Exteriors card to the root index, the ledger
-// row and the references-index block, and keeps the ledger row and reference
-// note at the as-built text. Idempotent.
+// row and the references-index block, and keeps the ledger row, reference
+// note and facts design lock at the as-built text. Idempotent.
 import fs from "node:fs";
 import path from "node:path";
 
@@ -63,6 +63,14 @@ const ROOT = path.resolve(import.meta.dirname, "../..");
   let changed = false;
   for (const [a, b] of fixes) if (s.includes(a)) { s = s.replace(a, b); changed = true; }
   if (changed) { fs.writeFileSync(file, s); console.log("reference note updated to as built"); }
+}
+
+{
+  const file = path.join(ROOT, "leads/supreme-eavestrough-facts.md");
+  let s = fs.readFileSync(file, "utf8");
+  const a = 'Lead: "Clay does the metal work and the siding himself, and bends the pieces on site to fit."';
+  const b = 'Lead: "Clay does the metal work and the siding himself, and bends the pieces by hand to fit."';
+  if (s.includes(a)) { s = s.replace(a, b); fs.writeFileSync(file, s); console.log("facts design lock lead corrected"); }
 }
 
 {
