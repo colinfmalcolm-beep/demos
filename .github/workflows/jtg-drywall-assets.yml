@@ -1,0 +1,58 @@
+# Builds the JTG Drywall fonts, OG image, thumbnail and records, then commits them to main.
+name: jtg-drywall-assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/jtg-drywall/build-assets.mjs'
+      - 'tools/jtg-drywall/og.html'
+      - 'tools/jtg-drywall/apply-records.mjs'
+      - '.github/workflows/jtg-drywall-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install sharp and Playwright
+        run: npm ci --no-audit --no-fund
+      - name: Install Chromium for Playwright
+        run: npx playwright install chromium --with-deps
+      - name: Apply pending record patches
+        run: node tools/jtg-drywall/apply-records.mjs
+      - name: Build fonts, OG image and thumbnail
+        run: node tools/jtg-drywall/build-assets.mjs
+      - name: Check assets are present
+        run: |
+          set -e
+          test -s looks/jtg-drywall/new/assets/fonts/staatliches-latin.woff2
+          test -s looks/jtg-drywall/new/assets/fonts/public-sans-latin.woff2
+          test -s looks/jtg-drywall/new/assets/fonts/OFL-Staatliches.txt
+          test -s looks/jtg-drywall/new/assets/fonts/OFL-PublicSans.txt
+          test -s looks/jtg-drywall/new/assets/img/og-1200.jpg
+          test -s looks/jtg-drywall/new/assets/img/favicon.svg
+          test -s thumbs/jtg-drywall.jpg
+          grep -q 'looks/jtg-drywall/new/' index.html
+          grep -q 'JTG Drywall' docs/system/ledger.md
+          ls -la looks/jtg-drywall/new/assets/img looks/jtg-drywall/new/assets/fonts
+      - name: Commit assets, thumbnail and records
+        run: |
+          git config user.name 'jtg-drywall-bot'
+          git config user.email 'jtg-drywall-bot@users.noreply.github.com'
+          git add -A -f looks/jtg-drywall/new/assets thumbs/jtg-drywall.jpg
+          git add -A index.html docs/system/ledger.md docs/references-index.md leads/jtg-drywall-facts.md docs/references/jtg-drywall.md looks/jtg-drywall/new/index.html tools/jtg-drywall .github/workflows/jtg-drywall-assets.yml
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m "Build JTG Drywall page assets, thumbnail and records"
+            git pull --rebase --autostash origin main
+            git push
+          fi
