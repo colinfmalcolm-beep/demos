@@ -459,3 +459,4 @@ Wheeldon Fencing, `looks/wheeldon-fencing/new/index.html` (new build 2027-01-02;
 - [Acacia Landscaping + Design](https://acaciadesign.com.au/): Awwwards Honorable Mention 30 June 2023. Runner-up. Lost: hero renders as a blank animated panel signed out.
 - [Tier II](https://tier-ii.com/): Awwwards Honorable Mention 23 January 2026. Runner-up. Lost: captcha wall and commercial landscape architecture focus.
 - Checked and not used: Ferrumpipe (SOTD 2020, site dead), Cedar Springs Landscapes (already the Tortuga model), The Garden Builders and Final Touch Carpentry (nominees only).
+- As built: full-bleed cover from gps-10 (3000x2800 crop), ink list section on paper, three own work photos on ink, cedar reviews field with display "Reviews." h2, paper call section with giant phone. Final build: 95 gate met (design 95, copy 96, technical 95); live QA passed at seven widths at DPR 1 and 2; record in facts sections 5 to 7.
