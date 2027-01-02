@@ -11,6 +11,7 @@ on:
       - 'tools/wheeldon-fencing/apply-records.mjs'
       - 'tools/wheeldon-fencing/finalize-records.mjs'
       - 'tools/wheeldon-fencing/fix-r1.mjs'
+      - 'tools/wheeldon-fencing/fix-r2.mjs'
       - '.github/workflows/wheeldon-fencing-assets.yml'
       - 'looks/wheeldon-fencing/new/index.html'
   workflow_dispatch:
@@ -35,6 +36,8 @@ jobs:
         run: node tools/wheeldon-fencing/apply-records.mjs
       - name: Apply QA fix pass 1
         run: node tools/wheeldon-fencing/fix-r1.mjs
+      - name: Apply self-review pass 2
+        run: node tools/wheeldon-fencing/fix-r2.mjs
       - name: Download the four used listing photos, fonts and licences
         run: node tools/wheeldon-fencing/prepare.mjs
       - name: Build the page images and OG image
@@ -66,6 +69,7 @@ jobs:
           grep -q 'looks/wheeldon-fencing/new/' index.html
           grep -q 'Wheeldon Fencing' docs/system/ledger.md
           grep -q 'sizes="1600px" type="image/webp"' looks/wheeldon-fencing/new/index.html
+          grep -q '.hero .kicker{display:inline-block' looks/wheeldon-fencing/new/index.html
           ls -la looks/wheeldon-fencing/new/assets/img looks/wheeldon-fencing/new/assets/fonts thumbs/wheeldon-fencing.jpg
       - name: Commit assets, thumbnail, raw photos and records
         run: |
