@@ -13,6 +13,7 @@ on:
       - 'tools/wheeldon-fencing/fix-r1.mjs'
       - 'tools/wheeldon-fencing/fix-r2.mjs'
       - 'tools/wheeldon-fencing/fix-r3.mjs'
+      - 'tools/wheeldon-fencing/fix-r4.mjs'
       - '.github/workflows/wheeldon-fencing-assets.yml'
       - 'looks/wheeldon-fencing/new/index.html'
   workflow_dispatch:
@@ -41,6 +42,8 @@ jobs:
         run: node tools/wheeldon-fencing/fix-r2.mjs
       - name: Apply self-review pass 3
         run: node tools/wheeldon-fencing/fix-r3.mjs
+      - name: Apply critic round 1 fixes
+        run: node tools/wheeldon-fencing/fix-r4.mjs
       - name: Download the four used listing photos, fonts and licences
         run: node tools/wheeldon-fencing/prepare.mjs
       - name: Build the page images and OG image
@@ -58,6 +61,7 @@ jobs:
           test -s looks/wheeldon-fencing/new/assets/img/favicon.svg
           test -s looks/wheeldon-fencing/new/assets/img/og-1200.jpg
           test -s looks/wheeldon-fencing/new/assets/img/hero-desk-1440.webp
+          test -s looks/wheeldon-fencing/new/assets/img/hero-desk-1600.webp
           test -s looks/wheeldon-fencing/new/assets/img/hero-desk-3200.webp
           test -s looks/wheeldon-fencing/new/assets/img/hero-phone-800.webp
           test -s looks/wheeldon-fencing/new/assets/img/hero-phone-2000.webp
@@ -68,12 +72,14 @@ jobs:
           test -s looks/wheeldon-fencing/new/assets/img/work-double-1600.webp
           test -s thumbs/wheeldon-fencing.jpg
           test "$(ls looks/wheeldon-fencing/new/assets/img/*.avif | wc -l)" = "5"
-          test "$(ls looks/wheeldon-fencing/new/assets/img/*.webp | wc -l)" = "15"
+          test "$(ls looks/wheeldon-fencing/new/assets/img/*.webp | wc -l)" = "16"
           test "$(ls looks/wheeldon-fencing/raw/*.jpg | wc -l)" = "4"
           grep -q 'looks/wheeldon-fencing/new/' index.html
           grep -q 'Wheeldon Fencing' docs/system/ledger.md
           grep -q 'sizes="1600px" type="image/webp"' looks/wheeldon-fencing/new/index.html
           grep -q '.hero .kicker{display:inline-block' looks/wheeldon-fencing/new/index.html
+          grep -q 'svc-list' looks/wheeldon-fencing/new/index.html
+          grep -q 'hero-desk-1600.webp' looks/wheeldon-fencing/new/index.html
           ls -la looks/wheeldon-fencing/new/assets/img looks/wheeldon-fencing/new/assets/fonts thumbs/wheeldon-fencing.jpg
       - name: Commit assets, thumbnail, raw photos and records
         run: |
