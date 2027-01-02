@@ -11,7 +11,7 @@
 //
 // Crop boxes:
 //   hero-*             gps-10 3024x4032 -> box 0,0 2800x4032 (door edge cut, 7% area crop) -> 1600 and 800 wide
-//   hero-phone-*       gps-10 3024x4032 -> box 0,560 2800x2100 (4:3 band, door edge cut) -> 1600 and 800 wide
+//   hero-phone-*       gps-10 3024x4032 -> box 0,320 2800x2100 (4:3 band, door edge cut) -> 1600 and 800 wide
 //   work-bath-*        grass-05 3024x4032 -> box 130,420 2700x3422 (4:5, 24% area crop) -> 1440 and 720 wide
 //   work-kitchen-*     grass-01 1536x2048 -> box 128,10 1280x2025 (0.63:1, 18% area crop) -> 1280 and 640 wide
 //   work-hex-*         gps-04 3024x4032 -> box 595,0 1834x4021 (0.46:1, 40% area crop) -> 1280 and 640 wide
@@ -35,7 +35,7 @@ const QUALITY = 82;
 
 const PHOTOS = [
   { raw: "gps-10.jpg", name: "hero", box: { left: 0, top: 0, width: 2800, height: 4032 }, widths: [1600, 800] },
-  { raw: "gps-10.jpg", name: "hero-phone", box: { left: 0, top: 560, width: 2800, height: 2100 }, widths: [1600, 800] },
+  { raw: "gps-10.jpg", name: "hero-phone", box: { left: 0, top: 320, width: 2800, height: 2100 }, widths: [1600, 800] },
   { raw: "grass-05.jpg", name: "work-bath", box: { left: 130, top: 420, width: 2700, height: 3422 }, widths: [1440, 720] },
   { raw: "grass-01.jpg", name: "work-kitchen", box: { left: 128, top: 10, width: 1280, height: 2025 }, widths: [1280, 640] },
   { raw: "gps-04.jpg", name: "work-hex", box: { left: 595, top: 0, width: 1834, height: 4021 }, widths: [1280, 640] },

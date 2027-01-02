@@ -9,6 +9,7 @@ on:
       - 'tools/backsplash-pros/prepare.mjs'
       - 'tools/backsplash-pros/build-thumb.mjs'
       - 'tools/backsplash-pros/apply-records.mjs'
+      - 'tools/backsplash-pros/fix-r2.mjs'
       - '.github/workflows/backsplash-pros-assets.yml'
   workflow_dispatch:
 permissions:
@@ -30,6 +31,8 @@ jobs:
         run: npx playwright install chromium --with-deps
       - name: Apply index card and record rows
         run: node tools/backsplash-pros/apply-records.mjs
+      - name: Apply critic round 1 page fixes
+        run: node tools/backsplash-pros/fix-r2.mjs
       - name: Download the six used listing photos, fonts and licences
         run: node tools/backsplash-pros/prepare.mjs
       - name: Build the page images and OG image
