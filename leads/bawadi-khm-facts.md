@@ -161,3 +161,5 @@ Three fixes only; the hero is unchanged. (1) Recent work rebuilt: the tall patio
 | 375x667 | none (scrollW 360) | 18 / 16 px | 0 | yes | 639 | 4.44x / 4.69x / 3.44x / 4.69x |
 
 At 2x DPR the file the browser picks is at or above 2.0x at every required width: 1440 hero 2.02x, fence 2.95x, stairs 2.02x, patio 2.76x; 375 the lowest is patio 2.00x.
+
+- Live verification (revision 2, commit fcd849e, 2027-01-02): GitHub Pages served the new page after about 70 s, HTTP 200. The published harness ran the seven widths on the live page with the same results as the table above (no sideways scroll, 0 taps under 44 px, body 18 px, min font 16 px, phone above fold, every image at or above 2x; numbers identical to the local run). Live page opened directly at 1024x659: 0 console errors, 0 failed requests, 7 requests all 200; job order Cedar fence, Curved staircase, Interlock patio; four service rows; no sideways scroll.
