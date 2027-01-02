@@ -1,0 +1,74 @@
+# Builds the Backsplash Pros & Renovation photos, fonts, thumbnail and records from the
+# saved listing photo URLs, then commits them to main. The page HTML is committed separately.
+name: backsplash-pros-assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/backsplash-pros/build-assets.mjs'
+      - 'tools/backsplash-pros/prepare.mjs'
+      - 'tools/backsplash-pros/build-thumb.mjs'
+      - 'tools/backsplash-pros/apply-records.mjs'
+      - '.github/workflows/backsplash-pros-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install sharp and Playwright
+        run: npm ci --no-audit --no-fund
+      - name: Install Chromium for the thumbnail
+        run: npx playwright install chromium --with-deps
+      - name: Apply index card and record rows
+        run: node tools/backsplash-pros/apply-records.mjs
+      - name: Download the six used listing photos, fonts and licences
+        run: node tools/backsplash-pros/prepare.mjs
+      - name: Build the page images and OG image
+        run: node tools/backsplash-pros/build-assets.mjs
+      - name: Build the 500x312 thumbnail from the local page
+        run: node tools/backsplash-pros/build-thumb.mjs
+      - name: Check assets, records and thumbnail are present
+        run: |
+          set -e
+          test -s looks/backsplash-pros/new/index.html
+          test -s looks/backsplash-pros/new/assets/fonts/syne-latin.woff2
+          test -s looks/backsplash-pros/new/assets/fonts/onest-latin.woff2
+          test -s looks/backsplash-pros/new/assets/fonts/OFL-Syne.txt
+          test -s looks/backsplash-pros/new/assets/fonts/OFL-Onest.txt
+          test -s looks/backsplash-pros/new/assets/img/favicon.svg
+          test -s looks/backsplash-pros/new/assets/img/og-1200.jpg
+          test -s looks/backsplash-pros/new/assets/img/hero-1600.webp
+          test -s looks/backsplash-pros/new/assets/img/hero-phone-1600.webp
+          test -s looks/backsplash-pros/new/assets/img/work-bath-1440.webp
+          test -s looks/backsplash-pros/new/assets/img/work-kitchen-1280.webp
+          test -s looks/backsplash-pros/new/assets/img/work-hex-1280.webp
+          test -s looks/backsplash-pros/new/assets/img/work-wide-1440.webp
+          test -s looks/backsplash-pros/new/assets/img/review-laundry-1400.webp
+          test -s thumbs/backsplash-pros.jpg
+          test "$(ls looks/backsplash-pros/new/assets/img/*.webp | wc -l)" = "13"
+          test "$(ls looks/backsplash-pros/raw/*.jpg | wc -l)" = "6"
+          grep -q 'looks/backsplash-pros/new/' index.html
+          grep -q 'Backsplash Pros & Renovation' docs/system/ledger.md
+          ls -la looks/backsplash-pros/new/assets/img looks/backsplash-pros/new/assets/fonts thumbs/backsplash-pros.jpg
+      - name: Commit assets, thumbnail, raw photos and records
+        run: |
+          git config user.name 'backsplash-pros-bot'
+          git config user.email 'backsplash-pros-bot@users.noreply.github.com'
+          git add -A -f looks/backsplash-pros/new/assets looks/backsplash-pros/raw thumbs/backsplash-pros.jpg
+          git add -A index.html docs/system/ledger.md docs/references-index.md docs/references/backsplash-pros.md leads/backsplash-pros-facts.md looks/backsplash-pros/new/index.html tools/backsplash-pros .github/workflows/backsplash-pros-assets.yml
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m "Build Backsplash Pros page assets, thumbnail and records"
+            git pull --rebase --autostash origin main
+            git push
+          fi
