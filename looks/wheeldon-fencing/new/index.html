@@ -127,7 +127,7 @@ h1{font-size:clamp(36px,9.4vw,54px);line-height:.96}
 .top-tel{font-size:16px}
 .hero-media{aspect-ratio:3 / 2;background:var(--ink-2)}
 .hero-copy{padding:22px var(--pad) 28px}
-.hero .kicker{color:var(--cedar-light)}
+.hero .kicker{display:inline-block;background:var(--ink);color:var(--cedar-light);padding:6px 10px 5px;letter-spacing:.1em}
 h1{margin-top:8px;max-width:15ch}
 .hero-lead{margin-top:10px}
 .hero-act{margin-top:18px}
@@ -158,16 +158,16 @@ h1{margin-top:8px;max-width:15ch}
 /* 4. Reviews on cedar */
 .reviews{background:var(--cedar);color:var(--white);padding:clamp(68px,8vw,112px) 0}
 .rev-grid{display:grid;gap:34px}
-.rev-kicker{color:var(--cedar-light)}
-.rev-main p{font:600 clamp(23px,2.25vw,33px)/1.34 var(--body);letter-spacing:-.006em;max-width:24ch}
+.rev-kicker{color:var(--paper)}
+.rev-main p{font:600 clamp(23px,2.2vw,31px)/1.36 var(--body);letter-spacing:-.006em;max-width:27ch}
 .rev-main footer{margin-top:18px;font:600 18px/1.4 var(--body)}
-.rev-main cite{display:block;font-style:normal;font-weight:400;font-size:16px;color:var(--cedar-light);margin-top:2px}
+.rev-main cite{display:block;font-style:normal;font-weight:400;font-size:16px;color:var(--paper);margin-top:2px}
 .rev-side .score{font-family:var(--disp);font-weight:800;font-size:clamp(58px,6vw,88px);line-height:.9;letter-spacing:-.03em}
 .rev-side .score-line{margin-top:8px;font-size:18px;line-height:1.45}
 .rev-side blockquote{margin-top:26px}
 .rev-side blockquote p{font-size:19px;line-height:1.5;color:var(--white)}
 .rev-side blockquote footer{margin-top:12px;font:600 17px/1.4 var(--body)}
-.rev-side blockquote cite{display:block;font-style:normal;font-weight:400;font-size:16px;color:var(--cedar-light);margin-top:2px}
+.rev-side blockquote cite{display:block;font-style:normal;font-weight:400;font-size:16px;color:var(--paper);margin-top:2px}
 .g-link{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;font:600 17px/1.3 var(--body);color:var(--white);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .g-link:hover{color:var(--ink)}
 
@@ -212,14 +212,14 @@ h1{margin-top:8px;max-width:15ch}
   .hero{display:flex;align-items:flex-end;min-height:100vh;min-height:100svh}
   .hero-media{position:absolute;inset:0;aspect-ratio:auto}
   .hero-media img{position:absolute;inset:0;object-position:50% 48%}
-  .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,16,13,.5) 0%,rgba(18,16,13,0) 24%,rgba(18,16,13,0) 44%,rgba(18,16,13,.82) 80%,rgba(18,16,13,.94) 100%);pointer-events:none}
+  .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,16,13,.55) 0%,rgba(18,16,13,0) 24%,rgba(18,16,13,.22) 42%,rgba(18,16,13,.86) 70%,rgba(18,16,13,.95) 100%);pointer-events:none}
   .hero-copy{width:min(100% - (2 * var(--pad)),1280px);margin:0 auto;padding:150px 0 clamp(44px,5.5vh,64px)}
   h1{font-size:clamp(54px,6.6vw,100px);line-height:.93;margin-top:14px;max-width:12ch}
   .hero-lead{font-size:clamp(19px,1.6vw,23px);line-height:1.42;max-width:44ch;margin-top:18px}
   .hero-act{margin-top:28px;gap:14px 28px}
   .what-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,5vw,88px);align-items:start}
   .rev-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(40px,5vw,84px);align-items:start}
-  .rev-main p{max-width:22ch}
+  .rev-main p{max-width:26ch}
   .rev-side{padding-left:clamp(0px,1vw,12px)}
   .call-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(40px,5vw,84px);align-items:start}
   .facts{padding-top:8px}
@@ -269,7 +269,7 @@ h1{margin-top:8px;max-width:15ch}
       </picture>
     </div>
     <div class="hero-copy">
-      <p class="kicker">Fence contractor, Guelph, Ontario</p>
+      <p class="kicker">Fence contractor, Guelph</p>
       <h1 id="h1">Fences and gates, built in Guelph.</h1>
       <p class="hero-lead">Wood privacy fences, custom gates and fence replacement, built by Mark Wheeldon.</p>
       <div class="hero-act">
