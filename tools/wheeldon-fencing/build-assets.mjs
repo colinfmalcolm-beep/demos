@@ -48,45 +48,35 @@ async function avif(name, file, crop, width, quality) {
   console.log("img", name, info.width + "x" + info.height, kb + " KB");
 }
 
-// Hero: gps-10, horizontal cedar fence with deck, planters and chairs.
-// Desktop and phone crop 3000x2800 from left 1000 top 200: no siding wall, no roof, 30 percent area crop.
-const heroCrop = { left: 1000, top: 200, width: 3000, height: 2800 };
-for (const [w, q] of [[960, 66], [1440, 62], [1600, 60], [2400, 56], [2880, 54]]) {
-  await webp(`hero-desk-${w}.webp`, "gps-10.jpg", heroCrop, w, q);
+// Hero is type-led on ink: no hero photo files.
+
+// Work 1: gps-07, cedar gate and privacy fence. 16:9 crop, 30 percent area crop.
+const fenceCrop = { left: 400, top: 560, width: 3600, height: 2025 };
+for (const [w, q] of [[800, 70], [1600, 60], [2560, 52], [2880, 50]]) {
+  await webp(`work-fence-${w}.webp`, "gps-07.jpg", fenceCrop, w, q);
 }
-// Phone and tablet: same 3000x2800 crop, shown in a 3:2 CSS band on phones and a 2:1 band on tablets.
-const heroPhoneCrop = { left: 1000, top: 200, width: 3000, height: 2800 };
-for (const [w, q] of [[800, 70], [1600, 64], [2000, 62]]) {
-  await webp(`hero-phone-${w}.webp`, "gps-10.jpg", heroPhoneCrop, w, q);
+for (const [w, q] of [[800, 52], [1600, 46], [2560, 42], [2880, 40]]) {
+  await avif(`work-fence-${w}.avif`, "gps-07.jpg", fenceCrop, w, q);
 }
 
-// Work 1: gps-02, cedar privacy fence around a lawn. 16:9 crop, 25 percent area crop.
-const fenceCrop = { left: 0, top: 1050, width: 5712, height: 3213 };
-for (const [w, q] of [[800, 70], [1600, 58], [2560, 50]]) {
-  await webp(`work-fence-${w}.webp`, "gps-02.jpg", fenceCrop, w, q);
-}
-for (const [w, q] of [[800, 52], [1600, 46], [2560, 44]]) {
-  await avif(`work-fence-${w}.avif`, "gps-02.jpg", fenceCrop, w, q);
-}
-
-// Work 2: gps-07, cedar gate and fence beside a pool fence. 4:3 crop, 21 percent area crop.
-const gateCrop = { left: 600, top: 140, width: 3400, height: 2550 };
+// Work 2: gps-10, cedar fence behind a low deck with planters. 3:2 crop, wall and roof out, 50 percent area crop.
+const gateCrop = { left: 1000, top: 300, width: 3000, height: 2000 };
 for (const [w, q] of [[800, 70], [1600, 62]]) {
-  await webp(`work-gate-${w}.webp`, "gps-07.jpg", gateCrop, w, q);
+  await webp(`work-gate-${w}.webp`, "gps-10.jpg", gateCrop, w, q);
 }
 for (const [w, q] of [[800, 52], [1600, 46]]) {
-  await avif(`work-gate-${w}.avif`, "gps-07.jpg", gateCrop, w, q);
+  await avif(`work-gate-${w}.avif`, "gps-10.jpg", gateCrop, w, q);
 }
 
-// Work 3: gps-01, snow double gate in a wood fence. Square crop, 30 percent area crop.
+// Work 3: gps-01, snow double gate in a wood fence. Square crop, 30 percent area crop. No file below 1600.
 const doubleCrop = { left: 100, top: 780, width: 2800, height: 2800 };
-for (const [w, q] of [[800, 72], [1200, 70], [1600, 68]]) {
+for (const [w, q] of [[1600, 68], [2400, 62]]) {
   await webp(`work-double-${w}.webp`, "gps-01.jpg", doubleCrop, w, q);
 }
 
-// OG image 1200x630 from the graded hero. No text on the photo.
-const og = await grade(path.join(RAW, "gps-10.jpg"), { strength: STRENGTH })
-  .extract({ left: 0, top: 160, width: 4000, height: 2100 })
+// OG image 1200x630 from the gps-07 fence crop. No text on the photo.
+const og = await grade(path.join(RAW, "gps-07.jpg"), { strength: STRENGTH })
+  .extract({ left: 400, top: 560, width: 3600, height: 1890 })
   .resize(1200, 630)
   .jpeg({ quality: 80, mozjpeg: true })
   .toFile(path.join(OUT, "og-1200.jpg"));

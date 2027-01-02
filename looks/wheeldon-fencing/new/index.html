@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://colinfmalcolm-beep.github.io/demos/looks/wheeldon-fencing/new/assets/img/og-1200.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Horizontal cedar privacy fence behind a low deck with planters and two teal chairs, green lawn in front.">
+<meta property="og:image:alt" content="New cedar gate and privacy fence with timber posts under a blue sky, with a black metal pool fence at one side.">
 <meta property="og:locale" content="en_CA">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Wheeldon Fencing | Fence Contractor in Guelph, Ontario">
@@ -90,8 +90,6 @@ h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.02em}
 
 /* 1. Cover */
 .hero{position:relative;background:var(--ink);color:var(--white);overflow:hidden}
-.hero-media{display:block;position:relative}
-.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
 .hero-copy{position:relative;z-index:2}
 h1{font-size:clamp(36px,9.4vw,54px);line-height:.96}
 .hero-lead{font-size:18px;line-height:1.45;color:var(--cedar-light);max-width:34ch}
@@ -101,14 +99,13 @@ h1{font-size:clamp(36px,9.4vw,54px);line-height:.96}
 .rating{font-size:18px;line-height:1.4;color:var(--white)}
 .rating strong{font-weight:600}
 
-/* Mobile cover: ink bar, 3:2 photo band, copy on ink */
+/* Mobile cover: type-led on ink, header, then copy */
 .top{position:relative;background:var(--ink);padding-bottom:2px}
 .top-in{padding-top:10px;padding-bottom:10px}
 .brand{font-size:17px;padding:0 12px}
 .top-tel{font-size:16px}
-.hero-media{aspect-ratio:3 / 2;background:var(--ink-2)}
-.hero-copy{padding:22px var(--pad) 28px}
-.hero .kicker{display:inline-block;background:var(--ink);color:var(--cedar-light);padding:6px 10px 5px;letter-spacing:.1em}
+.hero-copy{padding:22px var(--pad) 40px}
+.hero .kicker{color:var(--cedar-light)}
 h1{margin-top:8px;max-width:15ch}
 .hero-lead{margin-top:10px}
 .hero-act{margin-top:18px}
@@ -182,9 +179,7 @@ h1{margin-top:8px;max-width:15ch}
   .wp-double img{object-position:50% 50%}
 }
 @media (min-width:601px) and (max-width:900px){
-  .hero-media{aspect-ratio:2 / 1}
-  .hero-copy{padding:16px var(--pad) 20px}
-  .hero .kicker{padding:5px 9px 4px}
+  .hero-copy{padding:16px var(--pad) 34px}
   h1{font-size:clamp(36px,5.4vw,48px);max-width:16ch;margin-top:6px}
   .hero-lead{margin-top:8px;max-width:46ch}
   .hero-act{margin-top:10px}
@@ -192,15 +187,11 @@ h1{margin-top:8px;max-width:15ch}
 @media (min-width:901px){
   .top{position:absolute;background:none;padding-bottom:0}
   .top-in{padding-top:18px;padding-bottom:0;gap:8px 22px}
-  .top::before{content:"";position:absolute;inset:0 0 auto 0;height:120px;background:linear-gradient(180deg,rgba(18,16,13,.62),rgba(18,16,13,0));z-index:-1;pointer-events:none}
   .brand{font-size:24px;padding:0 16px}
   .top-tel{font-size:18px;margin-left:0}
   .top-tel{margin-left:auto}
-  .hero{display:flex;align-items:flex-end;min-height:100vh;min-height:100svh}
-  .hero-media{position:absolute;inset:0;aspect-ratio:auto}
-  .hero-media img{position:absolute;inset:0;object-position:50% 55%}
-  .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,16,13,.55) 0%,rgba(18,16,13,0) 24%,rgba(18,16,13,.22) 42%,rgba(18,16,13,.86) 70%,rgba(18,16,13,.95) 100%);pointer-events:none}
-  .hero-copy{width:min(100% - (2 * var(--pad)),1280px);margin:0 auto;padding:150px 0 clamp(44px,5.5vh,64px)}
+  .hero{display:flex;align-items:center;min-height:100vh;min-height:100svh}
+  .hero-copy{width:min(100% - (2 * var(--pad)),1280px);margin:0 auto;padding:140px 0 64px}
   h1{font-size:clamp(58px,8vw,118px);line-height:.9;letter-spacing:-.035em;margin-top:14px;max-width:12ch}
   .hero-lead{font-size:clamp(19px,1.6vw,23px);line-height:1.42;max-width:44ch;margin-top:18px}
   .hero-act{margin-top:28px;gap:14px 28px}
@@ -208,11 +199,18 @@ h1{margin-top:8px;max-width:15ch}
   .what-lead{padding-bottom:6px}
   .svc{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(24px,4vw,64px);align-items:end}
   .svc p{padding-bottom:6px}
-  .rev-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(40px,5vw,84px);align-items:start}
-  .rev-main p{max-width:30ch}
+  .rev-grid{grid-template-columns:minmax(0,6fr) minmax(0,6fr);column-gap:clamp(40px,5vw,84px);align-items:start}
+  .rev-main p{max-width:24ch;font-size:clamp(27px,2.25vw,33px)}
+  .rev-side blockquote{margin-top:18px}
+  .g-link{margin-top:10px}
   .rev-side{padding-left:clamp(0px,1vw,12px)}
   .call-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(40px,5vw,84px);align-items:start}
   .facts{padding-top:8px}
+}
+@media (min-width:1300px){
+  .rev-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+  .rev-side blockquote{margin-top:26px}
+  .g-link{margin-top:16px}
 }
 @media (min-width:960px){
   .nav{display:flex}
@@ -260,12 +258,6 @@ h1{margin-top:8px;max-width:15ch}
 <main id="main">
 
   <section class="hero" aria-labelledby="h1">
-    <div class="hero-media">
-      <picture>
-        <source media="(min-width:901px)" srcset="assets/img/hero-desk-960.webp 960w, assets/img/hero-desk-1440.webp 1440w, assets/img/hero-desk-1600.webp 1600w, assets/img/hero-desk-2400.webp 2400w, assets/img/hero-desk-2880.webp 2880w" sizes="1600px" type="image/webp">
-        <img src="assets/img/hero-phone-800.webp" srcset="assets/img/hero-phone-800.webp 800w, assets/img/hero-phone-1600.webp 1600w, assets/img/hero-phone-2000.webp 2000w" sizes="100vw" width="3000" height="2800" alt="Horizontal cedar privacy fence behind a low deck with planters and two teal chairs, green lawn in front." fetchpriority="high" decoding="async">
-      </picture>
-    </div>
     <div class="hero-copy">
       <p class="kicker">Fence contractor, Guelph</p>
       <h1 id="h1">Fences and gates, built in Guelph.</h1>
@@ -302,19 +294,19 @@ h1{margin-top:8px;max-width:15ch}
       <div class="work-grid">
         <figure class="wp wp-fence">
           <picture>
-            <source srcset="assets/img/work-fence-800.avif 800w, assets/img/work-fence-1600.avif 1600w, assets/img/work-fence-2560.avif 2560w" sizes="(min-width:1340px) 1280px, calc(100vw - 9vw)" type="image/avif">
-            <img src="assets/img/work-fence-1600.webp" srcset="assets/img/work-fence-800.webp 800w, assets/img/work-fence-1600.webp 1600w, assets/img/work-fence-2560.webp 2560w" sizes="(min-width:1340px) 1280px, calc(100vw - 9vw)" width="1600" height="900" alt="Cedar privacy fence running around a green backyard with a young tree and planting beds." loading="lazy" decoding="async">
+            <source srcset="assets/img/work-fence-800.avif 800w, assets/img/work-fence-1600.avif 1600w, assets/img/work-fence-2560.avif 2560w, assets/img/work-fence-2880.avif 2880w" sizes="(min-width:1340px) 1440px, calc(100vw - 9vw)" type="image/avif">
+            <img src="assets/img/work-fence-1600.webp" srcset="assets/img/work-fence-800.webp 800w, assets/img/work-fence-1600.webp 1600w, assets/img/work-fence-2560.webp 2560w, assets/img/work-fence-2880.webp 2880w" sizes="(min-width:1340px) 1440px, calc(100vw - 9vw)" width="1600" height="900" alt="New cedar gate and privacy fence with timber posts and a horizontal cap rail under a blue sky." loading="lazy" decoding="async">
           </picture>
         </figure>
         <div class="wp-pair">
           <figure class="wp wp-gate">
             <picture>
               <source srcset="assets/img/work-gate-800.avif 800w, assets/img/work-gate-1600.avif 1600w" sizes="(min-width:1340px) 747px, (min-width:701px) 58vw, 100vw" type="image/avif">
-              <img src="assets/img/work-gate-1600.webp" srcset="assets/img/work-gate-800.webp 800w, assets/img/work-gate-1600.webp 1600w" sizes="(min-width:1340px) 747px, (min-width:701px) 58vw, 100vw" width="1600" height="1200" alt="New cedar gate and privacy fence beside a black metal pool fence under a blue sky." loading="lazy" decoding="async">
+              <img src="assets/img/work-gate-1600.webp" srcset="assets/img/work-gate-800.webp 800w, assets/img/work-gate-1600.webp 1600w" sizes="(min-width:1340px) 747px, (min-width:701px) 58vw, 100vw" width="3000" height="2000" alt="Cedar privacy fence with timber posts behind a low deck with planters and two teal chairs." loading="lazy" decoding="async">
             </picture>
           </figure>
           <figure class="wp wp-double">
-            <img src="assets/img/work-double-800.webp" srcset="assets/img/work-double-800.webp 800w, assets/img/work-double-1200.webp 1200w, assets/img/work-double-1600.webp 1600w" sizes="(min-width:1340px) 533px, (min-width:701px) 42vw, 100vw" width="1200" height="1200" alt="Wood double gate with diagonal bracing set in a wood privacy fence, snow on the ground and blue sky above." loading="lazy" decoding="async">
+            <img src="assets/img/work-double-1600.webp" srcset="assets/img/work-double-1600.webp 1600w, assets/img/work-double-2400.webp 2400w" sizes="(min-width:1340px) 1200px, (min-width:701px) 42vw, 100vw" width="1600" height="1600" alt="Wood double gate with diagonal bracing set in a wood privacy fence, snow on the ground and blue sky above." loading="lazy" decoding="async">
           </figure>
         </div>
       </div>
