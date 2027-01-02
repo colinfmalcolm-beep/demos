@@ -1,26 +1,5 @@
 <!doctype html>
-<!--
-  Wheeldon Fencing, Guelph, Ontario. One-page demo build, 2027-01-02.
-  Facts: leads/wheeldon-fencing-facts.md. Facts used on this page:
-    F1 name, F2 category, F3 no listed address (Guelph area), F4 phone, F5 rating 5.0 from 45,
-    F6 hours, F7 no website, F8 service area, F9 Mark Wheeldon, F10 wood fences, F11 gates,
-    F12 reviews Kerry and Mike (Guelph) and Shelly Lawler, F14 fence replacement, F15 chain link.
-  Photos: the business's own Google Business Profile gallery, pulled at =s0 and kept in
-  looks/wheeldon-fencing/raw/. Used: gps-10 hero (4000x3000), gps-02 work fence (5712x4284),
-  gps-07 work gate (4032x3024), gps-01 work double gate (3000x4000).
-    One grade on every photo, strength 0.8 (starters/photo-grade.mjs).
-    Crops: gps-10 desktop 16:9 top 100 (25 percent area crop), phone full 4:3;
-    gps-02 16:9 top 450 (25 percent area crop); gps-07 4:3 left 150 top 150 (21 percent);
-    gps-01 square left 100 top 780 (30 percent). No upscaling.
-    AVIF first with WebP fallback for gps-02 and gps-07; WebP only elsewhere.
-  Fonts: Albert Sans 800 (display, wide warm geometric sans in the family of the model's
-    bold cover headline) and Hanken Grotesk 400/600 (body). SIL OFL, licences in assets/fonts.
-  Accent: #8F4A20, deep cedar sampled from the fresh cedar fence in gps-02 and gps-07.
-    Grounds: paper #F7F4EE, ink #1E1B17, cedar #8F4A20 at the reviews and call.
-  Model: Hays Woodworking Group Inc, Awwwards Honorable Mention 26 June 2025.
-    Note in docs/references/wheeldon-fencing.md.
-  No JavaScript beyond the JSON-LD block. No radius, no hairlines, no motion.
--->
+<!-- Wheeldon Fencing, Guelph, Ontario. One-page demo. -->
 <html lang="en-CA">
 <head>
 <meta charset="utf-8">
@@ -81,8 +60,8 @@
   --stone:#E8E2D7;
   --muted:#5A5148;
   --pad:clamp(20px,4.5vw,56px);
-  --disp:"Albert Sans","Trebuchet MS",Arial,sans-serif;
-  --body:"Hanken Grotesk","Trebuchet MS",Arial,sans-serif;
+  --disp:"Albert Sans","Trebuchet MS",system-ui,sans-serif;
+  --body:"Hanken Grotesk","Trebuchet MS",system-ui,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
@@ -134,18 +113,18 @@ h1{margin-top:8px;max-width:15ch}
 
 /* 2. What Mark builds */
 .what{background:var(--paper);color:var(--ink);padding:clamp(68px,8vw,116px) 0}
-.what-grid{display:grid;gap:36px}
 .what .kicker{color:var(--cedar)}
-.what h2{font-size:clamp(40px,5.2vw,74px);line-height:.94;margin-top:12px;max-width:12ch}
-.what-lead{margin-top:16px;font-size:clamp(19px,1.6vw,22px);line-height:1.45;color:var(--muted);max-width:34ch}
-.svc-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
-.svc h3{font-size:clamp(27px,2.7vw,38px);line-height:1;letter-spacing:-.01em}
-.svc p{margin-top:8px;font-size:18px;line-height:1.5;color:var(--muted);max-width:40ch}
+.what h2{font-size:clamp(40px,5.4vw,80px);line-height:.94;letter-spacing:-.03em;margin-top:12px;max-width:12ch}
+.what-lead{margin-top:16px;font-size:clamp(19px,1.6vw,22px);line-height:1.45;color:var(--muted);max-width:46ch}
+.svc-list{margin-top:clamp(30px,4vw,56px);display:grid}
+.svc{display:grid;gap:8px;padding:clamp(20px,2.4vw,32px) 0}
+.svc h3{font-size:clamp(34px,4.5vw,64px);line-height:.96;letter-spacing:-.025em}
+.svc p{font-size:18px;line-height:1.5;color:var(--muted);max-width:42ch}
 
 /* 3. Work */
 .work{background:var(--ink);color:var(--white);padding:clamp(64px,7.5vw,108px) 0 clamp(72px,8vw,120px)}
 .work .kicker{color:var(--cedar-light)}
-.work h2{font-size:clamp(42px,5.6vw,80px);line-height:.94;margin-top:10px}
+.work h2{font-size:clamp(42px,5.6vw,80px);line-height:.94;letter-spacing:-.03em;margin-top:10px}
 .work-grid{display:grid;gap:clamp(12px,1.5vw,20px);margin-top:clamp(26px,3vw,42px)}
 .wp{margin:0;overflow:hidden;background:var(--ink-2)}
 .wp picture{display:block;height:100%}
@@ -157,9 +136,9 @@ h1{margin-top:8px;max-width:15ch}
 
 /* 4. Reviews on cedar */
 .reviews{background:var(--cedar);color:var(--white);padding:clamp(68px,8vw,112px) 0}
-.rev-grid{display:grid;gap:34px}
-.rev-kicker{color:var(--paper)}
-.rev-main p{font:600 clamp(23px,2.2vw,31px)/1.36 var(--body);letter-spacing:-.006em;max-width:27ch}
+.rev-h{font-size:clamp(42px,5.6vw,80px);line-height:.94;letter-spacing:-.03em;color:var(--paper)}
+.rev-grid{display:grid;gap:34px;margin-top:clamp(24px,3vw,40px)}
+.rev-main p{font:600 clamp(22px,2.15vw,32px)/1.32 var(--body);letter-spacing:-.006em;max-width:29ch}
 .rev-main footer{margin-top:18px;font:600 18px/1.4 var(--body)}
 .rev-main cite{display:block;font-style:normal;font-weight:400;font-size:16px;color:var(--paper);margin-top:2px}
 .rev-side .score{font-family:var(--disp);font-weight:800;font-size:clamp(58px,6vw,88px);line-height:.9;letter-spacing:-.03em}
@@ -169,7 +148,7 @@ h1{margin-top:8px;max-width:15ch}
 .rev-side blockquote footer{margin-top:12px;font:600 17px/1.4 var(--body)}
 .rev-side blockquote cite{display:block;font-style:normal;font-weight:400;font-size:16px;color:var(--paper);margin-top:2px}
 .g-link{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;font:600 17px/1.3 var(--body);color:var(--white);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
-.g-link:hover{color:var(--ink)}
+.g-link:hover{color:var(--paper);text-decoration-thickness:3px}
 
 /* 5. Call on paper */
 .call{background:var(--paper);color:var(--ink);padding:clamp(68px,8vw,112px) 0}
@@ -199,6 +178,13 @@ h1{margin-top:8px;max-width:15ch}
   .wp-gate img{object-position:50% 52%}
   .wp-double img{object-position:50% 50%}
 }
+@media (min-width:701px) and (max-width:900px){
+  .hero-media{aspect-ratio:2 / 1}
+  .hero-copy{padding:20px var(--pad) 26px}
+  h1{font-size:clamp(38px,5.6vw,50px);max-width:16ch;margin-top:6px}
+  .hero-lead{margin-top:8px;max-width:46ch}
+  .hero-act{margin-top:14px}
+}
 @media (min-width:901px){
   .top{position:absolute;background:none;padding-bottom:0}
   .top-in{padding-top:18px;padding-bottom:0;gap:8px 22px}
@@ -208,20 +194,21 @@ h1{margin-top:8px;max-width:15ch}
   .top-tel{margin-left:auto}
   .hero{display:flex;align-items:flex-end;min-height:100vh;min-height:100svh}
   .hero-media{position:absolute;inset:0;aspect-ratio:auto}
-  .hero-media img{position:absolute;inset:0;object-position:50% 48%}
+  .hero-media img{position:absolute;inset:0;object-position:50% 55%}
   .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,16,13,.55) 0%,rgba(18,16,13,0) 24%,rgba(18,16,13,.22) 42%,rgba(18,16,13,.86) 70%,rgba(18,16,13,.95) 100%);pointer-events:none}
   .hero-copy{width:min(100% - (2 * var(--pad)),1280px);margin:0 auto;padding:150px 0 clamp(44px,5.5vh,64px)}
-  h1{font-size:clamp(54px,6.6vw,100px);line-height:.93;margin-top:14px;max-width:12ch}
+  h1{font-size:clamp(58px,8vw,118px);line-height:.9;letter-spacing:-.035em;margin-top:14px;max-width:12ch}
   .hero-lead{font-size:clamp(19px,1.6vw,23px);line-height:1.42;max-width:44ch;margin-top:18px}
   .hero-act{margin-top:28px;gap:14px 28px}
-  .what-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,5vw,88px);align-items:start}
+  .svc{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(24px,4vw,64px);align-items:end}
+  .svc p{padding-bottom:6px}
   .rev-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(40px,5vw,84px);align-items:start}
-  .rev-main p{max-width:26ch}
+  .rev-main p{max-width:30ch}
   .rev-side{padding-left:clamp(0px,1vw,12px)}
   .call-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(40px,5vw,84px);align-items:start}
   .facts{padding-top:8px}
 }
-@media (min-width:1000px){
+@media (min-width:960px){
   .nav{display:flex}
   .top-tel{margin-left:6px}
 }
@@ -232,17 +219,23 @@ h1{margin-top:8px;max-width:15ch}
   .brand{font-size:16px;padding:0 10px}
   .top-tel{font-size:16px}
   .top-in{gap:6px 12px}
+  .totop{display:none}
   .btn{padding:0 20px;font-size:18px}
   h1{font-size:clamp(34px,9.4vw,40px)}
   .hero-copy{padding-top:18px}
   .hero-lead{font-size:17px}
+}
+@media (max-width:340px){
+  .top-in{gap:6px;padding-left:10px;padding-right:8px}
+  .brand{letter-spacing:0;padding:0 8px}
+  .top-tel{padding:0}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
 }
 </style>
 </head>
-<body>
+<body id="top">
 
 <header class="top">
   <div class="wrap top-in">
@@ -256,19 +249,19 @@ h1{margin-top:8px;max-width:15ch}
   </div>
 </header>
 
-<main id="top">
+<main id="main">
 
   <section class="hero" aria-labelledby="h1">
     <div class="hero-media">
       <picture>
-        <source media="(min-width:901px)" srcset="assets/img/hero-desk-960.webp 960w, assets/img/hero-desk-1440.webp 1440w, assets/img/hero-desk-2400.webp 2400w, assets/img/hero-desk-3200.webp 3200w" sizes="1600px" type="image/webp">
+        <source media="(min-width:901px)" srcset="assets/img/hero-desk-960.webp 960w, assets/img/hero-desk-1440.webp 1440w, assets/img/hero-desk-1600.webp 1600w, assets/img/hero-desk-2400.webp 2400w, assets/img/hero-desk-3200.webp 3200w" sizes="1600px" type="image/webp">
         <img src="assets/img/hero-phone-800.webp" srcset="assets/img/hero-phone-800.webp 800w, assets/img/hero-phone-1600.webp 1600w, assets/img/hero-phone-2000.webp 2000w" sizes="100vw" width="4000" height="3000" alt="Horizontal cedar privacy fence behind a low deck with planters and two teal chairs, green lawn in front." fetchpriority="high" decoding="async">
       </picture>
     </div>
     <div class="hero-copy">
       <p class="kicker">Fence contractor, Guelph</p>
       <h1 id="h1">Fences and gates, built in Guelph.</h1>
-      <p class="hero-lead">Wood privacy fences, custom gates and fence replacement, built by Mark Wheeldon.</p>
+      <p class="hero-lead">Wood privacy fences, custom gates and fence replacement, done by Mark Wheeldon.</p>
       <div class="hero-act">
         <a class="btn" href="tel:+15198300115">Call (519) 830-0115</a>
         <p class="rating"><strong>5.0</strong> from 45 Google reviews</p>
@@ -277,24 +270,22 @@ h1{margin-top:8px;max-width:15ch}
   </section>
 
   <section class="what" id="what" aria-labelledby="what-h">
-    <div class="wrap what-grid">
-      <div class="what-head">
-        <p class="kicker">What I build</p>
-        <h2 id="what-h">What Mark builds.</h2>
-        <p class="what-lead">Wood fences and gates, fence replacement, and chain link work, all done by Mark.</p>
-      </div>
-      <div class="svc-grid">
-        <div class="svc"><h3>Wood fences.</h3><p>Privacy fence lines in wood, built around the yard, the corners and the gates.</p></div>
+    <div class="wrap">
+      <p class="kicker">What I build</p>
+      <h2 id="what-h">What Mark builds.</h2>
+      <p class="what-lead">Mark gives the quote and does the work, so you deal with the same person from start to finish.</p>
+      <div class="svc-list">
+        <div class="svc"><h3>Wood fences.</h3><p>Wood privacy fences built around the yard, with gates and corners fitted to the run.</p></div>
         <div class="svc"><h3>Gates.</h3><p>Single gates and double gates, built to fit the gap and swing clear.</p></div>
         <div class="svc"><h3>Fence replacement.</h3><p>The old fence comes down and gets hauled away, then a new one goes up in its place.</p></div>
-        <div class="svc"><h3>Chain link.</h3><p>Chain link fencing taken out and replaced.</p></div>
+        <div class="svc"><h3>Chain link replacement.</h3><p>Old chain link fencing removed and replaced.</p></div>
       </div>
     </div>
   </section>
 
   <section class="work" id="work" aria-labelledby="work-h">
     <div class="wrap">
-      <p class="kicker">Recent work</p>
+      <p class="kicker">The work</p>
       <h2 id="work-h">Built in backyards.</h2>
       <div class="work-grid">
         <figure class="wp wp-fence">
@@ -319,22 +310,24 @@ h1{margin-top:8px;max-width:15ch}
   </section>
 
   <section class="reviews" id="reviews" aria-labelledby="rev-h">
-    <div class="wrap rev-grid">
-      <div class="rev-main">
-        <h2 class="kicker rev-kicker" id="rev-h">Reviews</h2>
-        <blockquote cite="https://www.google.com/maps/place/Wheeldon+Fencing/@43.5340874,-80.2402051,12z/data=!4m6!3m5!1s0x6a501da05fbaebd5:0xe4de6c126413f9bd!8m2!3d43.5340874!4d-80.240205!16s%2Fg%2F11thggy557">
-          <p>"Mark came to do a quote in the fall 2025 and kept to his word in price point and timing in the spring of 2026... he had demolished, trucked away and rebuilt a beautiful, private and sturdy fence for us on three sides of our rear yard within 2 weeks time... he crafted an amazing custom gate."</p>
-          <footer>Kerry and Mike, Guelph<cite>Google review</cite></footer>
-        </blockquote>
-      </div>
-      <div class="rev-side">
-        <p class="score">5.0</p>
-        <p class="score-line">from 45 Google reviews</p>
-        <blockquote>
-          <p>"Mark was professional, reliable, hardworking, and paid great attention to detail. I would absolutely recommend him to anyone looking to have a fence built."</p>
-          <footer>Shelly Lawler<cite>Google review</cite></footer>
-        </blockquote>
-        <a class="g-link" href="https://www.google.com/maps/place/Wheeldon+Fencing/@43.5340874,-80.2402051,12z/data=!4m6!3m5!1s0x6a501da05fbaebd5:0xe4de6c126413f9bd!8m2!3d43.5340874!4d-80.240205!16s%2Fg%2F11thggy557" target="_blank" rel="noopener">Wheeldon Fencing on Google</a>
+    <div class="wrap">
+      <h2 class="rev-h" id="rev-h">Reviews.</h2>
+      <div class="rev-grid">
+        <div class="rev-main">
+          <blockquote cite="https://www.google.com/maps/place/Wheeldon+Fencing/@43.5340874,-80.2402051,12z/data=!4m6!3m5!1s0x6a501da05fbaebd5:0xe4de6c126413f9bd!8m2!3d43.5340874!4d-80.240205!16s%2Fg%2F11thggy557">
+            <p>“He had demolished, trucked away and rebuilt a beautiful, private and sturdy fence for us on three sides of our rear yard within 2 weeks time… he crafted an amazing custom gate.”</p>
+            <footer>Kerry and Mike, Guelph<cite>Google review</cite></footer>
+          </blockquote>
+        </div>
+        <div class="rev-side">
+          <p class="score">5.0</p>
+          <p class="score-line">from 45 Google reviews</p>
+          <blockquote>
+            <p>“Mark was professional, reliable, hardworking, and paid great attention to detail. I would absolutely recommend him to anyone looking to have a fence built.”</p>
+            <footer>Shelly Lawler<cite>Google review</cite></footer>
+          </blockquote>
+          <a class="g-link" href="https://www.google.com/maps/place/Wheeldon+Fencing/@43.5340874,-80.2402051,12z/data=!4m6!3m5!1s0x6a501da05fbaebd5:0xe4de6c126413f9bd!8m2!3d43.5340874!4d-80.240205!16s%2Fg%2F11thggy557" target="_blank" rel="noopener">Wheeldon Fencing on Google</a>
+        </div>
       </div>
     </div>
   </section>
@@ -345,7 +338,7 @@ h1{margin-top:8px;max-width:15ch}
         <p class="kicker">Next step</p>
         <h2 id="call-h">Call Mark.</h2>
         <a class="bigtel" href="tel:+15198300115">(519) 830-0115</a>
-        <p class="call-line">Tell Mark how big the yard is and what you want fenced. He comes out to look and gives you a quote.</p>
+        <p class="call-line">Tell Mark how big the yard is and what you want fenced. He comes to the yard, looks it over and gives you a quote.</p>
       </div>
       <dl class="facts">
         <div>

@@ -2,104 +2,110 @@
   {
     "name": "hero-desk-960.webp",
     "w": 960,
-    "h": 540,
-    "kb": 56
+    "h": 788,
+    "kb": 117
   },
   {
     "name": "hero-desk-1440.webp",
     "w": 1440,
-    "h": 810,
-    "kb": 111
+    "h": 1181,
+    "kb": 228
+  },
+  {
+    "name": "hero-desk-1600.webp",
+    "w": 1600,
+    "h": 1313,
+    "kb": 269
   },
   {
     "name": "hero-desk-2400.webp",
     "w": 2400,
-    "h": 1350,
-    "kb": 240
+    "h": 1969,
+    "kb": 477
   },
   {
     "name": "hero-desk-3200.webp",
     "w": 3200,
-    "h": 1800,
-    "kb": 345
+    "h": 2625,
+    "kb": 673
   },
   {
     "name": "hero-phone-800.webp",
     "w": 800,
     "h": 600,
-    "kb": 78
+    "kb": 66
   },
   {
     "name": "hero-phone-1600.webp",
     "w": 1600,
     "h": 1200,
-    "kb": 261
+    "kb": 208
   },
   {
     "name": "hero-phone-2000.webp",
     "w": 2000,
     "h": 1500,
-    "kb": 371
+    "kb": 290
   },
   {
     "name": "work-fence-800.webp",
     "w": 800,
     "h": 450,
-    "kb": 105
+    "kb": 99
   },
   {
     "name": "work-fence-1600.webp",
     "w": 1600,
     "h": 900,
-    "kb": 413
+    "kb": 397
   },
   {
     "name": "work-fence-2560.webp",
     "w": 2560,
     "h": 1440,
-    "kb": 964
+    "kb": 939
   },
   {
     "name": "work-fence-800.avif",
     "w": 800,
     "h": 450,
-    "kb": 65
+    "kb": 62
   },
   {
     "name": "work-fence-1600.avif",
     "w": 1600,
     "h": 900,
-    "kb": 223
+    "kb": 213
   },
   {
     "name": "work-fence-2560.avif",
     "w": 2560,
     "h": 1440,
-    "kb": 494
+    "kb": 476
   },
   {
     "name": "work-gate-800.webp",
     "w": 800,
     "h": 600,
-    "kb": 84
+    "kb": 78
   },
   {
     "name": "work-gate-1600.webp",
     "w": 1600,
     "h": 1200,
-    "kb": 262
+    "kb": 233
   },
   {
     "name": "work-gate-800.avif",
     "w": 800,
     "h": 600,
-    "kb": 56
+    "kb": 53
   },
   {
     "name": "work-gate-1600.avif",
     "w": 1600,
     "h": 1200,
-    "kb": 152
+    "kb": 139
   },
   {
     "name": "work-double-800.webp",

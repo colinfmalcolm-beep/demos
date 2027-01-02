@@ -49,19 +49,19 @@ async function avif(name, file, crop, width, quality) {
 }
 
 // Hero: gps-10, horizontal cedar fence with deck, planters and chairs.
-// Desktop 16:9 crop, 25 percent area crop, 4000x2250 from top 100.
-const heroCrop = { left: 0, top: 100, width: 4000, height: 2250 };
-for (const [w, q] of [[960, 70], [1440, 70], [2400, 68], [3200, 66]]) {
+// Desktop crop 3200x2625 from left 800 top 375: throws off the siding wall and roof, 30 percent area crop.
+const heroCrop = { left: 800, top: 375, width: 3200, height: 2625 };
+for (const [w, q] of [[960, 66], [1440, 62], [1600, 60], [2400, 56], [3200, 54]]) {
   await webp(`hero-desk-${w}.webp`, "gps-10.jpg", heroCrop, w, q);
 }
-// Phone and tablet: full 4:3 frame, no crop, shown in a 3:2 CSS band.
-const heroPhoneCrop = { left: 0, top: 0, width: 4000, height: 3000 };
+// Phone and tablet: 4:3 crop from left 650 top 150, 30 percent area crop, shown in a 3:2 CSS band.
+const heroPhoneCrop = { left: 650, top: 150, width: 3350, height: 2512 };
 for (const [w, q] of [[800, 70], [1600, 64], [2000, 62]]) {
   await webp(`hero-phone-${w}.webp`, "gps-10.jpg", heroPhoneCrop, w, q);
 }
 
 // Work 1: gps-02, cedar privacy fence around a lawn. 16:9 crop, 25 percent area crop.
-const fenceCrop = { left: 0, top: 450, width: 5712, height: 3213 };
+const fenceCrop = { left: 0, top: 800, width: 5712, height: 3213 };
 for (const [w, q] of [[800, 70], [1600, 58], [2560, 50]]) {
   await webp(`work-fence-${w}.webp`, "gps-02.jpg", fenceCrop, w, q);
 }
@@ -70,7 +70,7 @@ for (const [w, q] of [[800, 52], [1600, 46], [2560, 44]]) {
 }
 
 // Work 2: gps-07, cedar gate and fence beside a pool fence. 4:3 crop, 21 percent area crop.
-const gateCrop = { left: 150, top: 150, width: 3600, height: 2700 };
+const gateCrop = { left: 600, top: 140, width: 3400, height: 2550 };
 for (const [w, q] of [[800, 70], [1600, 62]]) {
   await webp(`work-gate-${w}.webp`, "gps-07.jpg", gateCrop, w, q);
 }
