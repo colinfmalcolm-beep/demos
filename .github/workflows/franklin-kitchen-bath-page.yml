@@ -134,7 +134,7 @@ jobs:
         run: |
           git config user.name 'franklin-bot'
           git config user.email 'franklin-bot@users.noreply.github.com'
-          git rm -q .github/workflows/franklin-kitchen-bath-assets.yml .github/workflows/franklin-kitchen-bath-page.yml
+          git rm -q .github/workflows/franklin-kitchen-bath-page.yml
           git add -A
           git commit -m "Build Franklin Kitchen and Bath full page"
           git pull --rebase --autostash origin main
