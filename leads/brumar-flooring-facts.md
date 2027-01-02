@@ -4,7 +4,7 @@
 - Town / service area: Brantford, Ontario. Listing address 159 Marlborough St, Brantford, ON N3S 4S8, Canada
 - Research date: first read 2026-12-29 for the five-look set; full build records 2027-01-02
 - Researcher: Freebuff (Buffy), for Colin
-- New build page: `looks/brumar-flooring/new/index.html` (built 2027-01-02 from Colin's pick, Look 4)
+- New build page: `looks/brumar-flooring/new/index.html` (built 2027-01-02 from Colin's pick, Look 4). Live: https://colinfmalcolm-beep.github.io/demos/looks/brumar-flooring/new/
 
 ## 1. Sources read
 
@@ -35,24 +35,26 @@
 | F12 | Backsplashes | Kitchen backsplash installation | S5 (backsplash installation), S4 (Kitchen Renovations) | verified |
 | F13 | Fireplace tile | Tile work around fireplaces | S1 review summary line "My husband and I couldn't be happier with the tile work on our fireplace!" | verified |
 | F14 | Tile types | Porcelain, ceramic, marble, granite, glass and stone | S4 specialties, S5 | verified |
-| F15 | Review 1 | "Bruno was quick to respond by coming within 3 days of us contacting him. He was patient with our questions and actually listened to us and answered the questions we had." (Kate French, 5 stars, Local Guide 19 reviews; text is a verbatim opening trimmed before "We find that...") | S1, read 2026-12-29 | verified |
+| F15 | Review 1 | "Bruno was quick to respond by coming within 3 days of us contacting him. He was patient with our questions and actually listened to us and answered the questions we had..." (Kate French, 5 stars, Local Guide 19 reviews; text is a verbatim opening trimmed before "We find that...", marked with ...) | S1, read 2026-12-29 | verified |
 | F16 | Review 2 | "Bruno is awesome to work with, friendly, detailed and efficient during every project..." (Amanda Macleod, 5 stars, trimmed with ... after "project"; original sentence ends with an exclamation mark) | S1, read 2026-12-29 | verified |
 | F17 | Review 3 | "Bruno was a professional from quote to finish on the installation of porcelain tile flooring for ensuite and main bathroom. His experience was evident in his quality of work." (Donna-Lee Bigras, 5 stars, 7 reviews; the next sentence is cut by "More" on the listing) | S1, read 2026-12-29 | verified |
 | F18 | Owner | Bruno (Yelp: Bruno S.; Facebook, Instagram, LinkedIn: Bruno Silva). Pages use "Bruno" only | S3, S7 | verified |
 | F19 | Directions link | https://www.google.com/maps/dir/?api=1&destination=159+Marlborough+St,+Brantford,+ON+N3S+4S8 | built from F3 | verified |
-| F20 | Same as | Facebook page https://www.facebook.com/BRUMARCustometiling | S7 | verified |
+| F20 | Same as | Facebook page https://www.facebook.com/BRUMARCustometiling (linked in contact list as "BRUMAR Construction on Facebook" and in JSON-LD sameAs) | S7 | verified |
 | F21 | Photos | Own listing photos only: g01, g03, g04, g06, g08 (see section 4) | S8 | verified |
 | F22 | Reviews link | Google listing URL (S1) | S1 | verified |
+| F23 | After the call | Hero lede: "Call and Bruno comes out to look at the job, then quotes it." Supported by F15 (came within 3 days of contact) and F10/F17 (quote to finish). Ask the owner to confirm this is his routine | S1 F15, F17 | verified from reviews; owner to confirm |
 
 Not on the page and why: prices (none published), free estimates (not stated in any source), years in business (not sourced), the 2018 award and typical job cost on Houzz (not confirmed by owner, Houzz is a third-party profile), languages, email (owned by S7 only; the demo has no verified mailto from the listing), website link (the own site is a placeholder template).
 
 ## 3. Conflicts and choices
 
-- Hours: S1 says Open 24 hours every day. S2 says Mon-Fri 9am to 5pm, Sat by appointment, Sun closed. S3 says Mon-Fri 7am to 7pm, Sat 9am to 3pm, Sun closed. Page shows the Google listing hours only ("Open 24 hours, every day") as Colin's look-set brief required facts traceable to the listing. The owner must confirm the real hours.
+- Hours: S1 says Open 24 hours every day. S2 says Mon-Fri 9am to 5pm, Sat by appointment, Sun closed. S3 says Mon-Fri 7am to 7pm, Sat 9am to 3pm, Sun closed. Page shows the Google listing hours only ("Open 24 hours, every day") in masthead, contact list and JSON-LD, as Colin's look-set brief required facts traceable to the listing. The owner must confirm the real hours.
 - Service area: S1 address is Brantford. S6 says Hamilton, Brantford, Niagara and surrounding areas. S7 says serving Brantford and surrounding. Page says Brantford only. Confirm with owner.
 - Owner surname: Bruno S. (S3), Bruno Silva (S7). Page uses Bruno only.
 - Trade name: lead notes said "BRUMAR Flooring", Greater Toronto Area, general flooring. The phone (416) 786-0604 matches the Brantford tile and bathroom business. Pages use the confirmed name, trade and town.
-- "Full 4x8 tile shower walls" and "kitchen floors, wall tile" from the Look 4 draft were not in any source and were removed. Shower line now reads "Tiled shower walls and tiled shower floors."
+- Look 4 draft copy removed: "full 4x8 tile shower walls" and "kitchen floors, wall tile" were not in any source. Shower line reads "Tiled shower walls and tiled shower floors."
+- Material wording: the page says "marble-look" for the pictured tile and "Porcelain" for the floors; "Marble floors" was removed after critic pass 1 (critical fault C1).
 
 ## 4. Photos and crops
 
@@ -60,50 +62,96 @@ Own Google listing photos only, place id `ChIJ-8MPfjdlLIgRHW-UF9pUOt0`, full siz
 
 | File | Listing photo | Real px | Shows | Crop | Shipped widths |
 |---|---|---|---|---|---|
-| hero-*.webp | g01 | 1706x2560 | White bathroom, white square wall tile, green/white/red patterned tile floor, tub, brass fish taps | full frame | 640, 1100 |
+| hero-*.webp | g01 | 1706x2560 | White bathroom, white square wall tile, green/white/red patterned tile floor, tub, brass fish taps | full frame | 640, 720, 1100 |
 | shower-*.webp | g03 | 3000x4000 | Large-format marble-look tile shower, tiled shower floor and niche | top 240px removed, 3000x3760 | 480, 760, 1440 |
-| whitehex-*.webp | g08 | 900x1999 | White hex tile floor, marble-look shower wall, glass panel | full frame (900px is the limit) | 600, 900 |
+| whitehex-*.webp | g08 | 900x1999 | White hex tile floor, marble-look tile wall around a tub and shower, glass panel | full frame (900px is the limit) | 600, 760, 900 |
 | bath-*.webp | g04 | 4000x2252 | Marble-look tile floor, freestanding tub, glass shower with black hex floor | bottom 462px removed (phone stamp), 4000x1790 | 700, 1050, 2000 |
 | hexshower-*.webp | g06 | 2252x4000 | Black hex tile floor, marble herringbone shower, black fixtures | right and bottom cropped (phone stamp), 2120x3300 | 600, 1064 |
 | og-1200.jpg | g04 | 1200x630 | Same bathroom, graded | crop 3410x1790 centred, resize 1200x630 | 1200 |
 
-One grade on every photo on the page, saturate(.9) contrast(1.03) brightness(1.05), applied in CSS; the same grade is baked into og-1200.jpg. No photo is shown wider than its real pixels at DPR 1 (see section 7). At DPR 2 the whitehex photo tops out at 900px (1.59x at 1440, 2.57x at 390).
+One grade on every photo on the page, saturate(.9) contrast(1.03) brightness(1.05), applied in CSS; the same grade is baked into og-1200.jpg. No photo is shown wider than its real pixels at DPR 1. At DPR 2 the whitehex photo tops out at 900px (0.79x at 1440, 0.91x at 1200); phones get hero-720 and whitehex-760 (1.03x to 1.13x at 375 and 390). Photo crops were left as they are after the critic panel; further trims of g03 (door knob) and g06 (curb sliver) and a cleaner g04 frame need owner photos (see section 8).
 
 ## 5. Design lock (set by Colin's pick, kept)
 
-- Pick: Colin, 2027-01-02: "for brumar, i like look 4." The Look 4 design is kept as it is: pale celadon ground `#DAE2D8`, Bodoni Moda display with Libre Franklin body, accent `#A83C2B`, paper reviews band `#F2F4EE`, ink `#13221B`, magazine spread layout with the type column left and the tall photo right, the photo diptych below, the ruled service spread, the paper reviews band, the contact close and the footer.
+- Pick: Colin, 2027-01-02: "for brumar, i like look 4." The Look 4 design is kept: pale celadon ground `#DAE2D8`, Bodoni Moda display with Libre Franklin body, accent `#A83C2B`, paper reviews band `#F2F4EE`, ink `#13221B`, magazine spread layout with the type column left and the tall photo right, the photo diptych below, the ruled service spread, the paper reviews band, the contact close and the footer.
 - Model: Build in Amsterdam, https://www.buildinamsterdam.com/ (four Awwwards E-Commerce Site of the Year awards). Reference note: `docs/references/brumar-flooring.md`.
 - Hero composition: split spread (pattern 3), type column left, tall photo right (g01), from 940px; stacks copy then photo below.
 - Page composition plan:
   1. Masthead: brand, hours, ink phone block. Celadon ground, 3px ink rule.
-  2. Hero spread (pattern 3): eyebrow, h1 "Tile, set true in Brantford.", lede, accent Call button, quiet link, 5.0 from 50 Google reviews; tall g01 photo right.
-  3. Diptych (photo pair, 5fr/4fr bottom aligned): g03 shower and g08 white hex bath; ground continues celadon; seam by whitespace shift.
-  4. Services spread (5fr/7fr): h2 "Tile work, room by room." and intro left; six ruled rows and tile types right. Seam: rule-to-type scale jump (diptych to display h2).
-  5. Floors spread (7fr/5fr bottom aligned pair under a display h2): g04 marble floor bath wide and g06 hex shower tall. Seam: display h2, same ink rules.
-  6. Reviews on paper band (3 quotes in three columns, one link to Google): seam is the ground change celadon to paper. Presentation 3B (quotes in columns beside a heading) with one real rating shown once in the hero.
-  7. Contact (presentation 5B phone as display type, with the facts list beside): Call Bruno, big tel, Business, Address with Directions, Hours. Seam: ground back to celadon, 3px ink footer rule closes the page.
+  2. Hero spread (pattern 3): eyebrow in two parts ("Tile installation and bathroom renovation," / "Brantford, Ontario"), h1 "Tile, set true in Brantford.", lede (with F23), accent Call button, quiet link, 5.0 from 50 Google reviews; tall g01 photo right. Under 400px the hero spacing tightens so the rating and the top of the photo sit on the first screen.
+  3. Diptych (photo pair, 5fr/4fr bottom aligned, from 640px): g03 shower and g08 white hex bath; ground continues celadon; seam by whitespace shift.
+  4. Services spread (5fr/7fr): h2 "Tile work, room by room." and intro left; six ruled rows and tile types right. Seam: rule-to-type scale jump.
+  5. Floors spread (8fr/4fr, bottom aligned, from 900px): h2 "Floors and showers, line by line." sits in the left cell directly above the wide g04 bath photo (851 CSS px at 1440), bottom aligned with the tall g06 hex shower on the right. Seam: display h2, same ink rules.
+  6. Reviews on paper band (3 quotes in three columns, one link to Google): seam is the ground change celadon to paper. Bylines are name line plus "Google review" line, with the accent rule set in the left padding. Presentation 3B, rating shown once in the hero.
+  7. Contact (presentation 5B phone as display type, with the facts list beside): Call Bruno, big tel in Libre Franklin 700, Business, Address with Get directions, Hours, Facebook. Seam: ground back to celadon, 3px ink footer rule closes the page.
   8. Footer: name and town left, phone right.
 - Default patterns: none. Ruled service rows are an editorial menu (presentation 1A); reviews are three quotes in columns (not boxes, no cards, no stars repeated); the contact is phone as display type (5B), not a repeated CTA strip.
 - Type and colour evidence: kept from Look 4 as picked. Accent `#A83C2B` on celadon is 4.73:1, on paper 5.68:1, white on accent 6.27:1, ink on celadon 12.3:1, muted `#44564C` on celadon 5.9:1. Body 18px, smallest label 16px. No banned faces.
 
-## 6. Page check (technical QA, local, 2027-01-02)
+## 6. Page check (technical QA, local and live, 2027-01-02)
 
-Checked at 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667 at DPR 1 and DPR 2 (Playwright Chromium 161, headless, en-CA).
+Checked at 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667 at DPR 1 and DPR 2 (Playwright Chromium 161, headless, en-CA), first local, then on the live page (cache buster).
 
-- No sideways scroll at any width (scrollWidth equals innerWidth). No console errors, no failed requests, no external requests (no third-party hosts).
-- Every image loads; every image file is at or above its shown CSS width at DPR 1 at every width; at DPR 2 coverage is 2.0x or more except whitehex at 1440 and 1200 (900px source, 1.59x and 1.81x, no upscale past real pixels) and the hero at 1440 (1100px, 1.91x).
+- No sideways scroll at any width (scrollWidth equals innerWidth). No console errors, no failed requests, no third-party requests.
+- Every image loads; every image file is at or above its shown CSS width at DPR 1 at every width; at DPR 2 coverage is 1.0x or more on phones and tablets, except whitehex at 1440 and 1200 (900px source, 0.79x and 0.91x, no upscale past real pixels) and hexshower at 768 and 699 (0.73x, 0.81x) and hero at 768 and 699 (0.76x, 0.83x).
 - All five font faces load. 0 text nodes under 16px. 0 tap targets under 44px. One h1. No figcaptions.
-- First screen at 390 and 375: brand (top 12), header phone (58 to 104), hours (106 to 140), h1 (275 to 367), lede, Call button (530 to 588) and rating all inside 390x664.
-- Page weight at DPR 1: 412 KB at 1440 (588 KB at DPR 2), 345 KB at 390 (457 KB at DPR 2). Under 1 MB.
+- First screen at 375x667: brand (12 to 56), header phone (58 to 104), hours (106 to 140), eyebrow (177 to 251), h1 (261 to 345), lede (359 to 477), Call button (489 to 547), See the tile work (563 to 607), rating on one line (617 to 645), top of hero photo from 663. At 390x844 the same plus 181px of the photo. Header phone, hours, h1, Call button and rating all inside the first screen at both widths.
+- Page weight at DPR 1 live: 361 KB at 1440 (574 KB at DPR 2), 331 KB at 390 (407 KB at DPR 2), 332 KB at 375. Under 1 MB. Local file total: 744 KB images, 216 KB fonts.
 - Title 52 chars, description 138 chars, canonical, Open Graph and Twitter card, HomeAndConstructionBusiness JSON-LD (name, address, telephone, url, opening hours, areaServed Brantford, aggregateRating 5.0/50, sameAs Facebook). All match this record.
 - Copy: no em or en dashes, no exclamation marks, no emoji, no banned words outside the quoted review that says "quality".
-- tel: links: 4 (header, hero Call button, contact big phone, footer). Directions link and Google reviews link open the right destinations.
+- tel: links: 4 (header, hero Call button, contact big phone, footer). Outbound links: Google reviews listing, Get directions, Facebook (all in new tab, rel noopener).
+- Fonts, scripts: 5 woff2 self-hosted, one JSON-LD block, no other JavaScript.
 
 ## 7. Open questions for the owner
 
-1. Real hours: Google says open 24 hours every day; the website says Mon-Fri 9am-5pm; Yelp says Mon-Fri 7am-7pm, Sat 9am-3pm. Which is right?
+1. Real hours: Google says open 24 hours every day; the website says Mon-Fri 9am-5pm, Sat by appointment, Sun closed; Yelp says Mon-Fri 7am-7pm, Sat 9am-3pm. Which is right? (Shown as the listing value until confirmed.)
 2. Service area: Brantford only, or Hamilton and Niagara too (LinkedIn)?
 3. Owner name on the page: "Bruno", "Bruno Silva", or full business name "BRUMAR Construction Inc."?
 4. Services: is fencing or landscaping still offered (Yelp, YellowPages, Facebook)? The page lists tile and bathroom work only.
-5. Better photos: the listing has 263 photos but only five passed the sharpness and finished-floor check; the owner can send daylight phone photos of finished work, and a photo of Bruno or the van.
-6. The 2018 Local 183 tile setter of the year award shown on Houzz: is it current and accurate? Not on the page.
+5. Routine: does Bruno always come out to look at the job before quoting it (the hero lede says so, from a review)?
+6. Photos: countertops, backsplashes and fireplace tile have no photo proof on the page; a clean kitchen backsplash photo (g05 on the listing) was kept out to hold Look 4's layout, and a fireplace photo does not exist. Send daylight photos of finished work, a kitchen, a fireplace, and a photo of Bruno or the van.
+7. Better photos: the listing has 263 photos but only five passed the sharpness and finished-floor check; g08 is capped at 900px, g04 has clutter (toilet, bottles) and g03 has a door in frame.
+8. The 2018 Local 183 tile setter of the year award shown on Houzz: is it current and accurate? Not on the page.
+9. Facebook display name: the page links facebook.com/BRUMARCustometiling as "BRUMAR Construction on Facebook"; confirm the public page name matches.
+
+## 8. Independent critic panel (five critics, same model, provisional)
+
+Five independent subagents (lenses: art director, photography editor, shop owner, customer on a phone, copy editor and fact checker) scored the live page out of 100 against `docs/system/08-critic-rubric.md`. All are the same model as the builder, so the scores are provisional. The builder did not score the page.
+
+| Critic lens | Pass 1 (original live page) | Pass 2 (after fixes) |
+|---|---|---|
+| Art director | 86.5 | 88.5 |
+| Photography editor | 87.5 | 90.5 |
+| Shop owner | 82 | 87.5 |
+| Customer on a phone | 86 | 88.5 |
+| Copy editor and fact checker | 82 (1 critical: C1 marble claim) | 88 (0 critical) |
+| **Average** | **84.8** | **88.6** |
+
+Pass 1 faults and what was done:
+- Critical C1: "Marble floors, hex showers." claimed marble for a marble-look tile floor and contradicted the alt text and the porcelain lede. Fixed: heading is now "Floors and showers, line by line." (pass 2 also removed the repeated "set true").
+- Major, floors spread hole (AD1, PE2, M2): h2 and wide bath photo now share the left cell (8fr/4fr, bottom aligned to the tall hex shower); bath photo now 851 CSS px at 1440. Fixed.
+- Major, small-phone fold (P1): under 400px the hero spacing tightens; rating now on one line at 375 (617 to 645 of 667). Fixed, facts record corrected.
+- Major, closing phone legibility (AD6, P2): first a Franklin hyphen and lining figures, then pass 2 showed the Bodoni "4" still read as "1" at phone size; the closing phone is now Libre Franklin 700 like the header and Call button. Fixed.
+- Major, diptych collapsed at 699 (AD7, M5, P6): diptych now holds 5fr/4fr from 640px. Fixed.
+- Major, eyebrow and byline orphans (AD4, M3, m3): eyebrow is two fixed lines with balance; bylines are name line plus "Google review" line, left aligned under the name. Fixed.
+- Major, no proof photo on the phone first screen (PE1): not moved above the Call button because that pushes the Call button off the 375 first screen (brief requires phone number and call button on the first screen). Small-phone spacing gives the top of the photo at 663 (inside 667) and desktop order is unchanged. Accepted trade-off.
+- Major, add kitchen photo g05 for countertops/backsplash/fireplace proof (M1, S1): not added; Look 4's photo plan has five photos in fixed spreads and g05 is a kitchen view at 1080px. Recorded as owner question 6.
+- Major/minor, photo white balance, clutter in g03/g04/g08, 900px cap (AD2, PE6, M4): one CSS grade kept as locked; recrops limited to the phone stamps already removed; new hero-720 and whitehex-760 stop the retina-phone softness (P5 fixed). Needs owner photos.
+- Minor, "what happens after the call" (P4): lede now says "Call and Bruno comes out to look at the job, then quotes it." (F23) Fixed.
+- Minor, review trims: Kate French now ends with "..." (PE8). Fixed.
+- Minor, reviews intro (m4): "Three reviews from BRUMAR Construction's Google profile." Fixed.
+- Minor, HTML comment fact map (m5): now F8-F13 services, F14 tile types, F15-F17 reviews, F18 owner Bruno, F19 directions link, F20 Facebook, F21 photos, F22 reviews link. Fixed.
+- Minor, "Directions" label (m6): "Get directions". Fixed.
+- Minor, whitehex alt (PE7): "White hex tile floor, marble-look tile wall around a tub and shower, and a glass panel." Fixed.
+- Minor, no second contact route (M2): Facebook page linked in the contact list. Fixed.
+- Minor, "Read the reviews on Google" wrapped at 375 (P2-2): letter-spacing tightened under 400px, one line. Fixed.
+- Minor, postal code split at 1024 (A3): non-breaking space in N3S 4S8. Fixed.
+- Pass 2 accepted limits and open items: originality (page is Look 4 applied to Brumar, design locked by Colin); single celadon ground in five sections (Look 4 palette); whitehex 900px cap at DPR 2 on desktop; g04 clutter and strip crop at 390; g03 door knob; hexshower curb sliver; hours conflict (needs owner); g05 kitchen proof (needs Colin or owner); 375 first screen shows only 4px of the hero photo (trade-off with first-screen Call button).
+
+## 9. Publishing and live checks (2027-01-02)
+
+- Published to `colinfmalcolm-beep/demos` main. Text files and page by integration commits; assets, raw originals, thumbnail and record edits built by GitHub Actions workflow `brumar-flooring-assets` (`tools/brumar-flooring/build-assets.mjs`, `build-thumb.mjs`, `apply-records.mjs`, `records.txt`).
+- Root index.html: "New builds (16)" card added pointing to looks/brumar-flooring/new/ with thumb thumbs/brumar-flooring.jpg (500x312, 18 KB).
+- Ledger row added in docs/system/ledger.md; docs/references-index.md row updated and reference note listed.
+- Link check on live root index (2027-01-02): 160 relative links checked, 160 return 200, including the five Brumar look files and looks/brumar-flooring/new/. No other business's folder touched.
+- Live page matches the committed page byte for byte; hero-720.webp and whitehex-760.webp served 200 from the live assets folder; live QA repeated after the last fix.
