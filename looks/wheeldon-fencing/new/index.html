@@ -192,6 +192,9 @@ h1{margin-top:8px;max-width:15ch}
 .foot-line a{display:inline-flex;align-items:center;min-height:44px;color:var(--white);text-decoration:underline;text-underline-offset:3px}
 .totop{display:inline-flex;align-items:center;min-height:44px;margin-left:auto;font:600 17px/1 var(--body);color:var(--white);text-decoration:underline;text-underline-offset:3px}
 
+@media (max-width:700px){
+  .wp-double{width:min(100%,580px);margin-inline:auto}
+}
 @media (min-width:701px){
   .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:38px clamp(32px,4vw,64px)}
   .wp-pair{grid-template-columns:minmax(0,7fr) minmax(0,5fr);height:clamp(320px,36vw,520px)}
@@ -261,7 +264,7 @@ h1{margin-top:8px;max-width:15ch}
   <section class="hero" aria-labelledby="h1">
     <div class="hero-media">
       <picture>
-        <source media="(min-width:901px)" srcset="assets/img/hero-desk-960.webp 960w, assets/img/hero-desk-1440.webp 1440w, assets/img/hero-desk-2400.webp 2400w, assets/img/hero-desk-3200.webp 3200w" sizes="100vw" type="image/webp">
+        <source media="(min-width:901px)" srcset="assets/img/hero-desk-960.webp 960w, assets/img/hero-desk-1440.webp 1440w, assets/img/hero-desk-2400.webp 2400w, assets/img/hero-desk-3200.webp 3200w" sizes="1600px" type="image/webp">
         <img src="assets/img/hero-phone-800.webp" srcset="assets/img/hero-phone-800.webp 800w, assets/img/hero-phone-1600.webp 1600w, assets/img/hero-phone-2000.webp 2000w" sizes="100vw" width="4000" height="3000" alt="Horizontal cedar privacy fence behind a low deck with planters and two teal chairs, green lawn in front." fetchpriority="high" decoding="async">
       </picture>
     </div>
