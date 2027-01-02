@@ -1,0 +1,164 @@
+[
+  {
+    "name": "hero-desk-800.avif",
+    "w": 800,
+    "h": 400,
+    "kb": 31
+  },
+  {
+    "name": "hero-desk-800.webp",
+    "w": 800,
+    "h": 400,
+    "kb": 51
+  },
+  {
+    "name": "hero-desk-1600.avif",
+    "w": 1600,
+    "h": 800,
+    "kb": 96
+  },
+  {
+    "name": "hero-desk-1600.webp",
+    "w": 1600,
+    "h": 800,
+    "kb": 165
+  },
+  {
+    "name": "hero-desk-2880.avif",
+    "w": 2880,
+    "h": 1440,
+    "kb": 235
+  },
+  {
+    "name": "hero-desk-2880.webp",
+    "w": 2880,
+    "h": 1440,
+    "kb": 406
+  },
+  {
+    "name": "hero-phone-800.avif",
+    "w": 800,
+    "h": 533,
+    "kb": 45
+  },
+  {
+    "name": "hero-phone-800.webp",
+    "w": 800,
+    "h": 533,
+    "kb": 76
+  },
+  {
+    "name": "hero-phone-1600.avif",
+    "w": 1600,
+    "h": 1067,
+    "kb": 146
+  },
+  {
+    "name": "hero-phone-1600.webp",
+    "w": 1600,
+    "h": 1067,
+    "kb": 255
+  },
+  {
+    "name": "hero-phone-2880.avif",
+    "w": 2880,
+    "h": 1920,
+    "kb": 370
+  },
+  {
+    "name": "hero-phone-2880.webp",
+    "w": 2880,
+    "h": 1920,
+    "kb": 652
+  },
+  {
+    "name": "work-band-800.avif",
+    "w": 800,
+    "h": 400,
+    "kb": 48
+  },
+  {
+    "name": "work-band-800.webp",
+    "w": 800,
+    "h": 400,
+    "kb": 83
+  },
+  {
+    "name": "work-band-1600.avif",
+    "w": 1600,
+    "h": 800,
+    "kb": 159
+  },
+  {
+    "name": "work-band-1600.webp",
+    "w": 1600,
+    "h": 800,
+    "kb": 283
+  },
+  {
+    "name": "work-band-2400.avif",
+    "w": 2400,
+    "h": 1200,
+    "kb": 287
+  },
+  {
+    "name": "work-band-2400.webp",
+    "w": 2400,
+    "h": 1200,
+    "kb": 529
+  },
+  {
+    "name": "work-square-800.avif",
+    "w": 800,
+    "h": 800,
+    "kb": 45
+  },
+  {
+    "name": "work-square-800.webp",
+    "w": 800,
+    "h": 800,
+    "kb": 80
+  },
+  {
+    "name": "work-square-1200.avif",
+    "w": 1200,
+    "h": 1200,
+    "kb": 91
+  },
+  {
+    "name": "work-square-1200.webp",
+    "w": 1200,
+    "h": 1200,
+    "kb": 162
+  },
+  {
+    "name": "work-tall-800.avif",
+    "w": 800,
+    "h": 1000,
+    "kb": 62
+  },
+  {
+    "name": "work-tall-800.webp",
+    "w": 800,
+    "h": 1000,
+    "kb": 107
+  },
+  {
+    "name": "work-tall-1600.avif",
+    "w": 1600,
+    "h": 2000,
+    "kb": 178
+  },
+  {
+    "name": "work-tall-1600.webp",
+    "w": 1600,
+    "h": 2000,
+    "kb": 305
+  },
+  {
+    "name": "og-1200.jpg",
+    "w": 1200,
+    "h": 630,
+    "kb": 107
+  }
+]
