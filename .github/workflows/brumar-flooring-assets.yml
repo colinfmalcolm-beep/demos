@@ -7,6 +7,7 @@ on:
       - 'tools/brumar-flooring/build-assets.mjs'
       - 'tools/brumar-flooring/build-thumb.mjs'
       - 'tools/brumar-flooring/apply-records.mjs'
+      - 'tools/brumar-flooring/records.txt'
       - '.github/workflows/brumar-flooring-assets.yml'
       - 'looks/brumar-flooring/new/index.html'
   workflow_dispatch:
