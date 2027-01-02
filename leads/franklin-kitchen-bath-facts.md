@@ -122,7 +122,7 @@ Grade strength 0.8 on all three photos (starters/photo-grade.mjs). Each photo us
 
 | File | Raw source and crop box | Web files | Shown at 1440 / coverage at DPR 2 | Shown at 390 / coverage at DPR 2 |
 |---|---|---|---|---|
-| kitchen-hero | photo 1, 2048x1536, box 108,81 1832x1374 | kitchen-hero-1832.webp (163788 B), kitchen-hero-916.webp (46276 B) | 916 CSS, 2.00x (1440); 1200: 768, 2.39x; 1024: 655, 2.80x | 390 full width, 2.35x (916 file); 375: 2.44x |
+| kitchen-hero | photo 1, 2048x1536, box 108,81 1832x1374 | kitchen-hero-1832.webp (163788 B), kitchen-hero-916.webp (46276 B) | 916 CSS, 2.00x (1440); 1200: 840, 2.18x; 1024: 717, 2.56x (after pass 1 geometry fix) | 390 full width, 2.35x (916 file); 375: 2.44x |
 | kitchen-black | photo 2, 2048x1536, box 112,70 1832x1374 | kitchen-black-1832.webp (145966 B), kitchen-black-916.webp (51748 B) | 740 CSS, 2.48x (1440); 1200: 638, 2.87x; 1024: 544, 3.37x | 350 CSS, 2.62x (916 file); 375: 2.73x |
 | kitchen-waterfall | photo 3, 1200x1600, box 63,140 1074x1432 | kitchen-waterfall-1074.webp (84394 B), kitchen-waterfall-537.webp (28902 B) | 516 CSS, 2.08x (1440); 1200: 444, 2.42x; 1024: 379, 2.83x | 350 CSS, 3.07x (1074 file); 375: 3.21x |
 | og-1200.jpg | photo 1, box 0,240 2048x1075, 1200x630, 70523 B | social card only | n/a | n/a |
@@ -140,10 +140,10 @@ Page weight after full scroll: 472 KB at 1440 DPR 2, 265 KB at 390 DPR 2. No ext
 |---|---|---|---|---|---|
 | 1 | Hero: name, offer, call, rating | F1, F3 town, F4, F5, F10, F12 | Ink field, 4:3 photo bottom-right, ink plate bottom-left overlapping | Hero pattern 1 adapted; trust A (rating line in plate) | ink |
 | 2 | What we build and install | F10, F11, F12, F13, F11 review words | 4/7 split, three editorial service rows without rules | Services A, editorial ruled menu in rows | paper |
-| 3 | Finished kitchens | P2, P3, P4 (own photos) | Stepped photo pair, wide 4:3 left, tall 3:4 right, bottom aligned | Portfolio B, one job per view stepped | ink |
-| 4 | Built and installed by the same shop | F10, F15 verbatim review, F5 review themes (on time, after-service, F16 to F18) | 5/7 split, why copy left, oversized verbatim quote right | About B fact strip plus sentence; Reviews A one large pull quote | sand |
-| 5 | Call the shop | F4, F3, F6, town | Phone as display type left, address, hours schedule, area right | Contact B phone as display; hours A ruled schedule inside visit; location A | paper |
-| 6 | Footer identity close | F1, F3, F4, F6 summary, F9 | Name at display scale left, address and hours summary right, links row | Contact C closing with shop mark | deep ink |
+| 3 | Finished kitchens | P2, P3, P4 (own photos) | Stepped photo pair, wide 4:3 left, tall 3:4 right, bottom aligned | Portfolio B adapted: stepped two-up pair (04 section 4), one job per photo, no captions | ink |
+| 4 | Built and installed by the same shop | F10, F15 verbatim review, F5 review themes (on time, after-service, F16 to F18) | 5/7 split, why copy left, oversized verbatim quote right | About B adapted, short sourced note beside the proof (no fact strip); Reviews A, one large pull quote in the display face | sand |
+| 5 | Call the shop | F4, F3, F6, town | Brass mark, phone as display type left, address and hours right | Contact B phone as display (brass underline); hours A schedule; location A | paper |
+| 6 | Footer identity close | F1, F3, F4, F6 summary, F9 | Brass mark and name at display scale left, Cambridge, Ontario right, links row | Contact C closing with shop mark | deep ink |
 
 - Rhythm strip: ink / paper / ink / sand / paper / deep ink. No consecutive repeat; ink twice, paper twice, sand once, deep once.
 - Narrative: beginning hero plus work; middle services, kitchens, review; end call, hours, address, identity footer.
@@ -163,3 +163,57 @@ Page weight after full scroll: 472 KB at 1440 DPR 2, 265 KB at 390 DPR 2. No ext
 
 - Layout at 1440, 1200, 1024, 768, 699, 390, 375: no sideways scroll, zero console errors, zero failed requests, zero external requests, fonts loaded, images loaded, body 18px, no text under 16px, no tap under 44px, phone visible on first screen at 390 and 375 and at every desktop width tested.
 - Critic passes and live QA recorded in section 11.
+
+## 11. Critic passes, pass fixes and live QA (2027-01-02)
+
+### Independent critic scores (three separate read-only critics, live page and 7-width screenshots)
+
+| Pass | Visual craft | Copy and conversion | System compliance and craft | Rubric total | 95 gate |
+|---|---|---|---|---|---|
+| Pass 1 | 8.0 / 10 (85.5 / 100) | 7.0 / 10 (83.5 / 100) | 8.3 / 10 (about 83 / 100) | 83.5 to 85.5 | Fail |
+| Pass 2 | 9.2 / 10 (92.5 / 100) | 8.5 / 10 (88.5 / 100) | 8.9 / 10 (89 / 100) | 88.5 to 92.5 | Fail |
+| Pass 3 | see below (pass 3 run after the fixes listed here) | | | | |
+
+Critics are subagents of the same model as the builder (provisional under `08` section 1); a human or different-model review is still the final word.
+
+### Pass 1 faults fixed before pass 2
+
+- Hero geometry at 900 to 1280: photo block width changed from min(916px, 64vw) to min(916px, 70vw) and plate from min(640px, 60vw) to min(640px, 46vw), plate padding right 28px, hero `sizes` "(min-width: 1309px) 916px, (min-width: 900px) 70vw, 100vw". At 1024 photo 717 and plate 471 (overlap 164, 23 percent); at 1200 photo 840 and plate 552; at 1440 unchanged 916 and 640. Chandelier, hood and island are clear at 1024 and 1200.
+- Phone sideways scroll at load: the hero settle animation is now scoped to `@media (min-width:900px) and (prefers-reduced-motion:no-preference)`, so it only runs inside the clipped desktop hero. Live scrollWidth equals innerWidth at every sample from 50 to 1200 ms at 390 and 375.
+- Copy: removed "Three kitchens from the shop's listing..." (provenance and count); "from the same shop" replaces "in one job"; shortened the what-lead; removed the repeated close sentence; cut the footer contact block so the footer is an identity close (mark, name, Cambridge, Ontario, links); removed the visit Area block.
+- Identity: brass mark added above "Call the shop." and in the footer; phone carries a 4px brass underline at rest.
+- Typography: pull quote set in Host Grotesk 700 at 24 to 34px (reviews A), trim ellipsis marked as a span, lead balanced, service h3 capped at 46px, footer link row gap 8px.
+- Plan and facts section 10 corrected to match what is rendered (presentations, seams are ground changes on all five sections).
+
+### Pass 2 faults fixed before pass 3
+
+- Service 1: "built and installed to fit your kitchen" changed to "made to fit your kitchen" (hero lead and why heading keep the phrase).
+- What-lead: "built in Cambridge" changed to "from a Cambridge shop" (the one sourced vanity job was completed in Milton; F12).
+- Quote trim: period before the trim removed so the cut reads "without hassle..."; words unchanged; trim opacity .85 (about 3.2:1 on sand, above the 3:1 large-text floor).
+- Why copy: proof sentence first, "One team makes the cabinets and fits them." second, so the body no longer opens by restating the heading.
+- Brass mark added above the section 2 and section 4 headings so the identity runs through the working middle.
+- Records: node_modules/.package-lock.json restored from 976655c; scratch tools/franklin-kitchen-bath/apply-records.py deleted.
+
+### Pass 3 changes
+
+- Rendered page edits: service 1 wording, what-lead wording, quote trim stop, trim opacity, why copy order, brass marks in sections 2 and 4. Nothing else touched.
+- This section and the section 10 corrections.
+
+### Live QA after pass 2 edits (2027-01-02, live URL on GitHub Pages)
+
+- Widths 1440, 1200, 1024, 768, 699, 390, 375: status 200, no sideways scroll, 0 console errors, 0 failed requests, 0 external requests, body 18px, no text under 16px, no tap under 44px, fonts loaded, images loaded.
+- Phone on first screen: Call bottom 862 at 1440, 762 at 1200, 692 at 1024, 903 at 768, 851 at 699, 587 at 390, 573 at 375.
+- Load-time scrollWidth samples (50/150/400/1200 ms): equals innerWidth at 1440, 1200, 1024, 900, 768, 390 and 375.
+
+| Image | 1440 DPR 2 | 1200 DPR 2 | 1024 DPR 2 | 390 DPR 2 | 375 DPR 2 |
+|---|---|---|---|---|---|
+| hero (kitchen-hero) | 916 CSS, 2.00x | 840, 2.18x | 717, 2.56x | 390, 2.35x | 375, 2.44x |
+| work A (kitchen-black) | 740 CSS, 2.48x | 638, 2.87x | 544, 3.37x | 350, 2.62x | 335, 2.73x |
+| work B (kitchen-waterfall) | 516 CSS, 2.08x | 444, 2.42x | 379, 2.83x | 350, 3.07x | 335, 3.21x |
+
+- Page weight after full scroll: 472 KB at 1440 DPR 2, 265 KB at 390 DPR 2 (under 1 MB).
+- Text scan: 0 non-ASCII, 0 em or en dashes, banned words 0 ("quality" once inside the verbatim review only).
+
+### Status against the 95 gate
+
+Pass 2 totals were 88.5 to 92.5 / 100. All three critics name the same ceiling: the owner photo set (flat daylight hero, protective film on the fridge in photo 2, dim portrait photo 3, no vanity photo) and the wrapped 2048 px source cap. Those need new owner photos (3000 px or wider landscape kitchen, a clean retake of photo 2, a bathroom vanity) and cannot be fixed in code. Service-area towns, prices or estimates, years and owner names remain NOT FOUND and are left off. Pass 3 results are reported in the handoff.
