@@ -71,6 +71,8 @@ img{display:block;max-width:100%}
 a{color:inherit}
 ::selection{background:var(--cedar);color:var(--white)}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.skip{position:absolute;top:0;left:0;z-index:20;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;background:var(--paper);color:var(--ink);font:600 16px/1 var(--body);text-decoration:underline;transform:translateY(-120%)}
+.skip:focus{transform:none}
 .wrap{width:min(100% - (2 * var(--pad)),1280px);margin-inline:auto}
 .kicker{font:600 16px/1.2 var(--body);letter-spacing:.13em;text-transform:uppercase}
 h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.02em}
@@ -89,7 +91,7 @@ h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.02em}
 /* 1. Cover */
 .hero{position:relative;background:var(--ink);color:var(--white);overflow:hidden}
 .hero-media{display:block;position:relative}
-.hero-media img{width:100%;height:100%;object-fit:cover}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
 .hero-copy{position:relative;z-index:2}
 h1{font-size:clamp(36px,9.4vw,54px);line-height:.96}
 .hero-lead{font-size:18px;line-height:1.45;color:var(--cedar-light);max-width:34ch}
@@ -115,7 +117,8 @@ h1{margin-top:8px;max-width:15ch}
 .what{background:var(--paper);color:var(--ink);padding:clamp(68px,8vw,116px) 0}
 .what .kicker{color:var(--cedar)}
 .what h2{font-size:clamp(40px,5.4vw,80px);line-height:.94;letter-spacing:-.03em;margin-top:12px;max-width:12ch}
-.what-lead{margin-top:16px;font-size:clamp(19px,1.6vw,22px);line-height:1.45;color:var(--muted);max-width:46ch}
+.what-top{display:grid;gap:14px}
+.what-lead{font-size:clamp(19px,1.6vw,22px);line-height:1.45;color:var(--muted);max-width:46ch}
 .svc-list{margin-top:clamp(30px,4vw,56px);display:grid}
 .svc{display:grid;gap:8px;padding:clamp(20px,2.4vw,32px) 0}
 .svc h3{font-size:clamp(34px,4.5vw,64px);line-height:.96;letter-spacing:-.025em}
@@ -178,12 +181,13 @@ h1{margin-top:8px;max-width:15ch}
   .wp-gate img{object-position:50% 52%}
   .wp-double img{object-position:50% 50%}
 }
-@media (min-width:701px) and (max-width:900px){
+@media (min-width:601px) and (max-width:900px){
   .hero-media{aspect-ratio:2 / 1}
-  .hero-copy{padding:20px var(--pad) 26px}
-  h1{font-size:clamp(38px,5.6vw,50px);max-width:16ch;margin-top:6px}
+  .hero-copy{padding:16px var(--pad) 20px}
+  .hero .kicker{padding:5px 9px 4px}
+  h1{font-size:clamp(36px,5.4vw,48px);max-width:16ch;margin-top:6px}
   .hero-lead{margin-top:8px;max-width:46ch}
-  .hero-act{margin-top:14px}
+  .hero-act{margin-top:10px}
 }
 @media (min-width:901px){
   .top{position:absolute;background:none;padding-bottom:0}
@@ -200,6 +204,8 @@ h1{margin-top:8px;max-width:15ch}
   h1{font-size:clamp(58px,8vw,118px);line-height:.9;letter-spacing:-.035em;margin-top:14px;max-width:12ch}
   .hero-lead{font-size:clamp(19px,1.6vw,23px);line-height:1.42;max-width:44ch;margin-top:18px}
   .hero-act{margin-top:28px;gap:14px 28px}
+  .what-top{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(24px,4vw,64px);align-items:end}
+  .what-lead{padding-bottom:6px}
   .svc{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(24px,4vw,64px);align-items:end}
   .svc p{padding-bottom:6px}
   .rev-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(40px,5vw,84px);align-items:start}
@@ -226,7 +232,7 @@ h1{margin-top:8px;max-width:15ch}
   .hero-lead{font-size:17px}
 }
 @media (max-width:340px){
-  .top-in{gap:6px;padding-left:10px;padding-right:8px}
+  .top-in{flex-wrap:wrap;row-gap:2px;gap:6px;padding-left:10px;padding-right:8px}
   .brand{letter-spacing:0;padding:0 8px}
   .top-tel{padding:0}
 }
@@ -237,11 +243,13 @@ h1{margin-top:8px;max-width:15ch}
 </head>
 <body id="top">
 
+<a class="skip" href="#main">Skip to content</a>
+
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#top" aria-label="Wheeldon Fencing, back to top">Wheeldon Fencing</a>
     <nav class="nav" aria-label="On this page">
-      <a href="#what">What I build</a>
+      <a href="#what">Services</a>
       <a href="#work">Work</a>
       <a href="#reviews">Reviews</a>
     </nav>
@@ -254,8 +262,8 @@ h1{margin-top:8px;max-width:15ch}
   <section class="hero" aria-labelledby="h1">
     <div class="hero-media">
       <picture>
-        <source media="(min-width:901px)" srcset="assets/img/hero-desk-960.webp 960w, assets/img/hero-desk-1440.webp 1440w, assets/img/hero-desk-1600.webp 1600w, assets/img/hero-desk-2400.webp 2400w, assets/img/hero-desk-3200.webp 3200w" sizes="1600px" type="image/webp">
-        <img src="assets/img/hero-phone-800.webp" srcset="assets/img/hero-phone-800.webp 800w, assets/img/hero-phone-1600.webp 1600w, assets/img/hero-phone-2000.webp 2000w" sizes="100vw" width="4000" height="3000" alt="Horizontal cedar privacy fence behind a low deck with planters and two teal chairs, green lawn in front." fetchpriority="high" decoding="async">
+        <source media="(min-width:901px)" srcset="assets/img/hero-desk-960.webp 960w, assets/img/hero-desk-1440.webp 1440w, assets/img/hero-desk-1600.webp 1600w, assets/img/hero-desk-2400.webp 2400w, assets/img/hero-desk-2880.webp 2880w" sizes="1600px" type="image/webp">
+        <img src="assets/img/hero-phone-800.webp" srcset="assets/img/hero-phone-800.webp 800w, assets/img/hero-phone-1600.webp 1600w, assets/img/hero-phone-2000.webp 2000w" sizes="100vw" width="3000" height="2800" alt="Horizontal cedar privacy fence behind a low deck with planters and two teal chairs, green lawn in front." fetchpriority="high" decoding="async">
       </picture>
     </div>
     <div class="hero-copy">
@@ -271,12 +279,16 @@ h1{margin-top:8px;max-width:15ch}
 
   <section class="what" id="what" aria-labelledby="what-h">
     <div class="wrap">
-      <p class="kicker">What I build</p>
-      <h2 id="what-h">What Mark builds.</h2>
+      <div class="what-top">
+      <div class="what-head">
+        <p class="kicker">Services</p>
+        <h2 id="what-h">What Mark builds.</h2>
+      </div>
       <p class="what-lead">Mark gives the quote and does the work, so you deal with the same person from start to finish.</p>
+      </div>
       <div class="svc-list">
-        <div class="svc"><h3>Wood fences.</h3><p>Wood privacy fences built around the yard, with gates and corners fitted to the run.</p></div>
-        <div class="svc"><h3>Gates.</h3><p>Single gates and double gates, built to fit the gap and swing clear.</p></div>
+        <div class="svc"><h3>Wood fences.</h3><p>Wood privacy fences built around the yard, with gates and corners cut to fit.</p></div>
+        <div class="svc"><h3>Gates.</h3><p>Single and double gates, built to fit the opening and swing without dragging.</p></div>
         <div class="svc"><h3>Fence replacement.</h3><p>The old fence comes down and gets hauled away, then a new one goes up in its place.</p></div>
         <div class="svc"><h3>Chain link replacement.</h3><p>Old chain link fencing removed and replaced.</p></div>
       </div>
@@ -315,7 +327,7 @@ h1{margin-top:8px;max-width:15ch}
       <div class="rev-grid">
         <div class="rev-main">
           <blockquote cite="https://www.google.com/maps/place/Wheeldon+Fencing/@43.5340874,-80.2402051,12z/data=!4m6!3m5!1s0x6a501da05fbaebd5:0xe4de6c126413f9bd!8m2!3d43.5340874!4d-80.240205!16s%2Fg%2F11thggy557">
-            <p>“He had demolished, trucked away and rebuilt a beautiful, private and sturdy fence for us on three sides of our rear yard within 2 weeks time… he crafted an amazing custom gate.”</p>
+            <p>“…he had demolished, trucked away and rebuilt a beautiful, private and sturdy fence for us on three sides of our rear yard within 2 weeks time… he crafted an amazing custom gate.”</p>
             <footer>Kerry and Mike, Guelph<cite>Google review</cite></footer>
           </blockquote>
         </div>
@@ -338,7 +350,7 @@ h1{margin-top:8px;max-width:15ch}
         <p class="kicker">Next step</p>
         <h2 id="call-h">Call Mark.</h2>
         <a class="bigtel" href="tel:+15198300115">(519) 830-0115</a>
-        <p class="call-line">Tell Mark how big the yard is and what you want fenced. He comes to the yard, looks it over and gives you a quote.</p>
+        <p class="call-line">Tell Mark how big the yard is and what you want fenced. He comes by, looks it over and gives you a quote.</p>
       </div>
       <dl class="facts">
         <div>
