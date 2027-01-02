@@ -30,7 +30,7 @@
 | F13 | Review: interlock, fence, flower bed, sodding (reviewer name not captured) | "Wonderful and professional team, interlock, fence, flower bed and sodding done in my property. Khaled transparently explained everything before work and delivered exactly as explained and better. Extremely happy with the overall delivery. Thank you." | Google listing snapshot, date 2026-05-07 | verified text; name NOT captured, so not shown on page, used only as service evidence |
 | F14 | Review: fence (reviewer name not captured) | "Got a fence completed with Bawadi. Very professional. Job was excellent. Very thorough to make sure it is done to perfection. Ensured everything was lined up accurately and didn't use any cheap material. Very easy to work with. Highly recommend." | Google listing snapshot, date 2026-04-25 | verified text; name NOT captured, used only as service evidence |
 | F15 | Services evidenced by reviews and own photos | Front porch, interlock, fencing, flower bed and sodding (F10, F13, F14, photos 10, 08, 07, 03); hardwood flooring, staircase replacement, interior painting (F12, photos 01, 04, 05) | Google listing reviews and photos, 2027-01-02 | verified |
-| F16 | Own photos | 10 owner/gallery photos on Google listing: curved grey staircase with black metal balusters (1320x2868), curved wood staircase with a watermark (1320x2868), cedar fence with posts, gate and a side path (3024x4032), empty painted room with bay window (3024x4032), primed room in progress (3024x4032), stair rebuild in progress (3024x4032), interlock pavers closeup with plant (5712x4284), interlock patio of grey and charcoal pavers with a stacked stone wall border (3024x4032), interlock steps in progress (3024x4032), front porch with stone steps, interlock walkway and driveway (3024x4032) | Google listing photo gallery, 2027-01-02 | verified |
+| F16 | Own photos | 10 owner/gallery photos on Google listing: curved grey staircase with black metal balusters (1320x2868), curved wood staircase with a watermark (1320x2868), cedar fence with posts, gate and a side path (3024x4032), empty painted room with bay window (3024x4032), primed room in progress (3024x4032, priming happens in the painting job), stair rebuild in progress (3024x4032), interlock pavers closeup with plant (5712x4284), interlock patio of grey and charcoal pavers with a stacked stone wall border (3024x4032), interlock steps in progress (3024x4032), front porch with stone steps, interlock walkway and driveway (3024x4032) | Google listing photo gallery, 2027-01-02 | verified |
 | F17 | Accessibility listed | Wheelchair accessible parking lot | Google listing "About" tab, 2027-01-02 | verified (not shown on page) |
 | F18 | Third-party directory claims | "licensed and insured general contractor serving Milton, Oakville and Burlington"; "basement finishing, legal basement conversions, bathroom and kitchen renovations and complete home remodeling, and also does flooring, drywall, fencing and landscaping"; "Estimates and consultations are free" | ontariohomerenovationsdirectory.ca, gathered 2026-12-28 | NOT verified by owner, third-party aggregator; not shown on page |
 | F19 | Instagram profile | @bawadi_khm_construction, post dated 2024-11-20 | instagram.com/p/DCmfSpmxvnz, 2027-01-02 | verified exists; not linked from listing, not shown on page |
@@ -141,3 +141,23 @@ Model site screenshot saved as `docs/references/bawadi-cedarsprings-ref.png` (op
 - Live page opened directly in the browser at 1024x659: 0 console errors, 0 failed requests. 8 requests, all 200 (document, two fonts, favicon, four images). Body font 18 px. The scratch harness page itself requested the origin favicon.ico (404); that file is not part of the demo page.
 - Root demo index: card added under New builds, count 9 to 10.
 - Live URL: `https://colinfmalcolm-beep.github.io/demos/looks/bawadi-khm-construction/new/`
+
+### Revision 2 (2027-01-02, owner review)
+
+Three fixes only; the hero is unchanged. (1) Recent work rebuilt: the tall patio feature with an empty left column is gone. All three jobs now share one treatment, photo then title and one line, in one bottom-aligned row at desktop and a single column under 900 px. (2) Service rows cut from five to four: the flower-bed row is dropped because the record has no concrete scope or material for it (it stays evidenced by F13/F15 but is not listed); Interior painting now reads "Whole-home interior painting, including priming." (F12 "full interior painting" plus the F16 primed-room photo). (3) Order changed to lead with the strongest photo: cedar fence first, curved staircase second, interlock patio last and smallest.
+
+- Critic re-run on the changed page (2027-01-02, independent, no files changed): design 8.8 / 10 (up from 8.5; no blockers, no majors; remaining notes optional), technical 9.0 / 10 (one stale comment width, fixed after the pass; hero diff empty; no orphan selectors; copy and captions match the facts). Copy lines checked against the facts by the technical pass. Previous final scores were design 8.5, copy and facts 9.5, technical 9.0.
+- Page height after the rebuild: 4169 px at 1440 (was 5417) and 5142 px at 390 (was 5296).
+- Weight at 1x DPR after the rebuild: 1440 = 498,978 bytes (487 KB); 390 = 417,416 bytes (408 KB) by the declared `sizes`; worst case 559,882 bytes (547 KB) if the browser picks the next file up. Under 1 MB.
+
+| Viewport | Sideways scroll | Body / min font | Taps under 44 px | Phone above fold | Rating bottom | Coverage hero / fence / stairs / patio (largest file / shown px) |
+|---|---|---|---|---|---|---|
+| 1440x900 | none (scrollW 1425) | 18 / 16 px | 0 | yes | 852 | 2.02x / 3.69x / 3.37x / 4.60x |
+| 1200x800 | none (scrollW 1185) | 18 / 16 px | 0 | yes | 752 | 2.43x / 3.97x / 3.64x / 4.97x |
+| 1024x800 | none (scrollW 1009) | 18 / 16 px | 0 | yes | 759 | 2.85x / 4.70x / 4.31x / 5.88x |
+| 768x1024 | none (scrollW 753) | 18 / 16 px | 0 | yes | 993 | 3.82x / 2.22x / 2.04x / 2.22x |
+| 699x800 | none (scrollW 684) | 18 / 16 px | 0 | yes | 772 | 2.34x / 2.44x / 2.04x / 2.44x |
+| 390x844 | none (scrollW 375) | 18 / 16 px | 0 | yes | 816 | 4.27x / 4.48x / 3.28x / 4.48x |
+| 375x667 | none (scrollW 360) | 18 / 16 px | 0 | yes | 639 | 4.44x / 4.69x / 3.44x / 4.69x |
+
+At 2x DPR the file the browser picks is at or above 2.0x at every required width: 1440 hero 2.02x, fence 2.95x, stairs 2.02x, patio 2.76x; 375 the lowest is patio 2.00x.
