@@ -44,6 +44,7 @@
 | F21 | Photos | Own listing photos only: g01, g03, g04, g06, g08 (see section 4) | S8 | verified |
 | F22 | Reviews link | Google listing URL (S1) | S1 | verified |
 | F23 | After the call | Hero lede: "Call and Bruno comes out to look at the job, then quotes it." Supported by F15 (came within 3 days of contact) and F10/F17 (quote to finish). Ask the owner to confirm this is his routine | S1 F15, F17 | verified from reviews; owner to confirm |
+| F24 | Hero headline and note | H1: "Floors, showers, bathrooms." (names the three services; the word porcelain is in the lede below: F8, F9, F10). Hero note at 940px and up: "Where he works: Brantford, Ontario. Based at 159 Marlborough St." (F7, F3) | F7, F8, F9, F10, F14, F3 | verified |
 
 Not on the page and why: prices (none published), free estimates (not stated in any source), years in business (not sourced), the 2018 award and typical job cost on Houzz (not confirmed by owner, Houzz is a third-party profile), languages, email (owned by S7 only; the demo has no verified mailto from the listing), website link (the own site is a placeholder template).
 
@@ -62,25 +63,25 @@ Own Google listing photos only, place id `ChIJ-8MPfjdlLIgRHW-UF9pUOt0`, full siz
 
 | File | Listing photo | Real px | Shows | Crop | Shipped widths |
 |---|---|---|---|---|---|
-| hero-*.webp | g01 | 1706x2560 | White bathroom, white square wall tile, green/white/red patterned tile floor, tub, brass fish taps | full frame | 640, 720, 1100 |
-| shower-*.webp | g03 | 3000x4000 | Large-format marble-look tile shower, tiled shower floor and niche | top 240px removed, 3000x3760 | 480, 760, 1440 |
+| hero-*.webp | g01 | 1706x2560 | White bathroom, white square wall tile, green/white/red patterned tile floor, tub, brass fish taps | full frame | 640, 720, 800, 1000, 1500 |
+| shower-*.webp | g03 | 3000x4000 | Large-format marble-look tile shower, tiled shower floor and niche | top 240px removed, 3000x3760 | 480, 760, 960, 1400, 1700 |
 | whitehex-*.webp | g08 | 900x1999 | White hex tile floor, marble-look tile wall around a tub and shower, glass panel | full frame (900px is the limit) | 600, 760, 900 |
 | bath-*.webp | g04 | 4000x2252 | Marble-look tile floor, freestanding tub, glass shower with black hex floor | bottom 462px removed (phone stamp), 4000x1790 | 700, 1050, 2000 |
-| hexshower-*.webp | g06 | 2252x4000 | Black hex tile floor, marble herringbone shower, black fixtures | right and bottom cropped (phone stamp), 2120x3300 | 600, 1064 |
+| hexshower-*.webp | g06 | 2252x4000 | Black hex tile floor, marble herringbone shower, black fixtures | right and bottom cropped (phone stamp), 2120x3300 | 600, 1064, 1500 |
 | og-1200.jpg | g04 | 1200x630 | Same bathroom, graded | crop 3410x1790 centred, resize 1200x630 | 1200 |
 
-One grade on every photo on the page, saturate(.9) contrast(1.03) brightness(1.05), applied in CSS; the same grade is baked into og-1200.jpg. No photo is shown wider than its real pixels at DPR 1. At DPR 2 the whitehex photo tops out at 900px (0.79x at 1440, 0.91x at 1200); phones get hero-720 and whitehex-760 (1.03x to 1.13x at 375 and 390). Photo crops were left as they are after the critic panel; further trims of g03 (door knob) and g06 (curb sliver) and a cleaner g04 frame need owner photos (see section 8).
+One grade on every photo on the page, saturate(.9) contrast(1.03) brightness(1.05), applied in CSS; the same grade is baked into og-1200.jpg. Shown CSS widths are capped so every photo file is at or above 2x the shown CSS width where the source allows (fix pass, 2027-01-02): hero CSS 524 max (cap 576), whitehex CSS 447 max (cap 570, from its 900px real source), shower CSS 829, bath 851, hexshower 425. Measured DPR-2 coverage (file px / device px) on the live page is 1.0 or more for every photo at all seven widths: 1440 hero 1.43, shower 1.03, whitehex 1.01, bath 1.18, hexshower 1.25; 1200 1.09, 1.17, 1.15, 1.34, 1.43; 1024 1.30, 1.15, 1.15, 1.60, 1.70; 768 1.03, 1.08, 1.25, 1.37, 1.03; 699 1.14, 1.20, 1.39, 1.52, 1.14; 390 1.03, 1.09, 1.09, 1.00, 1.52; 375 1.07, 1.13, 1.13, 1.04, 1.59. At DPR 1 every chosen file is 1.05x to 2.78x its CSS width. Photo crops are unchanged (no new photos, no upscaling); the whitehex photo is still a 900px source, so its CSS width is capped near 448px to keep it sharp. Owner photos are still needed to replace clutter in g04 and the door knob in g03 and to raise the whitehex source above 900px.
 
 ## 5. Design lock (set by Colin's pick, kept)
 
 - Pick: Colin, 2027-01-02: "for brumar, i like look 4." The Look 4 design is kept: pale celadon ground `#DAE2D8`, Bodoni Moda display with Libre Franklin body, accent `#A83C2B`, paper reviews band `#F2F4EE`, ink `#13221B`, magazine spread layout with the type column left and the tall photo right, the photo diptych below, the ruled service spread, the paper reviews band, the contact close and the footer.
 - Model: Build in Amsterdam, https://www.buildinamsterdam.com/ (four Awwwards E-Commerce Site of the Year awards). Reference note: `docs/references/brumar-flooring.md`.
-- Hero composition: split spread (pattern 3), type column left, tall photo right (g01), from 940px; stacks copy then photo below.
+- Hero composition: split spread (pattern 3), type column left (7 of 12 columns, the headline gets the extra width), tall photo right (g01, 5 columns, 524 CSS px at 1440), from 940px; stacks copy then photo below.
 - Page composition plan:
   1. Masthead: brand, hours, ink phone block. Celadon ground, 3px ink rule.
-  2. Hero spread (pattern 3): eyebrow in two parts ("Tile installation and bathroom renovation," / "Brantford, Ontario"), h1 "Tile, set true in Brantford.", lede (with F23), accent Call button, quiet link, 5.0 from 50 Google reviews; tall g01 photo right. Under 400px the hero spacing tightens so the rating and the top of the photo sit on the first screen.
-  3. Diptych (photo pair, 5fr/4fr bottom aligned, from 640px): g03 shower and g08 white hex bath; ground continues celadon; seam by whitespace shift.
-  4. Services spread (5fr/7fr): h2 "Tile work, room by room." and intro left; six ruled rows and tile types right. Seam: rule-to-type scale jump.
+  2. Hero spread (pattern 3): eyebrow in two parts ("Tile installation and bathroom renovation," / "Brantford, Ontario"), h1 "Floors, showers, / bathrooms." (two lines at every width, italic last word, clamp 48px to 98px), lede (with F23), accent Call button, quiet link, 5.0 from 50 Google reviews, and at 940px and up a bottom block "Where he works: Brantford, Ontario. Based at 159 Marlborough St." (3px ink rule on top). At 940px and up the copy column stretches to the photo height and spaces its blocks evenly, so the two columns end together (both end at y 907 at 1440, 807 at 1200, 698 at 1024). Under 400px the hero spacing tightens so the rating and the top of the photo sit on the first screen.
+  3. Diptych (photo pair, 5fr/2.7fr, shared top edge, from 640px): g03 shower and g08 white hex bath; the narrower right column keeps the 900px whitehex photo sharp at DPR 2. Seam by whitespace.
+  4. Services spread (5fr/7fr): h2 "Tile work, room by room." and intro left; six ruled rows and tile types right ("The tile he works with"). Seam: rule-to-type scale jump.
   5. Floors spread (8fr/4fr, bottom aligned, from 900px): h2 "Floors and showers, line by line." sits in the left cell directly above the wide g04 bath photo (851 CSS px at 1440), bottom aligned with the tall g06 hex shower on the right. Seam: display h2, same ink rules.
   6. Reviews on paper band (3 quotes in three columns, one link to Google): seam is the ground change celadon to paper. Bylines are name line plus "Google review" line, with the accent rule set in the left padding. Presentation 3B, rating shown once in the hero.
   7. Contact (presentation 5B phone as display type, with the facts list beside): Call Bruno, big tel in Libre Franklin 700, Business, Address with Get directions, Hours, Facebook. Seam: ground back to celadon, 3px ink footer rule closes the page.
@@ -90,13 +91,15 @@ One grade on every photo on the page, saturate(.9) contrast(1.03) brightness(1.0
 
 ## 6. Page check (technical QA, local and live, 2027-01-02)
 
-Checked at 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667 at DPR 1 and DPR 2 (Playwright Chromium 161, headless, en-CA), first local, then on the live page (cache buster).
+Checked at 1440x900, 1200x800, 1024x768, 768x1024, 699x900, 390x844 and 375x667 at DPR 1 and DPR 2 (Playwright Chromium 161, headless, en-CA), first local, then on the live page (cache buster), after the fix pass.
 
 - No sideways scroll at any width (scrollWidth equals innerWidth). No console errors, no failed requests, no third-party requests.
-- Every image loads; every image file is at or above its shown CSS width at DPR 1 at every width; at DPR 2 coverage is 1.0x or more on phones and tablets, except whitehex at 1440 and 1200 (900px source, 0.79x and 0.91x, no upscale past real pixels) and hexshower at 768 and 699 (0.73x, 0.81x) and hero at 768 and 699 (0.76x, 0.83x).
+- Every image loads; every image file is at or above its shown CSS width at DPR 1 at every width; at DPR 2 every photo is at 1.0x or more of the device pixels at all seven widths (see section 4). No upscaling past real pixels.
 - All five font faces load. 0 text nodes under 16px. 0 tap targets under 44px. One h1. No figcaptions.
+- Headline is two lines at every width (1440 98px, 1200 86px, 1024 74px, 768 55px, 699 50px, 390 and 375 44px).
+- Hero columns end together at 940px and up (copy bottom = photo bottom: 907 at 1440, 807 at 1200, 698 at 1024, 680 at 940). Diptych photos share one top edge (1027 at 1440, 927 at 1200, 818 at 1024, 1794 at 768, 1681 at 699).
 - First screen at 375x667: brand (12 to 56), header phone (58 to 104), hours (106 to 140), eyebrow (177 to 251), h1 (261 to 345), lede (359 to 477), Call button (489 to 547), See the tile work (563 to 607), rating on one line (617 to 645), top of hero photo from 663. At 390x844 the same plus 181px of the photo. Header phone, hours, h1, Call button and rating all inside the first screen at both widths.
-- Page weight at DPR 1 live: 361 KB at 1440 (574 KB at DPR 2), 331 KB at 390 (407 KB at DPR 2), 332 KB at 375. Under 1 MB. Local file total: 744 KB images, 216 KB fonts.
+- Page weight at DPR 1 live (fix pass): 380 KB at 1440 (643 KB at DPR 2), 362 KB at 1200 (604 KB DPR 2), 352 KB at 1024 (543 KB), 388 KB at 768 (548 KB), 377 KB at 699 (548 KB), 332 KB at 390 (407 KB), 332 KB at 375 (407 KB). Under 1 MB at every width and DPR.
 - Title 52 chars, description 138 chars, canonical, Open Graph and Twitter card, HomeAndConstructionBusiness JSON-LD (name, address, telephone, url, opening hours, areaServed Brantford, aggregateRating 5.0/50, sameAs Facebook). All match this record.
 - Copy: no em or en dashes, no exclamation marks, no emoji, no banned words outside the quoted review that says "quality".
 - tel: links: 4 (header, hero Call button, contact big phone, footer). Outbound links: Google reviews listing, Get directions, Facebook (all in new tab, rel noopener).
@@ -130,28 +133,37 @@ Five independent subagents (lenses: art director, photography editor, shop owner
 Pass 1 faults and what was done:
 - Critical C1: "Marble floors, hex showers." claimed marble for a marble-look tile floor and contradicted the alt text and the porcelain lede. Fixed: heading is now "Floors and showers, line by line." (pass 2 also removed the repeated "set true").
 - Major, floors spread hole (AD1, PE2, M2): h2 and wide bath photo now share the left cell (8fr/4fr, bottom aligned to the tall hex shower); bath photo now 851 CSS px at 1440. Fixed.
-- Major, small-phone fold (P1): under 400px the hero spacing tightens; rating now on one line at 375 (617 to 645 of 667). Fixed, facts record corrected.
-- Major, closing phone legibility (AD6, P2): first a Franklin hyphen and lining figures, then pass 2 showed the Bodoni "4" still read as "1" at phone size; the closing phone is now Libre Franklin 700 like the header and Call button. Fixed.
-- Major, diptych collapsed at 699 (AD7, M5, P6): diptych now holds 5fr/4fr from 640px. Fixed.
+- Major, small-phone fold (P1): under 400px the hero spacing tightens; rating now on one line at 375. Fixed.
+- Major, closing phone legibility (AD6, P2): first a Franklin hyphen and lining figures, then pass 2 moved the closing phone to Libre Franklin 700 like the header and Call button. Fixed.
+- Major, diptych collapsed at 699 (AD7, M5, P6): diptych holds from 640px. Fixed.
 - Major, eyebrow and byline orphans (AD4, M3, m3): eyebrow is two fixed lines with balance; bylines are name line plus "Google review" line, left aligned under the name. Fixed.
-- Major, no proof photo on the phone first screen (PE1): not moved above the Call button because that pushes the Call button off the 375 first screen (brief requires phone number and call button on the first screen). Small-phone spacing gives the top of the photo at 663 (inside 667) and desktop order is unchanged. Accepted trade-off.
-- Major, add kitchen photo g05 for countertops/backsplash/fireplace proof (M1, S1): not added; Look 4's photo plan has five photos in fixed spreads and g05 is a kitchen view at 1080px. Recorded as owner question 6.
-- Major/minor, photo white balance, clutter in g03/g04/g08, 900px cap (AD2, PE6, M4): one CSS grade kept as locked; recrops limited to the phone stamps already removed; new hero-720 and whitehex-760 stop the retina-phone softness (P5 fixed). Needs owner photos.
+- Major, no proof photo on the phone first screen (PE1): not moved above the Call button because that pushes the Call button off the 375 first screen (brief requires phone number and call button on the first screen). Small-phone spacing gives the top of the photo at 663 (inside 667). Accepted trade-off.
+- Major, add kitchen photo g05 (M1, S1): not added; Look 4's photo plan has five photos in fixed spreads. Recorded as owner question 6.
+- Major/minor, photo white balance, clutter in g03/g04/g08, 900px cap (AD2, PE6, M4): one CSS grade kept as locked; crops unchanged; needs owner photos.
 - Minor, "what happens after the call" (P4): lede now says "Call and Bruno comes out to look at the job, then quotes it." (F23) Fixed.
 - Minor, review trims: Kate French now ends with "..." (PE8). Fixed.
 - Minor, reviews intro (m4): "Three reviews from BRUMAR Construction's Google profile." Fixed.
 - Minor, HTML comment fact map (m5): now F8-F13 services, F14 tile types, F15-F17 reviews, F18 owner Bruno, F19 directions link, F20 Facebook, F21 photos, F22 reviews link. Fixed.
 - Minor, "Directions" label (m6): "Get directions". Fixed.
-- Minor, whitehex alt (PE7): "White hex tile floor, marble-look tile wall around a tub and shower, and a glass panel." Fixed.
+- Minor, whitehex alt (PE7): updated. Fixed.
 - Minor, no second contact route (M2): Facebook page linked in the contact list. Fixed.
-- Minor, "Read the reviews on Google" wrapped at 375 (P2-2): letter-spacing tightened under 400px, one line. Fixed.
+- Minor, "Read the reviews on Google" wrapped at 375 (P2-2): one line. Fixed.
 - Minor, postal code split at 1024 (A3): non-breaking space in N3S 4S8. Fixed.
-- Pass 2 accepted limits and open items: originality (page is Look 4 applied to Brumar, design locked by Colin); single celadon ground in five sections (Look 4 palette); whitehex 900px cap at DPR 2 on desktop; g04 clutter and strip crop at 390; g03 door knob; hexshower curb sliver; hours conflict (needs owner); g05 kitchen proof (needs Colin or owner); 375 first screen shows only 4px of the hero photo (trade-off with first-screen Call button).
+
+Colin's own fix pass (2027-01-02, five faults only, nothing else changed):
+1. Label "TILE HE WORKS WITH" changed to "THE TILE HE WORKS WITH" (same accent small caps style).
+2. Dead space under the hero rating at 1440 and 1200: the hero copy and the photo now end together. The copy column is 7 of 12 columns, stretches to the photo height and spaces its blocks evenly, with a true note at the bottom: "Where he works: Brantford, Ontario. Based at 159 Marlborough St." (F7, F3). Shown at 940px and up only. Copy and photo both end at 907 at 1440, 807 at 1200, 698 at 1024.
+3. Diptych empty corner: the shower and whitehex photos now share one top edge (align start) at 640px and up; the right column is narrower (5fr/2.7fr) so the 900px whitehex photo is not stretched.
+4. Retina sharpness: hero, shower and hexshower got larger files (hero 1500, shower 1700, hexshower 1500, from the same crops, no upscaling); whitehex is shown at 447 CSS px max (cap 570) so its 900px source covers DPR 2. Every photo is now at 1.0x or more of the device pixels at DPR 2 at all seven widths (see section 4); hero at 1440 went from 1.05x to 1.43x, shower 1.02x to 1.03x, whitehex 0.79x to 1.01x, phone hero 1.03x to 1.07x at 375.
+5. Headline: "Tile, set true in Brantford." changed to "Floors, showers, / bathrooms." (two lines at every width, italic last word). The headline is now one plain list of what he does; the word porcelain and the words tile showers and bathroom renovations are in the lede directly below. To fit 15 characters on line 1 the h1 max size is 98px (was 116px; 104px at 1440) and letter-spacing is -.03em.
+
+Open limits after the fix pass: originality (page is Look 4 applied to Brumar, design locked by Colin); single celadon ground in five sections (Look 4 palette); whitehex 900px cap (CSS capped to stay sharp); g04 clutter and strip crop at 390; g03 door knob; hexshower curb sliver; hours conflict (needs owner); g05 kitchen proof (needs Colin or owner); 375 first screen shows only 4px of the hero photo (trade-off with first-screen Call button).
 
 ## 9. Publishing and live checks (2027-01-02)
 
 - Published to `colinfmalcolm-beep/demos` main. Text files and page by integration commits; assets, raw originals, thumbnail and record edits built by GitHub Actions workflow `brumar-flooring-assets` (`tools/brumar-flooring/build-assets.mjs`, `build-thumb.mjs`, `apply-records.mjs`, `records.txt`).
-- Root index.html: "New builds (16)" card added pointing to looks/brumar-flooring/new/ with thumb thumbs/brumar-flooring.jpg (500x312, 18 KB).
+- Root index.html: "New builds (16)" card pointing to looks/brumar-flooring/new/ with thumb thumbs/brumar-flooring.jpg (500x312, 18 KB).
 - Ledger row added in docs/system/ledger.md; docs/references-index.md row updated and reference note listed.
-- Link check on live root index (2027-01-02): 160 relative links checked, 160 return 200, including the five Brumar look files and looks/brumar-flooring/new/. No other business's folder touched.
-- Live page matches the committed page byte for byte; hero-720.webp and whitehex-760.webp served 200 from the live assets folder; live QA repeated after the last fix.
+- Link check on live root index (2027-01-02): 160 relative links checked, 160 return 200, including the five Brumar look files and looks/brumar-flooring/new/ and the new thumb. No other business's folder touched.
+- Fix pass commits: build-assets.mjs (895955d), index.html (71a371e); the workflow rebuilt assets in 54f4b1f and 7888c01 (new hero-800/1000/1500, shower-960/1400/1700, hexshower-1500; stale hero-1100 and shower-1440 removed from the repo and the live folder now returns 404 for them).
+- Live page matches the committed page byte for byte; live QA repeated after the fix pass at the same seven widths at DPR 1 and 2; live screenshots reviewed at 1440 and 390 full page and all first screens.
