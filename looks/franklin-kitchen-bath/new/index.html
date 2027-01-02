@@ -1,0 +1,423 @@
+<!doctype html>
+<!--
+  Franklin Kitchen and Bath Decor, Cambridge, ON. Full one-page build, 2027-01-02.
+  Path: looks/franklin-kitchen-bath/new/index.html. Mocks stay at ../mocks/.
+
+  Facts (leads/franklin-kitchen-bath-facts.md, checked 2027-01-02):
+  F1 name, F2 category kitchen remodeler, F3 address 135 Turnbull Ct Unit B2, Cambridge, ON N1T 1C6,
+  F4 phone (437) 438-7742 (tel:+14374387742), F5 4.7 from 27 Google reviews (shown once, hero),
+  F6 hours Mon to Sat 9 AM to 6 PM, Sun closed; F9 Instagram @franklin_kitchens; F10 custom kitchen
+  cabinets, built and installed; F11 kitchen renovation (customer words); F12 bathroom vanities
+  (shop post: high-gloss vanity, gold hardware); F13 MDF doors and cabinets, quartz countertop and
+  backsplash, soft-closing hinges, built-in bins and hardware (shop post); F15 review Rushabh Shah
+  (verbatim, trimmed with "..." only). Service area is NOT FOUND, so the page says Cambridge only.
+  Owner names in reviews (Ranjit, Nav) are not used.
+
+  Photos: own Google Business Profile listing photos, raw in looks/franklin-kitchen-bath/raw/.
+  All three kept photos use one grade, grade strength 0.8 (starters/photo-grade.mjs), never upscaled.
+  The listing serves a maximum of 2048x1536, so the hero is NOT full-bleed at 1440: it is a 4:3
+  photo block capped at 916 CSS px wide, which is 2.0x of its 1832 px crop at DPR 2.
+    hero     raw/google-photo-1-kitchen-island.jpg 2048x1536, box 108,81 1832x1374 (20 percent crop),
+             web kitchen-hero-1832.webp (1832x1374) and kitchen-hero-916.webp (916x687).
+    work A   raw/google-photo-2-black-marble-kitchen.jpg 2048x1536, box 112,70 1832x1374,
+             web kitchen-black-1832.webp and kitchen-black-916.webp.
+    work B   raw/google-photo-3-kitchen-waterfall-island.jpg 1200x1600, box 63,140 1074x1432,
+             web kitchen-waterfall-1074.webp and kitchen-waterfall-537.webp.
+    social   og-1200.jpg from photo 1, box 0,240 2048x1075, resized 1200x630.
+  Photos 4 to 7 rejected in the facts record. No Instagram or Facebook photo could be fetched
+  (login wall), and no wider owner photo is public. Asked Colin for a 3000 px or wider kitchen photo.
+
+  Fonts (self-hosted woff2, licence files in assets/fonts/): Host Grotesk 700 (display),
+  Work Sans variable 400 to 600 (body). OFL.
+
+  Palette: ink #14110E (black island base), deep #0B0A08 (footer), paper #F5EFE4 (quartz counter),
+  sand #E6DCC9 (surface), accent brass #C9994A (brass cabinet pulls and chandelier), on-accent ink.
+  Contrast: paper/ink 16.4, muted-ink #C9C1B4 on ink 10.5, ink on brass 7.3, ink/paper 16.4,
+  ink-soft #5B5348 on paper 6.5 and on sand 5.7, muted on sand measured in QA.
+
+  Reference: Marvell Tile & Stone, https://www.marvellco.com.au/ (Awwwards Site of the Day,
+  7 May 2026, opened 2027-01-02). Taken: display-scale name overlapping a kitchen photo block on a
+  clean field, huge type set against large photo blocks, calm two-tone rhythm. Not taken: its code,
+  copy, photos, pale grid or pill nav. Runner notes: Loeven Morcel (ruled header, oversized serif),
+  Zecchinon (full-bleed kitchen photo). Local competitors checked for customer expectations only.
+
+  Page composition plan:
+  Direction: A editorial, photo-led, F asymmetric supporting. Hero pattern 1 adapted to a 4:3 photo
+  block because the source is capped at 2048 wide (2x needs 916 CSS px at most).
+  Default pattern reasons: B8 why block: two sourced facts set beside one verbatim review, heading
+  names the fact ("Built and installed by the same shop."). B1 to B7 and B9 to B12: none used.
+  1 Hero (ink): top bar, 4:3 kitchen photo block bottom-right at 916 max, ink plate bottom-left
+    overlapping the photo edge. Faces: name, offer, call, rating.
+  2 What we build and install (paper): 4/7 split, editorial ruled menu in three rows without
+    hairlines; services A (short menu). Transition: ground change + brass mark scale jump.
+  3 Finished kitchens (ink): stepped photo pair, wide 4:3 left (740 max) and tall 3:4 right
+    (516 max), bottom aligned; portfolio B (one job per screen, stepped pair). Transition: ground
+    change, photo block shares the hero's right edge.
+  4 Built and installed by the same shop (sand): 5/7 split, why-copy left, verbatim review as an
+    oversized quote right; about B + reviews A. Transition: ground change paper to sand.
+  5 Call the shop (paper): phone as display type (contact B) with address, hours schedule (hours A)
+    and area in a right column (location A). Transition: ground change sand to paper jump.
+  Footer (deep ink): identity close with name at display scale, address, hours summary, links.
+  Rhythm: ink / paper / ink / sand / paper / deep ink. No consecutive repeat, no ground over twice.
+  Motion: one hero photo settle (scale 1.06 to 1, 1200ms), removed under prefers-reduced-motion.
+  No JavaScript. No hairlines. No captions under photos.
+-->
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Franklin Kitchen and Bath Decor | Cabinets in Cambridge</title>
+<meta name="description" content="Custom kitchen cabinets, built and installed in Cambridge, Ontario. Bathroom vanities and kitchen renovations. Call (437) 438-7742.">
+<link rel="canonical" href="https://colinfmalcolm-beep.github.io/demos/looks/franklin-kitchen-bath/new/">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14110E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_CA">
+<meta property="og:site_name" content="Franklin Kitchen and Bath Decor">
+<meta property="og:title" content="Franklin Kitchen and Bath Decor | Cabinets in Cambridge">
+<meta property="og:description" content="Custom kitchen cabinets, built and installed in Cambridge, Ontario. Bathroom vanities and kitchen renovations. Call (437) 438-7742.">
+<meta property="og:url" content="https://colinfmalcolm-beep.github.io/demos/looks/franklin-kitchen-bath/new/">
+<meta property="og:image" content="https://colinfmalcolm-beep.github.io/demos/looks/franklin-kitchen-bath/new/assets/img/og-1200.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A finished kitchen with white shaker cabinets, a stainless range hood and a black island base with a white quartz top">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Franklin Kitchen and Bath Decor | Cabinets in Cambridge">
+<meta name="twitter:description" content="Custom kitchen cabinets, built and installed in Cambridge, Ontario. Bathroom vanities and kitchen renovations. Call (437) 438-7742.">
+<meta name="twitter:image" content="https://colinfmalcolm-beep.github.io/demos/looks/franklin-kitchen-bath/new/assets/img/og-1200.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/host-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Franklin Kitchen and Bath Decor",
+  "url": "https://colinfmalcolm-beep.github.io/demos/looks/franklin-kitchen-bath/new/",
+  "image": "https://colinfmalcolm-beep.github.io/demos/looks/franklin-kitchen-bath/new/assets/img/og-1200.jpg",
+  "telephone": "+1-437-438-7742",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "135 Turnbull Ct Unit B2",
+    "addressLocality": "Cambridge",
+    "addressRegion": "ON",
+    "postalCode": "N1T 1C6",
+    "addressCountry": "CA"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "27"
+  },
+  "sameAs": ["https://www.instagram.com/franklin_kitchens/"]
+}
+</script>
+<style>
+@font-face{
+  font-family:"Host Grotesk";
+  src:url("assets/fonts/host-grotesk-700.woff2") format("woff2");
+  font-weight:700;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face{
+  font-family:"Work Sans";
+  src:url("assets/fonts/work-sans-var.woff2") format("woff2");
+  font-weight:400 600;
+  font-style:normal;
+  font-display:swap;
+}
+:root{
+  --ink:#14110E;
+  --deep:#0B0A08;
+  --paper:#F5EFE4;
+  --sand:#E6DCC9;
+  --accent:#C9994A;
+  --accent-hover:#DCAF60;
+  --accent-active:#B98A3E;
+  --muted-ink:#C9C1B4;
+  --ink-soft:#5B5348;
+  --pad:clamp(20px,3.9vw,56px);
+  --disp:"Host Grotesk","Work Sans",system-ui,sans-serif;
+  --body:"Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--body);font-size:18px;line-height:1.55;font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;touch-action:manipulation}
+h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
+h1,h2,h3{font-family:var(--disp);font-weight:700;text-wrap:balance}
+p{text-wrap:pretty}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.what a:focus-visible,.why a:focus-visible,.visit a:focus-visible{outline-color:var(--ink)}
+.wrap{width:min(100% - (var(--pad) * 2),1280px);margin-inline:auto}
+
+/* Skip link */
+.skip{position:absolute;left:12px;top:-80px;z-index:30;background:var(--paper);color:var(--ink);font-weight:600;padding:12px 18px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+.skip:focus{top:12px}
+
+/* Top bar over the hero field */
+.top{position:absolute;inset:0 0 auto 0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px var(--pad)}
+.brand{font-family:var(--disp);font-weight:700;font-size:18px;letter-spacing:-.01em;color:var(--paper);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.top nav{display:flex;gap:clamp(16px,2.4vw,36px)}
+.top nav a,.top-tel{color:var(--paper);text-decoration:none;font-size:17px;font-weight:500;min-height:44px;display:inline-flex;align-items:center;justify-content:center;transition:color .2s ease}
+.top nav a{min-width:44px}
+.top nav a:hover,.top-tel:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:var(--accent)}
+.top-tel{font-weight:600;font-variant-numeric:tabular-nums}
+.top a:focus-visible{outline-color:var(--accent)}
+
+/* 1. Hero: ink field, 4:3 photo block bottom-right, ink plate bottom-left overlapping it */
+.hero{position:relative;height:100svh;min-height:720px;overflow:hidden;background:var(--ink)}
+.hero-photo{position:absolute;right:0;bottom:0;z-index:1;width:min(916px,64vw);height:auto;background:#1c1813}
+.plate{position:absolute;left:0;bottom:0;z-index:2;width:min(640px,60vw);background:var(--ink);padding:34px 40px 38px var(--pad)}
+.mark{display:block;width:56px;height:4px;background:var(--accent);margin-bottom:20px}
+.where{margin-bottom:14px;font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-ink)}
+.hero h1{font-size:clamp(40px,4.75vw,68px);line-height:.98;letter-spacing:-.02em;color:var(--paper);margin-bottom:18px}
+.lead{font-size:clamp(18px,1.35vw,20px);line-height:1.5;color:var(--paper);max-width:30em;margin-bottom:24px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.call{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--accent);color:var(--ink);font-size:18px;font-weight:600;line-height:1.1;text-decoration:none;border-radius:0;transition:background-color .25s ease}
+.call:hover{background:var(--accent-hover)}
+.call:active{background:var(--accent-active)}
+.call:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+.rating{font-size:17px;line-height:1.4;color:var(--muted-ink)}
+.rating strong{color:var(--paper);font-weight:600}
+
+/* 2. What we build and install: paper field, 4/7 split, three service rows without rules */
+.what{background:var(--paper);color:var(--ink);padding-block:clamp(72px,8.5vw,128px)}
+.what .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
+.what h2{font-size:clamp(32px,3.5vw,54px);line-height:1;letter-spacing:-.02em}
+.what-lead{margin-top:20px;font-size:20px;line-height:1.45;color:var(--ink-soft);max-width:22em}
+.services{display:grid;gap:clamp(30px,3.6vw,48px)}
+.service h3{font-size:clamp(30px,3.2vw,50px);line-height:1.02;letter-spacing:-.02em;margin-bottom:10px}
+.service p{font-size:18px;line-height:1.55;max-width:36em;color:var(--ink)}
+
+/* 3. Finished kitchens: ink field, stepped photo pair */
+.kitchens{background:var(--ink);color:var(--paper);padding-block:clamp(72px,8.5vw,128px)}
+.kitchens-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.kitchens h2{font-size:clamp(34px,4.2vw,64px);line-height:.98;letter-spacing:-.025em}
+.kitchens-head p{font-size:19px;line-height:1.5;color:var(--muted-ink);max-width:32em;justify-self:end;padding-bottom:6px}
+.kitchen-grid{display:grid;grid-template-columns:minmax(0,740fr) minmax(0,516fr);gap:clamp(16px,2vw,24px);align-items:end}
+.kitchen-grid img{width:100%}
+.k-tall{max-width:516px;justify-self:end}
+
+/* 4. Why block and review: sand field, 5/7 split, oversized verbatim quote */
+.why{background:var(--sand);color:var(--ink);padding-block:clamp(72px,8.5vw,120px)}
+.why .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
+.why h2{font-size:clamp(32px,3.3vw,50px);line-height:1;letter-spacing:-.02em;margin-bottom:20px}
+.why-copy p{font-size:18px;line-height:1.55;max-width:30em;color:var(--ink)}
+.quote blockquote p{font-size:clamp(24px,2.45vw,36px);line-height:1.3;font-weight:500;letter-spacing:-.005em}
+.quote figcaption{margin-top:22px;font-size:16px;font-weight:600;color:var(--ink-soft)}
+
+/* 5. Visit: paper field, phone as display type plus address, hours, area */
+.visit{background:var(--paper);color:var(--ink);padding-block:clamp(72px,8.5vw,120px)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:start}
+.visit h2{font-size:clamp(32px,3.3vw,50px);line-height:1;letter-spacing:-.02em;margin-bottom:8px}
+.phone{display:inline-block;font-family:var(--disp);font-weight:700;font-size:clamp(38px,4.9vw,72px);line-height:1.05;letter-spacing:-.025em;color:var(--ink);text-decoration:none;font-variant-numeric:tabular-nums;padding-block:10px;margin:6px 0 20px}
+.phone:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:10px;text-decoration-color:var(--accent)}
+.visit-call p{font-size:19px;line-height:1.5;max-width:30em}
+.visit-info{display:grid;gap:28px}
+.info-block h3{font-family:var(--body);font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px}
+.info-block p{font-size:18px;line-height:1.5}
+.quiet{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-size:17px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.quiet:hover{text-decoration-thickness:3px}
+.hours{display:grid;gap:8px;max-width:330px}
+.hours div{display:flex;justify-content:space-between;gap:18px;font-size:18px;line-height:1.5}
+.hours dd{font-weight:600;text-align:right}
+
+/* Footer: deep ink identity close */
+.foot{background:var(--deep);color:var(--paper);padding:clamp(48px,5vw,72px) 0 28px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:end}
+.foot-name{font-family:var(--disp);font-weight:700;font-size:clamp(28px,3.4vw,48px);line-height:1;letter-spacing:-.02em;text-wrap:balance}
+.foot-info p{font-size:17px;line-height:1.5;color:var(--muted-ink)}
+.foot-row{display:flex;flex-wrap:wrap;gap:4px clamp(18px,2.4vw,32px);margin-top:clamp(28px,3.4vw,44px);padding-bottom:6px}
+.foot-row a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;color:var(--paper);font-size:16px;font-weight:500;text-decoration:none}
+.foot-row a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:var(--accent)}
+.foot-row .tel{font-weight:600;font-variant-numeric:tabular-nums}
+
+/* Hero photo settle, removed with reduced motion */
+@media (prefers-reduced-motion:no-preference){
+  .hero-photo{animation:settle 1200ms cubic-bezier(.16,1,.3,1) both}
+  @keyframes settle{from{transform:scale(1.06)}to{transform:scale(1)}}
+}
+
+/* Tablet and phone: photo band on top, plate below in the ink */
+@media (max-width:899px){
+  .top{display:none}
+  .hero{height:auto;min-height:0;overflow:visible}
+  .hero-photo{position:static;width:100%;height:auto}
+  .plate{position:static;width:100%;padding:24px var(--pad) 32px}
+  .mark{margin-bottom:16px}
+  .where{margin-bottom:10px}
+  .hero h1{font-size:clamp(36px,9.6vw,54px);margin-bottom:14px}
+  .lead{font-size:18px;margin-bottom:20px}
+  .call{width:100%;min-height:54px}
+  .what .wrap,.kitchens-head,.why .wrap,.visit .wrap,.foot-grid{grid-template-columns:minmax(0,1fr)}
+  .kitchens-head p{justify-self:start}
+  .kitchen-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+  .k-wide{max-width:916px}
+  .k-tall{max-width:516px;justify-self:end}
+  .foot-grid{align-items:start}
+}
+@media (max-width:599px){
+  .kitchen-grid{gap:18px}
+  .k-wide,.k-tall{max-width:100%}
+  .k-tall{justify-self:stretch}
+  .hours div{font-size:18px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#top">Franklin Kitchen and Bath Decor</a>
+  <nav aria-label="Sections">
+    <a href="#what">What we do</a>
+    <a href="#kitchens">Kitchens</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="top-tel" href="tel:+14374387742">(437) 438-7742</a>
+</header>
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <img class="hero-photo"
+      src="assets/img/kitchen-hero-1832.webp"
+      srcset="assets/img/kitchen-hero-916.webp 916w, assets/img/kitchen-hero-1832.webp 1832w"
+      sizes="(min-width: 1432px) 916px, (min-width: 900px) 64vw, 100vw"
+      width="1832" height="1374"
+      fetchpriority="high" decoding="async"
+      alt="A finished kitchen with white shaker cabinets, a stainless range hood, a black island base with a white quartz top and a brass chandelier.">
+    <div class="plate">
+      <span class="mark" aria-hidden="true"></span>
+      <p class="where">Cambridge, Ontario</p>
+      <h1 id="hero-title">Franklin Kitchen and Bath Decor</h1>
+      <p class="lead">Custom kitchen cabinets, built and installed. Bathroom vanities too.</p>
+      <div class="row">
+        <a class="call" href="tel:+14374387742">Call (437) 438-7742</a>
+        <p class="rating"><strong>4.7</strong> from 27 Google reviews</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="what" id="what" aria-labelledby="what-title">
+    <div class="wrap">
+      <div class="what-head">
+        <h2 id="what-title">What we build and install.</h2>
+        <p class="what-lead">Kitchen cabinets, whole kitchens and bathroom vanities, built in Cambridge.</p>
+      </div>
+      <div class="services">
+        <article class="service">
+          <h3>Custom kitchen cabinets</h3>
+          <p>Doors, cabinets and soft-closing hinges, built and installed to fit your kitchen. Built-in bins and hardware.</p>
+        </article>
+        <article class="service">
+          <h3>Kitchen renovation</h3>
+          <p>Cabinets, quartz countertop and backsplash in one job. A customer said the team had everything from kitchen supplies to renovation.</p>
+        </article>
+        <article class="service">
+          <h3>Bathroom vanities</h3>
+          <p>High-gloss vanities with gold hardware.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="kitchens" id="kitchens" aria-labelledby="kitchens-title">
+    <div class="wrap">
+      <div class="kitchens-head">
+        <h2 id="kitchens-title">Finished kitchens.</h2>
+        <p>Three kitchens from the shop's listing: white shaker doors, a black marble-look island, and a quartz waterfall counter with brass pulls.</p>
+      </div>
+      <div class="kitchen-grid">
+        <figure class="k-wide">
+          <img
+            src="assets/img/kitchen-black-916.webp"
+            srcset="assets/img/kitchen-black-916.webp 916w, assets/img/kitchen-black-1832.webp 1832w"
+            sizes="(min-width: 1400px) 740px, (min-width: 900px) 53vw, 100vw"
+            width="1832" height="1374"
+            loading="lazy" decoding="async"
+            alt="A kitchen with white cabinets, a black marble-look island and backsplash, black hardware and ring pendant lights.">
+        </figure>
+        <figure class="k-tall">
+          <img
+            src="assets/img/kitchen-waterfall-537.webp"
+            srcset="assets/img/kitchen-waterfall-537.webp 537w, assets/img/kitchen-waterfall-1074.webp 1074w"
+            sizes="(min-width: 1400px) 516px, (min-width: 900px) 37vw, (min-width: 600px) 516px, 100vw"
+            width="1074" height="1432"
+            loading="lazy" decoding="async"
+            alt="A daylight kitchen with white cabinets, brass pulls, a quartz waterfall island and a wide window.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="why-copy">
+        <h2 id="why-title">Built and installed by the same shop.</h2>
+        <p>Franklin builds and installs custom kitchen cabinets. Customers on Google mention cabinets delivered on time and small fixes handled after the job.</p>
+      </div>
+      <figure class="quote">
+        <blockquote>
+          <p>Got my kitchen cabinets done by them and I'm really happy with the results. The quality of work is excellent, everything looks clean and well-finished. What really stood out was their after-service - they were responsive and took care of any small issues quickly without hassle. ...</p>
+        </blockquote>
+        <figcaption>Rushabh Shah, Google review</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="visit-call">
+        <h2 id="visit-title">Call the shop.</h2>
+        <a class="phone" href="tel:+14374387742">(437) 438-7742</a>
+        <p>Tell us the size of your kitchen or vanity and what you want changed. Franklin builds and installs custom cabinets in Cambridge.</p>
+      </div>
+      <div class="visit-info">
+        <div class="info-block">
+          <h3>Address</h3>
+          <p>135 Turnbull Ct Unit B2<br>Cambridge, ON N1T 1C6</p>
+          <a class="quiet" href="https://www.google.com/maps/dir/?api=1&amp;destination=Franklin%20Kitchen%20and%20Bath%20Decor%20135%20Turnbull%20Ct%20Unit%20B2%2C%20Cambridge%2C%20ON%2C%20N1T%201C6" target="_blank" rel="noopener">Get directions</a>
+        </div>
+        <div class="info-block">
+          <h3>Hours</h3>
+          <dl class="hours">
+            <div><dt>Monday to Saturday</dt><dd>9 AM to 6 PM</dd></div>
+            <div><dt>Sunday</dt><dd>Closed</dd></div>
+          </dl>
+        </div>
+        <div class="info-block">
+          <h3>Area</h3>
+          <p>Cambridge, Ontario.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <p class="foot-name">Franklin Kitchen and Bath Decor</p>
+    <div class="foot-info">
+      <p>135 Turnbull Ct Unit B2, Cambridge, ON N1T 1C6</p>
+      <p>Mon to Sat, 9 AM to 6 PM</p>
+    </div>
+  </div>
+  <nav class="wrap foot-row" aria-label="Footer">
+    <a class="tel" href="tel:+14374387742">(437) 438-7742</a>
+    <a href="https://www.instagram.com/franklin_kitchens/" target="_blank" rel="noopener">Instagram</a>
+    <a href="#what">What we do</a>
+    <a href="#kitchens">Kitchens</a>
+    <a href="#visit">Visit</a>
+    <a href="#top">Back to top</a>
+  </nav>
+</footer>
+</body>
+</html>
