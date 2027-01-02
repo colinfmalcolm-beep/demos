@@ -1,0 +1,457 @@
+<!doctype html>
+<!--
+  Dave's Painting & Renovations, Milton, ON. Full one-page build, 2027-01-02.
+  Path: looks/daves-painting/new/index.html.
+
+  Facts (leads/daves-painting-facts.md, checked 2027-01-02):
+  F1 name, F2 category Painting (also Contractor, Plasterer), town Milton, F3 address 875 Willingdon
+  Crescent, Milton, ON L9T 0Z5, F4 phone (905) 599-9399 (tel:+19055999399), F5 5.0 from 66 Google
+  reviews (shown once, hero), F6 hours Mon to Fri 7 AM to 6 PM, Sat and Sun closed, F7 services
+  painting, drywall, taping (Facebook intro), F8 interior painting walls, doors, trim, F9 drywall
+  install, mudding, taping, priming, repairs including water and flood damage, F10 popcorn ceiling
+  removal, F11 service area Milton, Oakville, Burlington and Hamilton (Facebook intro; the town after
+  "G" is cut off and not claimed), F13 Facebook, F14 Instagram, F15 review Gary Camara (verbatim),
+  F22 exterior painting and siding (Google listing service list via ProsGrade; own exterior photo
+  pg-08). NOT FOUND and not claimed: years, WSIB, insurance, free estimates, prices, warranties,
+  email shown, owner legal name, any town after "G". No working site exists: the listing website is
+  the Facebook page.
+
+  Photos: the shop's own Google Business Profile photos, raw in looks/daves-painting/raw/
+  (1200 px wide maximum; see facts). One grade, strength 0.8 (starters/photo-grade.mjs), never
+  upscaled. No photo reaches 2880 px, so the hero is NOT full-bleed: it is a 3:4 photo block capped
+  at 537 CSS px wide, 2.00x of its 1074 px crop at DPR 2. On phones the hero photo is a 4:3 block
+  capped at 537 CSS px wide (1074 px, 3.07x at 390).
+    hero        raw/photo-06.jpg 1200x1600, box 63,84 1074x1432 (20 percent crop),
+                hero-1074.webp and hero-537.webp. Phone band: box 63,250 1074x806,
+                hero-phone-1074.webp and hero-phone-537.webp.
+    work hall   raw/photo-02.jpg 1200x1600, box 63,84 1074x1432, work-hall-1074/537.webp.
+    work tape   raw/photo-03.jpg 1200x736, box 63,38 1074x659, work-tape-1074/537.webp.
+    work ext    raw/photo-08.jpg 1200x900, box 63,47 1074x806, work-ext-1074/537.webp.
+    social      og-1200.jpg from photo-06, box 0,300 1200x630, no resize.
+  Unused: pg-04 basement (air mattress and paint tray in frame), pg-05 and pg-07 collages, pg-01
+  stock splash. All work photos are capped at 537 CSS px so every one is at least 2.00x at DPR 2.
+
+  Fonts (self-hosted woff2, licence files in assets/fonts/): Schibsted Grotesk 800 (display),
+  IBM Plex Sans 400 and 600 (body). OFL. Neither family appears on another page in the ledger.
+
+  Palette: cut-in black #0E1012 (black field, stair spindles and chandelier in the photos), pale
+  steel #CBD1DB on black (12.8:1), wall white #F4F0E8 (trim and ceilings), greige #DDD5C8 (painted
+  walls), slate #1B2A35 footer, accent sky #2E6FA8 (sky in photo-08, tape blue). Contrast: white
+  text on sky 5.3, sky on wall white 5.0, ink on wall white 16.5, muted #57534B on wall white 6.8
+  and on greige 5.3, steel on black 12.8, muted on black #A8B1BD 8.4.
+
+  Reference: UNION (unionconstruction.ca), Awwwards Site of the Day, 18 September 2021
+  (docs/references/daves-painting.md, opened 2027-01-02). Taken: type-led black first screen with
+  the monumental name, small fact columns widely spaced, the giant phone as display type at the
+  close. Not taken: its code, French copy, photos, logo, Neue Haas Grotesk, rounded photo tiles.
+  Runners-up: Aebele Interiors, The Fitouter, Jova Construction.
+
+  Page composition plan:
+  Direction: E typographic / brand-led, F asymmetric supporting. Hero pattern 1 adapted to a
+  type-led screen: no full-bleed photo, a 3:4 notched photo block beside the giant wordmark.
+  Default pattern reasons: none used. Services A: four plain service rows without numbers,
+  checkmarks or cards. Portfolio B adapted: one job per photo, no captions. Reviews A: one verbatim
+  review as an oversized pull quote. Contact B: phone as display type. Hours A: a two-row schedule.
+  Location A: address with directions.
+  1 Hero (black): top bar, kicker, giant "Dave's" with "Painting & Renovations" under it, one line,
+    sky Call button, rating; 3:4 photo block right, max 537 px, bottom aligned.
+  2 What Dave does (wall white): sky mark, 5/7 split, heading and lead left, four service rows right,
+    no rules or hairlines.
+  3 Recent work (greige): two equal columns of 537 px max; left column tape wide over exterior wide,
+    right column hall tall, bottom aligned; at 900 and under one column, tape, hall, exterior.
+  4 Why and review (black): 5/7 split, heading and one sourced statement left, Gary Camara review
+    as an oversized pull quote in the display face right, attribution under it.
+  5 Call Dave (wall white): 7/5 split, phone as display type with a sky underline, line and service
+    area left; address with directions, hours schedule and Facebook left right.
+  Footer (slate): sky mark and name at display scale left, town and link row right.
+  Rhythm: black / wall white / greige / black / wall white / slate. Seams are ground changes only.
+  Motion: none. No JavaScript. No hairlines. No captions under photos.
+-->
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dave's Painting &amp; Renovations | Painter in Milton</title>
+<meta name="description" content="Painting, drywall, taping and popcorn ceiling removal in Milton. Dave's Painting &amp; Renovations, rated 5.0 from 66 Google reviews. Call (905) 599-9399.">
+<link rel="canonical" href="https://colinfmalcolm-beep.github.io/demos/looks/daves-painting/new/">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E1012">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_CA">
+<meta property="og:site_name" content="Dave's Painting &amp; Renovations">
+<meta property="og:title" content="Dave's Painting &amp; Renovations | Painter in Milton">
+<meta property="og:description" content="Painting, drywall, taping and popcorn ceiling removal in Milton. Rated 5.0 from 66 Google reviews. Call (905) 599-9399.">
+<meta property="og:url" content="https://colinfmalcolm-beep.github.io/demos/looks/daves-painting/new/">
+<meta property="og:image" content="https://colinfmalcolm-beep.github.io/demos/looks/daves-painting/new/assets/img/og-1200.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A day room with greige painted walls, white trim and a dark ring chandelier over a slate tile floor">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dave's Painting &amp; Renovations | Painter in Milton">
+<meta name="twitter:description" content="Painting, drywall, taping and popcorn ceiling removal in Milton. Rated 5.0 from 66 Google reviews. Call (905) 599-9399.">
+<meta name="twitter:image" content="https://colinfmalcolm-beep.github.io/demos/looks/daves-painting/new/assets/img/og-1200.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HousePainter",
+  "name": "Dave's Painting & Renovations",
+  "url": "https://colinfmalcolm-beep.github.io/demos/looks/daves-painting/new/",
+  "image": "https://colinfmalcolm-beep.github.io/demos/looks/daves-painting/new/assets/img/og-1200.jpg",
+  "telephone": "+1-905-599-9399",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "875 Willingdon Crescent",
+    "addressLocality": "Milton",
+    "addressRegion": "ON",
+    "postalCode": "L9T 0Z5",
+    "addressCountry": "CA"
+  },
+  "areaServed": [
+    {"@type": "City", "name": "Milton"},
+    {"@type": "City", "name": "Oakville"},
+    {"@type": "City", "name": "Burlington"},
+    {"@type": "City", "name": "Hamilton"}
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "07:00",
+      "closes": "18:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "66"
+  },
+  "sameAs": [
+    "https://www.facebook.com/DavesPaintingAndRenovations/",
+    "https://www.instagram.com/davespainting.reno/"
+  ]
+}
+</script>
+<style>
+@font-face{
+  font-family:"Schibsted Grotesk";
+  src:url("assets/fonts/schibsted-grotesk-latin-800-normal.woff2") format("woff2");
+  font-weight:800;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face{
+  font-family:"IBM Plex Sans";
+  src:url("assets/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+  font-weight:400;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face{
+  font-family:"IBM Plex Sans";
+  src:url("assets/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+  font-weight:600;
+  font-style:normal;
+  font-display:swap;
+}
+:root{
+  --black:#0E1012;
+  --steel:#CBD1DB;
+  --white:#F4F0E8;
+  --greige:#DDD5C8;
+  --slate:#1B2A35;
+  --sky:#2E6FA8;
+  --sky-hi:#3A7FBD;
+  --ink:#0E1012;
+  --muted-light:#57534B;
+  --muted-black:#A8B1BD;
+  --disp:"Schibsted Grotesk","Arial Black",Arial,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --pad:clamp(20px,4.5vw,64px);
+  --wrap:1280px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--black);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.hero :focus-visible,.why :focus-visible,.foot :focus-visible{outline-color:#9CC4E8}
+.wrap{width:min(100% - 2 * var(--pad),var(--wrap));margin-inline:auto}
+.mark{display:block;width:56px;height:4px;background:var(--sky)}
+.mark-light{display:block;width:56px;height:4px;background:#7FB2DE}
+section{padding-block:clamp(72px,9vw,128px)}
+
+/* 1 Hero */
+.hero{position:relative;background:var(--black);color:var(--steel);min-height:100svh;display:flex;flex-direction:column;overflow:hidden;padding-top:84px}
+.top{position:absolute;inset:0 0 auto 0;z-index:2;padding-top:14px}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:56px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-family:var(--disp);font-weight:800;font-size:19px;letter-spacing:-.01em;color:#fff;text-decoration:none}
+.top-nav{display:flex;align-items:center;gap:8px 36px}
+.top-nav a,.top-tel{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-size:16px;line-height:1.2;font-weight:600;color:var(--steel);text-decoration:none}
+.top-nav a:hover,.top-tel:hover{color:#fff}
+.top-tel{color:#fff;font-size:17px}
+.hero-grid{flex:1;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(28px,4vw,64px);align-items:end;padding-block:24px clamp(32px,5vh,52px)}
+.hero-copy{padding-bottom:clamp(0px,2vh,20px)}
+.kicker{font-size:16px;line-height:1.3;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin-bottom:clamp(14px,1.6vw,22px)}
+.hero h1{margin-bottom:clamp(18px,2vw,28px)}
+.hero h1 .big{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(72px,11.6vw,180px);line-height:.9;letter-spacing:-.035em;color:#fff;white-space:nowrap;margin-left:-.02em}
+.hero h1 .sub{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(22px,2.5vw,35px);line-height:1.1;letter-spacing:-.01em;color:var(--steel);margin-top:clamp(12px,1.3vw,18px)}
+.hero .lead{font-size:clamp(18px,1.5vw,21px);line-height:1.45;color:#fff;max-width:30ch;margin-bottom:clamp(24px,2.6vw,36px)}
+.hero-act{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.call{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 28px;background:var(--sky);color:#fff;font-size:18px;font-weight:600;line-height:1.2;text-decoration:none;white-space:nowrap}
+.call:hover{background:var(--sky-hi)}
+.rating{font-size:17px;line-height:1.4;color:var(--steel)}
+.rating strong{font-weight:600;color:#fff}
+.hero-photo{width:min(537px,44vw,calc((100svh - 148px) * 0.75));max-width:537px;justify-self:end;align-self:end}
+.hero-photo img{width:100%;height:auto}
+
+/* 2 What Dave does */
+.what{background:var(--white);color:var(--ink)}
+.what-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(36px,6vw,96px);row-gap:40px;align-items:start}
+.what h2{font-family:var(--disp);font-weight:800;font-size:clamp(34px,3.7vw,58px);line-height:1.02;letter-spacing:-.025em;margin:22px 0 20px}
+.what .lead{font-size:clamp(18px,1.4vw,20px);line-height:1.5;color:var(--muted-light);max-width:26ch}
+.svc{padding-top:6px}
+.svc-row{padding-block:26px}
+.svc-row:first-child{padding-top:0}
+.svc-row + .svc-row{border-top:0}
+.svc-row h3{font-family:var(--disp);font-weight:800;font-size:clamp(25px,2.4vw,38px);line-height:1.08;letter-spacing:-.02em;margin-bottom:8px}
+.svc-row p{font-size:18px;line-height:1.55;color:var(--muted-light);max-width:46ch}
+
+/* 3 Recent work */
+.work{background:var(--greige);color:var(--ink)}
+.work h2{font-family:var(--disp);font-weight:800;font-size:clamp(34px,3.7vw,58px);line-height:1.02;letter-spacing:-.025em;margin-bottom:clamp(28px,3.4vw,48px)}
+.work-grid{display:grid;grid-template-columns:minmax(0,537px) minmax(0,537px);grid-template-areas:"tape hall" "ext hall";justify-content:space-between;column-gap:clamp(16px,2vw,28px);row-gap:clamp(16px,2vw,28px)}
+.work figure{margin:0;min-width:0}
+.work img{width:100%;max-width:537px;height:auto}
+.work .w-tape{grid-area:tape}
+.work .w-hall{grid-area:hall;align-self:end}
+.work .w-ext{grid-area:ext}
+
+/* 4 Why and review */
+.why{background:var(--black);color:var(--steel)}
+.why-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(36px,6vw,96px);row-gap:40px;align-items:start}
+.why h2{font-family:var(--disp);font-weight:800;font-size:clamp(30px,3.2vw,50px);line-height:1.06;letter-spacing:-.02em;color:#fff}
+.why .why-note{margin-top:22px;font-size:18px;line-height:1.6;color:var(--steel);max-width:30ch}
+.why blockquote{margin:0}
+.why blockquote p{font-family:var(--disp);font-weight:800;font-size:clamp(22px,2.05vw,30px);line-height:1.3;letter-spacing:-.012em;color:#fff;text-wrap:balance}
+.why figcaption{margin-top:22px;font-size:16px;line-height:1.4;color:var(--steel)}
+
+/* 5 Call Dave */
+.visit{background:var(--white);color:var(--ink)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(36px,6vw,96px);row-gap:44px;align-items:start}
+.visit h2{font-family:var(--disp);font-weight:800;font-size:clamp(34px,3.7vw,58px);line-height:1.02;letter-spacing:-.025em;margin-bottom:18px}
+.phone{display:inline-block;font-family:var(--disp);font-weight:800;font-size:clamp(36px,4.5vw,66px);line-height:1.05;letter-spacing:-.025em;color:var(--ink);text-decoration:underline;text-decoration-color:var(--sky);text-decoration-thickness:.1em;text-underline-offset:.13em;white-space:nowrap;padding-block:6px 10px}
+.phone:hover{color:var(--sky)}
+.visit .line{margin-top:20px;font-size:clamp(18px,1.5vw,21px);line-height:1.45;max-width:32ch}
+.area{margin-top:14px;font-size:18px;line-height:1.5;color:var(--muted-light);max-width:34ch}
+.info + .info{margin-top:34px}
+.info h3{font-size:16px;line-height:1.3;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-light);margin-bottom:10px}
+.info address{font-style:normal;font-size:20px;line-height:1.45}
+.info a{display:inline-flex;align-items:center;min-height:44px;font-size:18px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--sky);text-decoration-thickness:2px;text-underline-offset:5px}
+.info a:hover{color:var(--sky)}
+.hours{display:grid;grid-template-columns:auto 1fr;column-gap:28px;row-gap:6px;font-size:18px;line-height:1.5;max-width:340px}
+.hours dt{color:var(--muted-light)}
+.hours dd{font-weight:600;text-align:right}
+.info .fb{margin-top:6px}
+
+/* Footer */
+.foot{background:var(--slate);color:var(--white);padding-block:clamp(48px,6vw,76px)}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);column-gap:clamp(32px,6vw,96px);row-gap:28px;align-items:end}
+.foot-name{font-family:var(--disp);font-weight:800;font-size:clamp(26px,2.7vw,42px);line-height:1.05;letter-spacing:-.02em;color:#fff;margin-top:20px}
+.foot-right{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.foot-town{font-size:17px;line-height:1.5;color:var(--steel)}
+.foot-links{display:flex;flex-wrap:wrap;gap:0 28px}
+.foot-links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-size:17px;font-weight:600;color:#fff;text-decoration:underline;text-decoration-color:#7FB2DE;text-decoration-thickness:2px;text-underline-offset:5px}
+.foot-links a:hover{color:#7FB2DE}
+
+@media (max-width:1099px){
+  .top-nav{gap:8px 24px}
+}
+@media (max-width:899px){
+  section{padding-block:clamp(56px,12vw,84px)}
+  .hero{min-height:0;padding-top:0}
+  .top{display:none}
+  .hero-grid{display:flex;flex-direction:column;align-items:stretch;padding:0;row-gap:0}
+  .hero-photo{width:100%;max-width:537px;margin-inline:auto;order:-1}
+  .hero-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .hero-copy{padding:26px var(--pad) 36px}
+  .hero h1 .big{font-size:clamp(64px,19.5vw,148px)}
+  .hero h1 .sub{font-size:clamp(21px,5.6vw,34px)}
+  .hero .lead{max-width:34ch}
+  .what-grid,.why-grid,.visit-grid,.foot-grid{grid-template-columns:minmax(0,1fr)}
+  .what .lead,.why .why-note{max-width:40ch}
+  .svc-row{padding-block:22px}
+  .svc-row h3{font-size:clamp(25px,6.4vw,34px)}
+  .work-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"tape" "hall" "ext";justify-content:start}
+  .work .w-hall{align-self:start}
+  .foot-right{align-items:flex-start}
+}
+@media (max-width:420px){
+  .call{width:100%;padding:0 18px}
+  .hero-act{gap:14px 20px}
+  .phone{font-size:clamp(32px,10.6vw,44px)}
+  .hours{grid-template-columns:1fr;row-gap:0;max-width:none}
+  .hours dt{margin-top:10px}
+  .hours dt:first-child{margin-top:0}
+  .hours dd{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<main>
+
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#top" aria-label="Dave's Painting &amp; Renovations, back to top">Dave's Painting &amp; Renovations</a>
+      <nav class="top-nav" aria-label="Page sections">
+        <a href="#what">What Dave does</a>
+        <a href="#work">Work</a>
+        <a href="#visit">Call</a>
+      </nav>
+      <a class="top-tel" href="tel:+19055999399">(905) 599-9399</a>
+    </div>
+  </header>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">Painter, Milton</p>
+      <h1 id="hero-title"><span class="big">Dave's</span><span class="sub">Painting &amp; Renovations</span></h1>
+      <p class="lead">Interior painting, drywall, taping and ceiling repairs.</p>
+      <div class="hero-act">
+        <a class="call" href="tel:+19055999399">Call (905) 599-9399</a>
+        <p class="rating"><strong>5.0</strong> from 66 Google reviews</p>
+      </div>
+    </div>
+    <picture class="hero-photo">
+      <source media="(max-width:899px)" srcset="assets/img/hero-phone-537.webp 537w, assets/img/hero-phone-1074.webp 1074w" sizes="100vw" type="image/webp">
+      <img src="assets/img/hero-1074.webp" srcset="assets/img/hero-537.webp 537w, assets/img/hero-1074.webp 1074w" sizes="(min-width:1221px) 537px, (min-width:900px) 44vw, 100vw" width="1074" height="1432" fetchpriority="high" decoding="async" alt="A finished day room with greige painted walls, a white ceiling, white trim, wide windows and a dark ring chandelier over a slate tile floor.">
+    </picture>
+  </div>
+</section>
+
+<section class="what" id="what" aria-labelledby="what-title">
+  <div class="wrap what-grid">
+    <div class="what-head">
+      <span class="mark" aria-hidden="true"></span>
+      <h2 id="what-title">What Dave does.</h2>
+      <p class="lead">Painting, drywall and taping, from patch to final coat.</p>
+    </div>
+    <div class="svc">
+      <div class="svc-row">
+        <h3>Interior painting</h3>
+        <p>Walls, doors, trim and ceilings.</p>
+      </div>
+      <div class="svc-row">
+        <h3>Drywall, taping and repair</h3>
+        <p>New drywall, mudding, taping and priming, including patches and water damage.</p>
+      </div>
+      <div class="svc-row">
+        <h3>Popcorn ceiling removal</h3>
+        <p>The popcorn comes off. If the drywall under it needs repair, Dave fixes that too.</p>
+      </div>
+      <div class="svc-row">
+        <h3>Exterior painting and siding</h3>
+        <p>White siding, doors and trim.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <h2 id="work-title">Recent work.</h2>
+    <div class="work-grid">
+      <figure class="w-tape">
+        <picture>
+          <source sizes="(min-width:1221px) 537px, (min-width:900px) 44vw, 100vw" srcset="assets/img/work-tape-537.webp 537w, assets/img/work-tape-1074.webp 1074w" type="image/webp">
+          <img src="assets/img/work-tape-1074.webp" width="1074" height="659" loading="lazy" decoding="async" alt="New drywall boards in a room, with seams taped and mudded under a work light.">
+        </picture>
+      </figure>
+      <figure class="w-hall">
+        <picture>
+          <source sizes="(min-width:1221px) 537px, (min-width:900px) 44vw, 100vw" srcset="assets/img/work-hall-537.webp 537w, assets/img/work-hall-1074.webp 1074w" type="image/webp">
+          <img src="assets/img/work-hall-1074.webp" width="1074" height="1432" loading="lazy" decoding="async" alt="A stairwell with freshly painted grey walls, white trim, dark handrail and black spindles over a light oak floor.">
+        </picture>
+      </figure>
+      <figure class="w-ext">
+        <picture>
+          <source sizes="(min-width:1221px) 537px, (min-width:900px) 44vw, 100vw" srcset="assets/img/work-ext-537.webp 537w, assets/img/work-ext-1074.webp 1074w" type="image/webp">
+          <img src="assets/img/work-ext-1074.webp" width="1074" height="806" loading="lazy" decoding="async" alt="A white-sided house with white doors, a grey foundation and a stone walkway.">
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why" aria-labelledby="why-title">
+  <div class="wrap why-grid">
+    <div class="why-head">
+      <h2 id="why-title">Dave came when he said he would come.</h2>
+      <p class="why-note">Repeat customers call him back for drywall, taping, popcorn ceilings and paint.</p>
+    </div>
+    <figure>
+      <blockquote>
+        <p>We have called Dave's painting and renovation twice for two different projects. Dave did a great job installing drywall, mudding, fixing some drywall and painting my walls, doors and trim. Dave came when he said he would come. He worked cleanly and efficiently. I would highly recommend Dave's painting and renovation.</p>
+      </blockquote>
+      <figcaption>Gary Camara, Google review, September 2025</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap visit-grid">
+    <div class="visit-main">
+      <h2 id="visit-title">Call Dave.</h2>
+      <a class="phone" href="tel:+19055999399">(905) 599-9399</a>
+      <p class="line">Tell Dave the size of the room and what needs paint or repair.</p>
+      <p class="area">Milton, Oakville, Burlington and Hamilton.</p>
+    </div>
+    <div class="visit-info">
+      <div class="info">
+        <h3>Address</h3>
+        <address>875 Willingdon Crescent<br>Milton, ON L9T 0Z5</address>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=875%20Willingdon%20Crescent%2C%20Milton%2C%20ON%20L9T%200Z5" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="info">
+        <h3>Hours</h3>
+        <dl class="hours">
+          <dt>Monday to Friday</dt><dd>7 AM to 6 PM</dd>
+          <dt>Saturday and Sunday</dt><dd>Closed</dd>
+        </dl>
+      </div>
+      <div class="info">
+        <a class="fb" href="https://www.facebook.com/DavesPaintingAndRenovations/" target="_blank" rel="noopener">Message on Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-id">
+      <span class="mark-light" aria-hidden="true"></span>
+      <p class="foot-name">Dave's Painting &amp; Renovations</p>
+    </div>
+    <div class="foot-right">
+      <p class="foot-town">Painter in Milton, Ontario</p>
+      <div class="foot-links">
+        <a href="tel:+19055999399">(905) 599-9399</a>
+        <a href="https://www.facebook.com/DavesPaintingAndRenovations/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/davespainting.reno/" target="_blank" rel="noopener">Instagram</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
