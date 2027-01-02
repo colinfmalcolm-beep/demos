@@ -18,7 +18,10 @@ const fixes = [
   ["Tell him which room, how big it is and what you want tiled.", "Tell him which room, how big it is and what you want done."],
   ["<p>Serving Milton, Burlington, Hamilton, Waterdown and surrounding areas.</p>", "<p>Serving Milton, Guelph, Burlington, Hamilton, Waterdown and surrounding areas.</p>"],
 ];
+// apply-records re-inserts the earlier 46ch promise rule on every run; keep only the 62ch rule.
+const stale = ".promise{margin-top:10px;max-width:46ch;font-size:16px;line-height:1.45;color:var(--mist-text)}\n.promise strong{font-weight:600;color:var(--porcelain)}\n";
 let changed = 0;
+if (h.includes(stale)) { h = h.replace(stale, ""); changed++; }
 for (const [a, b] of fixes) {
   if (!h.includes(b) && h.includes(a)) { h = h.replace(a, b); changed++; }
 }
