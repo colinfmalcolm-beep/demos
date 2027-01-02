@@ -8,6 +8,7 @@ on:
       - 'tools/cd-roofing/thumb.mjs'
       - 'tools/cd-roofing/fix-records.mjs'
       - 'tools/cd-roofing/round4-apply.mjs'
+      - 'tools/cd-roofing/round4-live.mjs'
       - '.github/workflows/cd-roofing-assets.yml'
   workflow_dispatch:
 permissions:
@@ -30,6 +31,7 @@ jobs:
       - name: Apply pending record patches
         run: |
           if [ -f tools/cd-roofing/round4-apply.mjs ]; then node tools/cd-roofing/round4-apply.mjs; fi
+          if [ -f tools/cd-roofing/round4-live.mjs ]; then node tools/cd-roofing/round4-live.mjs; fi
       - name: Build photos, fonts, images and records
         run: node tools/cd-roofing/build-assets.mjs
       - name: Fix record escapes
