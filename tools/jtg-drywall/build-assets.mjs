@@ -45,7 +45,7 @@ const browser = await chromium.launch({ args: ["--no-sandbox", "--disable-gpu", 
 {
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
   await page.goto(`http://127.0.0.1:${port}/tools/jtg-drywall/og.html`, { waitUntil: "networkidle" });
-  await page.evaluate(() => document.fonts.ready);
+  await page.evaluate(() => document.fonts.ready.then(() => true));
   await page.waitForTimeout(400);
   await page.screenshot({ path: `${IMG}/og-1200.jpg`, type: "jpeg", quality: 86, clip: { x: 0, y: 0, width: 1200, height: 630 } });
   await page.close();
@@ -60,8 +60,8 @@ const browser = await chromium.launch({ args: ["--no-sandbox", "--disable-gpu", 
   const errors = [];
   page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
   page.on("response", (r) => { if (r.status() >= 400) errors.push(r.status() + " " + r.url()); });
-  await page.goto(`http://127.0.0.1:${port}/looks/jtg-drywall/new/`, { waitUntil: "networkidle" });
-  await page.evaluate(() => document.fonts.ready);
+  await page.goto(`http://127.0.0.1:${port}/looks/jtg-drywall/new/index.html`, { waitUntil: "networkidle" });
+  await page.evaluate(() => document.fonts.ready.then(() => true));
   await page.waitForTimeout(400);
   const buf = await page.screenshot({ type: "png" });
   await page.close();
