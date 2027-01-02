@@ -81,11 +81,11 @@ async function emit(src, crop, name, jobs) {
 }
 
 // g01 patterned floor bath (1706x2560): hero tall right, full frame.
-await emit("g01.jpg", null, "hero", [{ width: 640, quality: 80 }, { width: 1100, quality: 76 }]);
+await emit("g01.jpg", null, "hero", [{ width: 640, quality: 80 }, { width: 720, quality: 78 }, { width: 1100, quality: 76 }]);
 // g03 marble shower (3000x4000): top 240px cropped, 3000x3760; diptych left.
 await emit("g03.jpg", { left: 0, top: 240, width: 3000, height: 3760 }, "shower", [{ width: 480, quality: 80 }, { width: 760, quality: 76 }, { width: 1440, quality: 74 }]);
 // g08 white hex bath (900x1999): full frame, 900px is the limit; diptych right.
-await emit("g08.jpg", null, "whitehex", [{ width: 600, quality: 80 }, { width: 900, quality: 76 }]);
+await emit("g08.jpg", null, "whitehex", [{ width: 600, quality: 80 }, { width: 760, quality: 78 }, { width: 900, quality: 76 }]);
 // g04 marble floor bath (4000x2252): bottom 462px cropped to remove the phone stamp, 4000x1790; floors spread left, wide.
 await emit("g04.jpg", { left: 0, top: 0, width: 4000, height: 1790 }, "bath", [{ width: 700, quality: 80 }, { width: 1050, quality: 76 }, { width: 2000, quality: 72 }]);
 // g06 hex floor shower (2252x4000): right and bottom cropped to remove the phone stamp, 2120x3300; floors spread right, tall.
