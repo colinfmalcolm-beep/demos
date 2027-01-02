@@ -23,16 +23,16 @@ const EXPECT = {
 
 const JOBS = [
   // Hero: gps-05, white vertical siding with black soffit, fascia and eavestrough.
-  // Desktop band 16:9 (crop 3150x1772, top 250) keeps the ridge and cuts the branch to the top edge.
   { name: "hero-desk", src: "gps-05.jpg", crop: { left: 0, top: 250, width: 3150, height: 1772 }, widths: [800, 1600, 2880] },
-  // Phone band 3:2 (crop 2950x1967, left 200) trims the car corner at the left.
   { name: "hero-phone", src: "gps-05.jpg", crop: { left: 200, top: 300, width: 2950, height: 1967 }, widths: [800, 1600, 2880] },
-  // Work band: gps-02 brick bungalow corner, 2:1 (crop 3080x1540, left 420) drops the neighbour's eave.
-  { name: "work-band", src: "gps-02.jpg", crop: { left: 420, top: 250, width: 3080, height: 1540 }, widths: [800, 1600, 2400, 2800] },
+  // Work house: gps-02 brick bungalow corner, desktop 1.12:1 (crop 2960x2643, left 560 top 150)
+  // sits at 7 columns beside the 4:5 eave portrait at 5 columns. Phone and tablet use the 2:1 band.
+  { name: "work-house", src: "gps-02.jpg", crop: { left: 560, top: 150, width: 2960, height: 2643 }, widths: [800, 1600] },
+  { name: "work-band", src: "gps-02.jpg", crop: { left: 560, top: 250, width: 2960, height: 1480 }, widths: [800, 1600, 2400, 2800] },
   // Work eave: gps-07 soffit, fascia and eavestrough corner against blue sky.
-  // Desktop wide band 2.36:1 (crop 3072x1300, top 1000); phone 4:5 portrait (crop 3072x3840, top 120).
-  { name: "work-eave-desk", src: "gps-07.jpg", crop: { left: 0, top: 1000, width: 3072, height: 1300 }, widths: [800, 1600, 2400, 2800] },
-  { name: "work-eave-phone", src: "gps-07.jpg", crop: { left: 0, top: 120, width: 3072, height: 3840 }, widths: [800, 1600] },
+  // Tablet wide band 2.36:1 (crop 2440x1034, left 620 top 1080); desktop portrait and phone 4:5 (crop 2300x2875, left 520 top 220).
+  { name: "work-eave-desk", src: "gps-07.jpg", crop: { left: 620, top: 1080, width: 2440, height: 1034 }, widths: [800, 1600, 2400] },
+  { name: "work-eave-phone", src: "gps-07.jpg", crop: { left: 520, top: 220, width: 2300, height: 2875 }, widths: [800, 1600] },
 ];
 
 const built = [];

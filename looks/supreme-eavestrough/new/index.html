@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- Supreme Eavestrough & Exteriors, Guelph, Ontario. One-page demo.
 Facts: leads/supreme-eavestrough-facts.md (F1 name, F2 category, F3 address, F4 phone, F5 rating 4.4 from 34, F6 hours, F7 no website, F8 owner Clay, F9 eavestrough, F10 soffit and fascia, F11 siding, F12 Laura review, F13 Zack Gray Ritchie review, F16 quotes, F17 own photos, F18 Guelph, F21 directions).
-Photos: the shop's own Google listing photos. gps-05 hero: desktop 16:9 crop 3150x1772 left 0 top 250; phone 3:2 crop 2950x1967 left 200 top 300. gps-02 work band: 2:1 crop 3080x1540 left 420 top 250. gps-07 work eave: desktop 2.36:1 crop 3072x1300 left 0 top 1000; phone 4:5 crop 3072x3840 left 0 top 120. One grade, strength 0.8 (starters/photo-grade.mjs). No upscaling.
+Photos: the shop's own Google listing photos. gps-05 hero: desktop 16:9 crop 3150x1772 left 0 top 250; phone 3:2 crop 2950x1967 left 200 top 300. gps-02 work house: desktop 1.12:1 crop 2960x2643 left 560 top 150; band 2:1 crop 2960x1480 left 560 top 250 for tablet and phone. gps-07 work eave: desktop and phone 4:5 crop 2300x2875 left 520 top 220; tablet wide band 2.36:1 crop 2440x1034 left 620 top 1080. One grade, strength 0.8 (starters/photo-grade.mjs). No upscaling.
 Fonts: Bricolage Grotesque 800 (display), Barlow 400 and 600 (body), self-hosted woff2, OFL licences in assets/fonts.
 Accent: sky #1F5FA8, sampled from the deep blue sky in gps-07. -->
 <html lang="en-CA">
@@ -190,7 +190,13 @@ h1{margin-top:10px;font-size:clamp(34px,8.9vw,44px);line-height:.98;max-width:15
   .rev-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(40px,5vw,84px);align-items:start}
   .rev-main blockquote p{max-width:26ch}
   .rev-side blockquote{margin-top:22px}
-  .facts{grid-template-columns:repeat(2,minmax(0,1fr));max-width:920px}
+  .work-grid{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:100%;aspect-ratio:1280 / 655}
+  .wp{padding:0;height:100%;min-height:0}
+  .wp picture{height:100%}
+  .wp img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+  .wp-house{grid-column:1 / 8}
+  .wp-eave{grid-column:8 / 13}
+  .facts{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
 @media (min-width:1300px){
   .hero-copy{width:min(100% - (2 * var(--pad)),1280px);margin-inline:auto}
@@ -272,7 +278,7 @@ h1{margin-top:10px;font-size:clamp(34px,8.9vw,44px);line-height:.98;max-width:15
         </div>
         <div class="svc">
           <h3>Siding.</h3>
-          <p>Walls and sunrooms. Laura's sunroom got new siding, soffit and fascia.</p>
+          <p>Walls and sunrooms. Laura's review describes new siding, soffit and fascia on hers.</p>
         </div>
       </div>
     </div>
@@ -283,16 +289,20 @@ h1{margin-top:10px;font-size:clamp(34px,8.9vw,44px);line-height:.98;max-width:15
       <p class="kicker">The work</p>
       <h2 id="work-h">Recent exteriors.</h2>
       <div class="work-grid">
-        <figure class="wp wp-band">
+        <figure class="wp wp-house">
           <picture>
+            <source media="(min-width:1000px)" srcset="assets/img/work-house-800.avif 800w, assets/img/work-house-1600.avif 1600w" sizes="(min-width:1340px) 738px, (min-width:1000px) 58vw" type="image/avif">
+            <source media="(min-width:1000px)" srcset="assets/img/work-house-800.webp 800w, assets/img/work-house-1600.webp 1600w" sizes="(min-width:1340px) 738px, (min-width:1000px) 58vw" type="image/webp">
             <source srcset="assets/img/work-band-800.avif 800w, assets/img/work-band-1600.avif 1600w, assets/img/work-band-2400.avif 2400w, assets/img/work-band-2800.avif 2800w" sizes="(min-width:1340px) 1280px, calc(100vw - 9vw)" type="image/avif">
-            <img src="assets/img/work-band-1600.webp" srcset="assets/img/work-band-800.webp 800w, assets/img/work-band-1600.webp 1600w, assets/img/work-band-2400.webp 2400w, assets/img/work-band-2800.webp 2800w" sizes="(min-width:1340px) 1280px, calc(100vw - 9vw)" width="1600" height="800" alt="Brick bungalow corner with new eavestrough, soffit, fascia and downspout, a red front door and blue sky." loading="lazy" decoding="async">
+            <img src="assets/img/work-band-1600.webp" srcset="assets/img/work-band-800.webp 800w, assets/img/work-band-1600.webp 1600w, assets/img/work-band-2400.webp 2400w, assets/img/work-band-2800.webp 2800w" sizes="(min-width:1340px) 1280px, calc(100vw - 9vw)" width="1600" height="800" alt="Brick bungalow with new eavestrough, soffit, fascia and downspout, and a red front door under blue sky." loading="lazy" decoding="async">
           </picture>
         </figure>
-        <figure class="wp wp-band wp-eave">
+        <figure class="wp wp-eave">
           <picture>
-            <source media="(min-width:640px)" srcset="assets/img/work-eave-desk-800.avif 800w, assets/img/work-eave-desk-1600.avif 1600w, assets/img/work-eave-desk-2400.avif 2400w, assets/img/work-eave-desk-2800.avif 2800w" sizes="(min-width:1340px) 1280px, calc(100vw - 9vw)" type="image/avif">
-            <source media="(min-width:640px)" srcset="assets/img/work-eave-desk-800.webp 800w, assets/img/work-eave-desk-1600.webp 1600w, assets/img/work-eave-desk-2400.webp 2400w, assets/img/work-eave-desk-2800.webp 2800w" sizes="(min-width:1340px) 1280px, calc(100vw - 9vw)" type="image/webp">
+            <source media="(min-width:1000px)" srcset="assets/img/work-eave-phone-800.avif 800w, assets/img/work-eave-phone-1600.avif 1600w" sizes="(min-width:1340px) 525px, (min-width:1000px) 40vw" type="image/avif">
+            <source media="(min-width:1000px)" srcset="assets/img/work-eave-phone-800.webp 800w, assets/img/work-eave-phone-1600.webp 1600w" sizes="(min-width:1340px) 525px, (min-width:1000px) 40vw" type="image/webp">
+            <source media="(min-width:640px)" srcset="assets/img/work-eave-desk-800.avif 800w, assets/img/work-eave-desk-1600.avif 1600w, assets/img/work-eave-desk-2400.avif 2400w" sizes="calc(100vw - 9vw)" type="image/avif">
+            <source media="(min-width:640px)" srcset="assets/img/work-eave-desk-800.webp 800w, assets/img/work-eave-desk-1600.webp 1600w, assets/img/work-eave-desk-2400.webp 2400w" sizes="calc(100vw - 9vw)" type="image/webp">
             <source srcset="assets/img/work-eave-phone-800.avif 800w, assets/img/work-eave-phone-1600.avif 1600w" sizes="calc(100vw - 40px)" type="image/avif">
             <img src="assets/img/work-eave-phone-800.webp" srcset="assets/img/work-eave-phone-800.webp 800w, assets/img/work-eave-phone-1600.webp 1600w" sizes="calc(100vw - 40px)" width="800" height="1000" alt="Close view of a beige soffit, fascia and eavestrough corner against a blue sky." loading="lazy" decoding="async">
           </picture>
