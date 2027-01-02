@@ -33,7 +33,7 @@
   Palette: ink #14110E (black island base), deep #0B0A08 (footer), paper #F5EFE4 (quartz counter),
   sand #E6DCC9 (surface), accent brass #C9994A (brass cabinet pulls and chandelier), on-accent ink.
   Contrast: paper/ink 16.4, muted-ink #C9C1B4 on ink 10.5, ink on brass 7.3, ink/paper 16.4,
-  ink-soft #5B5348 on paper 6.5 and on sand 5.7, muted on sand measured in QA.
+  ink-soft #5B5348 on paper 6.5 and on sand 5.7.
 
   Reference: Marvell Tile & Stone, https://www.marvellco.com.au/ (Awwwards Site of the Day,
   7 May 2026, opened 2027-01-02). Taken: display-scale name overlapping a kitchen photo block on a
@@ -48,18 +48,24 @@
   names the fact ("Built and installed by the same shop."). B1 to B7 and B9 to B12: none used.
   1 Hero (ink): top bar, 4:3 kitchen photo block bottom-right at 916 max, ink plate bottom-left
     overlapping the photo edge. Faces: name, offer, call, rating.
+  Hero geometry: photo block width min(916px, 70vw) bottom-right, plate width min(640px, 46vw)
+  bottom-left, so the plate overlaps the photo edge by about 23 percent at every width from 900
+  up (116 px at 1440, 164 px at 1024). At 1440 the photo is 916 CSS px, 2.00x of 1832 at DPR 2.
   2 What we build and install (paper): 4/7 split, editorial ruled menu in three rows without
-    hairlines; services A (short menu). Transition: ground change + brass mark scale jump.
-  3 Finished kitchens (ink): stepped photo pair, wide 4:3 left (740 max) and tall 3:4 right
-    (516 max), bottom aligned; portfolio B (one job per screen, stepped pair). Transition: ground
-    change, photo block shares the hero's right edge.
+    hairlines; services A (short menu).
+  3 Finished kitchens (ink): stepped two-up pair (04 section 4), wide 4:3 left (740 max) and tall
+    3:4 right (516 max), bottom aligned; portfolio B adapted: one job per photo, no captions.
   4 Built and installed by the same shop (sand): 5/7 split, why-copy left, verbatim review as an
-    oversized quote right; about B + reviews A. Transition: ground change paper to sand.
-  5 Call the shop (paper): phone as display type (contact B) with address, hours schedule (hours A)
-    and area in a right column (location A). Transition: ground change sand to paper jump.
-  Footer (deep ink): identity close with name at display scale, address, hours summary, links.
-  Rhythm: ink / paper / ink / sand / paper / deep ink. No consecutive repeat, no ground over twice.
-  Motion: one hero photo settle (scale 1.06 to 1, 1200ms), removed under prefers-reduced-motion.
+    oversized pull quote in the display face (reviews A, 24 to 34px); about: short sourced note
+    beside the proof (about B adapted; no fact strip because years, licence and owner facts are
+    NOT FOUND).
+  5 Call the shop (paper): brass mark, phone as display type (contact B) with a brass underline,
+    address block with directions (location A) and hours schedule (hours A) in a right column.
+  Footer (deep ink): brass mark and name at display scale left, Cambridge, Ontario right, links.
+  Rhythm: ink / paper / ink / sand / paper / deep ink. The seam device on every section is the
+  ground change (dark field to light field); no other seam device is used.
+  Motion: one hero photo settle (scale 1.06 to 1, 1200ms), desktop only (900px and up, inside the
+  clipped hero), removed under prefers-reduced-motion.
   No JavaScript. No hairlines. No captions under photos.
 -->
 <html lang="en-CA">
@@ -177,12 +183,12 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 
 /* 1. Hero: ink field, 4:3 photo block bottom-right, ink plate bottom-left overlapping it */
 .hero{position:relative;height:100svh;min-height:720px;overflow:hidden;background:var(--ink)}
-.hero-photo{position:absolute;right:0;bottom:0;z-index:1;width:min(916px,64vw);height:auto;background:#1c1813}
-.plate{position:absolute;left:0;bottom:0;z-index:2;width:min(640px,60vw);background:var(--ink);padding:34px 40px 38px var(--pad)}
+.hero-photo{position:absolute;right:0;bottom:0;z-index:1;width:min(916px,70vw);height:auto;background:#1c1813}
+.plate{position:absolute;left:0;bottom:0;z-index:2;width:min(640px,46vw);background:var(--ink);padding:34px 28px 38px var(--pad)}
 .mark{display:block;width:56px;height:4px;background:var(--accent);margin-bottom:20px}
 .where{margin-bottom:14px;font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-ink)}
 .hero h1{font-size:clamp(40px,4.75vw,68px);line-height:.98;letter-spacing:-.02em;color:var(--paper);margin-bottom:18px}
-.lead{font-size:clamp(18px,1.35vw,20px);line-height:1.5;color:var(--paper);max-width:30em;margin-bottom:24px}
+.lead{font-size:clamp(18px,1.35vw,20px);line-height:1.5;color:var(--paper);max-width:30em;margin-bottom:24px;text-wrap:balance}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
 .call{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--accent);color:var(--ink);font-size:18px;font-weight:600;line-height:1.1;text-decoration:none;border-radius:0;transition:background-color .25s ease}
 .call:hover{background:var(--accent-hover)}
@@ -197,14 +203,13 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .what h2{font-size:clamp(32px,3.5vw,54px);line-height:1;letter-spacing:-.02em}
 .what-lead{margin-top:20px;font-size:20px;line-height:1.45;color:var(--ink-soft);max-width:22em}
 .services{display:grid;gap:clamp(30px,3.6vw,48px)}
-.service h3{font-size:clamp(30px,3.2vw,50px);line-height:1.02;letter-spacing:-.02em;margin-bottom:10px}
+.service h3{font-size:clamp(28px,2.9vw,46px);line-height:1.02;letter-spacing:-.02em;margin-bottom:10px}
 .service p{font-size:18px;line-height:1.55;max-width:36em;color:var(--ink)}
 
 /* 3. Finished kitchens: ink field, stepped photo pair */
 .kitchens{background:var(--ink);color:var(--paper);padding-block:clamp(72px,8.5vw,128px)}
-.kitchens-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.kitchens-head{margin-bottom:clamp(32px,4vw,56px)}
 .kitchens h2{font-size:clamp(34px,4.2vw,64px);line-height:.98;letter-spacing:-.025em}
-.kitchens-head p{font-size:19px;line-height:1.5;color:var(--muted-ink);max-width:32em;justify-self:end;padding-bottom:6px}
 .kitchen-grid{display:grid;grid-template-columns:minmax(0,740fr) minmax(0,516fr);gap:clamp(16px,2vw,24px);align-items:end}
 .kitchen-grid img{width:100%}
 .k-tall{max-width:516px;justify-self:end}
@@ -214,15 +219,16 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .why .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
 .why h2{font-size:clamp(32px,3.3vw,50px);line-height:1;letter-spacing:-.02em;margin-bottom:20px}
 .why-copy p{font-size:18px;line-height:1.55;max-width:30em;color:var(--ink)}
-.quote blockquote p{font-size:clamp(24px,2.45vw,36px);line-height:1.3;font-weight:500;letter-spacing:-.005em}
+.quote blockquote p{font-family:var(--disp);font-weight:700;font-size:clamp(24px,2.35vw,34px);line-height:1.18;letter-spacing:-.015em}
+.trim{opacity:.6;margin-left:.18em}
 .quote figcaption{margin-top:22px;font-size:16px;font-weight:600;color:var(--ink-soft)}
 
-/* 5. Visit: paper field, phone as display type plus address, hours, area */
+/* 5. Visit: paper field, phone as display type plus address and hours */
 .visit{background:var(--paper);color:var(--ink);padding-block:clamp(72px,8.5vw,120px)}
 .visit .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:start}
 .visit h2{font-size:clamp(32px,3.3vw,50px);line-height:1;letter-spacing:-.02em;margin-bottom:8px}
-.phone{display:inline-block;font-family:var(--disp);font-weight:700;font-size:clamp(38px,4.9vw,72px);line-height:1.05;letter-spacing:-.025em;color:var(--ink);text-decoration:none;font-variant-numeric:tabular-nums;padding-block:10px;margin:6px 0 20px}
-.phone:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:10px;text-decoration-color:var(--accent)}
+.phone{display:inline-block;font-family:var(--disp);font-weight:700;font-size:clamp(38px,4.9vw,72px);line-height:1.05;letter-spacing:-.025em;color:var(--ink);text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:10px;text-decoration-color:var(--accent);font-variant-numeric:tabular-nums;padding-block:10px;margin:6px 0 20px}
+.phone:hover{text-decoration-thickness:6px;text-underline-offset:12px}
 .visit-call p{font-size:19px;line-height:1.5;max-width:30em}
 .visit-info{display:grid;gap:28px}
 .info-block h3{font-family:var(--body);font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px}
@@ -237,14 +243,14 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .foot{background:var(--deep);color:var(--paper);padding:clamp(48px,5vw,72px) 0 28px}
 .foot-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:end}
 .foot-name{font-family:var(--disp);font-weight:700;font-size:clamp(28px,3.4vw,48px);line-height:1;letter-spacing:-.02em;text-wrap:balance}
-.foot-info p{font-size:17px;line-height:1.5;color:var(--muted-ink)}
-.foot-row{display:flex;flex-wrap:wrap;gap:4px clamp(18px,2.4vw,32px);margin-top:clamp(28px,3.4vw,44px);padding-bottom:6px}
+.foot-info{font-size:17px;line-height:1.5;color:var(--muted-ink)}
+.foot-row{display:flex;flex-wrap:wrap;gap:8px clamp(18px,2.4vw,32px);margin-top:clamp(28px,3.4vw,44px);padding-bottom:6px}
 .foot-row a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;color:var(--paper);font-size:16px;font-weight:500;text-decoration:none}
 .foot-row a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:var(--accent)}
 .foot-row .tel{font-weight:600;font-variant-numeric:tabular-nums}
 
-/* Hero photo settle, removed with reduced motion */
-@media (prefers-reduced-motion:no-preference){
+/* Hero photo settle: desktop only (inside the clipped hero), removed with reduced motion */
+@media (min-width:900px) and (prefers-reduced-motion:no-preference){
   .hero-photo{animation:settle 1200ms cubic-bezier(.16,1,.3,1) both}
   @keyframes settle{from{transform:scale(1.06)}to{transform:scale(1)}}
 }
@@ -260,8 +266,7 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
   .hero h1{font-size:clamp(36px,9.6vw,54px);margin-bottom:14px}
   .lead{font-size:18px;margin-bottom:20px}
   .call{width:100%;min-height:54px}
-  .what .wrap,.kitchens-head,.why .wrap,.visit .wrap,.foot-grid{grid-template-columns:minmax(0,1fr)}
-  .kitchens-head p{justify-self:start}
+  .what .wrap,.why .wrap,.visit .wrap,.foot-grid{grid-template-columns:minmax(0,1fr)}
   .kitchen-grid{grid-template-columns:minmax(0,1fr);gap:20px}
   .k-wide{max-width:916px}
   .k-tall{max-width:516px;justify-self:end}
@@ -291,7 +296,7 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
     <img class="hero-photo"
       src="assets/img/kitchen-hero-1832.webp"
       srcset="assets/img/kitchen-hero-916.webp 916w, assets/img/kitchen-hero-1832.webp 1832w"
-      sizes="(min-width: 1432px) 916px, (min-width: 900px) 64vw, 100vw"
+      sizes="(min-width: 1309px) 916px, (min-width: 900px) 70vw, 100vw"
       width="1832" height="1374"
       fetchpriority="high" decoding="async"
       alt="A finished kitchen with white shaker cabinets, a stainless range hood, a black island base with a white quartz top and a brass chandelier.">
@@ -311,7 +316,7 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
     <div class="wrap">
       <div class="what-head">
         <h2 id="what-title">What we build and install.</h2>
-        <p class="what-lead">Kitchen cabinets, whole kitchens and bathroom vanities, built in Cambridge.</p>
+        <p class="what-lead">Kitchens and bathroom vanities, built in Cambridge.</p>
       </div>
       <div class="services">
         <article class="service">
@@ -320,7 +325,7 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
         </article>
         <article class="service">
           <h3>Kitchen renovation</h3>
-          <p>Cabinets, quartz countertop and backsplash in one job. A customer said the team had everything from kitchen supplies to renovation.</p>
+          <p>Cabinets, quartz countertop and backsplash from the same shop. A customer said the team had everything from kitchen supplies to renovation.</p>
         </article>
         <article class="service">
           <h3>Bathroom vanities</h3>
@@ -334,7 +339,6 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
     <div class="wrap">
       <div class="kitchens-head">
         <h2 id="kitchens-title">Finished kitchens.</h2>
-        <p>Three kitchens from the shop's listing: white shaker doors, a black marble-look island, and a quartz waterfall counter with brass pulls.</p>
       </div>
       <div class="kitchen-grid">
         <figure class="k-wide">
@@ -363,11 +367,11 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
     <div class="wrap">
       <div class="why-copy">
         <h2 id="why-title">Built and installed by the same shop.</h2>
-        <p>Franklin builds and installs custom kitchen cabinets. Customers on Google mention cabinets delivered on time and small fixes handled after the job.</p>
+        <p>One team makes the cabinets and fits them. Customers on Google mention on-time delivery and small fixes handled after the job.</p>
       </div>
       <figure class="quote">
         <blockquote>
-          <p>Got my kitchen cabinets done by them and I'm really happy with the results. The quality of work is excellent, everything looks clean and well-finished. What really stood out was their after-service - they were responsive and took care of any small issues quickly without hassle. ...</p>
+          <p>Got my kitchen cabinets done by them and I'm really happy with the results. The quality of work is excellent, everything looks clean and well-finished. What really stood out was their after-service - they were responsive and took care of any small issues quickly without hassle.<span class="trim">...</span></p>
         </blockquote>
         <figcaption>Rushabh Shah, Google review</figcaption>
       </figure>
@@ -377,9 +381,10 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
   <section class="visit" id="visit" aria-labelledby="visit-title">
     <div class="wrap">
       <div class="visit-call">
+        <span class="mark" aria-hidden="true"></span>
         <h2 id="visit-title">Call the shop.</h2>
         <a class="phone" href="tel:+14374387742">(437) 438-7742</a>
-        <p>Tell us the size of your kitchen or vanity and what you want changed. Franklin builds and installs custom cabinets in Cambridge.</p>
+        <p>Tell us the size of your kitchen or vanity and what you want changed.</p>
       </div>
       <div class="visit-info">
         <div class="info-block">
@@ -394,21 +399,17 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
             <div><dt>Sunday</dt><dd>Closed</dd></div>
           </dl>
         </div>
-        <div class="info-block">
-          <h3>Area</h3>
-          <p>Cambridge, Ontario.</p>
-        </div>
       </div>
     </div>
   </section>
 </main>
 <footer class="foot">
   <div class="wrap foot-grid">
-    <p class="foot-name">Franklin Kitchen and Bath Decor</p>
-    <div class="foot-info">
-      <p>135 Turnbull Ct Unit B2, Cambridge, ON N1T 1C6</p>
-      <p>Mon to Sat, 9 AM to 6 PM</p>
+    <div>
+      <span class="mark" aria-hidden="true"></span>
+      <p class="foot-name">Franklin Kitchen and Bath Decor</p>
     </div>
+    <p class="foot-info">Cambridge, Ontario</p>
   </div>
   <nav class="wrap foot-row" aria-label="Footer">
     <a class="tel" href="tel:+14374387742">(437) 438-7742</a>
