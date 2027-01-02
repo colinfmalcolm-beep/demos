@@ -25,7 +25,7 @@ at 1440x900) and is a 4:3 band on phones (1200x900 crop, 3.43x at 390). Pass 4: 
     hero        raw/photo-06.jpg 1200x1600, whole frame 0,0 1200x1600, hero-1200.webp and hero-600.webp.
                 Phone band: box 0,250 1200x900, hero-phone-1200.webp and hero-phone-600.webp.
     work hall   raw/photo-02.jpg 1200x1600. Desktop wide crop box 0,300 1200x800, 3:2,
-                work-hall-wide-1200/600.webp, shown unpmatted up to 600 px (2.00x).
+                work-hall-wide-1200/600.webp, shown unmatted up to 600 px (2.00x).
                 Phone tall crop box 63,84 1074x1432, 3:4, work-hall-1074/537.webp, capped at 537 px (2.00x).
     social      og-1200.jpg from photo-06, box 0,300 1200x630, no resize.
   Held: pg-08 exterior (owner has not confirmed exterior or siding work; the photo is also the
@@ -38,7 +38,7 @@ at 1440x900) and is a 4:3 band on phones (1200x900 crop, 3.43x at 390). Pass 4: 
 
   Palette: cut-in black #0E1012 (black field, stair spindles and chandelier in the photos), pale
   steel #CBD1DB on black (12.8:1), wall white #F4F0E8 (trim and ceilings), greige #DDD5C8 (painted
-  walls), slate #1B2A35 footer, accent sky #2E6FA8 (sky in photo-08, tape blue), hover sky #265F92
+  walls), slate #1B2A35 footer, accent sky #2E6FA8 (slate and steel blue in the photos), hover sky #265F92
   (white text on it 6.7:1; rest state 5.3:1). Contrast: ink on wall white 16.8, muted #57534B on
   wall white 6.7 and on greige 5.3, steel on black 12.4, sky on wall white 4.7.
 
@@ -240,7 +240,7 @@ section{padding-block:clamp(72px,9vw,128px)}
 .work-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(24px,4vw,48px);align-items:end}
 .work h2{font-family:var(--disp);font-weight:800;font-size:clamp(34px,3.7vw,58px);line-height:1.02;letter-spacing:-.025em}
 .work figure{margin:0;min-width:0;justify-self:end;width:100%;max-width:600px}
-.work img{width:100%;max-width:600px;height:auto}
+.work img{width:100%;max-width:600px;height:auto;aspect-ratio:3/2}
 
 /* 4 Why and review */
 .why{background:var(--black);color:var(--steel)}
@@ -301,7 +301,7 @@ section{padding-block:clamp(72px,9vw,128px)}
   .svc-row h3{font-size:clamp(25px,6.4vw,34px)}
   .work-grid{grid-template-columns:minmax(0,1fr);align-items:start;row-gap:clamp(20px,3vw,32px)}
   .work figure{justify-self:start;max-width:537px}
-  .work img{max-width:537px}
+  .work img{max-width:537px;aspect-ratio:3/4}
   .foot-right{align-items:flex-start}
 }
 @media (max-width:420px){
@@ -375,7 +375,7 @@ section{padding-block:clamp(72px,9vw,128px)}
 <section class="work" id="work" aria-labelledby="work-title">
   <div class="wrap work-grid">
     <h2 id="work-title">Recent work.</h2>
-    <figure class="w-hall">
+    <figure>
       <picture>
         <source media="(max-width:899px)" sizes="(min-width:620px) 537px, 100vw" srcset="assets/img/work-hall-537.webp 537w, assets/img/work-hall-1074.webp 1074w" type="image/webp">
         <img src="assets/img/work-hall-wide-1200.webp" srcset="assets/img/work-hall-wide-600.webp 600w, assets/img/work-hall-wide-1200.webp 1200w" sizes="(min-width:1220px) 600px, (min-width:900px) 50vw, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="A stairwell with freshly painted grey walls, white trim and black spindles over a light oak floor.">
