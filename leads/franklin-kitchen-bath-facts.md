@@ -104,3 +104,62 @@ Files saved in looks/franklin-kitchen-bath/raw/. Grade: starters/photo-grade.mjs
 Syne, Work Sans, Golos Text, Italiana and DM Serif Display already exist in looks/ font folders. Not used as display here.
 - Look 1 display: Host Grotesk 700 (new to the repo). Body: Work Sans 400/500/600 (body face, allowed to repeat).
 - Look 2 display: Gilda Display 400 (new to the repo). Body: Work Sans 400/500.
+## 10. Full page build (2027-01-02)
+
+- Page: `looks/franklin-kitchen-bath/new/index.html` (one page, no JavaScript, local assets). Mocks stay at `looks/franklin-kitchen-bath/mocks/`.
+- Direction: A editorial, photo-led, F asymmetric supporting. Look 1 picked by Colin (2027-01-02). Display Host Grotesk 700, body Work Sans variable 400 to 600. Palette ink #14110E, deep #0B0A08, paper #F5EFE4, sand #E6DCC9, accent brass #C9994A (brass pulls and chandelier in photo 1).
+- Reference bar: Marvell Tile & Stone, https://www.marvellco.com.au/ (Awwwards Site of the Day, 7 May 2026), opened 2027-01-02; reference note `docs/references/franklin-kitchen-bath.md`. Taken: display-scale name overlapping a kitchen photo block on a clean field, huge type set against large photo blocks, calm two-tone rhythm. Runners-up: Loeven Morcel (ruled header, oversized serif), Zecchinon (full-bleed kitchen photo). Local competitors for expectations only: ProScore and IndustryOversight listings show free quotes, service area and years on competitor pages; those facts are NOT FOUND for Franklin and are left off the page.
+
+### Hero 2x coverage fix
+
+The shop's Google listing serves photo 1 at a maximum of 2048x1536. The same file was returned for `=s0`, `=s4096`, `=w4096-h3072`, `=w3000` and `=w2400` on 2027-01-02. The Instagram post pages (`/p/Ddc2U6UDPHS/`, `/p/DdCsIB1keL2/`, `/p/DdCrqYSkU1b/`, `/p/DdCrRM7kSVb/`, `/p/DYuqBX-kXUZ/`, `/p/DYWEPIFs1rI/`, `/p/DYTOsUAjD6m/`) return the Instagram login shell and `/embed/captioned/` returns no post image; Facebook fetch failed on 2027-01-02. No wider owner photo is public.
+
+Honest fix: the hero is a 4:3 photo block (not full-bleed) capped at 916 CSS px wide, anchored bottom-right on the ink field, with the ink plate bottom-left overlapping its edge. Crop 1832x1374 (20 percent area crop) is 2.00x of 916 CSS px at DPR 2. No upscale, no stretch. A full-bleed 1440 hero would need a 2880 px source; asked Colin for a 3000 px or wider landscape kitchen photo from the owner.
+
+### Photo plan and real coverage (page build script `tools/franklin-kitchen-bath/build-assets.mjs`)
+
+Grade strength 0.8 on all three photos (starters/photo-grade.mjs). Each photo used once, 20 percent area crop, no captions.
+
+| File | Raw source and crop box | Web files | Shown at 1440 / coverage at DPR 2 | Shown at 390 / coverage at DPR 2 |
+|---|---|---|---|---|
+| kitchen-hero | photo 1, 2048x1536, box 108,81 1832x1374 | kitchen-hero-1832.webp (163788 B), kitchen-hero-916.webp (46276 B) | 916 CSS, 2.00x (1440); 1200: 768, 2.39x; 1024: 655, 2.80x | 390 full width, 2.35x (916 file); 375: 2.44x |
+| kitchen-black | photo 2, 2048x1536, box 112,70 1832x1374 | kitchen-black-1832.webp (145966 B), kitchen-black-916.webp (51748 B) | 740 CSS, 2.48x (1440); 1200: 638, 2.87x; 1024: 544, 3.37x | 350 CSS, 2.62x (916 file); 375: 2.73x |
+| kitchen-waterfall | photo 3, 1200x1600, box 63,140 1074x1432 | kitchen-waterfall-1074.webp (84394 B), kitchen-waterfall-537.webp (28902 B) | 516 CSS, 2.08x (1440); 1200: 444, 2.42x; 1024: 379, 2.83x | 350 CSS, 3.07x (1074 file); 375: 3.21x |
+| og-1200.jpg | photo 1, box 0,240 2048x1075, 1200x630, 70523 B | social card only | n/a | n/a |
+
+Page weight after full scroll: 472 KB at 1440 DPR 2, 265 KB at 390 DPR 2. No external requests.
+
+### Page composition plan
+
+- Direction / hero pattern: A editorial, photo-led, F supporting. Pattern 1 photo cover adapted to a 4:3 block (source capped at 2048 wide).
+- First screen 1440: ink field; top bar (name, anchors, phone); 916x687 kitchen photo bottom-right; ink plate bottom-left (brass mark, Cambridge, h1, lead, brass Call, 4.7 from 27 Google reviews) overlapping the photo edge by 116 px.
+- First screen 390: 4:3 photo band, then ink plate (mark, Cambridge, h1 2 lines, lead, full-width Call, rating). Phone visible without scrolling at 390 and 375.
+- Default pattern reasons: B8 why block: two sourced facts set beside one verbatim review, heading names the fact ("Built and installed by the same shop."). B1 to B7 and B9 to B12: none used.
+
+| # | Section and job | Facts | Composition | Presentation (13) | Ground |
+|---|---|---|---|---|---|
+| 1 | Hero: name, offer, call, rating | F1, F3 town, F4, F5, F10, F12 | Ink field, 4:3 photo bottom-right, ink plate bottom-left overlapping | Hero pattern 1 adapted; trust A (rating line in plate) | ink |
+| 2 | What we build and install | F10, F11, F12, F13, F11 review words | 4/7 split, three editorial service rows without rules | Services A, editorial ruled menu in rows | paper |
+| 3 | Finished kitchens | P2, P3, P4 (own photos) | Stepped photo pair, wide 4:3 left, tall 3:4 right, bottom aligned | Portfolio B, one job per view stepped | ink |
+| 4 | Built and installed by the same shop | F10, F15 verbatim review, F5 review themes (on time, after-service, F16 to F18) | 5/7 split, why copy left, oversized verbatim quote right | About B fact strip plus sentence; Reviews A one large pull quote | sand |
+| 5 | Call the shop | F4, F3, F6, town | Phone as display type left, address, hours schedule, area right | Contact B phone as display; hours A ruled schedule inside visit; location A | paper |
+| 6 | Footer identity close | F1, F3, F4, F6 summary, F9 | Name at display scale left, address and hours summary right, links row | Contact C closing with shop mark | deep ink |
+
+- Rhythm strip: ink / paper / ink / sand / paper / deep ink. No consecutive repeat; ink twice, paper twice, sand once, deep once.
+- Narrative: beginning hero plus work; middle services, kitchens, review; end call, hours, address, identity footer.
+- Mobile reflow: hero photo band then plate; what 4/7 becomes one column, services stay rows; kitchen pair stacks, tall photo right aligned and capped 516; why 5/7 stacks copy then quote; visit phone then address, hours, area; footer stacks.
+- Motion: hero photo settle scale 1.06 to 1 over 1200 ms, removed under prefers-reduced-motion. No JavaScript.
+- Deliberately left out: service area towns (NOT FOUND), prices, quotes or free estimate (NOT FOUND), years, owner names, warranty, email, booking link, FAQ (no sourced questions), bathroom vanity photo (none public).
+
+### Copy sources
+
+- h1 and lead: F1, F10, F12 (mock copy kept).
+- Services: F10 and F13 (MDF doors and cabinets, quartz countertop and backsplash, soft-closing hinges, built-in bins and hardware); F11 (kitchen renovation; customer words "everything from kitchen supplies to renovation"); F12 (high-gloss vanity, gold hardware).
+- Why: F10; F16, F17, F18 reviews mention on-time delivery; F15 after-service.
+- Review: F15 verbatim, trimmed with "..." only. Reviewer name as shown.
+- Hours: F6. Address F3. Area: Cambridge only (service area NOT FOUND). Instagram F9.
+
+### Checks
+
+- Layout at 1440, 1200, 1024, 768, 699, 390, 375: no sideways scroll, zero console errors, zero failed requests, zero external requests, fonts loaded, images loaded, body 18px, no text under 16px, no tap under 44px, phone visible on first screen at 390 and 375 and at every desktop width tested.
+- Critic passes and live QA recorded in section 11.
