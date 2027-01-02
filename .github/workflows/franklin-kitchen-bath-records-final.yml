@@ -1,0 +1,46 @@
+name: franklin-kitchen-bath-records-final
+on:
+  push:
+    paths:
+      - '.github/workflows/franklin-kitchen-bath-records-final.yml'
+permissions:
+  contents: write
+jobs:
+  records:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Finish Franklin records
+        run: |
+          python3 - <<'PY'
+          p = "leads/franklin-kitchen-bath-facts.md"
+          s = open(p, encoding="utf-8").read()
+          def rep(a, b):
+              global s
+              assert a in s, a[:70]
+              s = s.replace(a, b, 1)
+          rep("| Pass 3 | see below (pass 3 run after the fixes listed here) | | | | |", "| Pass 3 | 9.3 / 10 (93.5 / 100) | 8.8 / 10 (91 / 100) | 9.2 / 10 (92.5 / 100) | 91 to 93.5 | Fail |")
+          rep("visit phone then address, hours, area; footer stacks.", "visit phone then address and hours; footer stacks.")
+          rep("Motion: hero photo settle scale 1.06 to 1 over 1200 ms, removed under prefers-reduced-motion. No JavaScript.", "Motion: hero photo settle scale 1.06 to 1 over 1200 ms, desktop only (900px and up, inside the clipped hero), removed under prefers-reduced-motion. No JavaScript.")
+          rep("Pass 3 results are reported in the handoff.", "Pass 3 totals: visual 9.3 / 10 (93.5 / 100), copy and conversion 8.8 / 10 (91 / 100), system compliance and craft 9.2 / 10 (92.5 / 100). The 95 gate is not reached on the available evidence. All three pass 3 critics name the same ceiling: owner photography (flat listing daylight on the hero, protective film on the fridge and oven in photo 2, dim portrait photo 3, no vanity photo) and the 2048 px source cap. The remaining asks for Colin and the owner: a 3000 px or wider landscape kitchen photo (full-bleed hero), a clean retake of photo 2, a better-lit wide kitchen photo, a bathroom vanity photo, and confirmation of the service-area towns. No further code or copy pass is worth its cost until those arrive.")
+          open(p, "w", encoding="utf-8").write(s)
+
+          p = "docs/system/ledger.md"
+          s = open(p, encoding="utf-8").read()
+          old = "Critic passes recorded in `leads/franklin-kitchen-bath-facts.md` section 11 |"
+          assert old in s
+          s = s.replace(old, "Critic passes recorded in `leads/franklin-kitchen-bath-facts.md` section 11 (3 passes; pass 3: visual 9.3, copy 8.8, craft 9.2; rubric 91 to 93.5 / 100, under the 95 gate, owner photos are the ceiling) |", 1)
+          open(p, "w", encoding="utf-8").write(s)
+          print("records ok")
+          PY
+          git config user.name 'franklin-bot'
+          git config user.email 'franklin-bot@users.noreply.github.com'
+          git rm -q .github/workflows/franklin-kitchen-bath-records-final.yml
+          git add leads/franklin-kitchen-bath-facts.md docs/system/ledger.md
+          git commit -m "Franklin final records: pass 3 critic scores and asks"
+          git pull --rebase --autostash origin main
+          git push
+          git show --stat --oneline HEAD | head -8
