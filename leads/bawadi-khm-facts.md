@@ -133,3 +133,11 @@ At 2x DPR the file the browser picks is also at or above 2.0x at every required 
 ### Reference screenshot
 
 Model site screenshot saved as `docs/references/bawadi-cedarsprings-ref.png` (opened 2027-01-02).
+
+### Live verification (2027-01-02)
+
+- Page committed and pushed to main: commit 8013953. GitHub Pages returned 200 for the page and its assets after about 60 s (8 checks).
+- Live harness run on the published page at `https://colinfmalcolm-beep.github.io/demos/looks/bawadi-khm-construction/new/` using the published `raw/qa-harness.html` at 1440, 1200, 1024, 768, 699, 390 and 375. Results are identical to the table above: no sideways scroll at any width, 0 taps under 44 px, body 18 px, smallest text 16 px, phone number above the fold at every width, every image at or above 2x (lowest 2.02x at 1440 hero and 2.04x at 768 and 699 stairs).
+- Live page opened directly in the browser at 1024x659: 0 console errors, 0 failed requests. 8 requests, all 200 (document, two fonts, favicon, four images). Body font 18 px. The scratch harness page itself requested the origin favicon.ico (404); that file is not part of the demo page.
+- Root demo index: card added under New builds, count 9 to 10.
+- Live URL: `https://colinfmalcolm-beep.github.io/demos/looks/bawadi-khm-construction/new/`

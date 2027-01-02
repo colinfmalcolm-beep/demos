@@ -26,7 +26,7 @@ Rejected for failing the award bar or trade fit: Divine Pavers (Mega Awwards sit
 
 ## As built (2027-01-02)
 
-- Page: `looks/bawadi-khm-construction/new/index.html`. Thumbnail: `thumbs/bawadi-khm-construction.jpg` (500x312, from the 1440 first screen).
+- Page: `looks/bawadi-khm-construction/new/index.html`. Live: https://colinfmalcolm-beep.github.io/demos/looks/bawadi-khm-construction/new/. Thumbnail: `thumbs/bawadi-khm-construction.jpg` (500x312, from the 1440 first screen).
 - Model screenshot: `docs/references/bawadi-cedarsprings-ref.png`.
 - What was transplanted from Cedar Springs: the full-bleed photo hero with the light lowercase headline set low left; the light display scale (96 / 72 / 52 / 40 px) with lowercase headings; the big photo with a short lowercase title and one plain line; wide air between blocks; the calm closing call block with the phone as display type.
 - What is Bawadi's own: Spline Sans 300/400 and Hanken Grotesk (not Epilogue); paper, white, pine and ink grounds; the pine review band with two verbatim Google quotes; the asymmetric fence and staircase pair; the owner-voice copy ("What we do." / "Recent work." / "Call Khaled."); three own Google photos plus the porch hero.
