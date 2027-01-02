@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- Supreme Eavestrough & Exteriors, Guelph, Ontario. One-page demo.
 Facts: leads/supreme-eavestrough-facts.md (F1 name, F2 category, F3 address, F4 phone, F5 rating 4.4 from 34, F6 hours, F7 no website, F8 owner Clay, F9 eavestrough, F10 soffit and fascia, F11 siding, F12 Laura review, F13 Zack Gray Ritchie review, F16 quotes, F17 own photos, F18 Guelph, F21 directions).
-Photos: the shop's own Google listing photos, gps-05 (hero, 2:1 crop 3150x1575 left 0 top 60 desktop; 3:2 crop 3150x2100 left 0 top 300 phone), gps-02 (work-band 2:1 crop 3400x1700 left 100 top 250), gps-01 (work-square 1:1 crop 1220x1220 left 580 top 60), gps-07 (work-tall 4:5 crop 3072x3840 left 0 top 120). One grade, strength 0.8 (starters/photo-grade.mjs). No upscaling.
+Photos: the shop's own Google listing photos, gps-05 (hero, 2:1 crop 3150x1575 left 0 top 60 desktop; 3:2 crop 3150x2100 left 0 top 300 phone), gps-02 (work-band 2:1 crop 3400x1700 left 100 top 250), gps-01 (work-square 1:1 crop 1100x1100 left 700 top 100), gps-07 (work-tall 4:5 crop 3072x3840 left 0 top 120). One grade, strength 0.8 (starters/photo-grade.mjs). No upscaling.
 Fonts: Bricolage Grotesque 800 (display), Barlow 400 and 600 (body), self-hosted woff2, OFL licences in assets/fonts.
 Accent: sky #1F5FA8, sampled from the deep blue sky in gps-07. -->
 <html lang="en-CA">
@@ -173,7 +173,11 @@ h1{margin-top:10px;font-size:clamp(34px,8.9vw,44px);line-height:.98;max-width:15
 @media (min-width:701px){
   .svc{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(24px,4vw,64px);align-items:end}
   .svc p{padding-bottom:8px}
-  .work-pair{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  .work-pair{grid-template-columns:minmax(0,5fr) minmax(0,7fr);aspect-ratio:2.36 / 1;align-items:stretch}
+  .wp-square,.wp-tall{height:100%}
+  .wp-square img,.wp-tall img{width:100%;height:100%;object-fit:cover}
+  .wp-square img{object-position:50% 55%}
+  .wp-tall img{object-position:50% 50%}
 }
 @media (min-width:960px){
   .nav{display:flex}
@@ -190,7 +194,7 @@ h1{margin-top:10px;font-size:clamp(34px,8.9vw,44px);line-height:.98;max-width:15
   .hero-lead{margin-top:0;font-size:clamp(19px,1.5vw,22px);line-height:1.45;max-width:34ch}
   .hero-act{margin-top:24px}
   .rev-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(40px,5vw,84px);align-items:start}
-  .rev-main blockquote p{max-width:24ch}
+  .rev-main blockquote p{max-width:26ch}
   .rev-side blockquote{margin-top:22px}
   .facts{grid-template-columns:repeat(2,minmax(0,1fr));max-width:920px}
 }
@@ -297,8 +301,8 @@ h1{margin-top:10px;font-size:clamp(34px,8.9vw,44px);line-height:.98;max-width:15
         <div class="work-pair">
           <figure class="wp wp-square">
             <picture>
-              <source srcset="assets/img/work-square-800.avif 800w, assets/img/work-square-1200.avif 1200w" sizes="(min-width:1340px) 520px, (min-width:701px) 40vw, calc(100vw - 40px)" type="image/avif">
-              <img src="assets/img/work-square-800.webp" srcset="assets/img/work-square-800.webp 800w, assets/img/work-square-1200.webp 1200w" sizes="(min-width:1340px) 520px, (min-width:701px) 40vw, calc(100vw - 40px)" width="800" height="800" alt="A beige sided bungalow with new soffit, fascia and eavestrough, a black front door and a green lawn." loading="lazy" decoding="async">
+              <source srcset="assets/img/work-square-800.avif 800w, assets/img/work-square-1100.avif 1100w" sizes="(min-width:1340px) 520px, (min-width:701px) 40vw, calc(100vw - 40px)" type="image/avif">
+              <img src="assets/img/work-square-800.webp" srcset="assets/img/work-square-800.webp 800w, assets/img/work-square-1100.webp 1100w" sizes="(min-width:1340px) 520px, (min-width:701px) 40vw, calc(100vw - 40px)" width="800" height="800" alt="A beige sided bungalow with new soffit, fascia and eavestrough, a black front door and a green lawn." loading="lazy" decoding="async">
             </picture>
           </figure>
           <figure class="wp wp-tall">

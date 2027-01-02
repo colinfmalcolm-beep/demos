@@ -123,25 +123,25 @@
     "name": "work-square-800.avif",
     "w": 800,
     "h": 800,
-    "kb": 45
+    "kb": 42
   },
   {
     "name": "work-square-800.webp",
     "w": 800,
     "h": 800,
-    "kb": 80
+    "kb": 76
   },
   {
-    "name": "work-square-1200.avif",
-    "w": 1200,
-    "h": 1200,
-    "kb": 91
+    "name": "work-square-1100.avif",
+    "w": 1100,
+    "h": 1100,
+    "kb": 76
   },
   {
-    "name": "work-square-1200.webp",
-    "w": 1200,
-    "h": 1200,
-    "kb": 162
+    "name": "work-square-1100.webp",
+    "w": 1100,
+    "h": 1100,
+    "kb": 138
   },
   {
     "name": "work-tall-800.avif",
