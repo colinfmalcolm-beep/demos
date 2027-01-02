@@ -80,7 +80,7 @@ for (const [w, q] of [[800, 52], [1600, 46]]) {
 
 // Work 3: gps-01, snow double gate in a wood fence. Square crop, 30 percent area crop.
 const doubleCrop = { left: 100, top: 780, width: 2800, height: 2800 };
-for (const [w, q] of [[800, 72], [1200, 70]]) {
+for (const [w, q] of [[800, 72], [1200, 70], [1600, 68]]) {
   await webp(`work-double-${w}.webp`, "gps-01.jpg", doubleCrop, w, q);
 }
 
