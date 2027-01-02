@@ -40,21 +40,22 @@ jobs:
         run: |
           python3 -m http.server 8123 -d . >/tmp/http.log 2>&1 &
           sleep 2
-          cat > /tmp/thumb.mjs <<'JS'
+          cat > tools/daves-painting/_thumb.mjs <<'JS'
           import { chromium } from 'playwright';
           import sharp from 'sharp';
+          import fs from 'node:fs';
           const b = await chromium.launch();
           const p = await b.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
           await p.goto('http://127.0.0.1:8123/looks/daves-painting/new/', { waitUntil: 'networkidle' });
           await p.evaluate(() => document.fonts.ready);
           await p.waitForTimeout(400);
           const buf = await p.screenshot({ type: 'png' });
-          await sharp(buf).resize({ width: 500 }).jpeg({ quality: 72, mozjpeg: true }).toFile('thumbs/daves-painting.jpg');
-          const m = await sharp('thumbs/daves-painting.jpg').metadata();
-          console.log('thumb', m.width, m.height);
+          fs.writeFileSync('/tmp/shot.png', buf);
           await b.close();
           JS
-          node /tmp/thumb.mjs
+          node tools/daves-painting/_thumb.mjs
+          rm -f tools/daves-painting/_thumb.mjs
+          node -e "import('sharp').then(async ({default: sharp}) => { await sharp('/tmp/shot.png').resize({ width: 500 }).jpeg({ quality: 72, mozjpeg: true }).toFile('thumbs/daves-painting.jpg'); const m = await sharp('thumbs/daves-painting.jpg').metadata(); console.log('thumb', m.width, m.height, m.format); })"
           pkill -f 'http.server 8123' || true
       - name: Patch the ledger row
         run: |
