@@ -47,3 +47,18 @@ import fs from "node:fs";
     console.log("references-index row already present");
   }
 }
+
+// 4. Design fix pass 2027-01-02: bring the ledger row in line with the fixed page.
+{
+  let l = fs.readFileSync("docs/system/ledger.md", "utf8");
+  if (!l.includes("Design fix pass 2027-01-02")) {
+    l = l.replace("framed giant JTG plate right with 16 px corner labels and 6 px corner brackets; top bar inside ink, nav from 1340 px", "framed plate right holding the phone number set giant between 6 px corner brackets, 16 px corner tags from 761 px; top bar inside ink, nav from 1340 px");
+    l = l.replace("Six-row two-column index on wall white (steel framing, insulation, drywall, new builds, custom builds, renovations), no cards, no numbers; four staggered process notes on mud; closing giant phone on board blue", "Five-row index on wall white under the heading (steel framing, insulation, drywall, new builds, renovations); four-across process row on mud (2x2 at 900 px, one column at 600 px); closing giant phone on board blue");
+    l = l.replace("Framed giant cropped JTG on ink, board blue action and closing field, wall-white type field", "Framed giant phone number on ink (tags hidden under 761 px), board blue action and closing field, wall-white type field");
+    l = l.replace("Pending owner approval |", "Design fix pass 2027-01-02: empty left column removed (heading above five full-width service rows), process steps even 4-across / 2x2 / one column, New builds and Custom builds merged, Renovations line made specific, Cambridge, Ontario printed twice, call column in plain prose, call line describes the call, hero plate holds the giant phone number. Fresh design critic after the pass: 9.0 / 10; tag overlap at 375, plate number scale at 699 to 1000, kicker balance, lead widow and footer wrap fixed. Pending owner approval |");
+    fs.writeFileSync("docs/system/ledger.md", l);
+    console.log("ledger fix pass applied");
+  } else {
+    console.log("ledger fix pass already applied");
+  }
+}
