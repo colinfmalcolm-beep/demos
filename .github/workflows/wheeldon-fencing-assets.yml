@@ -14,6 +14,7 @@ on:
       - 'tools/wheeldon-fencing/fix-r2.mjs'
       - 'tools/wheeldon-fencing/fix-r3.mjs'
       - 'tools/wheeldon-fencing/fix-r4.mjs'
+      - 'tools/wheeldon-fencing/fix-r5.mjs'
       - '.github/workflows/wheeldon-fencing-assets.yml'
       - 'looks/wheeldon-fencing/new/index.html'
   workflow_dispatch:
@@ -44,6 +45,8 @@ jobs:
         run: node tools/wheeldon-fencing/fix-r3.mjs
       - name: Apply critic round 1 fixes
         run: node tools/wheeldon-fencing/fix-r4.mjs
+      - name: Apply critic round 2 fixes
+        run: node tools/wheeldon-fencing/fix-r5.mjs
       - name: Download the four used listing photos, fonts and licences
         run: node tools/wheeldon-fencing/prepare.mjs
       - name: Build the page images and OG image
@@ -62,7 +65,7 @@ jobs:
           test -s looks/wheeldon-fencing/new/assets/img/og-1200.jpg
           test -s looks/wheeldon-fencing/new/assets/img/hero-desk-1440.webp
           test -s looks/wheeldon-fencing/new/assets/img/hero-desk-1600.webp
-          test -s looks/wheeldon-fencing/new/assets/img/hero-desk-3200.webp
+          test -s looks/wheeldon-fencing/new/assets/img/hero-desk-2880.webp
           test -s looks/wheeldon-fencing/new/assets/img/hero-phone-800.webp
           test -s looks/wheeldon-fencing/new/assets/img/hero-phone-2000.webp
           test -s looks/wheeldon-fencing/new/assets/img/work-fence-2560.avif
