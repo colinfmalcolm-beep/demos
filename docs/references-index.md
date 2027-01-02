@@ -450,3 +450,12 @@ Waterloo Garage Floors, `looks/waterloo-garage-floors/new/index.html` (new build
 
 Sources recorded in `leads/waterloo-garage-floors-facts.md`; plan and copy deck in `looks/waterloo-garage-floors/styles-new.md`.
 
+## New-system build: Wheeldon Fencing (Guelph)
+
+Wheeldon Fencing, `looks/wheeldon-fencing/new/index.html` (new build 2027-01-02; no earlier looks exist). Facts `leads/wheeldon-fencing-facts.md`; reference note `docs/references/wheeldon-fencing.md`.
+
+- [Hays Woodworking Group Inc](https://www.hayswoodworking.com/) (winner): custom millwork, GTA. Awwwards Honorable Mention 26 June 2025 (checked on awwwards.com 2027-01-02). Full-bleed finished-woodwork cover at 100vh with a white brand plate top left, small spaced caps nav over the photo and a bold white headline low left; white editorial sections under it with large project photos, plain-text services and generous air. Taken: the cover composition and the white-section rhythm. Not taken: code, copy, logo, photos, millwork subject or motion.
+- [Tuinen in stijl](https://www.tuineninstijl.be/): Awwwards Honorable Mention 5 January 2025. Runner-up. Lost: quiet Belgian garden-designer portfolio, soft for a call-a-fencer trade.
+- [Acacia Landscaping + Design](https://acaciadesign.com.au/): Awwwards Honorable Mention 30 June 2023. Runner-up. Lost: hero renders as a blank animated panel signed out.
+- [Tier II](https://tier-ii.com/): Awwwards Honorable Mention 23 January 2026. Runner-up. Lost: captcha wall and commercial landscape architecture focus.
+- Checked and not used: Ferrumpipe (SOTD 2020, site dead), Cedar Springs Landscapes (already the Tortuga model), The Garden Builders and Final Touch Carpentry (nominees only).
