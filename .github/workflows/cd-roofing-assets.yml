@@ -7,6 +7,7 @@ on:
       - 'tools/cd-roofing/build-assets.mjs'
       - 'tools/cd-roofing/thumb.mjs'
       - 'tools/cd-roofing/fix-records.mjs'
+      - 'tools/cd-roofing/round4-apply.mjs'
       - '.github/workflows/cd-roofing-assets.yml'
   workflow_dispatch:
 permissions:
@@ -26,6 +27,9 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Install Chromium for Playwright
         run: npx playwright install chromium --with-deps
+      - name: Apply pending record patches
+        run: |
+          if [ -f tools/cd-roofing/round4-apply.mjs ]; then node tools/cd-roofing/round4-apply.mjs; fi
       - name: Build photos, fonts, images and records
         run: node tools/cd-roofing/build-assets.mjs
       - name: Fix record escapes
@@ -47,13 +51,10 @@ jobs:
           test -s looks/cd-roofing/new/assets/img/work-roof-900.avif
           test -s looks/cd-roofing/new/assets/img/work-roof-600.avif
           test -s looks/cd-roofing/new/assets/img/work-roof-1400-w.webp
-          test -s looks/cd-roofing/new/assets/img/work-soffit-1400.webp
-          test -s looks/cd-roofing/new/assets/img/work-soffit-1200.webp
-          test -s looks/cd-roofing/new/assets/img/work-soffit-900.webp
-          test -s looks/cd-roofing/new/assets/img/work-soffit-640.webp
-          test -s looks/cd-roofing/new/assets/img/work-soffit-420.webp
+          test -s looks/cd-roofing/new/assets/img/work-house-2560.avif
           test -s looks/cd-roofing/new/assets/img/work-house-1600.avif
           test -s looks/cd-roofing/new/assets/img/work-house-900.avif
+          test -s looks/cd-roofing/new/assets/img/work-house-1400.avif
           test -s looks/cd-roofing/new/assets/img/work-house-900-w.webp
           test -s looks/cd-roofing/new/assets/img/work-house-1600-w.webp
           test -s looks/cd-roofing/new/assets/img/logo-96.webp
@@ -65,17 +66,19 @@ jobs:
           test -s looks/cd-roofing/new/assets/fonts/barlow-600.woff2
           test -s looks/cd-roofing/new/assets/fonts/OFL-Barlow.txt
           test -s thumbs/cd-roofing.jpg
+          test ! -e looks/cd-roofing/new/assets/img/work-soffit-640.webp
+          ! grep -q 'work-soffit-' looks/cd-roofing/new/index.html
           ls -la looks/cd-roofing/new/assets/img
       - name: Commit assets, thumbnail and records
         run: |
           git config user.name 'cd-roofing-bot'
           git config user.email 'cd-roofing-bot@users.noreply.github.com'
-          git add -f looks/cd-roofing/new/assets looks/cd-roofing/raw/image-report.json looks/cd-roofing/raw/sizes.json thumbs/cd-roofing.jpg
-          git add docs/system/ledger.md docs/references-index.md index.html leads/cd-roofing-facts.md docs/references/cd-roofing.md
+          git add -A -f looks/cd-roofing/new/assets thumbs/cd-roofing.jpg looks/cd-roofing/raw/image-report.json looks/cd-roofing/raw/sizes.json
+          git add -A docs/system/ledger.md docs/references-index.md index.html leads/cd-roofing-facts.md docs/references/cd-roofing.md tools/cd-roofing looks/cd-roofing/new/index.html .github/workflows/cd-roofing-assets.yml
           if git diff --cached --quiet; then
             echo 'nothing to commit'
           else
-            git commit -m "Build C&D Roofing assets, thumbnail and records"
+            git commit -m "Apply C&D Roofing round 4 fixes and rebuild assets"
             git pull --rebase --autostash origin main
             git push
           fi
