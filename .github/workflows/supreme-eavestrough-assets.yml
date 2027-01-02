@@ -10,6 +10,7 @@ on:
       - 'tools/supreme-eavestrough/prepare.mjs'
       - 'tools/supreme-eavestrough/build-thumb.mjs'
       - 'tools/supreme-eavestrough/apply-records.mjs'
+      - 'tools/supreme-eavestrough/fix-r2.mjs'
       - '.github/workflows/supreme-eavestrough-assets.yml'
       - 'looks/supreme-eavestrough/new/index.html'
   workflow_dispatch:
@@ -32,20 +33,29 @@ jobs:
         run: npx playwright install chromium --with-deps
       - name: Apply index card and record rows
         run: node tools/supreme-eavestrough/apply-records.mjs
+      - name: Apply round 2 page fixes
+        run: node tools/supreme-eavestrough/fix-r2.mjs
       - name: Download the four used listing photos, fonts and licences
         run: node tools/supreme-eavestrough/prepare.mjs
       - name: Build the page images, OG image and favicon
         run: node tools/supreme-eavestrough/build-assets.mjs
       - name: Build the 500x312 thumbnail from the local page
         run: node tools/supreme-eavestrough/build-thumb.mjs
+      - name: List built files
+        run: |
+          set -x
+          ls -la looks/supreme-eavestrough/new/assets/img
+          ls -la looks/supreme-eavestrough/new/assets/fonts
+          ls -la looks/supreme-eavestrough/raw
+          ls -la thumbs/supreme-eavestrough.jpg
+          grep -c 'looks/supreme-eavestrough/new/' index.html
+          grep -c 'Supreme Eavestrough' docs/system/ledger.md
       - name: Commit assets, thumbnail, raw photos and records
         run: |
-          set -e
           git config user.name 'supreme-eavestrough-bot'
           git config user.email 'supreme-eavestrough-bot@users.noreply.github.com'
-          for p in looks/supreme-eavestrough/new/assets looks/supreme-eavestrough/raw thumbs/supreme-eavestrough.jpg index.html docs/system/ledger.md docs/references-index.md docs/references/supreme-eavestrough.md leads/supreme-eavestrough-facts.md looks/supreme-eavestrough/new/index.html tools/supreme-eavestrough .github/workflows/supreme-eavestrough-assets.yml; do
-            if [ -e "$p" ]; then git add -A -f "$p"; else echo "missing path $p"; fi
-          done
+          git add -A -f looks/supreme-eavestrough/new/assets looks/supreme-eavestrough/raw thumbs/supreme-eavestrough.jpg
+          git add -A index.html docs/system/ledger.md docs/references-index.md docs/references/supreme-eavestrough.md leads/supreme-eavestrough-facts.md looks/supreme-eavestrough/new/index.html tools/supreme-eavestrough .github/workflows/supreme-eavestrough-assets.yml
           if git diff --cached --quiet; then
             echo 'nothing to commit'
           else

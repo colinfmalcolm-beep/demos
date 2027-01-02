@@ -25,7 +25,7 @@ const JOBS = [
   { name: "hero-desk", src: "gps-05.jpg", crop: { left: 0, top: 60, width: 3150, height: 1575 }, widths: [800, 1600, 2880] },
   { name: "hero-phone", src: "gps-05.jpg", crop: { left: 0, top: 300, width: 3150, height: 2100 }, widths: [800, 1600, 2880] },
   { name: "work-band", src: "gps-02.jpg", crop: { left: 100, top: 250, width: 3400, height: 1700 }, widths: [800, 1600, 2400, 2800] },
-  { name: "work-square", src: "gps-01.jpg", crop: { left: 580, top: 60, width: 1220, height: 1220 }, widths: [800, 1200] },
+  { name: "work-square", src: "gps-01.jpg", crop: { left: 700, top: 100, width: 1100, height: 1100 }, widths: [800, 1100] },
   { name: "work-tall", src: "gps-07.jpg", crop: { left: 0, top: 120, width: 3072, height: 3840 }, widths: [800, 1600] },
 ];
 
