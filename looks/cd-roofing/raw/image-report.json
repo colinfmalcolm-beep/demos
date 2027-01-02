@@ -196,74 +196,18 @@
     "kb": 46
   },
   {
-    "file": "looks/cd-roofing/new/assets/img/work-soffit-1400.webp",
-    "src": "g03.jpg",
+    "file": "looks/cd-roofing/new/assets/img/work-house-2560.avif",
+    "src": "g06.jpg",
     "crop": {
-      "left": 0,
+      "left": 559,
       "top": 0,
-      "width": 2268,
-      "height": 2835
+      "width": 2880,
+      "height": 1800
     },
-    "cropPercent": 29.7,
-    "width": 1400,
-    "height": 1750,
-    "kb": 100
-  },
-  {
-    "file": "looks/cd-roofing/new/assets/img/work-soffit-1200.webp",
-    "src": "g03.jpg",
-    "crop": {
-      "left": 0,
-      "top": 0,
-      "width": 2268,
-      "height": 2835
-    },
-    "cropPercent": 29.7,
-    "width": 1200,
-    "height": 1500,
-    "kb": 96
-  },
-  {
-    "file": "looks/cd-roofing/new/assets/img/work-soffit-900.webp",
-    "src": "g03.jpg",
-    "crop": {
-      "left": 0,
-      "top": 0,
-      "width": 2268,
-      "height": 2835
-    },
-    "cropPercent": 29.7,
-    "width": 900,
-    "height": 1125,
-    "kb": 61
-  },
-  {
-    "file": "looks/cd-roofing/new/assets/img/work-soffit-640.webp",
-    "src": "g03.jpg",
-    "crop": {
-      "left": 0,
-      "top": 0,
-      "width": 2268,
-      "height": 2835
-    },
-    "cropPercent": 29.7,
-    "width": 640,
-    "height": 800,
-    "kb": 38
-  },
-  {
-    "file": "looks/cd-roofing/new/assets/img/work-soffit-420.webp",
-    "src": "g03.jpg",
-    "crop": {
-      "left": 0,
-      "top": 0,
-      "width": 2268,
-      "height": 2835
-    },
-    "cropPercent": 29.7,
-    "width": 420,
-    "height": 524,
-    "kb": 19
+    "cropPercent": 28,
+    "width": 2560,
+    "height": 1600,
+    "kb": 146
   },
   {
     "file": "looks/cd-roofing/new/assets/img/work-house-1600.avif",

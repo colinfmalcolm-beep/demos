@@ -107,13 +107,10 @@ await emit("g01.jpg", { left: 1045, top: 0, width: 7115, height: 4002 }, "work-r
 await emit("g01.jpg", { left: 1045, top: 0, width: 7115, height: 4002 }, "work-roof", [
   { width: 1400, quality: 70, suffix: "-w" }, { width: 900, quality: 70, suffix: "-w" }, { width: 600, quality: 70, suffix: "-w" },
 ]);
-// Work 2 tall: g03 4:5, 29.7 percent crop from the bottom (top 0).
-await emit("g03.jpg", { left: 0, top: 0, width: 2268, height: 2835 }, "work-soffit", [
-  { width: 1400, quality: 64 }, { width: 1200, quality: 76 }, { width: 900, quality: 74 }, { width: 640, quality: 76 }, { width: 420, quality: 76 },
-]);
-// Work 3: g06 16:10, 28 percent crop (left 559). AVIF first, WebP fallback.
+// Work 2 (full width, below the roof band): g06 16:10, 28 percent crop (left 559). AVIF first, WebP fallback.
+// g03 (soffit underside) is held and not shown: too dark, does not read as finished work.
 await emit("g06.jpg", { left: 559, top: 0, width: 2880, height: 1800 }, "work-house", [
-  { width: 1600, quality: 52, fmt: "avif" }, { width: 1400, quality: 52, fmt: "avif" }, { width: 900, quality: 52, fmt: "avif" }, { width: 640, quality: 54, fmt: "avif" }, { width: 480, quality: 56, fmt: "avif" },
+  { width: 2560, quality: 42, fmt: "avif" }, { width: 1600, quality: 52, fmt: "avif" }, { width: 1400, quality: 52, fmt: "avif" }, { width: 900, quality: 52, fmt: "avif" }, { width: 640, quality: 54, fmt: "avif" }, { width: 480, quality: 56, fmt: "avif" },
 ]);
 await emit("g06.jpg", { left: 559, top: 0, width: 2880, height: 1800 }, "work-house", [
   { width: 1600, quality: 66, suffix: "-w" }, { width: 1200, quality: 72, suffix: "-w" }, { width: 900, quality: 74, suffix: "-w" }, { width: 640, quality: 76, suffix: "-w" }, { width: 480, quality: 78, suffix: "-w" },
@@ -132,6 +129,10 @@ for (const w of [192, 96]) {
     .jpeg({ quality: 80, mozjpeg: true })
     .toFile(out);
   report.push({ file: out, width: 1200, height: 630, kb: Math.round(fs.statSync(out).size / 1024) });
+}
+// Remove stale outputs no longer used by the page (the held soffit photo).
+for (const f of fs.readdirSync(OUT)) {
+  if (f.startsWith("work-soffit-")) { fs.rmSync(path.join(OUT, f)); console.log("removed stale", f); }
 }
 fs.writeFileSync(path.join(RAW, "image-report.json"), JSON.stringify(report, null, 2));
 for (const r of report) console.log(r.file.padEnd(48), `${r.width}x${r.height}`.padEnd(11), `${r.kb} KB`);
