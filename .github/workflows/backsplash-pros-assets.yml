@@ -10,6 +10,7 @@ on:
       - 'tools/backsplash-pros/build-thumb.mjs'
       - 'tools/backsplash-pros/apply-records.mjs'
       - 'tools/backsplash-pros/fix-r2.mjs'
+      - 'tools/backsplash-pros/fix-r3.mjs'
       - '.github/workflows/backsplash-pros-assets.yml'
   workflow_dispatch:
 permissions:
@@ -33,6 +34,8 @@ jobs:
         run: node tools/backsplash-pros/apply-records.mjs
       - name: Apply critic round 1 page fixes
         run: node tools/backsplash-pros/fix-r2.mjs
+      - name: Apply critic round 2 page fixes
+        run: node tools/backsplash-pros/fix-r3.mjs
       - name: Download the six used listing photos, fonts and licences
         run: node tools/backsplash-pros/prepare.mjs
       - name: Build the page images and OG image
