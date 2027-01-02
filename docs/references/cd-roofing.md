@@ -1,0 +1,33 @@
+# Reference notes: C&D Roofing
+
+Opened 2027-01-02. One model, three runners-up. Full facts and design lock: `leads/cd-roofing-facts.md`.
+
+## Model: Klindworth Roofing (klindworthroofing.com)
+
+- Award: Awwwards Honorable Mention, 4 April 2024 (checked on `https://www.awwwards.com/sites/klindworth-roofing` on 2027-01-02). CSSDA Website of the Day, 22 April 2024 (checked on `https://www.cssdesignawards.com/sites/klindworth-roofing/45379` on 2027-01-02). Studio: Fhoke.
+- Live: https://klindworthroofing.com/, HTTP 200 at 1440 and 390 on 2027-01-02 (screens kept in the local workspace as `cd-roofing-klindworth-1440.png` and `cd-roofing-klindworth-390.png`, not committed).
+- What it is: a residential roofing contractor. The customer action is the same as C&D's: call a roofing crew for a quote and a job.
+- One idea: a cream copy panel beside a tall photo, then a dark field where one giant word ("WORK", later "KUDOS") spans the full width above full-width job photos with the job name set over the top left, and the section closes on a phone number set as display type.
+- Palette observed: warm cream ground, charcoal ground, white type on dark, small rust-red accents. Colour comes from the job photos.
+- Type observed: a light editorial serif for display at giant scale (hero heading roughly 64 to 72px, the giant single words roughly 280 to 330px, spanning the viewport), small caps kickers with wide tracking, compact sans body around 16 to 18px. A vertical section label in the left margin.
+- Section rhythm at 1440: split hero (copy panel left, photo right, top bar with logo and phone) / dark "WHAT WE DO" statement with a tall margin label / giant "WORK" word / stacked full-width job photos, each with a short name over the top left / cream services block / full-bleed van photo / dark review block with a tall photo and "KUDOS" / closing call block with the giant phone number / cream footer.
+- Principle taken: the split first screen with the photo holding the right half; the giant single word spanning the measure above the work photos; job names set over the top left of a full-width photo; the giant phone number at the close; the air and the alternating ground rhythm. The model's type scale (giant word about 330px, display heading 64 to 72px, kicker 14 to 16px, body 16 to 18px) is moved to C&D with C&D's own face, words and photos.
+- Not taken: code, copy, photos, logo, serif face, cream and rust palette, vertical margin label pill, the van photo, the photographic cuts and the slanted image edges.
+- Where it shows on our page: the split hero with the tall photo on the right (section 1, with C&D's red logo slash crossing the photo edge instead of the model's slanted cut); the giant "WORK." spanning the width over the work photos (section 3); the job names set over the top left of each photo (section 3); the giant phone number as display type at the close (section 5).
+- Where it is C&D's own: Barlow Condensed caps from the C&D ROOFING lettering; ink, warm paper and the logo red sampled at #B70A0E; a red closing field for the call and footer; editorial service rows with a plain description; two verbatim Google quotes; owner-voice copy.
+
+## Runners-up (checked on Awwwards 2027-01-02)
+
+- M\u00e9taltek, https://metaltek.ca/en/, Awwwards Honorable Mention 17 September 2025. Live, HTTP 200. Lost: commercial building envelope contractor (cladding, commercial Quebec) with a project portfolio; less a call-a-crew home roofing business.
+- Autarq, https://autarq.com/en-de/, Awwwards Honorable Mention 2 October 2024. Live, HTTP 200. Lost: German solar roof tile product company (B2B product marketing), not a local roofing service.
+- Ursolar, https://ursolar.gmbh/, Awwwards Honorable Mention 24 October 2023. Lost: the site returns 404 on 2027-01-02, so the award design is no longer live to model.
+
+Also looked and rejected: Awma (Awwwards Honorable Mention 6 October 2022; origin returns Cloudflare 523), Jova Construction (site of the day 2014; current site is a generic theme), Schulte Roofing, Artisan Roofing, Roofing Matters, The Rain Gutter Specialists, Smart Home Improvement, EDCO and Owens Corning (Awwwards nominees only, not winners).
+
+## As built (2027-01-02)
+
+- Page: `looks/cd-roofing/new/index.html`. Live: https://colinfmalcolm-beep.github.io/demos/looks/cd-roofing/new/. Thumbnail: `thumbs/cd-roofing.jpg` (500x312 from the 1440 first screen). Built by `tools/cd-roofing/build-assets.mjs` and `tools/cd-roofing/thumb.mjs` on GitHub Actions (`.github/workflows/cd-roofing-assets.yml`).
+- What was transplanted from Klindworth Roofing: the split first screen with copy left and a tall photo plate right; the giant single word ("WORK.") spanning the measure above the work photos; job names set over the top left of each photo (here on flat ink tabs because the photos are daylight); the mixed-photo proportions in the work chapter (wide band, tall portrait beside a landscape); the giant phone number as display type at the close; generous air and alternating grounds (here ink / paper / ink / paper / red).
+- What is C&D's own: Barlow Condensed 700 caps from the C&D ROOFING lettering; ink #101113, paper #F3F1EC and the logo red #B70A0E sampled from the business's logo; the red slash from the logo crossing the hero photo seam, returning as the red full stop on "WORK." and as the red closing field with the footer inside it; five editorial service rows with plain descriptions; two verbatim Google quotes (Mike Schmidt December 2025, Rebecca M February 2026); owner-voice copy ("Roofing & exterior work." / "What C&D does." / "Call C&D."); four own Google photos (g02, g03, g01, g06) plus the round logo mark; no JavaScript beyond JSON-LD; no hairlines, no radius, no motion.
+- Not taken: code, copy, photos, logo, serif face, cream and rust palette, vertical margin label, the van photo, slanted image cuts, any scroll or loading motion.
+- QA and critic record: `leads/cd-roofing-facts.md`, section 5. Local QA at 1440, 1200, 1024, 768, 699, 390 and 375: no sideways scroll, 0 console errors or failed requests, 0 taps under 44 px, body 18 px, phone on the first screen at every width, every image at or above 2.00x at DPR 2, page 397 KB at 1440 DPR 1. Critic rounds: round 1 design 8.4 / copy and facts 7.0 / technical 9.0; round 2 9.0 / 9.3 / 8.8; round 3 (final) 9.2 / 9.5 / 9.6. Live QA on the published page at the same seven widths, DPR 1 and DPR 2, repeated every check with no failures (loaded 381 KB at 1440 and 183 KB at 390 at DPR 1). Published through the connected GitHub app; assets, thumbnail and records built by the Actions workflow cd-roofing-assets (commit a8c6ea59).
