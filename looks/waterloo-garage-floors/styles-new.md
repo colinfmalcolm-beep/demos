@@ -98,3 +98,4 @@ Default pattern reasons: none used.
 - Images: AVIF with WebP fallback, width and height on every img, srcset and sizes, hero `fetchpriority="high"` eager, the rest `loading="lazy" decoding="async"`.
 - SEO: title "Waterloo Garage Floors | Flake Epoxy Floors in Kitchener" (56 chars), meta description 145 chars, canonical, Open Graph with 1200x630 og-1200.jpg (120 KB), HomeAndConstructionBusiness JSON-LD matching the facts record (no priceRange, no areaServed, aggregateRating 5.0 / 21 shown on the page, sameAs Facebook + Google listing).
 - robots: noindex, nofollow (demo page; root robots.txt still blocks).
+- Retina pass (2027-01-02): stairs-landing-2048 (from the 4200 wide crop) and pair-garage-1283 (full crop width) added with srcset entries; no upscale, no design change. Live 2027-01-02 at `looks/waterloo-garage-floors/new/` (publish commits 66bbc9ebb3, 79f869d6c277); live QA numbers are in the facts file.
