@@ -1,0 +1,47 @@
+# Writes the final Wheeldon Fencing facts, ledger, references index and reference note
+# after live QA and the three critic rounds, then commits those records to main.
+# No page or image files are touched.
+name: wheeldon-fencing-finalize
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/wheeldon-fencing/finalize-records.mjs'
+      - '.github/workflows/wheeldon-fencing-finalize.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  records:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Write final records
+        run: node tools/wheeldon-fencing/finalize-records.mjs
+      - name: Check records
+        run: |
+          set -e
+          grep -q '## 5. Live QA' leads/wheeldon-fencing-facts.md
+          grep -q '## 6. Independent critics' leads/wheeldon-fencing-facts.md
+          grep -q '## 7. Final record' leads/wheeldon-fencing-facts.md
+          grep -q 'Critics design 95, copy 96, technical 95' docs/system/ledger.md
+          grep -q 'Final build: 95 gate met' docs/references-index.md
+          grep -q 'Critics: design 95, copy 96, technical 95' docs/references/wheeldon-fencing.md
+      - name: Commit records
+        run: |
+          git config user.name 'wheeldon-fencing-bot'
+          git config user.email 'wheeldon-fencing-bot@users.noreply.github.com'
+          git add leads/wheeldon-fencing-facts.md docs/system/ledger.md docs/references-index.md docs/references/wheeldon-fencing.md tools/wheeldon-fencing/finalize-records.mjs .github/workflows/wheeldon-fencing-finalize.yml
+          if git diff --cached --quiet; then
+            echo 'nothing to commit'
+          else
+            git commit -m "Write Wheeldon Fencing final facts, QA, critic and ledger records"
+            git pull --rebase --autostash origin main
+            git push
+          fi
