@@ -12,6 +12,7 @@ on:
       - 'tools/wheeldon-fencing/finalize-records.mjs'
       - 'tools/wheeldon-fencing/fix-r1.mjs'
       - 'tools/wheeldon-fencing/fix-r2.mjs'
+      - 'tools/wheeldon-fencing/fix-r3.mjs'
       - '.github/workflows/wheeldon-fencing-assets.yml'
       - 'looks/wheeldon-fencing/new/index.html'
   workflow_dispatch:
@@ -38,6 +39,8 @@ jobs:
         run: node tools/wheeldon-fencing/fix-r1.mjs
       - name: Apply self-review pass 2
         run: node tools/wheeldon-fencing/fix-r2.mjs
+      - name: Apply self-review pass 3
+        run: node tools/wheeldon-fencing/fix-r3.mjs
       - name: Download the four used listing photos, fonts and licences
         run: node tools/wheeldon-fencing/prepare.mjs
       - name: Build the page images and OG image
@@ -62,9 +65,10 @@ jobs:
           test -s looks/wheeldon-fencing/new/assets/img/work-fence-2560.webp
           test -s looks/wheeldon-fencing/new/assets/img/work-gate-1600.avif
           test -s looks/wheeldon-fencing/new/assets/img/work-double-1200.webp
+          test -s looks/wheeldon-fencing/new/assets/img/work-double-1600.webp
           test -s thumbs/wheeldon-fencing.jpg
           test "$(ls looks/wheeldon-fencing/new/assets/img/*.avif | wc -l)" = "5"
-          test "$(ls looks/wheeldon-fencing/new/assets/img/*.webp | wc -l)" = "14"
+          test "$(ls looks/wheeldon-fencing/new/assets/img/*.webp | wc -l)" = "15"
           test "$(ls looks/wheeldon-fencing/raw/*.jpg | wc -l)" = "4"
           grep -q 'looks/wheeldon-fencing/new/' index.html
           grep -q 'Wheeldon Fencing' docs/system/ledger.md
