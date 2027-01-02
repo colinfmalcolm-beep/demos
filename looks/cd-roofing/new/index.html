@@ -1,0 +1,398 @@
+<!doctype html>
+<!--
+  C&D Roofing, Ayr, Ontario. One-page demo build, 2027-01-02.
+  Facts: leads/cd-roofing-facts.md. Facts used on this page:
+    F1 name, F2 category, F3 address, F4 phone, F5 rating 4.8 from 49, F6 hours, F7 no website, F8 service area,
+    F9 Facebook, F10 email, F13 shingle roofs, F14 leak and damage repair, F15 eavestroughs and downspouts,
+    F16 soffit, F17 siding, F18 colour book, F19 Chris and Daniel, F20 review Mike Schmidt, F21 review Rebecca M, F27 logo.
+  Photos: the business's own Google Business Profile gallery, full size in looks/cd-roofing/raw/.
+    g02 hero (8160x4590): desktop 4:5 plate 3672x4590 (55 percent side crop, hero exception), phone 7296x4104 (20 percent crop).
+    g01 work wide (8160x4590): 16:9, 24 percent crop. g03 work tall (2268x4032): 4:5, 29.7 percent crop.
+    g06 work wide (3999x1800): 16:10, 28 percent crop. g11 logo (1440x1440).
+    One grade on every photo, strength 0.8 (starters/photo-grade.mjs). AVIF first with WebP fallback for the two wide work photos.
+  Fonts: Barlow Condensed 700 (display, from the C&D ROOFING lettering), Barlow 400/500/600 (body). SIL OFL, licence in assets/fonts.
+  Accent: #B70A0E sampled from the red roof slash in the logo. Grounds: ink #101113, paper #F3F1EC, logo red #B70A0E field at the close.
+  Model: Klindworth Roofing (Awwwards Honorable Mention 2024). Note in docs/references/cd-roofing.md.
+  No JavaScript beyond the JSON-LD block. No hairlines, no radius, no motion.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C&amp;D Roofing | Roofing Contractor in Ayr, Ontario</title>
+<meta name="description" content="New shingle roofs, roof repairs, eavestroughs, soffit and siding in Ayr, Cambridge and Guelph. Rated 4.8 from 49 Google reviews. Call (519) 501-8950.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://colinfmalcolm-beep.github.io/demos/looks/cd-roofing/new/">
+<meta name="theme-color" content="#101113">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="C&amp;D Roofing">
+<meta property="og:title" content="C&amp;D Roofing | Roofing Contractor in Ayr, Ontario">
+<meta property="og:description" content="New shingle roofs, roof repairs, eavestroughs, soffit and siding in Ayr, Cambridge and Guelph. Rated 4.8 from 49 Google reviews. Call (519) 501-8950.">
+<meta property="og:url" content="https://colinfmalcolm-beep.github.io/demos/looks/cd-roofing/new/">
+<meta property="og:image" content="https://colinfmalcolm-beep.github.io/demos/looks/cd-roofing/new/assets/img/og-1200.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two-storey brick house with a new dark shingle roof and light siding under an overcast sky.">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="C&amp;D Roofing | Roofing Contractor in Ayr, Ontario">
+<meta name="twitter:description" content="New shingle roofs, roof repairs, eavestroughs, soffit and siding in Ayr, Cambridge and Guelph. Call (519) 501-8950.">
+<meta name="twitter:image" content="https://colinfmalcolm-beep.github.io/demos/looks/cd-roofing/new/assets/img/og-1200.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RoofingContractor",
+  "@id": "https://colinfmalcolm-beep.github.io/demos/looks/cd-roofing/new/#business",
+  "name": "C&D Roofing",
+  "url": "https://colinfmalcolm-beep.github.io/demos/looks/cd-roofing/new/",
+  "image": "https://colinfmalcolm-beep.github.io/demos/looks/cd-roofing/new/assets/img/og-1200.jpg",
+  "logo": "https://colinfmalcolm-beep.github.io/demos/looks/cd-roofing/new/assets/img/logo-192.webp",
+  "telephone": "+1-519-501-8950",
+  "email": "kwcanddroofing@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "249 Hilltop Dr",
+    "addressLocality": "Ayr",
+    "addressRegion": "ON",
+    "postalCode": "N0B 1E0",
+    "addressCountry": "CA"
+  },
+  "areaServed": [
+    {"@type": "City", "name": "Cambridge"},
+    {"@type": "City", "name": "Kitchener"},
+    {"@type": "City", "name": "Woodstock"},
+    {"@type": "City", "name": "Paris"},
+    {"@type": "City", "name": "Waterloo"},
+    {"@type": "City", "name": "Hamilton"},
+    {"@type": "City", "name": "Brantford"},
+    {"@type": "City", "name": "Guelph"}
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "49",
+    "bestRating": "5"
+  },
+  "sameAs": ["https://www.facebook.com/CandDRoofingCompany/"]
+}
+</script>
+<style>
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/barlow-condensed-700.woff2") format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/barlow-400.woff2") format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/barlow-500.woff2") format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/barlow-600.woff2") format("woff2")}
+
+:root{
+  --ink:#101113;
+  --paper:#F3F1EC;
+  --red:#B70A0E;
+  --red-deep:#8A070A;
+  --steel:#CACBCD;
+  --muted:#56585B;
+  --white:#FFFFFF;
+  --pad:clamp(20px,4.5vw,56px);
+  --disp:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Barlow","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--ink);font:400 18px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
+ul{margin:0;padding:0;list-style:none}
+img{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--red);color:var(--white)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{width:min(100% - (2 * var(--pad)),1280px);margin-inline:auto}
+.kicker{font:600 16px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase}
+
+/* 1. Hero */
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,55fr) minmax(0,45fr);min-height:100vh;min-height:100svh;background:var(--ink);color:var(--white)}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:132px 40px 56px max(var(--pad),calc((100vw - 1280px) / 2))}
+.hero-copy .kicker{color:var(--steel)}
+h1{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(54px,6.9vw,104px);line-height:.9;letter-spacing:.005em;margin-top:18px}
+.hero-lead{margin-top:22px;font-size:clamp(19px,1.6vw,23px);line-height:1.45;color:var(--steel);max-width:30ch}
+.hero-act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:0;background:var(--red);color:var(--white);font:600 19px/1 var(--body);text-decoration:none;white-space:nowrap}
+.btn:hover{background:var(--red-deep)}
+.rating{font-size:18px;line-height:1.4;color:var(--steel)}
+.rating strong{color:var(--white);font-weight:600}
+.hero-media{position:relative;overflow:hidden;background:#1a1d20}
+.hero-media picture{display:block}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.slash{position:absolute;z-index:2;left:-13px;bottom:64px;width:26px;height:clamp(120px,16vw,220px);background:var(--red);transform:skewX(-32deg)}
+
+/* top bar, laid over the hero */
+.top{position:absolute;top:0;left:0;right:0;z-index:5;padding-top:18px;color:var(--white)}
+.top-in{display:flex;align-items:center;gap:12px;min-height:48px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--white);text-decoration:none;min-height:48px}
+.brand img{width:48px;height:48px;border-radius:50%}
+.brand-name{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:27px;line-height:1;letter-spacing:.02em;white-space:nowrap}
+.nav{display:none;margin-left:auto;gap:16px;margin-right:-8px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0 8px;font:600 16px/1 var(--body);color:var(--white);text-decoration:none;text-underline-offset:4px}
+.nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.top-tel{margin-left:auto;display:inline-flex;align-items:center;min-height:44px;font:600 18px/1 var(--body);color:var(--white);text-decoration:none;white-space:nowrap;padding:0 2px}
+
+/* 2. What C&D does */
+.what{background:var(--paper);color:var(--ink);padding:clamp(76px,9vw,136px) 0}
+.what-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,5vw,88px)}
+h2.disp{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(44px,5.2vw,80px);line-height:.9;letter-spacing:.005em}
+.what-lead{margin-top:20px;font:500 clamp(19px,1.5vw,22px)/1.5 var(--body);color:var(--muted);max-width:32ch}
+.svc{display:grid;gap:clamp(26px,3vw,38px)}
+.svc h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(30px,2.9vw,42px);line-height:1;letter-spacing:.005em}
+.svc p{margin-top:7px;font-size:18px;line-height:1.55;color:var(--muted);max-width:52ch}
+
+/* 3. Work */
+.work{background:var(--ink);color:var(--white);padding:clamp(64px,8vw,112px) 0 clamp(76px,9vw,136px);overflow:hidden}
+.giant{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(100px,37.4vw,544px);line-height:.78;letter-spacing:.004em;color:var(--white)}
+.giant .dot{color:var(--red)}
+.work-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);margin-top:clamp(18px,2.4vw,36px)}
+.wp{position:relative;overflow:hidden;margin:0;background:#1a1d20}
+.wp picture{display:block}
+.wp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wp figcaption{position:absolute;top:0;left:0;z-index:2;padding:clamp(10px,1.4vw,18px) clamp(16px,2vw,26px) clamp(8px,1.1vw,13px);background:var(--ink);color:var(--white);font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(30px,3.6vw,54px);line-height:.95}
+.wp-roof{grid-column:1 / -1;aspect-ratio:16 / 9}
+.wp-soffit{grid-column:1 / 6;aspect-ratio:4 / 5;align-self:end}
+.wp-house{grid-column:6 / 13;aspect-ratio:16 / 10;align-self:end}
+
+/* 4. Reviews */
+.reviews{background:var(--paper);color:var(--ink);padding:clamp(76px,9vw,136px) 0}
+.rev-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,100px)}
+.reviews .kicker{color:var(--muted)}
+blockquote p{font:500 clamp(24px,2.1vw,28px)/1.42 var(--body);letter-spacing:-.004em;margin-top:20px}
+blockquote footer{margin-top:18px;font:600 16px/1.45 var(--body)}
+blockquote cite{font-style:normal;font-weight:500;color:var(--muted)}
+.rev-side{display:grid;align-content:start;gap:clamp(30px,3.4vw,44px);padding-top:clamp(0px,4.4vw,56px)}
+.rev-side blockquote p{font:400 clamp(19px,1.5vw,21px)/1.55 var(--body);margin-top:0}
+.rev-side blockquote footer{margin-top:12px}
+.g-link{display:inline-flex;align-items:center;min-height:44px;font:600 18px/1.3 var(--body);color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.g-link:hover{color:var(--red)}
+
+/* 5. Call and footer, one red field */
+.call{background:var(--red);color:var(--white);padding:clamp(76px,9vw,128px) 0 clamp(28px,3.4vw,48px)}
+.call-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,84px)}
+.call h2{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(44px,5.2vw,80px);line-height:.9;letter-spacing:.005em}
+.bigtel{display:inline-block;margin-top:12px;padding:6px 0 2px;font-family:var(--disp);font-weight:700;font-size:clamp(42px,7vw,100px);line-height:1;color:var(--white);text-decoration:underline;text-decoration-thickness:clamp(2px,.35vw,5px);text-underline-offset:.1em;white-space:nowrap}
+.bigtel:hover{text-decoration-thickness:clamp(4px,.6vw,8px)}
+.call-line{margin-top:14px;font:500 clamp(19px,1.5vw,22px)/1.5 var(--body);color:var(--white);max-width:28ch}
+.facts{display:grid;gap:20px}
+.facts dt{font:600 16px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase}
+.facts dd{margin-top:4px;font-size:18px;line-height:1.5}
+.facts a{display:inline-block;padding:9px 0;color:var(--white);text-decoration:underline;text-underline-offset:3px}
+.facts a:hover{text-decoration-thickness:3px}
+.foot{background:var(--red);color:var(--white);padding-bottom:clamp(26px,3vw,42px)}
+.foot-in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
+.foot .brand img{width:40px;height:40px}
+.foot .brand-name{font-size:24px}
+.foot-line{font-size:18px;line-height:1.5}
+.foot-line a{display:inline-flex;align-items:center;min-height:44px;padding:10px 0;color:var(--white);text-decoration:underline;text-underline-offset:3px}
+.totop{display:inline-flex;align-items:center;min-height:44px;margin-left:auto;font:600 18px/1 var(--body);color:var(--white);text-decoration:underline;text-underline-offset:3px}
+
+@media (min-width:901px){
+  .top .wrap{width:auto;max-width:none;margin-left:0;margin-right:45%;padding-left:max(var(--pad),calc((100vw - 1280px) / 2));padding-right:32px}
+}
+
+@media (min-width:1340px){
+  .nav{display:flex}
+  .top-tel{margin-left:26px}
+}
+
+@media (max-width:900px){
+  .hero{display:block;min-height:0}
+  .hero-copy{padding:100px var(--pad) 36px}
+  h1{font-size:clamp(46px,13.4vw,88px)}
+  .hero-lead{max-width:34ch}
+  .hero-media{aspect-ratio:7296 / 4104;min-height:0}
+  .hero-media img{position:absolute}
+  .slash{left:0;bottom:18px;width:18px;height:clamp(84px,22vw,140px)}
+  .what-grid,.rev-grid,.call-grid{grid-template-columns:minmax(0,1fr)}
+  .what-grid{gap:36px}
+  .rev-grid{gap:40px}
+  .rev-side{padding-top:0}
+  .call-grid{gap:38px}
+  .brand-name{font-size:24px}
+  .brand img{width:42px;height:42px}
+  .top-tel{font-size:17px}
+}
+
+@media (max-width:700px){
+  .work-grid{grid-template-columns:minmax(0,1fr)}
+  .wp-roof,.wp-soffit,.wp-house{grid-column:1 / -1}
+  .wp-roof{aspect-ratio:16 / 9}
+  .wp-soffit{aspect-ratio:4 / 5}
+  .wp-house{aspect-ratio:16 / 10}
+  .wp figcaption{font-size:clamp(30px,8.2vw,50px)}
+  blockquote footer cite{display:block}
+}
+
+@media (max-width:400px){
+  .brand-name{font-size:22px}
+  .brand{gap:9px}
+  .top-tel{font-size:16px}
+  .btn{font-size:18px;padding:0 20px}
+  .hero-copy .kicker{letter-spacing:.08em}
+}
+
+@media (max-width:359px){
+  .giant{font-size:34.6vw}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="C&amp;D Roofing, back to top">
+      <img src="assets/img/logo-96.webp" width="48" height="48" alt="">
+      <span class="brand-name">C&amp;D Roofing</span>
+    </a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#what">What we do</a>
+      <a href="#work">Work</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <a class="top-tel" href="tel:+15195018950">(519) 501-8950</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <p class="kicker">Roofing contractor, Ayr, Ontario</p>
+      <h1 id="h1">Roofing &amp; exterior work.</h1>
+      <p class="hero-lead">New shingle roofs, roof repairs, eavestroughs, soffit and siding.</p>
+      <div class="hero-act">
+        <a class="btn" href="tel:+15195018950">Call (519) 501-8950</a>
+        <p class="rating"><strong>4.8</strong> from 49 Google reviews</p>
+      </div>
+    </div>
+    <div class="hero-media">
+      <picture>
+        <source media="(min-width:901px)" srcset="assets/img/hero-desk-800.webp 800w, assets/img/hero-desk-1200.webp 1200w, assets/img/hero-desk-1600.webp 1600w" sizes="(min-width:1440px) 648px, 45vw" type="image/webp">
+        <img src="assets/img/hero-phone-800.webp" srcset="assets/img/hero-phone-560.webp 560w, assets/img/hero-phone-800.webp 800w, assets/img/hero-phone-1200.webp 1200w, assets/img/hero-phone-1600.webp 1600w" sizes="(min-width:901px) 648px, 100vw" width="1600" height="900" alt="Two-storey brick house with a new dark shingle roof, dormer, light siding and porch columns under an overcast sky." fetchpriority="high" decoding="async">
+      </picture>
+      <span class="slash" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <section class="what" id="what" aria-labelledby="what-h">
+    <div class="wrap what-grid">
+      <div class="what-head">
+        <h2 class="disp" id="what-h">What C&amp;D does.</h2>
+        <p class="what-lead">Roofing and exterior work by Chris and Daniel, from a leak repair to a whole new roof.</p>
+      </div>
+      <ul class="svc">
+        <li><h3>Roof replacement.</h3><p>New shingle roofs, with a colour book to choose from.</p></li>
+        <li><h3>Roof repairs.</h3><p>Fixes for leaks and roof damage.</p></li>
+        <li><h3>Eavestroughs and downspouts.</h3><p>Replacement eavestroughs and downspout upgrades.</p></li>
+        <li><h3>Soffit.</h3><p>New panels under the eaves, from the brick out to the gutter.</p></li>
+        <li><h3>Siding.</h3><p>House wrap on the walls first.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 class="giant" id="work-h">Work<span class="dot">.</span></h2>
+      <div class="work-grid">
+        <figure class="wp wp-roof">
+          <picture>
+            <source srcset="assets/img/work-roof-600.avif 600w, assets/img/work-roof-900.avif 900w, assets/img/work-roof-1400.avif 1400w, assets/img/work-roof-2560.avif 2560w" sizes="(min-width:1440px) 1280px, calc(100vw - 9vw)" type="image/avif">
+            <img src="assets/img/work-roof-900-w.webp" srcset="assets/img/work-roof-600-w.webp 600w, assets/img/work-roof-900-w.webp 900w, assets/img/work-roof-1400-w.webp 1400w" sizes="(min-width:1440px) 1280px, calc(100vw - 9vw)" width="900" height="506" alt="Close view of a finished brown shingle roof with ridge vents and a valley." loading="lazy" decoding="async">
+          </picture>
+          <figcaption>Shingle roof</figcaption>
+        </figure>
+        <figure class="wp wp-soffit">
+          <picture>
+            <img src="assets/img/work-soffit-640.webp" srcset="assets/img/work-soffit-420.webp 420w, assets/img/work-soffit-640.webp 640w, assets/img/work-soffit-900.webp 900w, assets/img/work-soffit-1200.webp 1200w, assets/img/work-soffit-1400.webp 1400w" sizes="(min-width:1440px) 524px, (min-width:701px) 41vw, 100vw" width="640" height="800" alt="Dark soffit panels under an eave, with the white fascia board and red brick wall below." loading="lazy" decoding="async">
+          </picture>
+          <figcaption>Soffit</figcaption>
+        </figure>
+        <figure class="wp wp-house">
+          <picture>
+            <source srcset="assets/img/work-house-480.avif 480w, assets/img/work-house-640.avif 640w, assets/img/work-house-900.avif 900w, assets/img/work-house-1400.avif 1400w, assets/img/work-house-1600.avif 1600w" sizes="(min-width:1440px) 737px, (min-width:701px) 57vw, 100vw" type="image/avif">
+            <img src="assets/img/work-house-900-w.webp" srcset="assets/img/work-house-480-w.webp 480w, assets/img/work-house-640-w.webp 640w, assets/img/work-house-900-w.webp 900w, assets/img/work-house-1200-w.webp 1200w, assets/img/work-house-1600-w.webp 1600w" sizes="(min-width:1440px) 737px, (min-width:701px) 57vw, 100vw" width="900" height="563" alt="Upper walls and new brown shingle roof of a two-storey house under a clear blue sky." loading="lazy" decoding="async">
+          </picture>
+          <figcaption>New roof</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap rev-grid">
+      <div class="rev-main">
+        <h2 class="kicker" id="rev-h">Reviews</h2>
+        <blockquote>
+          <p>"C&amp;D completed two roofs for us - our home and our daughter's. Two completely different roofs - our house is steep with many peaks and valleys while our daughters is a less steep bungalow. We were 100% satisfied with the workmanship provided by Daniel and Chris. Timely and cleaned up yard thoroughly."</p>
+          <footer>Mike Schmidt, <cite>Google review, December 2025</cite></footer>
+        </blockquote>
+      </div>
+      <div class="rev-side">
+        <blockquote>
+          <p>"An eavestrough problem while out of the country is never fun, but Chris was quick to check out the situation at my house and suggest 2 potential solutions. I chose to replace all my eavestroughs &amp; he was here only a few days later to complete the job. 10/10 service, response time, price and customer service."</p>
+          <footer>Rebecca M, <cite>Google review, February 2026</cite></footer>
+        </blockquote>
+        <a class="g-link" href="https://www.google.com/maps/place/?q=place_id:ChIJVVXJPChzLIgR-osDP6K_ees" target="_blank" rel="noopener">C&amp;D Roofing on Google</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="call" aria-labelledby="call-h">
+    <div class="wrap call-grid">
+      <div class="call-main">
+        <h2 id="call-h">Call C&amp;D.</h2>
+        <a class="bigtel" href="tel:+15195018950">(519) 501-8950</a>
+        <p class="call-line">Call with the address and what the roof needs.</p>
+      </div>
+      <dl class="facts">
+        <div>
+          <dt>Address</dt>
+          <dd>249 Hilltop Dr<br>Ayr, ON N0B 1E0<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=249+Hilltop+Dr,+Ayr,+ON+N0B+1E0" target="_blank" rel="noopener">Directions</a></dd>
+        </div>
+        <div>
+          <dt>Hours</dt>
+          <dd>Open 24 hours, every day</dd>
+        </div>
+        <div>
+          <dt>Service area</dt>
+          <dd>Cambridge, Kitchener, Woodstock, Paris, Waterloo, Hamilton, Brantford and Guelph</dd>
+        </div>
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:kwcanddroofing@gmail.com">kwcanddroofing@gmail.com</a></dd>
+        </div>
+        <div>
+          <dt>Facebook</dt>
+          <dd><a href="https://www.facebook.com/CandDRoofingCompany/" target="_blank" rel="noopener">C&amp;D Roofing on Facebook</a></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top" aria-label="C&amp;D Roofing, back to top">
+      <img src="assets/img/logo-96.webp" width="48" height="48" alt="">
+      <span class="brand-name">C&amp;D Roofing</span>
+    </a>
+    <p class="foot-line">Roofing contractor, Ayr, Ontario. Open 24 hours. <a href="tel:+15195018950">(519) 501-8950</a></p>
+    <a class="totop" href="#top">Back to top</a>
+  </div>
+</footer>
+
+</body>
+</html>
