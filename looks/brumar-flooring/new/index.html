@@ -9,7 +9,7 @@
   Facts: leads/brumar-flooring-facts.md. Facts used on this page:
     F1 name, F2 trade, F3 address, F4 phone, F5 hours, F6 rating 5.0 from 50, F7 service area Brantford,
     F8-F13 services, F14 tile types, F15-F17 reviews, F18 owner Bruno, F19 directions link, F20 Facebook,
-    F21 photos, F22 reviews link.
+    F21 photos, F22 reviews link, F23 after the call.
   Photos: the business's own Google Business Profile listing, place id ChIJ-8MPfjdlLIgRHW-UF9pUOt0, full size (=s0-rj).
     g01 patterned-floor-bath: hero tall right, full frame 1706x2560.
     g03 marble-shower: diptych left, top 240px cropped, 3000x3760.
@@ -125,7 +125,7 @@ a{color:inherit}
   .hero-art{grid-column:8 / span 5}
 }
 .eyebrow{margin:0 0 16px;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.eyebrow span{display:block}
+.eyebrow span{display:block;text-wrap:balance}
 h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:700;font-size:clamp(48px,7.2vw,116px);line-height:.95;letter-spacing:-.02em;margin:0 0 22px;text-wrap:balance}
 h1 em{font-style:italic;font-weight:500}
 .lede{max-width:42ch;margin:0 0 24px;font-size:19px;line-height:1.55}
@@ -186,9 +186,9 @@ h2 em{font-style:italic;font-weight:500}
 @media(min-width:860px){.rev-grid{grid-template-columns:repeat(3,1fr);gap:40px}}
 .rev-grid blockquote{margin:0}
 .rev-grid blockquote p{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:23px;line-height:1.3;letter-spacing:-.005em;margin:0 0 14px}
-.rev-grid cite{font-style:normal;font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.rev-grid cite{position:relative;padding-left:36px;font-style:normal;font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .rev-grid cite span{display:block}
-.rev-grid cite::before{content:"";display:inline-block;width:26px;height:3px;background:var(--accent);vertical-align:middle;margin-right:10px}
+.rev-grid cite::before{content:"";position:absolute;left:0;top:.55em;width:26px;height:3px;background:var(--accent)}
 .rev-more{display:inline-flex;align-items:center;min-height:44px;margin-top:26px;font-weight:700;font-size:16px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 .rev-more:hover{color:var(--accent)}
 
@@ -196,8 +196,7 @@ h2 em{font-style:italic;font-weight:500}
 .contact{margin-top:64px}
 .contact .wrap{display:grid;grid-template-columns:1fr;gap:26px;padding:0 0 8px}
 @media(min-width:900px){.contact .wrap{grid-template-columns:6fr 6fr;gap:56px;align-items:end}}
-.contact .big{display:inline-flex;align-items:center;min-height:64px;margin-top:10px;font-family:"Bodoni Moda",Georgia,serif;font-weight:700;font-size:clamp(30px,3.6vw,52px);line-height:1;letter-spacing:-.02em;font-variant-numeric:lining-nums;color:var(--ink);text-decoration:none;white-space:nowrap}
-.contact .big .hy{font-family:"Libre Franklin",Helvetica,sans-serif;font-weight:700;font-size:.68em;vertical-align:.12em;padding:0 .02em}
+.contact .big{display:inline-flex;align-items:center;min-height:64px;margin-top:10px;font-family:"Libre Franklin",Helvetica,sans-serif;font-weight:700;font-size:clamp(26px,3.4vw,46px);line-height:1.1;letter-spacing:-.01em;color:var(--ink);text-decoration:none;white-space:nowrap}
 .contact .big:hover{color:var(--accent)}
 .contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:12px 22px;font-size:17px;line-height:1.5}
 .contact dt{font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:16px;color:var(--muted);padding-top:3px}
@@ -211,10 +210,11 @@ h2 em{font-style:italic;font-weight:500}
 
 /* small phones: tighten the hero so the rating and the top of the photo sit on the first screen */
 @media(max-width:399px){
-  .hero{padding-top:22px;gap:24px}
+  .hero{padding-top:22px;gap:18px}
   .eyebrow{margin-bottom:10px}
   h1{font-size:44px;margin-bottom:14px}
-  .lede{margin-bottom:16px}
+  .lede{margin-bottom:12px}
+  .rev-more{letter-spacing:.06em}
   .hero-actions{margin-bottom:14px}
   .rate{gap:4px 6px}
   .rate b{font-size:28px}
@@ -317,7 +317,7 @@ h2 em{font-style:italic;font-weight:500}
     <section class="floors" aria-labelledby="floors-title">
       <div class="pair">
         <div class="pair-left">
-          <h2 id="floors-title">Floors and showers, <em>set true.</em></h2>
+          <h2 id="floors-title">Floors and showers, <em>line by line.</em></h2>
           <figure>
             <img src="assets/img/bath-1050.webp" srcset="assets/img/bath-700.webp 700w, assets/img/bath-1050.webp 1050w, assets/img/bath-2000.webp 2000w" sizes="(min-width: 900px) calc(67vw - 56px), calc(100vw - 40px)" width="2000" height="895" alt="Marble-look tile floor in a bathroom with a freestanding tub and a glass shower with a black hex tile floor." loading="lazy" decoding="async">
           </figure>
@@ -357,11 +357,11 @@ h2 em{font-style:italic;font-weight:500}
     <div class="wrap">
       <div>
         <h2 id="contact-title">Call Bruno</h2>
-        <a class="big" href="tel:+14167860604">(416) 786<span class="hy">-</span>0604</a>
+        <a class="big" href="tel:+14167860604">(416) 786-0604</a>
       </div>
       <dl>
         <dt>Business</dt><dd>BRUMAR Construction, tile installation and bathroom renovation</dd>
-        <dt>Address</dt><dd>159 Marlborough St, Brantford, ON N3S 4S8<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=159+Marlborough+St,+Brantford,+ON+N3S+4S8" target="_blank" rel="noopener">Get directions</a></dd>
+        <dt>Address</dt><dd>159 Marlborough St, Brantford, ON N3S&nbsp;4S8<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=159+Marlborough+St,+Brantford,+ON+N3S+4S8" target="_blank" rel="noopener">Get directions</a></dd>
         <dt>Hours</dt><dd>Open 24 hours, every day</dd>
         <dt>Facebook</dt><dd><a href="https://www.facebook.com/BRUMARCustometiling" target="_blank" rel="noopener">BRUMAR Construction on Facebook</a></dd>
       </dl>
