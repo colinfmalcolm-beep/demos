@@ -147,8 +147,8 @@ Page weight after full scroll: 472 KB at 1440 DPR 2, 265 KB at 390 DPR 2. No ext
 
 - Rhythm strip: ink / paper / ink / sand / paper / deep ink. No consecutive repeat; ink twice, paper twice, sand once, deep once.
 - Narrative: beginning hero plus work; middle services, kitchens, review; end call, hours, address, identity footer.
-- Mobile reflow: hero photo band then plate; what 4/7 becomes one column, services stay rows; kitchen pair stacks, tall photo right aligned and capped 516; why 5/7 stacks copy then quote; visit phone then address, hours, area; footer stacks.
-- Motion: hero photo settle scale 1.06 to 1 over 1200 ms, removed under prefers-reduced-motion. No JavaScript.
+- Mobile reflow: hero photo band then plate; what 4/7 becomes one column, services stay rows; kitchen pair stacks, tall photo right aligned and capped 516; why 5/7 stacks copy then quote; visit phone then address and hours; footer stacks.
+- Motion: hero photo settle scale 1.06 to 1 over 1200 ms, desktop only (900px and up, inside the clipped hero), removed under prefers-reduced-motion. No JavaScript.
 - Deliberately left out: service area towns (NOT FOUND), prices, quotes or free estimate (NOT FOUND), years, owner names, warranty, email, booking link, FAQ (no sourced questions), bathroom vanity photo (none public).
 
 ### Copy sources
@@ -172,7 +172,7 @@ Page weight after full scroll: 472 KB at 1440 DPR 2, 265 KB at 390 DPR 2. No ext
 |---|---|---|---|---|---|
 | Pass 1 | 8.0 / 10 (85.5 / 100) | 7.0 / 10 (83.5 / 100) | 8.3 / 10 (about 83 / 100) | 83.5 to 85.5 | Fail |
 | Pass 2 | 9.2 / 10 (92.5 / 100) | 8.5 / 10 (88.5 / 100) | 8.9 / 10 (89 / 100) | 88.5 to 92.5 | Fail |
-| Pass 3 | see below (pass 3 run after the fixes listed here) | | | | |
+| Pass 3 | 9.3 / 10 (93.5 / 100) | 8.8 / 10 (91 / 100) | 9.2 / 10 (92.5 / 100) | 91 to 93.5 | Fail |
 
 Critics are subagents of the same model as the builder (provisional under `08` section 1); a human or different-model review is still the final word.
 
@@ -216,4 +216,4 @@ Critics are subagents of the same model as the builder (provisional under `08` s
 
 ### Status against the 95 gate
 
-Pass 2 totals were 88.5 to 92.5 / 100. All three critics name the same ceiling: the owner photo set (flat daylight hero, protective film on the fridge in photo 2, dim portrait photo 3, no vanity photo) and the wrapped 2048 px source cap. Those need new owner photos (3000 px or wider landscape kitchen, a clean retake of photo 2, a bathroom vanity) and cannot be fixed in code. Service-area towns, prices or estimates, years and owner names remain NOT FOUND and are left off. Pass 3 results are reported in the handoff.
+Pass 2 totals were 88.5 to 92.5 / 100. All three critics name the same ceiling: the owner photo set (flat daylight hero, protective film on the fridge in photo 2, dim portrait photo 3, no vanity photo) and the wrapped 2048 px source cap. Those need new owner photos (3000 px or wider landscape kitchen, a clean retake of photo 2, a bathroom vanity) and cannot be fixed in code. Service-area towns, prices or estimates, years and owner names remain NOT FOUND and are left off. Pass 3 totals: visual 9.3 / 10 (93.5 / 100), copy and conversion 8.8 / 10 (91 / 100), system compliance and craft 9.2 / 10 (92.5 / 100). The 95 gate is not reached on the available evidence. All three pass 3 critics name the same ceiling: owner photography (flat listing daylight on the hero, protective film on the fridge and oven in photo 2, dim portrait photo 3, no vanity photo) and the 2048 px source cap. The remaining asks for Colin and the owner: a 3000 px or wider landscape kitchen photo (full-bleed hero), a clean retake of photo 2, a better-lit wide kitchen photo, a bathroom vanity photo, and confirmation of the service-area towns. No further code or copy pass is worth its cost until those arrive.
