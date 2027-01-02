@@ -2,80 +2,80 @@
   {
     "name": "hero-desk-800.avif",
     "w": 800,
-    "h": 400,
-    "kb": 31
+    "h": 450,
+    "kb": 37
   },
   {
     "name": "hero-desk-800.webp",
     "w": 800,
-    "h": 400,
-    "kb": 51
+    "h": 450,
+    "kb": 62
   },
   {
     "name": "hero-desk-1600.avif",
     "w": 1600,
-    "h": 800,
-    "kb": 96
+    "h": 900,
+    "kb": 118
   },
   {
     "name": "hero-desk-1600.webp",
     "w": 1600,
-    "h": 800,
-    "kb": 165
+    "h": 900,
+    "kb": 202
   },
   {
     "name": "hero-desk-2880.avif",
     "w": 2880,
-    "h": 1440,
-    "kb": 235
+    "h": 1620,
+    "kb": 293
   },
   {
     "name": "hero-desk-2880.webp",
     "w": 2880,
-    "h": 1440,
-    "kb": 406
+    "h": 1620,
+    "kb": 513
   },
   {
     "name": "hero-phone-800.avif",
     "w": 800,
     "h": 533,
-    "kb": 45
+    "kb": 41
   },
   {
     "name": "hero-phone-800.webp",
     "w": 800,
     "h": 533,
-    "kb": 76
+    "kb": 70
   },
   {
     "name": "hero-phone-1600.avif",
     "w": 1600,
     "h": 1067,
-    "kb": 146
+    "kb": 131
   },
   {
     "name": "hero-phone-1600.webp",
     "w": 1600,
     "h": 1067,
-    "kb": 255
+    "kb": 228
   },
   {
     "name": "hero-phone-2880.avif",
     "w": 2880,
     "h": 1920,
-    "kb": 370
+    "kb": 320
   },
   {
     "name": "hero-phone-2880.webp",
     "w": 2880,
     "h": 1920,
-    "kb": 652
+    "kb": 572
   },
   {
     "name": "work-band-800.avif",
     "w": 800,
     "h": 400,
-    "kb": 48
+    "kb": 47
   },
   {
     "name": "work-band-800.webp",
@@ -87,82 +87,106 @@
     "name": "work-band-1600.avif",
     "w": 1600,
     "h": 800,
-    "kb": 159
+    "kb": 150
   },
   {
     "name": "work-band-1600.webp",
     "w": 1600,
     "h": 800,
-    "kb": 283
+    "kb": 271
   },
   {
     "name": "work-band-2400.avif",
     "w": 2400,
     "h": 1200,
-    "kb": 287
+    "kb": 266
   },
   {
     "name": "work-band-2400.webp",
     "w": 2400,
     "h": 1200,
-    "kb": 529
+    "kb": 497
   },
   {
     "name": "work-band-2800.avif",
     "w": 2800,
     "h": 1400,
-    "kb": 355
+    "kb": 329
   },
   {
     "name": "work-band-2800.webp",
     "w": 2800,
     "h": 1400,
-    "kb": 661
+    "kb": 611
   },
   {
-    "name": "work-square-800.avif",
+    "name": "work-eave-desk-800.avif",
     "w": 800,
-    "h": 800,
-    "kb": 42
+    "h": 339,
+    "kb": 19
   },
   {
-    "name": "work-square-800.webp",
+    "name": "work-eave-desk-800.webp",
     "w": 800,
-    "h": 800,
+    "h": 339,
+    "kb": 31
+  },
+  {
+    "name": "work-eave-desk-1600.avif",
+    "w": 1600,
+    "h": 677,
+    "kb": 49
+  },
+  {
+    "name": "work-eave-desk-1600.webp",
+    "w": 1600,
+    "h": 677,
     "kb": 76
   },
   {
-    "name": "work-square-1100.avif",
-    "w": 1100,
-    "h": 1100,
-    "kb": 76
+    "name": "work-eave-desk-2400.avif",
+    "w": 2400,
+    "h": 1016,
+    "kb": 84
   },
   {
-    "name": "work-square-1100.webp",
-    "w": 1100,
-    "h": 1100,
-    "kb": 138
+    "name": "work-eave-desk-2400.webp",
+    "w": 2400,
+    "h": 1016,
+    "kb": 126
   },
   {
-    "name": "work-tall-800.avif",
+    "name": "work-eave-desk-2800.avif",
+    "w": 2800,
+    "h": 1185,
+    "kb": 105
+  },
+  {
+    "name": "work-eave-desk-2800.webp",
+    "w": 2800,
+    "h": 1185,
+    "kb": 153
+  },
+  {
+    "name": "work-eave-phone-800.avif",
     "w": 800,
     "h": 1000,
     "kb": 62
   },
   {
-    "name": "work-tall-800.webp",
+    "name": "work-eave-phone-800.webp",
     "w": 800,
     "h": 1000,
     "kb": 107
   },
   {
-    "name": "work-tall-1600.avif",
+    "name": "work-eave-phone-1600.avif",
     "w": 1600,
     "h": 2000,
     "kb": 178
   },
   {
-    "name": "work-tall-1600.webp",
+    "name": "work-eave-phone-1600.webp",
     "w": 1600,
     "h": 2000,
     "kb": 305
@@ -171,6 +195,6 @@
     "name": "og-1200.jpg",
     "w": 1200,
     "h": 630,
-    "kb": 107
+    "kb": 121
   }
 ]
