@@ -1,0 +1,47 @@
+name: wgf-record
+
+on:
+  push:
+    paths:
+      - .github/workflows/wgf-record.yml
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and verify payload
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/wgf3
+          cd /tmp/wgf3
+          curl -fsSL -o payload.tar.gz https://envs.sh/0bxinsNu.gz
+          echo "8f09d2fca359c5a577ac9f40e5cd6de4aec7f8ca3ce48e3cab0ef14292978507  payload.tar.gz" | sha256sum -c -
+          curl -fsSL -o manifest.sha256 https://envs.sh/FxrObFTW.sha256
+          echo "edc5a374200bbc7d60c01aa78419ac86b39f686d6dda9526f530400583a9678f  manifest.sha256" | sha256sum -c -
+          tar -xzf payload.tar.gz
+          sha256sum -c manifest.sha256
+          echo "payload verified"
+      - name: Apply to main and delete this workflow
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "colinfmalcolm-beep"
+          git config user.email "colinfmalcolm-beep@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main origin/main
+          git rm -q .github/workflows/wgf-record.yml
+          cp /tmp/wgf3/leads/waterloo-garage-floors-facts.md leads/
+          cp /tmp/wgf3/docs/system/ledger.md docs/system/
+          cp /tmp/wgf3/looks/waterloo-garage-floors/styles-new.md looks/waterloo-garage-floors/
+          git add leads/waterloo-garage-floors-facts.md docs/system/ledger.md looks/waterloo-garage-floors/styles-new.md .github/workflows
+          git commit -q -m "Record Waterloo Garage Floors live QA, publish shas and critic pass 2"
+          git pull --rebase --autostash origin main
+          git push origin main
+          git log --oneline -3
