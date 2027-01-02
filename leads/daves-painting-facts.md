@@ -126,3 +126,11 @@ Why: "Dave came when he said he would come." / "Repeat customers call him back f
 Visible words, counted in the browser as body innerText: 235 at 1440, 224 at 375 (inside the 200 to 260 window).
 Visit: "Call Dave." / "(905) 599-9399" / "Tell Dave the size of the room and what needs paint or repair." / "Milton, Oakville, Burlington and Hamilton." / "Address" / "Hours" / "Monday to Friday" "7 AM to 6 PM" / "Saturday and Sunday" "Closed" / "Get directions" / "Message on Facebook".
 Footer: "Dave's Painting & Renovations" / "Painter in Milton, Ontario" / phone / "Facebook" / "Instagram" / "Back to top".
+## 6. QA record (local, 2027-01-02)
+
+- Layout at 1440, 1200, 1024, 768, 699, 390, 375: no sideways scroll (scrollWidth equals innerWidth at each, sampled during load), zero console errors, zero failed requests, zero external requests, fonts loaded (Schibsted Grotesk 800, IBM Plex Sans 400 and 600), all five image slots loaded.
+- First screen: Call button bottom 806/900 at 1440, 744/800 at 1200, 654/768 at 1024, 798/1024 at 768, 788/900 at 699, 580/844 at 390, 565/667 at 375. Phone also sits in the top bar at 900 and up; on phones the Call button is the phone.
+- Type: no text under 16px at any width; body 18px. Taps: all links and buttons 44px or more high and 44px or more wide at every width.
+- Coverage at DPR 2: lowest 2.00x (hero and all three work photos at 1440); phone hero 3.07x at 390; see section 2.
+- Thumbnail: `thumbs/daves-painting.jpg`, 500x312, first screen at 1440x900, quality 82.
+- Copy scan on live visible text: 235 words at 1440 and 224 at 375; ASCII only; 0 en or em dashes; 0 exclamation marks; 0 emoji; 0 banned words; "5.0" once; no date stamps.
