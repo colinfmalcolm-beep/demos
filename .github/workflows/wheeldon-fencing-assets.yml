@@ -1,5 +1,6 @@
 # Builds the Wheeldon Fencing photos, fonts, thumbnail and record rows from the
 # saved listing photo URLs, then commits them to main. The page HTML is committed separately.
+# The page HTML already contains fix passes r1 to r5; fix-r6 is applied here.
 name: wheeldon-fencing-assets
 on:
   push:
@@ -10,11 +11,7 @@ on:
       - 'tools/wheeldon-fencing/build-thumb.mjs'
       - 'tools/wheeldon-fencing/apply-records.mjs'
       - 'tools/wheeldon-fencing/finalize-records.mjs'
-      - 'tools/wheeldon-fencing/fix-r1.mjs'
-      - 'tools/wheeldon-fencing/fix-r2.mjs'
-      - 'tools/wheeldon-fencing/fix-r3.mjs'
-      - 'tools/wheeldon-fencing/fix-r4.mjs'
-      - 'tools/wheeldon-fencing/fix-r5.mjs'
+      - 'tools/wheeldon-fencing/fix-r6.mjs'
       - '.github/workflows/wheeldon-fencing-assets.yml'
       - 'looks/wheeldon-fencing/new/index.html'
   workflow_dispatch:
@@ -37,16 +34,6 @@ jobs:
         run: npx playwright install chromium --with-deps
       - name: Apply index card and record rows
         run: node tools/wheeldon-fencing/apply-records.mjs
-      - name: Apply QA fix pass 1
-        run: node tools/wheeldon-fencing/fix-r1.mjs
-      - name: Apply self-review pass 2
-        run: node tools/wheeldon-fencing/fix-r2.mjs
-      - name: Apply self-review pass 3
-        run: node tools/wheeldon-fencing/fix-r3.mjs
-      - name: Apply critic round 1 fixes
-        run: node tools/wheeldon-fencing/fix-r4.mjs
-      - name: Apply critic round 2 fixes
-        run: node tools/wheeldon-fencing/fix-r5.mjs
       - name: Apply owner review fixes
         run: node tools/wheeldon-fencing/fix-r6.mjs
       - name: Download the four used listing photos, fonts and licences
