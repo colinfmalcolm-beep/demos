@@ -18,7 +18,7 @@ Opened 2027-01-02. One model, three runners-up. Full facts and design lock: `lea
 
 ## Runners-up (checked on Awwwards 2027-01-02)
 
-- M\u00e9taltek, https://metaltek.ca/en/, Awwwards Honorable Mention 17 September 2025. Live, HTTP 200. Lost: commercial building envelope contractor (cladding, commercial Quebec) with a project portfolio; less a call-a-crew home roofing business.
+- Métaltek, https://metaltek.ca/en/, Awwwards Honorable Mention 17 September 2025. Live, HTTP 200. Lost: commercial building envelope contractor (cladding, commercial Quebec) with a project portfolio; less a call-a-crew home roofing business.
 - Autarq, https://autarq.com/en-de/, Awwwards Honorable Mention 2 October 2024. Live, HTTP 200. Lost: German solar roof tile product company (B2B product marketing), not a local roofing service.
 - Ursolar, https://ursolar.gmbh/, Awwwards Honorable Mention 24 October 2023. Lost: the site returns 404 on 2027-01-02, so the award design is no longer live to model.
 
