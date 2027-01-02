@@ -1,0 +1,255 @@
+[
+  {
+    "file": "new/assets/img/hero-desk-2880.webp",
+    "src": "photo-10.jpg",
+    "crop": {
+      "left": 0,
+      "top": 600,
+      "width": 3024,
+      "height": 2000
+    },
+    "width": 2880,
+    "height": 1905,
+    "kb": 490
+  },
+  {
+    "file": "new/assets/img/hero-desk-1440.webp",
+    "src": "photo-10.jpg",
+    "crop": {
+      "left": 0,
+      "top": 600,
+      "width": 3024,
+      "height": 2000
+    },
+    "width": 1440,
+    "height": 952,
+    "kb": 214
+  },
+  {
+    "file": "new/assets/img/hero-desk-960.webp",
+    "src": "photo-10.jpg",
+    "crop": {
+      "left": 0,
+      "top": 600,
+      "width": 3024,
+      "height": 2000
+    },
+    "width": 960,
+    "height": 635,
+    "kb": 103
+  },
+  {
+    "file": "new/assets/img/hero-desk-720.webp",
+    "src": "photo-10.jpg",
+    "crop": {
+      "left": 0,
+      "top": 600,
+      "width": 3024,
+      "height": 2000
+    },
+    "width": 720,
+    "height": 476,
+    "kb": 62
+  },
+  {
+    "file": "new/assets/img/hero-phone-1600.webp",
+    "src": "photo-10.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 3024,
+      "height": 4032
+    },
+    "width": 1600,
+    "height": 2133,
+    "kb": 485
+  },
+  {
+    "file": "new/assets/img/hero-phone-1200.webp",
+    "src": "photo-10.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 3024,
+      "height": 4032
+    },
+    "width": 1200,
+    "height": 1600,
+    "kb": 297
+  },
+  {
+    "file": "new/assets/img/hero-phone-800.webp",
+    "src": "photo-10.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 3024,
+      "height": 4032
+    },
+    "width": 800,
+    "height": 1067,
+    "kb": 134
+  },
+  {
+    "file": "new/assets/img/work-patio-1500.webp",
+    "src": "photo-08.jpg",
+    "crop": {
+      "left": 247,
+      "top": 650,
+      "width": 2530,
+      "height": 3373
+    },
+    "width": 1500,
+    "height": 2000,
+    "kb": 456
+  },
+  {
+    "file": "new/assets/img/work-patio-1240.webp",
+    "src": "photo-08.jpg",
+    "crop": {
+      "left": 247,
+      "top": 650,
+      "width": 2530,
+      "height": 3373
+    },
+    "width": 1240,
+    "height": 1653,
+    "kb": 327
+  },
+  {
+    "file": "new/assets/img/work-patio-900.webp",
+    "src": "photo-08.jpg",
+    "crop": {
+      "left": 247,
+      "top": 650,
+      "width": 2530,
+      "height": 3373
+    },
+    "width": 900,
+    "height": 1200,
+    "kb": 182
+  },
+  {
+    "file": "new/assets/img/work-patio-640.webp",
+    "src": "photo-08.jpg",
+    "crop": {
+      "left": 247,
+      "top": 650,
+      "width": 2530,
+      "height": 3373
+    },
+    "width": 640,
+    "height": 853,
+    "kb": 88
+  },
+  {
+    "file": "new/assets/img/work-fence-1500.webp",
+    "src": "photo-03.jpg",
+    "crop": {
+      "left": 405,
+      "top": 270,
+      "width": 2619,
+      "height": 3492
+    },
+    "width": 1500,
+    "height": 2000,
+    "kb": 284
+  },
+  {
+    "file": "new/assets/img/work-fence-1200.webp",
+    "src": "photo-03.jpg",
+    "crop": {
+      "left": 405,
+      "top": 270,
+      "width": 2619,
+      "height": 3492
+    },
+    "width": 1200,
+    "height": 1600,
+    "kb": 201
+  },
+  {
+    "file": "new/assets/img/work-fence-800.webp",
+    "src": "photo-03.jpg",
+    "crop": {
+      "left": 405,
+      "top": 270,
+      "width": 2619,
+      "height": 3492
+    },
+    "width": 800,
+    "height": 1067,
+    "kb": 97
+  },
+  {
+    "file": "new/assets/img/work-fence-560.webp",
+    "src": "photo-03.jpg",
+    "crop": {
+      "left": 405,
+      "top": 270,
+      "width": 2619,
+      "height": 3492
+    },
+    "width": 560,
+    "height": 747,
+    "kb": 52
+  },
+  {
+    "file": "new/assets/img/work-stairs-1100.webp",
+    "src": "photo-01.jpg",
+    "crop": {
+      "left": 89,
+      "top": 353,
+      "width": 1143,
+      "height": 2078
+    },
+    "width": 1100,
+    "height": 2000,
+    "kb": 44
+  },
+  {
+    "file": "new/assets/img/work-stairs-1000.webp",
+    "src": "photo-01.jpg",
+    "crop": {
+      "left": 89,
+      "top": 353,
+      "width": 1143,
+      "height": 2078
+    },
+    "width": 1000,
+    "height": 1818,
+    "kb": 40
+  },
+  {
+    "file": "new/assets/img/work-stairs-660.webp",
+    "src": "photo-01.jpg",
+    "crop": {
+      "left": 89,
+      "top": 353,
+      "width": 1143,
+      "height": 2078
+    },
+    "width": 660,
+    "height": 1200,
+    "kb": 25
+  },
+  {
+    "file": "new/assets/img/work-stairs-480.webp",
+    "src": "photo-01.jpg",
+    "crop": {
+      "left": 89,
+      "top": 353,
+      "width": 1143,
+      "height": 2078
+    },
+    "width": 480,
+    "height": 873,
+    "kb": 17
+  },
+  {
+    "file": "new/assets/img/og-1200.jpg",
+    "width": 1200,
+    "height": 630,
+    "kb": 164
+  }
+]

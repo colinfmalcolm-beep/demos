@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>QA harness</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #888; }
+  iframe { display: block; border: 0; margin: 0; background: #fff; }
+</style></head>
+<body>
+<iframe id="f" title="page under test"></iframe>
+<script>
+const q = new URLSearchParams(location.search);
+const f = document.getElementById("f");
+const FULL = q.get("full") === "1";
+
+function measure(fresh) {
+  return new Promise((resolve) => {
+    const done = () => {
+      const d = f.contentDocument;
+      const win = f.contentWindow;
+      const de = d.documentElement;
+      const prev = de.style.scrollBehavior;
+      de.style.scrollBehavior = "auto";
+      win.scrollTo(0, de.scrollHeight);
+      setTimeout(() => {
+        win.scrollTo(0, 0);
+        setTimeout(() => {
+          const imgs = [...d.images].map((i) => {
+            const r = i.getBoundingClientRect();
+            const shown = Math.round(r.width);
+            const fileW = Number((i.currentSrc.match(/-(\d+)\.(webp|jpg)/) || [])[1] || 0);
+            const parse = (s) => { let mx = 0; (s || "").split(",").forEach((x) => { const parts = x.trim().split(/\s+/); const v = Number((parts[1] || "0w").replace("w", "")) || 0; if (v > mx) mx = v; }); return mx; };
+            let maxW = parse(i.getAttribute("srcset"));
+            const pic = i.closest("picture");
+            if (pic) {
+              for (const s of pic.querySelectorAll("source")) {
+                const m = s.getAttribute("media");
+                if (!m || win.matchMedia(m).matches) { maxW = parse(s.getAttribute("srcset")); break; }
+              }
+            }
+            return { src: i.currentSrc.split("/").pop(), loaded: i.complete && i.naturalWidth > 0, shown, fileW, maxW, ratio2x: shown ? +(maxW / shown).toFixed(2) : 0, lazy: i.loading };
+          });
+          const taps = [...d.querySelectorAll("a, button")].map((a) => {
+            const r = a.getBoundingClientRect();
+            return { t: (a.textContent || "").trim().slice(0, 24), w: Math.round(r.width), h: Math.round(r.height) };
+          }).filter((x) => x.w > 0 && x.h > 0);
+          const smallTaps = taps.filter((x) => x.w < 44 || x.h < 44);
+          const walker = d.createTreeWalker(d.body, NodeFilter.SHOW_TEXT);
+          const sizes = []; let n;
+          while ((n = walker.nextNode())) {
+            if (!n.textContent.trim()) continue;
+            const el = n.parentElement;
+            const cs = win.getComputedStyle(el);
+            if (cs.display === "none" || cs.visibility === "hidden") continue;
+            const r = el.getBoundingClientRect();
+            if (r.width === 0 || r.height === 0) continue;
+            sizes.push({ t: n.textContent.trim().slice(0, 18), fs: parseFloat(cs.fontSize) });
+          }
+          const minFs = sizes.reduce((a, b) => (b.fs < a.fs ? b : a), { fs: 999 });
+          const bodyFs = parseFloat(win.getComputedStyle(d.body).fontSize);
+          const q1 = (sel) => { const e = d.querySelector(sel); if (!e) return null; const r = e.getBoundingClientRect(); return { top: Math.round(r.top), bottom: Math.round(r.bottom), left: Math.round(r.left), h: Math.round(r.height), w: Math.round(r.width) }; };
+          const brand = q1(".brand"), phone = q1(".bar-phone"), h1 = q1(".hero h1"), btn = q1(".hero .btn"), proof = q1(".hero .proof"), hero = q1(".hero");
+          const h = win.innerHeight;
+          const out = {
+            w: win.innerWidth, h, dpr: win.devicePixelRatio, scrollW: de.scrollWidth, innerW: win.innerWidth,
+            sideways: de.scrollWidth - win.innerWidth, scrollH: de.scrollHeight,
+            hero, brand, phone, h1, btn, proof,
+            phoneAboveFold: !!(phone && phone.top >= 0 && phone.bottom <= h),
+            btnAboveFold: !!(btn && btn.top >= 0 && btn.bottom <= h),
+            proofAboveFold: !!(proof && proof.top >= 0 && proof.bottom <= h),
+            bodyFs, minFs, smallTaps, tapsCount: taps.length, imgs,
+            overflowing: [...d.querySelectorAll("body *")].filter((e) => { const r = e.getBoundingClientRect(); return r.right > win.innerWidth + 1 && r.width > 0; }).map((e) => (typeof e.className === "string" ? e.className : e.tagName)).slice(0, 6),
+          };
+          if (FULL) {
+            // freeze the hero at the viewport height, then grow the iframe to the full page
+            d.querySelector(".hero").style.minHeight = h + "px";
+            d.querySelector(".hero-inner").style.paddingTop = d.querySelector(".hero-inner").style.paddingTop || "";
+            setTimeout(() => {
+              f.style.height = de.scrollHeight + "px";
+              setTimeout(() => {
+                win.scrollTo(0, de.scrollHeight);
+                setTimeout(() => {
+                  win.scrollTo(0, 0);
+                  setTimeout(() => resolve(out), 500);
+                }, 1400);
+              }, 500);
+            }, 300);
+          } else {
+            resolve(out);
+          }
+        }, 250);
+      }, 1300);
+    };
+    if (!fresh && f.contentDocument && f.contentDocument.readyState === "complete" && f.contentWindow.location.href.includes("new/index.html")) {
+      setTimeout(done, 300);
+    } else {
+      f.addEventListener("load", () => setTimeout(done, 700), { once: true });
+    }
+  });
+}
+
+function runOne(w, h) {
+  f.style.width = w + "px";
+  f.style.height = h + "px";
+  const want = "../new/index.html?qa=" + w + "x" + h;
+  if (f.contentWindow && f.contentWindow.location.href.includes("new/index.html") && f.src.includes("qa=" + w + "x" + h)) {
+    return measure(false);
+  }
+  f.src = want;
+  return measure(true);
+}
+
+if (q.get("all") === "1") {
+  window.__all = [];
+  window.__done = false;
+  (async () => {
+    const list = [[1440, 900], [1200, 800], [1024, 800], [768, 1024], [699, 800], [390, 844], [375, 667]];
+    for (const [w, h] of list) {
+      const m = await runOne(w, h);
+      window.__all.push(m);
+    }
+    window.__done = true;
+  })();
+} else {
+  const w = Number(q.get("w") || 390);
+  const h = Number(q.get("h") || 844);
+  window.__metrics = null;
+  runOne(w, h).then((m) => { window.__metrics = m; });
+}
+</script>
+</body></html>
