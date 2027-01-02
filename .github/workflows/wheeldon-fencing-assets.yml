@@ -53,6 +53,8 @@ jobs:
         run: node tools/wheeldon-fencing/build-assets.mjs
       - name: Build the 500x312 thumbnail from the local page
         run: node tools/wheeldon-fencing/build-thumb.mjs
+      - name: Remove the superseded 3200 hero file
+        run: rm -f looks/wheeldon-fencing/new/assets/img/hero-desk-3200.webp
       - name: Check assets, records and thumbnail are present
         run: |
           set -e
