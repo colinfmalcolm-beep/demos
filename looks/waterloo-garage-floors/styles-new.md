@@ -31,10 +31,10 @@ Hero gate: g02 is 2048x1153, sharp, whole clean floor; passes 24+/30 and 4+/5 fi
 | File (source) | Real size | Score | Role | Crop / use |
 |---|---|---|---|---|
 | g02 (`hero-floor-*`, `hero-floor-phone-1326`) | 2048x1153 | 29/30, fit 5/5 | Hero | Desktop full frame 2048/1600/1024; phone band crop left 361, top 0, 1326x1153 |
-| g03 (`stairs-landing-*`) | 4624x2604 | 26/30 | Feature | Crop left 0, top 0, 4200x2604 (drops hanging shirt at right) |
-| g04 (`pair-garage-*`) | 1434x1614 | 28/30 | Work pair (feature) | 20 percent area crop at centre: 1283x1444 |
-| g10 (`pair-stairs-*`) | 1730x1536 | 26/30 | Work pair | 20 percent area crop at centre: 1548x1374 (left before, right after) |
-| g09 (`pair-porch-*`) | 1474x1388 | 28/30 | Work pair | 20 percent area crop at centre: 1319x1242 |
+| g03 (`stairs-landing-*`) | 4624x2604 | 26/30 | Feature | Crop left 0, top 0, 4200x2604 (drops hanging shirt at right); widths 2048 (retina), 1600, 1000 |
+| g04 (`pair-garage-*`) | 1434x1614 | 28/30 | Work pair (feature) | 20 percent area crop at centre: 1283x1444; widths 1283 (retina, full crop width), 1100, 700 |
+| g10 (`pair-stairs-*`) | 1730x1536 | 26/30 | Work pair | 20 percent area crop at centre: 1548x1374 (left before, right after); widths 1000, 640 |
+| g09 (`pair-porch-*`) | 1474x1388 | 28/30 | Work pair | 20 percent area crop at centre: 1319x1242; widths 1000, 640 |
 | g02 (`og-1200.jpg`) | 2048x1075 crop | 29/30 | Open Graph and structured data image | Full-width crop 0,0 2048x1075, resized 1200x630, grade 0.8, 120 KB |
 | Facebook badge (`logo-mark-280.webp`) | 720x712 | brand mark | Closing shop mark | 712x712 crop, 280 square, not graded |
 
