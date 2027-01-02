@@ -111,7 +111,7 @@ a{color:inherit}
 ::selection{background:var(--blue);color:var(--white)}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
 .wrap{width:min(100% - (2 * var(--pad)),1280px);margin-inline:auto}
-.kicker{font:600 16px/1.25 var(--body);letter-spacing:.14em;text-transform:uppercase}
+.kicker{font:600 16px/1.25 var(--body);letter-spacing:.14em;text-transform:uppercase;text-wrap:balance}
 
 /* 1. Hero, type-led */
 .hero{position:relative;display:flex;align-items:stretch;min-height:100vh;min-height:100svh;background:var(--ink);color:var(--wall);overflow:hidden}
@@ -125,17 +125,18 @@ h1{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:cl
 .rating{font-size:18px;line-height:1.4;color:var(--line)}
 .rating strong{color:var(--wall);font-weight:600}
 
-/* framed giant wordmark plate */
-.plate{position:relative;overflow:hidden;background:var(--ink-2);min-height:min(72vh,680px);display:flex;align-items:center;justify-content:center}
-.plate-mark{font-family:var(--disp);font-weight:400;font-size:clamp(210px,27vw,430px);line-height:.8;letter-spacing:.01em;color:var(--wall);transform:translateX(9%);user-select:none}
+/* framed phone plate */
+.plate{position:relative;overflow:hidden;background:var(--ink-2);min-height:min(72vh,680px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 28px}
+.plate-tel{display:flex;flex-direction:column;align-items:center;font-family:var(--disp);font-weight:400;font-size:clamp(84px,9.2vw,142px);line-height:.84;letter-spacing:.01em;color:var(--wall);user-select:none;text-align:center}
+.plate-tel span{display:block}
 .corner{position:absolute;z-index:2;width:46px;height:46px;border:0 solid var(--wall)}
 .corner.tl{top:22px;left:22px;border-top-width:6px;border-left-width:6px}
 .corner.tr{top:22px;right:22px;border-top-width:6px;border-right-width:6px}
 .corner.bl{bottom:22px;left:22px;border-bottom-width:6px;border-left-width:6px}
 .corner.br{bottom:22px;right:22px;border-bottom-width:6px;border-right-width:6px}
 .plate-tag{position:absolute;z-index:2;font:600 16px/1.3 var(--body);letter-spacing:.04em;color:var(--line)}
-.plate-tag-a{top:26px;left:84px}
-.plate-tag-c{bottom:30px;right:84px}
+.plate-tag-a{top:26px;left:76px}
+.plate-tag-c{bottom:30px;right:76px}
 .plate .corner.tl,.plate .corner.tr{top:26px}
 .plate .corner.bl,.plate .corner.br{bottom:26px}
 .plate .corner.tl,.plate .corner.bl{left:28px}
@@ -154,11 +155,11 @@ h1{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:cl
 
 /* 2. What JTG does */
 .what{background:var(--wall);color:var(--ink);padding:clamp(80px,9.5vw,140px) 0}
-.what-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,5vw,88px)}
+.what-head{max-width:66ch}
 h2.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(46px,5.4vw,84px);line-height:.9;letter-spacing:.005em;margin-top:0}
-.what-lead{margin-top:20px;font:400 clamp(19px,1.5vw,22px)/1.5 var(--body);color:var(--muted);max-width:30ch}
-.svc{display:grid;gap:clamp(26px,3vw,40px)}
-.svc li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);column-gap:clamp(20px,3vw,44px);align-items:baseline}
+.what-lead{margin-top:20px;font:400 clamp(19px,1.5vw,22px)/1.5 var(--body);color:var(--muted);max-width:64ch}
+.svc{display:grid;gap:clamp(26px,3vw,40px);margin-top:clamp(40px,5vw,72px)}
+.svc li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(20px,3vw,56px);align-items:baseline}
 .svc h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(32px,3.6vw,54px);line-height:1;letter-spacing:.005em}
 .svc p{font-size:18px;line-height:1.55;color:var(--muted)}
 
@@ -167,29 +168,23 @@ h2.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-si
 .process .kicker{color:var(--muted-2)}
 .process-head{max-width:56ch}
 .process-lead{margin-top:18px;font-size:clamp(19px,1.5vw,22px);line-height:1.5;color:var(--muted-2)}
-.stages{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(44px,5vw,76px) clamp(20px,3vw,48px);margin-top:clamp(44px,5vw,76px)}
-.stage h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(40px,4.6vw,74px);line-height:.9;letter-spacing:.005em}
-.stage p{margin-top:12px;font-size:clamp(18px,1.35vw,20px);line-height:1.55;color:var(--muted-2);max-width:34ch}
-.s1{grid-column:1 / span 5}
-.s2{grid-column:8 / span 5;margin-top:clamp(0px,4vw,64px)}
-.s3{grid-column:1 / span 5;margin-top:0}
-.s4{grid-column:9 / span 4;margin-top:clamp(0px,6vw,96px)}
+.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,2.6vw,40px);margin-top:clamp(44px,5vw,76px)}
+.stage h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(28px,3vw,46px);line-height:1;letter-spacing:.005em}
+.stage p{margin-top:12px;font-size:18px;line-height:1.55;color:var(--muted-2)}
 .done{margin-top:clamp(56px,7vw,104px);font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(36px,5.4vw,84px);line-height:.94;letter-spacing:.005em;max-width:18ch}
 .done-note{margin-top:20px;font-size:clamp(19px,1.5vw,22px);line-height:1.5;color:var(--muted-2);max-width:40ch}
 
 /* 4. Call and footer, one blue field */
 .call{background:var(--blue);color:var(--white);padding:clamp(80px,9vw,132px) 0 clamp(28px,3.4vw,48px)}
-.call .kicker{color:var(--white)}
 .call-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,84px)}
-.call h2{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(46px,5.4vw,84px);line-height:.9;letter-spacing:.005em;margin-top:16px}
+.call h2{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(46px,5.4vw,84px);line-height:.9;letter-spacing:.005em;margin-top:0}
 .bigtel{display:inline-block;margin-top:14px;padding:6px 0 2px;font-family:var(--disp);font-weight:400;font-size:clamp(46px,7.2vw,104px);line-height:1;color:var(--white);text-decoration:underline;text-decoration-thickness:clamp(2px,.35vw,5px);text-underline-offset:.1em;white-space:nowrap}
 .bigtel:hover{text-decoration-thickness:clamp(4px,.6vw,8px)}
-.call-line{margin-top:16px;font:400 clamp(19px,1.5vw,22px)/1.5 var(--body);color:var(--white);max-width:28ch}
-.facts{display:grid;gap:20px}
-.facts dt{font:600 16px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase}
-.facts dd{margin-top:4px;font-size:18px;line-height:1.5;overflow-wrap:anywhere}
-.facts a{display:inline-block;padding:9px 0;color:var(--white);text-decoration:underline;text-underline-offset:3px}
-.facts a:hover{text-decoration-thickness:3px}
+.call-line{margin-top:18px;font:400 clamp(19px,1.5vw,22px)/1.5 var(--body);color:var(--white);max-width:34ch}
+.call-facts{font:400 clamp(19px,1.5vw,22px)/1.55 var(--body);color:var(--white)}
+.call-ig-line{margin-top:22px}
+.call-ig{display:inline-flex;align-items:center;min-height:44px;font:600 clamp(18px,1.4vw,21px)/1.3 var(--body);color:var(--white);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;overflow-wrap:anywhere}
+.call-ig:hover{text-decoration-thickness:4px}
 .foot{background:var(--blue);color:var(--white);padding-bottom:clamp(26px,3vw,42px)}
 .foot-in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
 .foot .brand-mark{font-size:28px}
@@ -205,30 +200,35 @@ h2.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-si
 @media (max-width:1000px){
   .hero{min-height:0}
   .hero-grid{grid-template-columns:minmax(0,1fr);padding-top:104px}
-  .plate{min-height:0;height:clamp(300px,52vw,520px)}
-  .plate-mark{font-size:clamp(180px,32vw,340px);transform:translateX(7%)}
-  .what-grid,.call-grid{grid-template-columns:minmax(0,1fr)}
-  .what-grid{gap:40px}
-  .call-grid{gap:40px}
+  .plate{min-height:0;height:clamp(300px,52vw,520px);padding:56px 24px}
+  .plate-tel{font-size:clamp(84px,20vw,168px)}
+  .call-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+}
+
+@media (max-width:900px){
+  .stages{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}
 }
 
 @media (max-width:760px){
   h1{font-size:clamp(48px,13.4vw,92px)}
   .hero-lead{max-width:36ch}
   .svc li{grid-template-columns:minmax(0,1fr);gap:6px}
-  .stages{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}
-  .s1,.s2,.s3,.s4{grid-column:auto;margin-top:0}
-  .stage h3{font-size:clamp(30px,7.4vw,50px)}
-  .stage p{max-width:34ch}
   .done{max-width:14ch}
-  .plate{height:clamp(280px,64vw,420px)}
-  .plate-tag-a{top:22px;left:72px}
-  .plate-tag-c{bottom:26px;right:72px}
+  .plate{height:clamp(280px,64vw,420px);padding:44px 20px}
+  .plate-tag{display:none}
   .plate .corner{width:38px;height:38px}
   .plate .corner.tl,.plate .corner.tr{top:22px}
   .plate .corner.bl,.plate .corner.br{bottom:22px}
   .plate .corner.tl,.plate .corner.bl{left:22px}
   .plate .corner.tr,.plate .corner.br{right:22px}
+}
+
+@media (max-width:600px){
+  .stages{grid-template-columns:minmax(0,1fr);gap:26px}
+  .foot-in{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:5px 16px}
+  .foot-in .brand{grid-column:1;grid-row:1}
+  .totop{grid-column:2;grid-row:1;justify-self:end;margin-left:0}
+  .foot-line{grid-column:1 / -1;grid-row:2}
 }
 
 @media (max-width:400px){
@@ -238,10 +238,8 @@ h2.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-si
   .brand-mark{font-size:28px;padding:6px 9px 4px}
   .top-tel{font-size:17px}
   .btn{font-size:18px;padding:0 20px}
-  .hero-copy .kicker{letter-spacing:.06em}
-  .plate-mark{font-size:clamp(150px,48vw,240px)}
-  .plate-tag-a{left:64px}
-  .plate-tag-c{right:64px}
+  .hero-copy .kicker{letter-spacing:.04em}
+  .plate-tel{font-size:clamp(72px,23vw,100px)}
 }
 </style>
 </head>
@@ -277,15 +275,15 @@ h2.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-si
       </div>
       <div class="plate" aria-hidden="true">
         <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        <span class="plate-tag plate-tag-a">Cambridge, Ontario</span>
-        <span class="plate-tag plate-tag-c">Serving Southern Ontario</span>
-        <span class="plate-mark">JTG</span>
+        <span class="plate-tag plate-tag-a">Serving Southern Ontario</span>
+        <span class="plate-tag plate-tag-c">Steel framing to sanded board</span>
+        <span class="plate-tel"><span>(226)</span><span>501-1137</span></span>
       </div>
     </div>
   </section>
 
   <section class="what" id="what" aria-labelledby="what-h">
-    <div class="wrap what-grid">
+    <div class="wrap">
       <div class="what-head">
         <h2 class="disp" id="what-h">What JTG does.</h2>
         <p class="what-lead">Framing, insulation and drywall, from a bare room to a finished wall.</p>
@@ -294,9 +292,8 @@ h2.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-si
         <li><h3>Steel framing.</h3><p>Steel stud walls ready for board, in new builds and renovations.</p></li>
         <li><h3>Insulation.</h3><p>Walls and ceilings filled before the board goes on.</p></li>
         <li><h3>Drywall.</h3><p>Boarding, taping, mudding and sanding.</p></li>
-        <li><h3>New builds.</h3><p>Drywall in new construction, from open framing to sanded board.</p></li>
-        <li><h3>Custom builds.</h3><p>Framing, insulation and drywall on builds made to a custom plan.</p></li>
-        <li><h3>Renovations.</h3><p>New board fitted to the old walls, doors and corners.</p></li>
+        <li><h3>New builds.</h3><p>New construction and custom builds, from open framing to sanded board.</p></li>
+        <li><h3>Renovations.</h3><p>Cutting into existing walls, matching old board thickness, and working around rooms people still live in.</p></li>
       </ul>
     </div>
   </section>
@@ -309,19 +306,19 @@ h2.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-si
         <p class="process-lead">What the board goes through before paint.</p>
       </div>
       <div class="stages">
-        <article class="stage s1">
+        <article class="stage">
           <h3>Boarding.</h3>
           <p>Sheets screwed tight to the frame, cut around outlets, lights and corners.</p>
         </article>
-        <article class="stage s2">
+        <article class="stage">
           <h3>Taping.</h3>
           <p>Paper tape set into compound over every seam and inside corner.</p>
         </article>
-        <article class="stage s3">
+        <article class="stage">
           <h3>Mudding.</h3>
           <p>Coats of compound feathered wide so the joints close up under paint.</p>
         </article>
-        <article class="stage s4">
+        <article class="stage">
           <h3>Sanding.</h3>
           <p>Each wall and ceiling sanded flat, then checked by hand and under a light.</p>
         </article>
@@ -334,33 +331,14 @@ h2.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-si
   <section class="call" id="call" aria-labelledby="call-h">
     <div class="wrap call-grid">
       <div class="call-main">
-        <p class="kicker">Cambridge, Ontario</p>
         <h2 id="call-h">Call JTG.</h2>
         <a class="bigtel" href="tel:+12265011137">(226) 501-1137</a>
-        <p class="call-line">Tell us the address, the room and what stage it is at.</p>
+        <p class="call-line">Call and we will talk about the room: how big it is, what the walls are like and when the work can start.</p>
       </div>
-      <dl class="facts">
-        <div>
-          <dt>Base</dt>
-          <dd>Cambridge, Ontario</dd>
-        </div>
-        <div>
-          <dt>Hours</dt>
-          <dd>Mon to Fri: 8 AM to 6 PM<br>Sat and Sun: 9 AM to 5 PM</dd>
-        </div>
-        <div>
-          <dt>Service area</dt>
-          <dd>Southern Ontario</dd>
-        </div>
-        <div>
-          <dt>Reviews</dt>
-          <dd>4.6 from 20 Google reviews</dd>
-        </div>
-        <div>
-          <dt>Instagram</dt>
-          <dd><a href="https://www.instagram.com/jtgdrywalltapingandrenovations/" target="_blank" rel="noopener">@jtgdrywalltapingandrenovations</a></dd>
-        </div>
-      </dl>
+      <div class="call-side">
+        <p class="call-facts">Based in Cambridge, Ontario.<br>Mon to Fri, 8 AM to 6 PM.<br>Sat and Sun, 9 AM to 5 PM.<br>Serving Southern Ontario.</p>
+        <p class="call-ig-line"><a class="call-ig" href="https://www.instagram.com/jtgdrywalltapingandrenovations/" target="_blank" rel="noopener">@jtgdrywalltapingandrenovations</a></p>
+      </div>
     </div>
   </section>
 
@@ -371,7 +349,7 @@ h2.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-si
     <a class="brand" href="#top" aria-label="JTG Drywall Taping and Renovations, back to top">
       <span class="brand-mark" aria-hidden="true">JTG</span>
     </a>
-    <p class="foot-line">Drywall, taping and renovations. Cambridge, Ontario. <a href="tel:+12265011137">(226) 501-1137</a></p>
+    <p class="foot-line">Drywall, taping and renovations. <a href="tel:+12265011137">(226) 501-1137</a></p>
     <a class="totop" href="#top">Back to top</a>
   </div>
 </footer>
