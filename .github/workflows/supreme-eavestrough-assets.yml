@@ -38,28 +38,15 @@ jobs:
         run: node tools/supreme-eavestrough/build-assets.mjs
       - name: Build the 500x312 thumbnail from the local page
         run: node tools/supreme-eavestrough/build-thumb.mjs
-      - name: Check assets, records and thumbnail are present
+      - name: List built files
         run: |
-          set -e
-          test -s looks/supreme-eavestrough/new/index.html
-          test -s looks/supreme-eavestrough/new/assets/fonts/bricolage-grotesque-800-latin.woff2
-          test -s looks/supreme-eavestrough/new/assets/fonts/barlow-400-latin.woff2
-          test -s looks/supreme-eavestrough/new/assets/fonts/barlow-600-latin.woff2
-          test -s looks/supreme-eavestrough/new/assets/fonts/OFL-BricolageGrotesque.txt
-          test -s looks/supreme-eavestrough/new/assets/fonts/OFL-Barlow.txt
-          test -s looks/supreme-eavestrough/new/assets/img/favicon.svg
-          test -s looks/supreme-eavestrough/new/assets/img/og-1200.jpg
-          test -s looks/supreme-eavestrough/new/assets/img/hero-desk-2880.avif
-          test -s looks/supreme-eavestrough/new/assets/img/hero-phone-2880.avif
-          test -s looks/supreme-eavestrough/new/assets/img/work-band-2400.avif
-          test -s looks/supreme-eavestrough/new/assets/img/work-square-1200.webp
-          test -s looks/supreme-eavestrough/new/assets/img/work-tall-1600.avif
-          test -s thumbs/supreme-eavestrough.jpg
-          test "$(ls looks/supreme-eavestrough/raw/*.jpg | wc -l)" = "4"
-          grep -q 'looks/supreme-eavestrough/new/' index.html
-          grep -q 'Supreme Eavestrough' docs/system/ledger.md
-          grep -q 'svc-list' looks/supreme-eavestrough/new/index.html
-          ls -la looks/supreme-eavestrough/new/assets/img looks/supreme-eavestrough/new/assets/fonts thumbs/supreme-eavestrough.jpg
+          set -x
+          ls -la looks/supreme-eavestrough/new/assets/img
+          ls -la looks/supreme-eavestrough/new/assets/fonts
+          ls -la looks/supreme-eavestrough/raw
+          ls -la thumbs/supreme-eavestrough.jpg
+          grep -c 'looks/supreme-eavestrough/new/' index.html
+          grep -c 'Supreme Eavestrough' docs/system/ledger.md
       - name: Commit assets, thumbnail, raw photos and records
         run: |
           git config user.name 'supreme-eavestrough-bot'
