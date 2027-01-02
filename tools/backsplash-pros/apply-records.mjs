@@ -1,6 +1,7 @@
 // tools/backsplash-pros/apply-records.mjs
 // Idempotent record patches for the Backsplash Pros build: root index card,
-// design ledger row and references index row. Run before assets in CI.
+// design ledger row, references index row and the post-QA page fit fixes.
+// Run before assets in CI.
 import fs from "node:fs";
 
 // 1. Root demo index: add the Backsplash Pros card after JTG and bump the New builds count.
@@ -48,4 +49,32 @@ import fs from "node:fs";
   } else {
     console.log("references-index row already present");
   }
+}
+
+// 4. Mobile fit fixes applied after live QA round 1 (tap targets, hero heading fit, giant phone fit).
+{
+  const p = "looks/backsplash-pros/new/index.html";
+  let h = fs.readFileSync(p, "utf8");
+  const fixes = [
+    ['.brand{font-family:"Syne",sans-serif;font-weight:700;font-size:16px;line-height:1.2;letter-spacing:.005em;text-decoration:none;color:var(--porcelain)}',
+     '.brand{display:inline-flex;align-items:center;min-height:44px;font-family:"Syne",sans-serif;font-weight:700;font-size:16px;line-height:1.2;letter-spacing:.005em;text-decoration:none;color:var(--porcelain)}'],
+    ['.nav a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;color:var(--mist-soft);text-decoration:none}',
+     '.nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font-size:16px;color:var(--mist-soft);text-decoration:none}'],
+    ['.hero-copy{display:flex;flex-direction:column;padding:0 clamp(28px,3.9vw,56px) clamp(28px,4vw,44px)}',
+     '.hero-copy{display:flex;flex-direction:column;min-width:0;padding:0 clamp(28px,3.9vw,56px) clamp(28px,4vw,44px)}'],
+    ['.hero-media{min-height:100%}', '.hero-media{min-width:0;min-height:100%}'],
+    ['.hero h1{font-family:"Syne",sans-serif;font-weight:800;font-size:clamp(42px,5.05vw,76px);line-height:.98;letter-spacing:-.025em;margin-top:18px}',
+     '.hero h1{font-family:"Syne",sans-serif;font-weight:800;font-size:clamp(40px,4.65vw,70px);line-height:.98;letter-spacing:-.025em;margin-top:18px}'],
+    ['  .hero{grid-template-columns:1fr;min-height:0}', '  .hero{grid-template-columns:minmax(0,1fr);min-height:0}'],
+    ['  .hero h1{font-size:clamp(38px,10.6vw,56px);margin-top:14px}', '  .hero h1{font-size:clamp(30px,8.5vw,52px);margin-top:14px}'],
+    ['  .phone{font-size:clamp(34px,10.8vw,56px)}', '  .phone{font-size:clamp(24px,7.3vw,56px)}'],
+    ['@media (max-width:419px){\n  .hero h1{font-size:clamp(36px,10.4vw,44px)}\n  .phone{font-size:clamp(30px,9.6vw,40px)}\n}',
+     '@media (max-width:419px){\n  .phone{font-size:clamp(24px,7.3vw,34px)}\n}'],
+  ];
+  let changed = 0;
+  for (const [a, b] of fixes) {
+    if (h.includes(a)) { h = h.replace(a, b); changed++; }
+  }
+  if (changed) { fs.writeFileSync(p, h); console.log("page fit fixes applied:", changed); }
+  else console.log("page fit fixes already applied");
 }
