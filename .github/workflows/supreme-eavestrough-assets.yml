@@ -11,6 +11,7 @@ on:
       - 'tools/supreme-eavestrough/build-thumb.mjs'
       - 'tools/supreme-eavestrough/apply-records.mjs'
       - 'tools/supreme-eavestrough/fix-r2.mjs'
+      - 'tools/supreme-eavestrough/fix-r3.mjs'
       - '.github/workflows/supreme-eavestrough-assets.yml'
       - 'looks/supreme-eavestrough/new/index.html'
   workflow_dispatch:
@@ -35,6 +36,8 @@ jobs:
         run: node tools/supreme-eavestrough/apply-records.mjs
       - name: Apply round 2 page fixes
         run: node tools/supreme-eavestrough/fix-r2.mjs
+      - name: Apply round 3 page fixes
+        run: node tools/supreme-eavestrough/fix-r3.mjs
       - name: Download the four used listing photos, fonts and licences
         run: node tools/supreme-eavestrough/prepare.mjs
       - name: Build the page images, OG image and favicon
