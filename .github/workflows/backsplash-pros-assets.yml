@@ -54,7 +54,7 @@ jobs:
           test -s looks/backsplash-pros/new/assets/img/work-wide-1440.webp
           test -s looks/backsplash-pros/new/assets/img/review-laundry-1400.webp
           test -s thumbs/backsplash-pros.jpg
-          test "$(ls looks/backsplash-pros/new/assets/img/*.webp | wc -l)" = "13"
+          test "$(ls looks/backsplash-pros/new/assets/img/*.webp | wc -l)" = "14"
           test "$(ls looks/backsplash-pros/raw/*.jpg | wc -l)" = "6"
           grep -q 'looks/backsplash-pros/new/' index.html
           grep -q 'Backsplash Pros & Renovation' docs/system/ledger.md
