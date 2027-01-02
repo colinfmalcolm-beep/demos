@@ -11,6 +11,7 @@ on:
       - 'tools/backsplash-pros/apply-records.mjs'
       - 'tools/backsplash-pros/fix-r2.mjs'
       - 'tools/backsplash-pros/fix-r3.mjs'
+      - 'tools/backsplash-pros/finalize-records.mjs'
       - '.github/workflows/backsplash-pros-assets.yml'
   workflow_dispatch:
 permissions:
@@ -36,6 +37,8 @@ jobs:
         run: node tools/backsplash-pros/fix-r2.mjs
       - name: Apply critic round 2 page fixes
         run: node tools/backsplash-pros/fix-r3.mjs
+      - name: Write final QA and critic records
+        run: node tools/backsplash-pros/finalize-records.mjs
       - name: Download the six used listing photos, fonts and licences
         run: node tools/backsplash-pros/prepare.mjs
       - name: Build the page images and OG image
@@ -64,6 +67,8 @@ jobs:
           test "$(ls looks/backsplash-pros/raw/*.jpg | wc -l)" = "6"
           grep -q 'looks/backsplash-pros/new/' index.html
           grep -q 'Backsplash Pros & Renovation' docs/system/ledger.md
+          grep -q '## 6. QA and live check' leads/backsplash-pros-facts.md
+          grep -q 'Round 3' leads/backsplash-pros-facts.md
           ls -la looks/backsplash-pros/new/assets/img looks/backsplash-pros/new/assets/fonts thumbs/backsplash-pros.jpg
       - name: Commit assets, thumbnail, raw photos and records
         run: |
