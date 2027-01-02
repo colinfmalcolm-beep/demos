@@ -6,16 +6,20 @@
 // Sources: looks/daves-painting/raw/ (the shop's Google Business Profile
 // photos, 1200 px wide maximum, saved 2027-01-02; see the facts record).
 // One grade (strength 0.8, starters/photo-grade.mjs) for every photo.
-// Never upscales: every web width is checked against the crop width.
+// Never upscales: every web width is checked against the crop width, and
+// every shown width on the page is at most half the crop width (2x at DPR 2).
 //
-// Crop boxes (20 percent area crop of each source; work tape was tightened
-// after critic pass 1 to cut the floor clutter; work ext was dropped after
-// pass 2 because the owner has not confirmed exterior or siding work):
-//   hero-*        photo-06 1200x1600 -> box 63,84 1074x1432 -> 1074 and 537 wide
-//   hero-phone-*  photo-06 1200x1600 -> box 63,250 1074x806 -> 1074 and 537 wide
-//   work-hall-*   photo-02 1200x1600 -> box 63,84 1074x1432 -> 1074 and 537 wide
-//   work-tape-*   photo-03 1200x736  -> box 63,28 1074x560  -> 1074 and 537 wide
-//   og-1200.jpg   photo-06 1200x1600 -> box 0,300 1200x630  -> 1200x630 jpg
+// Pass 4: the drywall photo (photo-03) and its thin tall crop are gone; the
+// stairwell carries Recent work alone, wide on desktop and tall on phones.
+// The hero uses the full day-room frame (1200x1600) so the desktop block can
+// grow to 600 CSS px at 2.00x.
+//
+// Crop boxes:
+//   hero-*            photo-06 1200x1600 -> whole frame 0,0 1200x1600 -> 1200 and 600 wide (3:4)
+//   hero-phone-*      photo-06 1200x1600 -> box 0,250 1200x900 (4:3 band)   -> 1200 and 600 wide
+//   work-hall-*       photo-02 1200x1600 -> box 63,84 1074x1432 (3:4 tall, phones) -> 1074 and 537 wide
+//   work-hall-wide-*  photo-02 1200x1600 -> box 0,300 1200x800 (3:2 wide, desktop) -> 1200 and 600 wide
+//   og-1200.jpg       photo-06 1200x1600 -> box 0,300 1200x630 -> 1200x630 jpg
 import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
@@ -32,10 +36,10 @@ const STRENGTH = 0.8;
 const QUALITY = 80;
 
 const PHOTOS = [
-  { raw: "photo-06.jpg", name: "hero", box: { left: 63, top: 84, width: 1074, height: 1432 }, widths: [1074, 537] },
-  { raw: "photo-06.jpg", name: "hero-phone", box: { left: 63, top: 250, width: 1074, height: 806 }, widths: [1074, 537] },
+  { raw: "photo-06.jpg", name: "hero", box: { left: 0, top: 0, width: 1200, height: 1600 }, widths: [1200, 600] },
+  { raw: "photo-06.jpg", name: "hero-phone", box: { left: 0, top: 250, width: 1200, height: 900 }, widths: [1200, 600] },
   { raw: "photo-02.jpg", name: "work-hall", box: { left: 63, top: 84, width: 1074, height: 1432 }, widths: [1074, 537] },
-  { raw: "photo-03.jpg", name: "work-tape", box: { left: 63, top: 28, width: 1074, height: 560 }, widths: [1074, 537] },
+  { raw: "photo-02.jpg", name: "work-hall-wide", box: { left: 0, top: 300, width: 1200, height: 800 }, widths: [1200, 600] },
 ];
 
 for (const p of PHOTOS) {
