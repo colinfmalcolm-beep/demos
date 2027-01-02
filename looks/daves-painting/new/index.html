@@ -10,11 +10,11 @@
   painting, drywall, taping (Facebook intro), F8 interior painting walls, doors, trim, F9 drywall
   install, mudding, taping, priming, repairs including water and flood damage, F10 popcorn ceiling
   removal, F11 service area Milton, Oakville, Burlington and Hamilton (Facebook intro; the town after
-  "G" is cut off and not claimed), F13 Facebook, F14 Instagram, F15 review Gary Camara (verbatim),
-  F22 exterior painting and siding (Google listing service list via ProsGrade; own exterior photo
-  pg-08). NOT FOUND and not claimed: years, WSIB, insurance, free estimates, prices, warranties,
-  email shown, owner legal name, any town after "G". No working site exists: the listing website is
-  the Facebook page.
+  "G" is cut off and not claimed), F13 Facebook, F14 Instagram, F15 review Gary Camara (verbatim).
+  Exterior painting and siding (F22) are NOT shown after pass 2: the claim rested on the listing
+  service list and one photo only, and the owner has not confirmed it. NOT FOUND and not claimed:
+  years, WSIB, insurance, free estimates, prices, warranties, email shown, owner legal name, any
+  town after "G". No working site exists: the listing website is the Facebook page.
 
   Photos: the shop's own Google Business Profile photos, raw in looks/daves-painting/raw/
   (1200 px wide maximum; see facts). One grade, strength 0.8 (starters/photo-grade.mjs), never
@@ -26,11 +26,11 @@
                 hero-phone-1074.webp and hero-phone-537.webp.
     work hall   raw/photo-02.jpg 1200x1600, box 63,84 1074x1432, work-hall-1074/537.webp.
     work tape   raw/photo-03.jpg 1200x736, box 63,28 1074x560, work-tape-1074/537.webp.
-    work ext    raw/photo-08.jpg 1200x900, box 126,30 1074x740, work-ext-1074/537.webp
-                (tighter crop after pass 1: the parked car sliver and most of the lawn are cut).
     social      og-1200.jpg from photo-06, box 0,300 1200x630, no resize.
-  Unused: pg-04 basement (air mattress and paint tray in frame), pg-05 and pg-07 collages, pg-01
-  stock splash. All work photos are capped at 537 CSS px so every one is at least 2.00x at DPR 2.
+  Held after pass 2: pg-08 exterior (owner has not confirmed exterior or siding work; the photo is
+  also the weakest frame). Unused: pg-04 basement (air mattress and paint tray in frame). Rejected:
+  pg-05 and pg-07 collages, pg-01 stock splash. Both work photos are capped at 537 CSS px so each
+  is at least 2.00x at DPR 2.
 
   Fonts (self-hosted woff2, licence files in assets/fonts/): Schibsted Grotesk 800 (display),
   IBM Plex Sans 400 and 600 (body). OFL. Neither family appears on another page in the ledger.
@@ -50,22 +50,23 @@
   Page composition plan:
   Direction: E typographic / brand-led, F asymmetric supporting. Hero pattern 1 adapted to a
   type-led screen: no full-bleed photo, a 3:4 notched photo block beside the giant wordmark.
-  Default pattern reasons: none used. Services A: four plain service rows without numbers,
+  Default pattern reasons: none used. Services A: three plain service rows without numbers,
   checkmarks or cards. Portfolio B adapted: one job per photo, no captions. Reviews A: one verbatim
   review as a pull quote in the body face beside the shop's own heading. Contact B: phone as
   display type. Hours A: a two-row schedule. Location A: address with directions.
   1 Hero (black): top bar, kicker, giant "Dave's" with "Painting & Renovations" under it, one line,
     sky Call button, rating; 3:4 photo block right, max 537 px, bottom aligned.
-  2 What Dave does (wall white): sky mark, 5/7 split, heading block centred against the four
+  2 What Dave does (wall white): sky mark, 5/7 split, heading block centred against the three
     service rows right, no rules or hairlines.
-  3 Recent work (greige): grid capped at 1102 px (537 + 28 + 537) so the gutter stays 24 to 28 px;
-    left column tape wide (537x280) over exterior wide (537x370), right column hall tall (537x716),
-    bottom aligned; at 900 and under one column, hall, exterior, tape (finished rooms first).
-  4 Why and review (black): 5/7 split, heading and one sourced statement left (vertically centred
-    against the quote), Gary Camara review verbatim in IBM Plex Sans 600 at 21 to 26 px right,
-    attribution under it.
+  3 Recent work (greige): section wrap capped at 1102 px (537 + 28 + 537) so the block is centred at
+    1440 and the gutter stays 24 to 28 px; stepped pair, stairwell tall left (537x716) and drywall
+    wide right (537x280) bottom aligned; one column at 900 and under, hall then tape.
+  4 Why and review (black): 5/7 split centred vertically on desktop (start on phones), heading and
+    one sourced statement left, Gary Camara review verbatim in IBM Plex Sans 600 at 21 to 26 px
+    right, attribution under it.
   5 Call Dave (wall white): 7/5 split, phone as display type with a 6px sky border under it, line
-    and service area left; address with directions, hours schedule and Facebook left right.
+    and service area left; address with directions, hours schedule and Facebook left right; the
+    Address and Hours labels carry the sky accent (one colour moment in the lower half).
   Footer (slate): sky mark and name at display scale left, town and link row right.
   Rhythm: black / wall white / greige / black / wall white / slate. Seams are ground changes only.
   Motion: none. No JavaScript. No hairlines. No captions under photos. Skip link to #main;
@@ -232,17 +233,17 @@ section{padding-block:clamp(72px,9vw,128px)}
 
 /* 3 Recent work */
 .work{background:var(--greige);color:var(--ink)}
+.work .wrap{width:min(100% - 2 * var(--pad),1102px)}
 .work h2{font-family:var(--disp);font-weight:800;font-size:clamp(34px,3.7vw,58px);line-height:1.02;letter-spacing:-.025em;margin-bottom:clamp(28px,3.4vw,48px)}
-.work-grid{display:grid;grid-template-columns:minmax(0,537px) minmax(0,537px);grid-template-areas:"tape hall" "ext hall";justify-content:space-between;column-gap:clamp(16px,2vw,28px);row-gap:clamp(16px,2vw,28px);max-width:1102px}
+.work-grid{display:grid;grid-template-columns:minmax(0,537px) minmax(0,537px);grid-template-areas:"hall tape";align-items:end;justify-content:space-between;column-gap:clamp(16px,2vw,28px);max-width:1102px}
 .work figure{margin:0;min-width:0}
 .work img{width:100%;max-width:537px;height:auto}
+.work .w-hall{grid-area:hall}
 .work .w-tape{grid-area:tape}
-.work .w-hall{grid-area:hall;align-self:end}
-.work .w-ext{grid-area:ext}
 
 /* 4 Why and review */
 .why{background:var(--black);color:var(--steel)}
-.why-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(36px,6vw,96px);row-gap:40px;align-items:start}
+.why-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(36px,6vw,96px);row-gap:40px;align-items:center}
 .why h2{font-family:var(--disp);font-weight:800;font-size:clamp(30px,3.2vw,50px);line-height:1.06;letter-spacing:-.02em;color:#fff}
 .why .why-note{margin-top:22px;font-size:18px;line-height:1.6;color:var(--steel);max-width:30ch}
 .why blockquote{margin:0}
@@ -259,7 +260,7 @@ section{padding-block:clamp(72px,9vw,128px)}
 .visit .line{margin-top:20px;font-size:clamp(18px,1.5vw,21px);line-height:1.45;max-width:32ch}
 .area{margin-top:14px;font-size:18px;line-height:1.5;color:var(--muted-light);max-width:34ch}
 .info + .info{margin-top:34px}
-.info h3{font-size:16px;line-height:1.3;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-light);margin-bottom:10px}
+.info h3{font-size:16px;line-height:1.3;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sky);margin-bottom:10px}
 .info address{font-style:normal;font-size:20px;line-height:1.45}
 .info a{display:inline-flex;align-items:center;min-height:44px;font-size:18px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--sky);text-decoration-thickness:2px;text-underline-offset:5px}
 .info a:hover{color:var(--sky)}
@@ -293,11 +294,11 @@ section{padding-block:clamp(72px,9vw,128px)}
   .hero h1 .sub{font-size:clamp(21px,5.6vw,34px)}
   .hero .lead{max-width:34ch}
   .what-grid,.why-grid,.visit-grid,.foot-grid{grid-template-columns:minmax(0,1fr)}
+  .why-grid{align-items:start}
   .what .lead,.why .why-note{max-width:40ch}
   .svc-row{padding-block:22px}
   .svc-row h3{font-size:clamp(25px,6.4vw,34px)}
-  .work-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"hall" "ext" "tape";justify-content:start}
-  .work .w-hall{align-self:start}
+  .work-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"hall" "tape";align-items:start;justify-content:start}
   .foot-right{align-items:flex-start}
 }
 @media (max-width:420px){
@@ -364,10 +365,6 @@ section{padding-block:clamp(72px,9vw,128px)}
         <h3>Popcorn ceiling removal</h3>
         <p>The popcorn comes off. If the drywall under it needs repair, Dave fixes that too.</p>
       </div>
-      <div class="svc-row">
-        <h3>Exterior painting and siding</h3>
-        <p>House exteriors, doors and trim.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -386,12 +383,6 @@ section{padding-block:clamp(72px,9vw,128px)}
         <picture>
           <source sizes="(min-width:1221px) 537px, (min-width:900px) 44vw, 100vw" srcset="assets/img/work-hall-537.webp 537w, assets/img/work-hall-1074.webp 1074w" type="image/webp">
           <img src="assets/img/work-hall-1074.webp" width="1074" height="1432" loading="lazy" decoding="async" alt="A stairwell with freshly painted grey walls, white trim, dark handrail and black spindles over a light oak floor.">
-        </picture>
-      </figure>
-      <figure class="w-ext">
-        <picture>
-          <source sizes="(min-width:1221px) 537px, (min-width:900px) 44vw, 100vw" srcset="assets/img/work-ext-537.webp 537w, assets/img/work-ext-1074.webp 1074w" type="image/webp">
-          <img src="assets/img/work-ext-1074.webp" width="1074" height="740" loading="lazy" decoding="async" alt="A white-sided house with white doors, a grey foundation and a paved walkway.">
         </picture>
       </figure>
     </div>
